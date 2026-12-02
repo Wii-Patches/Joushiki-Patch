@@ -8,42 +8,42 @@
   {
    "id": "qid10746/tqst/0",
    "ja": "袴着のお祝いに由来し、現在では、男児のお祝いとされるのは、何歳のお祝いか。",
-   "en": ""
+   "en": "Which age's celebration comes from \"hakamagi\" (first hakama) and is now for boys?"
   },
   {
    "id": "qid10746/tans/0",
    "ja": "<x>３歳",
-   "en": ""
+   "en": "<x>3"
   },
   {
    "id": "qid10746/tans/1",
    "ja": "<o>５歳",
-   "en": ""
+   "en": "<o>5"
   },
   {
    "id": "qid10746/tans/2",
    "ja": "<x>７歳",
-   "en": ""
+   "en": "<x>7"
   },
   {
    "id": "qid10746/tans/3",
    "ja": "<x>13歳",
-   "en": ""
+   "en": "<x>13"
   },
   {
    "id": "qid10746/texp/0",
    "ja": "七五三の行事は、子どもの成長を祝うさまざまな風習が融合したものです。\n３歳のお祝いは髪置のお祝いからといわれ、それまで子どもの髪を切ったり剃ったりしていたものを、その日を境に伸ばし始めるという儀式です。\n５歳のお祝いは袴着のお祝いに由来し、幼児から少年少女へと成長することを祝って、初めて袴をつける儀式です。\n現在は、男児のお祝いになっています。\n７歳のお祝いは帯解といい、それまでつけていた着物のつけ紐を解きはずして、初めて帯を締めるお祝いです。\nこれらの儀式は、明治時代になると、11月15日に行われる行事として定着しました。",
-   "en": ""
+   "en": "Shichi-Go-San (7-5-3) blends many customs celebrating children's growth.\nThe age-3 celebration is said to come from \"kamioki,\" when a child's hair, until then cut or shaved, starts to grow.\nThe age-5 celebration comes from \"hakamagi,\" marking the step from toddler to child by wearing a hakama for the first time.\nToday it's for boys.\nThe age-7 celebration, \"obitoki,\" marks tying a real obi for the first time instead of the kimono's ties.\nIn the Meiji era these rites settled into one event on November 15."
   },
   {
    "id": "qid10746/tex1/0",
    "ja": "５歳のお祝いは、初めて袴をつけるという、男児の儀式です。",
-   "en": ""
+   "en": "The age-5 celebration, a boy's first hakama, is a rite for boys."
   },
   {
    "id": "qid10746/tqs1/0",
    "ja": "袴着のお祝いに由来するのは、男児の何歳のお祝い？",
-   "en": ""
+   "en": "From \"hakamagi,\" which age is the boys' celebration?"
   },
   {
    "id": "qid10747/data/2",
@@ -53,7 +53,7 @@
   {
    "id": "qid10747/tqst/0",
    "ja": "七五三のお祝いの際のお返しなどにも使われる縁起のよい飴を何と呼ぶか。",
-   "en": ""
+   "en": "What's the lucky candy for Shichi-Go-San, also used for return gifts?"
   },
   {
    "id": "qid10747/tans/0",
@@ -68,17 +68,17 @@
   {
    "id": "qid10747/texp/0",
    "ja": "七五三に千歳飴が欠かせないのは、もともと神事の供物に飴が用いられたことが起源とされています。\n千年飴とも呼ばれ、その名のめでたさにあやかろうということのようです。",
-   "en": ""
+   "en": "Chitose-ame is a must at Shichi-Go-San because candy was originally an offering at Shinto rites.\nIt's also called \"thousand-year candy,\" borrowing luck from its happy name."
   },
   {
    "id": "qid10747/tex1/0",
    "ja": "もともとは、神事の供物に飴が用いられたことが起源とされています。",
-   "en": ""
+   "en": "It comes from candy being used as an offering at Shinto rites."
   },
   {
    "id": "qid10747/tqs1/0",
    "ja": "七五三でおなじみの縁起のよい飴は？",
-   "en": ""
+   "en": "What's the lucky Shichi-Go-San candy?"
   },
   {
    "id": "qid10748/data/2",
@@ -88,42 +88,42 @@
   {
    "id": "qid10748/tqst/0",
    "ja": "赤ちゃんに初めて食べるまねをさせる行事「お食い初め」は、生後何日目くらいで行われるのが一般的か。",
-   "en": ""
+   "en": "\"Okuizome,\" where a baby pretends to eat for the first time, is usually held about how many days after birth?"
   },
   {
    "id": "qid10748/tans/0",
    "ja": "<x>70日目",
-   "en": ""
+   "en": "<x>70 days"
   },
   {
    "id": "qid10748/tans/1",
    "ja": "<o>100日目",
-   "en": ""
+   "en": "<o>100 days"
   },
   {
    "id": "qid10748/tans/2",
    "ja": "<x>150日目",
-   "en": ""
+   "en": "<x>150 days"
   },
   {
    "id": "qid10748/tans/3",
    "ja": "<x>200日目",
-   "en": ""
+   "en": "<x>200 days"
   },
   {
    "id": "qid10748/texp/0",
    "ja": "お食い初めというのは、生後100日目ごろの赤ちゃんを初めて膳につかせ、食べ物を口へ運び、食べるまねをさせる行事です。\n箸初め、箸揃え、箸立て、膳揃えなどとも呼ばれます。",
-   "en": ""
+   "en": "Okuizome is a rite about 100 days after birth where a baby is seated at a tray table for the first time and food is brought to its mouth so it pretends to eat.\nIt's also called hashizome, hashizoroe, hashitate, or zenzoroe."
   },
   {
    "id": "qid10748/tex1/0",
    "ja": "お食い初めでは、生後100日目ごろの赤ちゃんを初めて膳につかせます。",
-   "en": ""
+   "en": "At okuizome, a baby about 100 days old is seated at a tray table for the first time."
   },
   {
    "id": "qid10748/tqs1/0",
    "ja": "「お食い初め」は、生後何日目くらいで行われる？",
-   "en": ""
+   "en": "About how many days after birth is \"okuizome\"?"
   },
   {
    "id": "qid10749/data/2",
@@ -133,42 +133,42 @@
   {
    "id": "qid10749/tqst/0",
    "ja": "50年目の結婚記念日を、特に何というか。",
-   "en": ""
+   "en": "What's the 50th wedding anniversary called?"
   },
   {
    "id": "qid10749/tans/0",
    "ja": "金婚式",
-   "en": ""
+   "en": "Golden"
   },
   {
    "id": "qid10749/tans/1",
    "ja": "銀婚式",
-   "en": ""
+   "en": "Silver anniversary"
   },
   {
    "id": "qid10749/tans/2",
    "ja": "珊瑚婚式",
-   "en": ""
+   "en": "Coral anniversary"
   },
   {
    "id": "qid10749/tans/3",
    "ja": "ルビー婚式",
-   "en": ""
+   "en": "Ruby anniversary"
   },
   {
    "id": "qid10749/texp/0",
    "ja": "日本では、欧米の習慣を取り入れて明治の後半ごろから結婚記念日を祝うようになりました。\n結婚年数によってそれぞれ名称があり、それにちなんだ贈り物をするのがならわしです。\n25年目の銀婚式、50年目の金婚式は、大きな節目にあたり、特に盛大に祝われます。\n夫婦が主催して、親しい人を招待したり、周囲の人が主催して、祝宴を開いたりします。",
-   "en": ""
+   "en": "Japan began celebrating wedding anniversaries in the late Meiji era, adopting the Western custom.\nEach anniversary has a name, and it's customary to give a gift that matches.\nThe 25th, silver, and the 50th, golden, are big milestones and are celebrated grandly.\nThe couple may invite close friends, or others may hold a party for them."
   },
   {
    "id": "qid10749/tex1/0",
    "ja": "25年目の結婚記念日を銀婚式、50年目を金婚式といいます。",
-   "en": ""
+   "en": "The 25th anniversary is silver, and the 50th is golden."
   },
   {
    "id": "qid10749/tqs1/0",
    "ja": "50年目の結婚記念日は？",
-   "en": ""
+   "en": "The 50th wedding anniversary?"
   },
   {
    "id": "qid10750/data/2",
@@ -178,27 +178,27 @@
   {
    "id": "qid10750/tqst/0",
    "ja": "新築の際に行う、土地の霊を鎮め、工事の安全を祈る儀式を「上棟式」という。",
-   "en": ""
+   "en": "The rite held when building a house, to calm the land's spirit and pray for safe work, is the \"jotoshiki.\""
   },
   {
    "id": "qid10750/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10750/texp/0",
    "ja": "家を新築する際、着工するときに、土地の霊を鎮め、工事の安全を祈る地鎮祭を行います。\n吉日を選び、敷地内に祭場を設けて、施工主と工事関係者が出席し、神官にお祓いをしてもらうものです。\n上棟式は、柱梁を組み立てた上に棟木を上げることで、棟上げ、建て前とも呼ばれます。",
-   "en": ""
+   "en": "When starting to build a new house, a \"jichinsai\" groundbreaking is held to calm the land's spirit and pray for safe work.\nOn a lucky day, an altar is set up on the site and a Shinto priest purifies it with the owner and builders present.\nThe jotoshiki is raising the ridgepole onto the framed posts and beams, also called muneage or tatemae."
   },
   {
    "id": "qid10750/tex1/0",
    "ja": "家を新築する際に行う、工事の安全を祈る儀式を地鎮祭といいます。",
-   "en": ""
+   "en": "The rite for safe construction when building a house is the jichinsai."
   },
   {
    "id": "qid10750/tqs1/0",
    "ja": "新築の際に行う、土地の霊を鎮め、工事の安全を祈る儀式を「上棟式」という。",
-   "en": ""
+   "en": "The rite to calm the land's spirit when building is the \"jotoshiki.\""
   },
   {
    "id": "qid10751/data/2",
@@ -208,42 +208,42 @@
   {
    "id": "qid10751/tqst/0",
    "ja": "母の日に贈るプレゼントとして広く知られているカーネーションは、次のうちどれか。",
-   "en": ""
+   "en": "Which is the carnation, the famous Mother's Day gift?"
   },
   {
    "id": "qid10751/tans/0",
    "ja": "(カーネーション)",
-   "en": ""
+   "en": "(Carnation)"
   },
   {
    "id": "qid10751/tans/1",
    "ja": "(薔薇)",
-   "en": ""
+   "en": "(Rose)"
   },
   {
    "id": "qid10751/tans/2",
    "ja": "(チューリップ)",
-   "en": ""
+   "en": "(Tulip)"
   },
   {
    "id": "qid10751/tans/3",
    "ja": "(スイートピー)",
-   "en": ""
+   "en": "(Sweet pea)"
   },
   {
    "id": "qid10751/texp/0",
    "ja": "５月の第２日曜日が母の日です。\n1914年、当時のアメリカ大統領ウィルソンの提唱により、国際的な行事として広まりました。\n<img 1L>シンボルの赤いカーネーションが、さまざまな形にアレンジされます。\nこの日は、自分の母親に限らず、母親代わりの人、母親のように慕っている人にも、日ごろの感謝を込めて、花束やプレゼントを贈ります。",
-   "en": ""
+   "en": "Mother's Day is the second Sunday of May.\nIt spread internationally after U.S. President Wilson proclaimed it in 1914.\n<img 1L>Its symbol, the red carnation, is arranged in many ways.\nOn this day, people give flowers and gifts in thanks not only to their own mothers but to anyone who has been like a mother to them."
   },
   {
    "id": "qid10751/tex1/0",
    "ja": "母の日は、５月の第２日曜日です。",
-   "en": ""
+   "en": "Mother's Day is the second Sunday of May."
   },
   {
    "id": "qid10751/tqs1/0",
    "ja": "カーネーションはどれ？",
-   "en": ""
+   "en": "Which is the carnation?"
   },
   {
    "id": "qid10752/data/2",
@@ -253,42 +253,42 @@
   {
    "id": "qid10752/tqst/0",
    "ja": "「父の日」は、いつか。次の中から選べ。",
-   "en": ""
+   "en": "When is Father's Day in Japan?"
   },
   {
    "id": "qid10752/tans/0",
    "ja": "<x>６月第１日曜日",
-   "en": ""
+   "en": "<x>1st Sunday of June"
   },
   {
    "id": "qid10752/tans/1",
    "ja": "<x>６月第２日曜日",
-   "en": ""
+   "en": "<x>2nd Sunday of June"
   },
   {
    "id": "qid10752/tans/2",
    "ja": "<o>６月第３日曜日",
-   "en": ""
+   "en": "<o>3rd Sunday of June"
   },
   {
    "id": "qid10752/tans/3",
    "ja": "<x>６月第４日曜日",
-   "en": ""
+   "en": "<x>4th Sunday of June"
   },
   {
    "id": "qid10752/texp/0",
    "ja": "６月の第３日曜日が父の日です。\nこれが決められたのは1972年のことで、比較的新しい行事といえます。\n母の日と同様、父親に感謝する日で、プレゼントを贈ることもあります。\nまた、父親と子どもの触れ合いを深めるため、いろいろな催しが企画されます。\n<img 1L>父の日のシンボルは薔薇の花です。\n贈り物に一輪添えるのも粋なものです。",
-   "en": ""
+   "en": "Father's Day is the third Sunday of June.\nIt was set in 1972, so it's a fairly new event.\nLike Mother's Day, it's a day to thank fathers, sometimes with gifts.\nMany events are also planned to bring fathers and children closer.\n<img 1L>The symbol of Father's Day is the rose.\nAdding a single rose to a gift is a nice touch."
   },
   {
    "id": "qid10752/tex1/0",
    "ja": "６月の第３日曜日が「父の日」で、シンボルは薔薇の花です。",
-   "en": ""
+   "en": "Father's Day is the third Sunday of June, and its symbol is the rose."
   },
   {
    "id": "qid10752/tqs1/0",
    "ja": "「父の日」はいつ？",
-   "en": ""
+   "en": "When is Father's Day?"
   },
   {
    "id": "qid10753/data/2",
@@ -298,42 +298,42 @@
   {
    "id": "qid10753/tqst/0",
    "ja": "９月の第３月曜日は、何の日か。\n次の中から選べ。",
-   "en": ""
+   "en": "What day is the third Monday of September in Japan?"
   },
   {
    "id": "qid10753/tans/0",
    "ja": "敬老の日",
-   "en": ""
+   "en": "Respect for the Aged Day"
   },
   {
    "id": "qid10753/tans/1",
    "ja": "秋分の日",
-   "en": ""
+   "en": "Autumnal Equinox Day"
   },
   {
    "id": "qid10753/tans/2",
    "ja": "体育の日",
-   "en": ""
+   "en": "Sports Day"
   },
   {
    "id": "qid10753/tans/3",
    "ja": "重陽の節句",
-   "en": ""
+   "en": "Chrysanthemum Festival"
   },
   {
    "id": "qid10753/texp/0",
    "ja": "９月第３月曜日は敬老の日で、長年にわたって社会に貢献してきたお年寄りに、感謝の気持ちを伝える日です。\n当日は、地方自治体などの主催によって各種の行事が催されますが、家庭でも子どもや孫が集まって会食したり、プレゼントを贈ったりします。\nまた、日ごろ親しくしている高齢者にも、訪問して贈り物を届けるなど、感謝を込めて祝います。",
-   "en": ""
+   "en": "The third Monday of September is Respect for the Aged Day, for thanking the elderly who have served society for many years.\nLocal governments hold events, and at home children and grandchildren gather for meals or give gifts.\nPeople also visit older people they know with gifts to show their thanks."
   },
   {
    "id": "qid10753/tex1/0",
    "ja": "敬老の日は、お年寄りに感謝の気持ちを伝える日です。",
-   "en": ""
+   "en": "Respect for the Aged Day is for thanking the elderly."
   },
   {
    "id": "qid10753/tqs1/0",
    "ja": "９月の第３月曜日は何の日？",
-   "en": ""
+   "en": "What's the third Monday of September?"
   },
   {
    "id": "qid10754/data/2",
@@ -343,42 +343,42 @@
   {
    "id": "qid10754/tqst/0",
    "ja": "次のうち、２月に行われる行事では<red>ない</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>not</red> a February event?"
   },
   {
    "id": "qid10754/tans/0",
    "ja": "七五三",
-   "en": ""
+   "en": "Shichi-Go-San"
   },
   {
    "id": "qid10754/tans/1",
    "ja": "節分の豆まき",
-   "en": ""
+   "en": "Setsubun bean throwing"
   },
   {
    "id": "qid10754/tans/2",
    "ja": "初午",
-   "en": ""
+   "en": "Hatsuuma"
   },
   {
    "id": "qid10754/tans/3",
    "ja": "バレンタインデー",
-   "en": ""
+   "en": "Valentine's Day"
   },
   {
    "id": "qid10754/texp/0",
    "ja": "２月に行われる行事には、節分や初午、バレンタインデーなどがあります。\n節分の豆まきは、立春の前日となる３日ごろの行事で、邪気を祓い福を招じ入れるという日、初午は２月最初の午の日、そしてバレンタインデーは14日で、愛の告白や贈り物をする習慣のある日です。\n七五三は11月15日またはその前後に、３歳男女児、５歳男児、７歳女児が晴れ着を着て、氏神などへ詣でる行事です。",
-   "en": ""
+   "en": "February events include Setsubun, Hatsuuma, and Valentine's Day.\nSetsubun bean throwing is around the 3rd, the day before the start of spring, to drive out evil and invite luck; Hatsuuma is the first Day of the Horse in February; and Valentine's Day, the 14th, is for confessing love and giving gifts.\nShichi-Go-San is on or around November 15, when 3-year-olds, 5-year-old boys, and 7-year-old girls dress up and visit a shrine."
   },
   {
    "id": "qid10754/tex1/0",
    "ja": "七五三は11月15日、またはその前後に行われます。",
-   "en": ""
+   "en": "Shichi-Go-San is held on or around November 15."
   },
   {
    "id": "qid10754/tqs1/0",
    "ja": "２月に行われる行事では<red>ない</red>のは？",
-   "en": ""
+   "en": "Which is <red>not</red> a February event?"
   },
   {
    "id": "qid10755/data/2",
@@ -388,42 +388,42 @@
   {
    "id": "qid10755/tqst/0",
    "ja": "３月３日の桃の節句で飾るひな人形に含まれるものはどれか。",
-   "en": ""
+   "en": "Which is part of the Hina doll set displayed for the Peach Festival on March 3?"
   },
   {
    "id": "qid10755/tans/0",
    "ja": "<o>三人官女",
-   "en": ""
+   "en": "<o>Three court ladies"
   },
   {
    "id": "qid10755/tans/1",
    "ja": "<x>四人官女",
-   "en": ""
+   "en": "<x>Four court ladies"
   },
   {
    "id": "qid10755/tans/2",
    "ja": "<x>五人官女",
-   "en": ""
+   "en": "<x>Five court ladies"
   },
   {
    "id": "qid10755/tans/3",
    "ja": "<x>六人官女",
-   "en": ""
+   "en": "<x>Six court ladies"
   },
   {
    "id": "qid10755/texp/0",
    "ja": "女児の節句は、３月３日の桃の節句です。\nこれは五節句の一つである上巳にあたります。\nひな人形を飾り、白酒や草餅、はまぐりの吸物、ちらしずしなどで祝います。\nひな人形は内裏雛、三人官女、五人囃子、随身、衛士、道具類などが一組になっています。\n飾る壇の数によって、五段飾りや七段飾りなどがあります。",
-   "en": ""
+   "en": "Girls' Day is the Peach Festival on March 3.\nIt's Joshi, one of the five seasonal festivals.\nHina dolls are displayed, and families celebrate with white sake, mugwort rice cakes, clam soup, and chirashi sushi.\nA set includes the emperor and empress, three court ladies, five musicians, guards, attendants, and accessories.\nDepending on the number of tiers, there are five-tier and seven-tier displays."
   },
   {
    "id": "qid10755/tex1/0",
    "ja": "ひな人形は内裏雛、三人官女、五人囃子などが一組になっています。",
-   "en": ""
+   "en": "A Hina set includes the imperial couple, three court ladies, and five musicians."
   },
   {
    "id": "qid10755/tqs1/0",
    "ja": "桃の節句で飾るひな人形は？",
-   "en": ""
+   "en": "Which is part of the Hina doll set?"
   },
   {
    "id": "qid10756/data/2",
@@ -433,42 +433,42 @@
   {
    "id": "qid10756/tqst/0",
    "ja": "５月５日の端午の節句に対して、３月３日のひな祭りは、何の節句と呼ばれるか。",
-   "en": ""
+   "en": "Boys' Day on May 5 has a counterpart in Hina Matsuri on March 3. What festival is it called?"
   },
   {
    "id": "qid10756/tans/0",
    "ja": "桃",
-   "en": ""
+   "en": "Peach"
   },
   {
    "id": "qid10756/tans/1",
    "ja": "桜",
-   "en": ""
+   "en": "Cherry blossom"
   },
   {
    "id": "qid10756/tans/2",
    "ja": "菊",
-   "en": ""
+   "en": "Chrysanthemum"
   },
   {
    "id": "qid10756/tans/3",
    "ja": "笹",
-   "en": ""
+   "en": "Bamboo grass"
   },
   {
    "id": "qid10756/texp/0",
    "ja": "３月３日のひな祭りは、桃の節句です。\nこれは五節句の一つである上巳にあたり、古代中国の祓の風俗行事が日本に伝わったものです。\nこの日、宮中では曲水の宴が催され、民間では女児のお祝いが行われていましたが、後に人形を飾って、ひな祭りをするようになりました。",
-   "en": ""
+   "en": "Hina Matsuri on March 3 is the Peach Festival.\nIt's Joshi, one of the five seasonal festivals, which came to Japan from ancient Chinese purification rites.\nOn this day the court held poetry parties by a winding stream and common people celebrated girls; later, doll displays turned it into Hina Matsuri."
   },
   {
    "id": "qid10756/tex1/0",
    "ja": "３月３日のひな祭りは、桃の節句です。",
-   "en": ""
+   "en": "Hina Matsuri on March 3 is the Peach Festival."
   },
   {
    "id": "qid10756/tqs1/0",
    "ja": "３月３日のひな祭りは、何の節句？",
-   "en": ""
+   "en": "What festival is Hina Matsuri on March 3?"
   },
   {
    "id": "qid10757/data/2",
@@ -523,42 +523,42 @@
   {
    "id": "qid10758/tqst/0",
    "ja": "次のうち、５月５日の端午の節句に関係の<red>ない</red>ものはどれか。",
-   "en": ""
+   "en": "Which has <red>nothing</red> to do with Boys' Day on May 5?"
   },
   {
    "id": "qid10758/tans/0",
    "ja": "はまぐりの吸物",
-   "en": ""
+   "en": "Clam soup"
   },
   {
    "id": "qid10758/tans/1",
    "ja": "菖蒲湯",
-   "en": ""
+   "en": "Iris bath"
   },
   {
    "id": "qid10758/tans/2",
    "ja": "ちまき",
-   "en": ""
+   "en": "Chimaki"
   },
   {
    "id": "qid10758/tans/3",
    "ja": "柏餅",
-   "en": ""
+   "en": "Kashiwa mochi"
   },
   {
    "id": "qid10758/texp/0",
    "ja": "端午の節句は、５月５日の男児の節句です。\nこれは五節句の一つにあたります。\nこの日は、古くから、菖蒲や蓬を軒に挿して邪気を祓う風習がありましたが、江戸時代以後、男児の節句となりました。\n武者人形を飾ったり、鯉幟を立てたりするほか、ちまきや柏餅を食べる、菖蒲湯をたてるなどの習慣もあります。\nはまぐりの吸物は、女児の節句である３月３日の桃の節句を祝うときに食べます。",
-   "en": ""
+   "en": "Tango no Sekku on May 5 is the boys' festival.\nIt's one of the five seasonal festivals.\nSince ancient times, irises and mugwort were hung from the eaves to drive out evil; from the Edo period it became a boys' festival.\nFamilies display warrior dolls and fly carp streamers, eat chimaki and kashiwa mochi, and take iris baths.\nClam soup is eaten for the girls' Peach Festival on March 3."
   },
   {
    "id": "qid10758/tex1/0",
    "ja": "はまぐりの吸物は、３月３日の桃の節句を祝うときに食べます。",
-   "en": ""
+   "en": "Clam soup is eaten for the Peach Festival on March 3."
   },
   {
    "id": "qid10758/tqs1/0",
    "ja": "端午の節句に関係の<red>ない</red>ものは？",
-   "en": ""
+   "en": "Which has <red>nothing</red> to do with Boys' Day?"
   },
   {
    "id": "qid10759/data/2",
@@ -568,7 +568,7 @@
   {
    "id": "qid10759/tqst/0",
    "ja": "５月５日の端午の節句の際、武家で幟を飾って祝ったことから飾るようになったものは何か。",
-   "en": ""
+   "en": "For Boys' Day on May 5, what came to be flown because samurai families celebrated with banners?"
   },
   {
    "id": "qid10759/tans/0",
@@ -588,17 +588,17 @@
   {
    "id": "qid10759/texp/0",
    "ja": "端午の節句は、５月５日の男児の節句です。\nこれは五節句の一つにあたります。\nこの日は、古くから、菖蒲や蓬を軒に挿して邪気を祓う風習があり、江戸時代以後、男児の節句となりました。\n<img 1L>菖蒲が「尚武」、つまり武道や軍事を大切なものと考えることにも通じるためか、武家で甲冑や幟を飾って祝ったのにならい、民間でも武者人形を飾ったり、鯉幟を立てたりするようになりました。\nまた、ちまきや柏餅を食べる、菖蒲湯をたてるなどの習慣もあります。",
-   "en": ""
+   "en": "Tango no Sekku on May 5 is the boys' festival.\nIt's one of the five seasonal festivals.\nSince ancient times, irises and mugwort were hung from the eaves to drive out evil; from the Edo period it became a boys' festival.\n<img 1L>Perhaps because \"shobu\" (iris) sounds like \"shobu\" (valuing martial spirit), commoners copied samurai families who displayed armor and banners, setting out warrior dolls and flying carp streamers.\nThere are also customs like eating chimaki and kashiwa mochi and taking iris baths."
   },
   {
    "id": "qid10759/tex1/0",
    "ja": "端午の節句には、ちまきや柏餅を食べるなどの習慣もあります。",
-   "en": ""
+   "en": "On Boys' Day, people also eat chimaki and kashiwa mochi."
   },
   {
    "id": "qid10759/tqs1/0",
    "ja": "端午の節句に飾るのは？",
-   "en": ""
+   "en": "What's flown on Boys' Day?"
   },
   {
    "id": "qid10760/data/2",
@@ -608,42 +608,42 @@
   {
    "id": "qid10760/tqst/0",
    "ja": "５月５日の端午の節句の際に飾る鯉幟で、一番上に掲げるものは何か。",
-   "en": ""
+   "en": "What flies at the very top of the carp streamers on Boys' Day?"
   },
   {
    "id": "qid10760/tans/0",
    "ja": "吹き流し",
-   "en": ""
+   "en": "Fukinagashi streamer"
   },
   {
    "id": "qid10760/tans/1",
    "ja": "幟",
-   "en": ""
+   "en": "Nobori banner"
   },
   {
    "id": "qid10760/tans/2",
    "ja": "龍門",
-   "en": ""
+   "en": "Dragon Gate"
   },
   {
    "id": "qid10760/tans/3",
    "ja": "鍾馗",
-   "en": ""
+   "en": "Shoki"
   },
   {
    "id": "qid10760/texp/0",
    "ja": "鯉幟は、武家で幟を飾って祝ったのにならったものとも、古代中国で、龍門の急流を鯉だけが登り、龍に化したという伝説に由来するものともいわれます。\n上から、吹き流し、真鯉、緋鯉、子鯉の順に飾ります。\nちなみに鍾馗とは中国の鬼神のことで、日本では五月人形として端午の節句に飾ります。",
-   "en": ""
+   "en": "Carp streamers are said to copy the banners of samurai families, or to come from the Chinese legend of a carp that alone swam up the Dragon Gate rapids and became a dragon.\nFrom the top: the fukinagashi streamer, the black carp, the red carp, and the small carp.\nBy the way, Shoki is a Chinese demon-queller, displayed as a May doll for Boys' Day in Japan."
   },
   {
    "id": "qid10760/tex1/0",
    "ja": "鯉幟は、上から、吹き流し、真鯉、緋鯉、子鯉の順に飾ります。",
-   "en": ""
+   "en": "From the top: the fukinagashi, black carp, red carp, then small carp."
   },
   {
    "id": "qid10760/tqs1/0",
    "ja": "鯉幟で、一番上に飾るものを何という？",
-   "en": ""
+   "en": "What flies at the top of carp streamers?"
   },
   {
    "id": "qid10761/data/2",
@@ -653,37 +653,37 @@
   {
    "id": "qid10761/tqst/0",
    "ja": "和食の宴席などで、日本酒をつぐ際のマナーとして、<red>間違っている</red>ものは次のうちどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about pouring sake at a Japanese banquet?"
   },
   {
    "id": "qid10761/tans/0",
    "ja": "杯は持ち上げず膳に置いたままついでもらう",
-   "en": ""
+   "en": "Leave your cup on the tray while it's filled."
   },
   {
    "id": "qid10761/tans/1",
    "ja": "徳利の胴の部分を右手で持ち、軽く左手を添えてつぐ",
-   "en": ""
+   "en": "Hold the flask's body in your right hand with your left lightly under it."
   },
   {
    "id": "qid10761/tans/2",
    "ja": "徳利を杯の縁に触れさせないようにし、あふれるほどつがないようにする",
-   "en": ""
+   "en": "Don't touch the cup's rim with the flask or let it overflow."
   },
   {
    "id": "qid10761/texp/0",
    "ja": "酒のつぎ方や受け方なども、マナーとして心得ておきたいものです。\n酒をつぐときは、徳利の胴の部分を右手で持ち、下から左手を軽く添えてつぎますが、男性なら片手で持ってもかまいません。\n徳利を杯の縁に触れさせないようにし、あふれるほどつがないようにします。\nつぎ終わったら、手首をゆっくり回しながら、徳利の底を手前に下げる感じで口先を上げていきます。\n反対にお酌を受けるときは、両手で杯を持ち、胸のあたりの高さに差し出します。\n片手で受けたり、杯を膳に置いたまま受けたりするのは失礼です。",
-   "en": ""
+   "en": "It's good to know the manners for pouring and receiving sake.\nWhen pouring, hold the body of the flask in your right hand with your left lightly underneath; men may use one hand.\nDon't let the flask touch the cup's rim, and don't let it overflow.\nWhen done, slowly turn your wrist, lowering the flask's bottom toward you to lift the spout.\nWhen being served, hold the cup in both hands at chest height.\nReceiving with one hand or with the cup left on the tray is rude."
   },
   {
    "id": "qid10761/tex1/0",
    "ja": "片手で受けたり、杯を膳に置いたまま受けたりするのは失礼です。",
-   "en": ""
+   "en": "Receiving with one hand or with the cup left on the tray is rude."
   },
   {
    "id": "qid10761/tqs1/0",
    "ja": "日本酒をつぐ際のマナーとして、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about pouring sake?"
   },
   {
    "id": "qid10762/data/2",
@@ -693,27 +693,27 @@
   {
    "id": "qid10762/tqst/0",
    "ja": "右利きの場合、箸置きに置かれた箸を取り上げる際、右手で箸を取るのが、正しい作法である。",
-   "en": ""
+   "en": "If you're right-handed, the right way to pick up chopsticks from the rest is with your right hand."
   },
   {
    "id": "qid10762/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid10762/texp/0",
    "ja": "箸の機能を十分生かした正しい扱いをすると、食べやすいばかりでなく、動作としても美しく見えるものです。\n<img 1L>箸を取り上げるとき、右利きの場合はまず右手で上から箸を取り上げ、\n<img 1L>持ち上げたところに、左手の親指を上にして箸に添えます。\n<img 1L>左手で支えながら、右手を右方向へ移動させ、\n<img 1L>箸にそって右手を箸の下側へまわします。\n<img 1L>箸の下へまわした右手で箸をつかんで、左手をはなして右手だけで持ちます。",
-   "en": ""
+   "en": "Handling chopsticks properly makes eating easier and looks graceful.\n<img 1L>If you're right-handed, first pick them up from above with your right hand,\n<img 1L>then support them with your left hand, thumb on top.\n<img 1L>Holding them with your left hand, slide your right hand to the right,\n<img 1L>and bring it around underneath along the chopsticks.\n<img 1L>Grip them from below with your right hand, let go with your left, and hold them in your right hand alone."
   },
   {
    "id": "qid10762/tex1/0",
    "ja": "まず、右手で上から箸を取り上げます。",
-   "en": ""
+   "en": "First, pick up the chopsticks from above with your right hand."
   },
   {
    "id": "qid10762/tqs1/0",
    "ja": "右利きの場合、箸置きに置かれた箸を取り上げる際、右手で箸を取るのが、正しい作法である。",
-   "en": ""
+   "en": "If right-handed, you pick up chopsticks from the rest with your right hand."
   },
   {
    "id": "qid10763/data/2",
@@ -723,82 +723,82 @@
   {
    "id": "qid10763/tqst/0",
    "ja": "「嫌い箸(忌み箸)」と呼ばれ、嫌われる箸づかいに含まれるものはどれか。\n次の中から、<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Which are \"kiraibashi,\" taboo ways of using chopsticks?\nChoose <red>3</red>."
   },
   {
    "id": "qid10763/tans/0",
    "ja": "<o><size 130%>ねぶり箸</size>",
-   "en": ""
+   "en": "<o><size 130%>Licking</size>"
   },
   {
    "id": "qid10763/tans/1",
    "ja": "<o><size 160%>涙箸</size>",
-   "en": ""
+   "en": "<o><size 130%>Dripping</size>"
   },
   {
    "id": "qid10763/tans/2",
    "ja": "<o><size 140%>迷い箸</size>",
-   "en": ""
+   "en": "<o><size 130%>Hovering</size>"
   },
   {
    "id": "qid10763/tans/3",
    "ja": "<x><size 140%>折り箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Folded</size>"
   },
   {
    "id": "qid10763/tans/4",
    "ja": "<x><size 160%>躾箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Training</size>"
   },
   {
    "id": "qid10763/tans/5",
    "ja": "<x><size 140%>塗り箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Lacquered</size>"
   },
   {
    "id": "qid10763/tans/6",
    "ja": "<x><size 160%>火箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Fire tongs</size>"
   },
   {
    "id": "qid10763/tans/7",
    "ja": "<x><size 160%>太箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Thick</size>"
   },
   {
    "id": "qid10763/tans/8",
    "ja": "<x><size 140%>マイ箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Own pair</size>"
   },
   {
    "id": "qid10763/tans/9",
    "ja": "<x><size 160%>菜箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Cooking</size>"
   },
   {
    "id": "qid10763/tans/10",
    "ja": "<x><size 140%>取り箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Serving</size>"
   },
   {
    "id": "qid10763/tans/11",
    "ja": "<x><size 140%>利休箸</size>",
-   "en": ""
+   "en": "<x><size 130%>Rikyu</size>"
   },
   {
    "id": "qid10763/texp/0",
    "ja": "日本料理のマナーのポイントは箸の使い方で、嫌い箸(忌み箸)といわれる、見苦しい箸の使い方は特に嫌われます。\n嫌い箸には次のようなものがあるので、注意しましょう。\n<img 1L>ねぶり箸は、箸を口中深く入れてなめること、\n寄せ箸は、箸先で器を移動させること、\n迷い箸は、どの料理から食べようかと、器の上で箸先を迷わすこと、\n<img 1R>涙箸は、箸の先から汁を滴らせること、\n刺し箸は、料理に箸を突き刺すこと、\nほじり箸は、深皿などで底のほうにあるものをほじくり出すことです。\n<img 1L>そのほかにも、器の上に箸を渡して置く渡し箸、\n割箸のささくれをしごいて落とすしごき箸にも注意が必要です。\n正しく箸を使うと、食べやすいばかりでなく、動作としても美しいので、好感をもたれるでしょう。",
-   "en": ""
+   "en": "The key to Japanese dining manners is chopsticks, and unsightly uses called kiraibashi are especially disliked.\nWatch out for these:\n<img 1L>Neburi-bashi: putting chopsticks deep in your mouth and licking them,\nyose-bashi: pulling dishes with the tips,\nmayoi-bashi: hovering over dishes deciding what to eat,\n<img 1R>namida-bashi: letting sauce drip from the tips,\nsashi-bashi: stabbing food,\nand hojiri-bashi: digging for food at the bottom of a deep dish.\n<img 1L>Also avoid watashi-bashi, laying chopsticks across a dish,\nand shigoki-bashi, rubbing splinters off disposable chopsticks.\nUsing chopsticks properly makes eating easier and looks graceful, which makes a good impression."
   },
   {
    "id": "qid10763/tex1/0",
    "ja": "「嫌い箸」には、ねぶり箸、寄せ箸、迷い箸、涙箸などがあります。",
-   "en": ""
+   "en": "\"Kiraibashi\" include licking, pulling dishes, hovering, and dripping."
   },
   {
    "id": "qid10763/tqs1/0",
    "ja": "「嫌い箸」と呼ばれる箸づかいはどれ？",
-   "en": ""
+   "en": "Which are \"kiraibashi,\" taboo chopstick uses?"
   },
   {
    "id": "qid10764/data/2",
@@ -808,7 +808,7 @@
   {
    "id": "qid10764/tqst/0",
    "ja": "和食で、一匹まるごと調理した焼き魚などのことを、何と呼んでいるか。",
-   "en": ""
+   "en": "In Japanese food, what's a fish grilled whole called?"
   },
   {
    "id": "qid10764/tans/0",
@@ -823,17 +823,17 @@
   {
    "id": "qid10764/texp/0",
    "ja": "和食では一匹まるごと調理した焼き魚は「尾頭付き」と呼ばれます。\n尾頭付きの魚は、頭が左、腹が手前になるように盛りつけられています。\n食べ方としては、まず上身から、頭に近いほうから箸をつけ始め、尾のほうへと食べ進めます。\n片身を食べ終えたら、頭や尾とともに骨を浮かせてはずし、皿の向こう側へ置きます。\nそのあと、下身のほうも、頭の側から尾に向かって箸を進めます。\n食べ終わったら、骨や皮を集め、皿の隅にきれいにまとめておきます。",
-   "en": ""
+   "en": "In Japanese cuisine, a fish grilled whole is called \"okashiratsuki\" (head and tail on).\nIt's served with the head to the left and the belly toward you.\nStart with the upper side near the head and work toward the tail.\nAfter finishing one side, lift the bone off with the head and tail and put it at the far side of the plate.\nThen eat the lower side, also from head to tail.\nWhen done, gather the bones and skin neatly in a corner of the plate."
   },
   {
    "id": "qid10764/tex1/0",
    "ja": "尾頭付きの魚は、頭が左、腹が手前になるように盛りつけられます。",
-   "en": ""
+   "en": "A whole fish is served with the head to the left and the belly toward you."
   },
   {
    "id": "qid10764/tqs1/0",
    "ja": "一匹まるごと調理した焼き魚は？",
-   "en": ""
+   "en": "What's a fish grilled whole called?"
   },
   {
    "id": "qid10765/data/2",
@@ -843,37 +843,37 @@
   {
    "id": "qid10765/tqst/0",
    "ja": "煎茶を飲む場合の作法として、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> etiquette for drinking sencha?"
   },
   {
    "id": "qid10765/tans/0",
    "ja": "<o>まず茶托を右手で手前に持ってくる",
-   "en": ""
+   "en": "<o>First bring the saucer toward you with your right hand."
   },
   {
    "id": "qid10765/tans/1",
    "ja": "<x>茶碗の蓋は仰向けにして、茶碗の右側へ置く",
-   "en": ""
+   "en": "<x>Put the lid upside down to the right of the cup."
   },
   {
    "id": "qid10765/tans/2",
    "ja": "<x>茶碗を左手の手のひらに載せ、右手を添えて飲む",
-   "en": ""
+   "en": "<x>Rest the cup on your left palm and drink with your right hand on it."
   },
   {
    "id": "qid10765/texp/0",
    "ja": "煎茶をいただくときのマナーです。\n蓋つきの茶碗で、煎茶を供された場合、まず茶托、つまり茶碗を載せた小さな台を、両手で手前に持ってきます。\n次に、蓋のつまみを持って傾け、内側のしずくを切ってから仰向けにして、茶碗の右側へ置きます。\n茶碗は右手で取り上げて左手の手のひらに載せ、右手を添えて口もとへ運びます。\n飲んだあとは、右手で茶碗を持ち、左手を添えて茶碗を茶托へ戻します。",
-   "en": ""
+   "en": "Manners for drinking sencha green tea:\nServed in a lidded cup, first bring the saucer, the little stand under the cup, toward you with both hands.\nNext hold the lid's knob, tilt it to drain the drops inside, turn it over, and put it to the right of the cup.\nPick up the cup with your right hand, rest it on your left palm, and bring it to your mouth with your right hand on it.\nAfterward, hold the cup in your right hand with your left supporting it, and return it to the saucer."
   },
   {
    "id": "qid10765/tex1/0",
    "ja": "煎茶を供された場合、まず茶托を両手で手前に持ってきます。",
-   "en": ""
+   "en": "When served sencha, first bring the saucer toward you with both hands."
   },
   {
    "id": "qid10765/tqs1/0",
    "ja": "煎茶を飲む場合の作法として、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> etiquette for sencha?"
   },
   {
    "id": "qid10766/data/2",
@@ -883,37 +883,37 @@
   {
    "id": "qid10766/tqst/0",
    "ja": "西洋料理の宴席で、酒に関するマナーとして<red>間違っている</red>ものは、次のうちどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about drinking manners at a Western-style banquet?"
   },
   {
    "id": "qid10766/tans/0",
    "ja": "酒が苦手な人は、乾杯をしなくてもよい",
-   "en": ""
+   "en": "People who don't drink can skip the toast."
   },
   {
    "id": "qid10766/tans/1",
    "ja": "ワインがつがれているときは、グラスを持ち上げない",
-   "en": ""
+   "en": "Don't lift your glass while wine is being poured."
   },
   {
    "id": "qid10766/tans/2",
    "ja": "ワインのおかわりを断るときは、グラスの口に軽く指先をかざす",
-   "en": ""
+   "en": "To decline more wine, lightly hold your fingertips over the glass."
   },
   {
    "id": "qid10766/texp/0",
    "ja": "西洋料理では、乾杯時にはシャンパンが、食事中の酒はワインが選ばれることが一般的です。\n独特のマナーがありますので、心得ておきましょう。\n係員が控えているときは、ワインは勝手についだりせず、係員に任せます。\nつがれているときは、グラスは持ち上げないようにします。\n乾杯のときは、グラスを上方に少し持ち上げます。酒が苦手な人も、乾杯のときだけはグラスを持つようにしましょう。\nグラスの部分を持つと、ワインが温まってしまうので、グラスの脚を片手で持つようにします。\nワインのおかわりを断るときは、グラスの口に軽く指先をかざすようにします。\nグラスの縁を手で覆ったり、逆さに伏せたりはしません。",
-   "en": ""
+   "en": "At Western meals, champagne is usual for the toast and wine during the meal.\nThere are special manners to know.\nIf there's a server, don't pour wine yourself; leave it to them.\nDon't lift your glass while it's being poured.\nFor a toast, raise your glass a little. Even if you don't drink, at least hold your glass for the toast.\nHolding the bowl warms the wine, so hold the stem with one hand.\nTo decline more wine, lightly hold your fingertips over the glass.\nDon't cover the rim with your hand or turn the glass upside down."
   },
   {
    "id": "qid10766/tex1/0",
    "ja": "酒が苦手な人も、乾杯のときだけはグラスを持つようにしましょう。",
-   "en": ""
+   "en": "Even if you don't drink, at least hold your glass for the toast."
   },
   {
    "id": "qid10766/tqs1/0",
    "ja": "西洋料理での酒のマナーとして<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about drinking at a Western meal?"
   },
   {
    "id": "qid10767/data/2",
@@ -923,37 +923,37 @@
   {
    "id": "qid10767/tqst/0",
    "ja": "西洋料理のレストランで、着席時のマナーとして、<red>間違っている</red>ものは次のうちどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about being seated at a Western restaurant?"
   },
   {
    "id": "qid10767/tans/0",
    "ja": "しっかりと椅子を引き、肘をテーブルの上に載せる",
-   "en": ""
+   "en": "Pull your chair right in and rest your elbows on the table."
   },
   {
    "id": "qid10767/tans/1",
    "ja": "椅子に座るときは、左側から入る",
-   "en": ""
+   "en": "Enter your chair from the left."
   },
   {
    "id": "qid10767/tans/2",
    "ja": "ハンドバッグなどの女性の小型のバッグは、椅子の背と身体のあいだに置く",
-   "en": ""
+   "en": "Put a small handbag between your back and the chair."
   },
   {
    "id": "qid10767/texp/0",
    "ja": "西洋料理のレストランでは、係の案内によって席につきます。\n椅子に座るときは左側から入り、立つときも左側へ出ます。\n椅子は、座面の下あたりを持ち、軽く浮かせながら引きます。\nこうした場面では、レディーファーストを心がけて、男性は女性の着席を助けます。\n座ったら、背筋を伸ばして肩の力を抜き、身体とテーブルのあいだに適当な間隔をとります。\n手は、テーブルに手首がかかるような形で置きます。\n前かがみになったり、肘をテーブルに載せたり、椅子の背に片腕をかけたりなど、いずれも見苦しいものです。\n食事の席には、コートや手荷物を持ち込まないよう、あらかじめクロークに預けておきます。\n女性のバッグは、小型のものなら椅子の背と体のあいだに、大型のものならサービスの邪魔にならないよう、右側の足もとに置きましょう。",
-   "en": ""
+   "en": "At a Western restaurant, staff show you to your seat.\nEnter your chair from the left, and leave to the left too.\nHold the chair under the seat and lift it slightly as you pull.\nHere, keep \"ladies first\" in mind; men help women be seated.\nOnce seated, sit up straight, relax your shoulders, and leave a suitable gap between you and the table.\nRest your hands with your wrists on the table.\nLeaning forward, elbows on the table, or an arm over the chair back all look bad.\nCheck coats and bags at the cloakroom beforehand rather than bringing them to the table.\nA small handbag goes between your back and the chair; a large one at your right foot, out of the servers' way."
   },
   {
    "id": "qid10767/tex1/0",
    "ja": "前かがみになる、肘をテーブルに載せるなどの態度は見苦しいものです。",
-   "en": ""
+   "en": "Leaning forward or putting your elbows on the table looks bad."
   },
   {
    "id": "qid10767/tqs1/0",
    "ja": "レストランの着席時のマナーで、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> when seated at a restaurant?"
   },
   {
    "id": "qid10768/data/2",
@@ -963,7 +963,7 @@
   {
    "id": "qid10768/tqst/0",
    "ja": "西洋料理のレストランで、ワイン専門のスタッフのことを何と呼んでいるか。",
-   "en": ""
+   "en": "At a Western restaurant, what's the staff member in charge of wine called?"
   },
   {
    "id": "qid10768/tans/0",
@@ -983,17 +983,17 @@
   {
    "id": "qid10768/texp/0",
    "ja": "レストランのスタッフは、客を案内して注文をとるメートルデトル、料理を運ぶサービスマン(ウェーター)、ワイン専門のソムリエなどがいます。\nソムリエは、自分の勤めるレストランのワインについて、品質管理などすべてを把握し、責任を持ちます。",
-   "en": ""
+   "en": "Restaurant staff include the maître d', who seats guests and takes orders, the waiters who bring food, and the sommelier, who handles wine.\nThe sommelier knows everything about the restaurant's wine, including its quality, and is responsible for it."
   },
   {
    "id": "qid10768/tex1/0",
    "ja": "ソムリエは、自分の勤めるレストランのワインについて、すべてを把握し、責任を持ちます。",
-   "en": ""
+   "en": "The sommelier knows everything about the restaurant's wine and is responsible for it."
   },
   {
    "id": "qid10768/tqs1/0",
    "ja": "レストランで、ワイン専門のスタッフを何という？",
-   "en": ""
+   "en": "What's the restaurant's wine expert called?"
   },
   {
    "id": "qid10769/data/2",
@@ -1003,42 +1003,42 @@
   {
    "id": "qid10769/tqst/0",
    "ja": "ビーフステーキの焼き加減を尋ねられたときに、「生焼きよりも少し火を通した」状態に注文したい場合、どのように頼めばよいか。",
-   "en": ""
+   "en": "Asked how you want your steak, how do you order it \"cooked a little more than rare\"?"
   },
   {
    "id": "qid10769/tans/0",
    "ja": "ミディアムレア",
-   "en": ""
+   "en": "Medium rare"
   },
   {
    "id": "qid10769/tans/1",
    "ja": "レア",
-   "en": ""
+   "en": "Rare"
   },
   {
    "id": "qid10769/tans/2",
    "ja": "ミディアムウェルダン",
-   "en": ""
+   "en": "Medium well"
   },
   {
    "id": "qid10769/tans/3",
    "ja": "ウェルダン",
-   "en": ""
+   "en": "Well done"
   },
   {
    "id": "qid10769/texp/0",
    "ja": "代表的な肉料理であるビーフステーキを注文する際には、焼き加減を伝える必要があります。\n焼き加減は、\n【レア】\n生焼きの状態\n【ミディアムレア】\n生焼きよりも少し火を通した状態\n【ミディアム】\n中焼き\n【ミディアムウェルダン】\n肉の中まで火を通した状態\n【ウェルダン】\n十分に焼いた状態\nなどがあります。\n焼き加減を尋ねられたら、好みをいいますが、迷うときには、とりあえずミディアムにしておくのが無難です。",
-   "en": ""
+   "en": "When ordering steak, the classic meat dish, you need to say how you want it cooked.\nThe options include:\n[Rare]\nBarely cooked\n[Medium rare]\nCooked a little more than rare\n[Medium]\nHalf cooked\n[Medium well]\nCooked through\n[Well done]\nFully cooked\nWhen asked, give your preference; if unsure, medium is safe."
   },
   {
    "id": "qid10769/tex1/0",
    "ja": "生焼きを「レア」、中焼きを「ミディアム」といいます。",
-   "en": ""
+   "en": "Barely cooked is \"rare,\" and half cooked is \"medium.\""
   },
   {
    "id": "qid10769/tqs1/0",
    "ja": "ビーフステーキの焼き加減で、「生焼きよりも少し火を通した」といえばどれ？",
-   "en": ""
+   "en": "Which steak is \"cooked a little more than rare\"?"
   },
   {
    "id": "qid10770/data/2",
@@ -1048,37 +1048,37 @@
   {
    "id": "qid10770/tqst/0",
    "ja": "西洋料理店などにおいて、ナプキンの使い方として<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is the <red>wrong</red> way to use a napkin at a Western restaurant?"
   },
   {
    "id": "qid10770/tans/0",
    "ja": "テーブル上にこぼれた飲み物を拭く",
-   "en": ""
+   "en": "Wiping up a drink spilled on the table"
   },
   {
    "id": "qid10770/tans/1",
    "ja": "フィンガーボールを使ったあとに指先を拭う",
-   "en": ""
+   "en": "Wiping your fingertips after the finger bowl"
   },
   {
    "id": "qid10770/tans/2",
    "ja": "退席するときは、軽くたたんでテーブルの上に置く",
-   "en": ""
+   "en": "Folding it loosely and leaving it on the table when you leave"
   },
   {
    "id": "qid10770/texp/0",
    "ja": "ナプキンは、衣服の汚れを防ぎ、口もとや指先を拭くために使うものです。\n口もとの汚れを拭く、フィンガーボールを使ったときに指先を拭う、魚の骨を取り出すときに口もとを隠すなど、いろいろな用途がありますが、ふきんの代わりに使うものではありません。\nまた、ナプキンを汚すまいとして、ハンカチやティッシュを使うのはマナー違反です。\n食事が終わって退席するときは、軽くたたんで、テーブルの上に載せますが、このとき、きちんと折りたたんだりする必要はありません。",
-   "en": ""
+   "en": "A napkin protects your clothes and is for wiping your mouth and fingers.\nIt has many uses, such as wiping your mouth, drying your fingers after the finger bowl, or hiding your mouth while removing a fish bone, but it's not a dishcloth.\nUsing your own handkerchief or tissues to keep the napkin clean breaks etiquette.\nWhen you leave after the meal, fold it loosely and leave it on the table; no need to fold it neatly."
   },
   {
    "id": "qid10770/tex1/0",
    "ja": "ナプキンは、口もとや指先を拭くために使い、ふきんの代わりには使いません。",
-   "en": ""
+   "en": "A napkin is for your mouth and fingers, not a dishcloth."
   },
   {
    "id": "qid10770/tqs1/0",
    "ja": "ナプキンの使い方として<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is the <red>wrong</red> way to use a napkin?"
   },
   {
    "id": "qid10771/data/2",
@@ -1213,7 +1213,7 @@
   {
    "id": "qid10774/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10774/texp/0",
@@ -1283,7 +1283,7 @@
   {
    "id": "qid10776/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10776/texp/0",
@@ -1403,7 +1403,7 @@
   {
    "id": "qid10779/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10779/texp/0",
@@ -1433,7 +1433,7 @@
   {
    "id": "qid10780/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid10780/texp/0",
@@ -1463,7 +1463,7 @@
   {
    "id": "qid10781/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10781/texp/0",
@@ -1628,7 +1628,7 @@
   {
    "id": "qid10785/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid10785/texp/0",
@@ -1658,7 +1658,7 @@
   {
    "id": "qid10786/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10786/texp/0",
@@ -1688,7 +1688,7 @@
   {
    "id": "qid10787/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid10787/texp/0",
@@ -1848,7 +1848,7 @@
   {
    "id": "qid10791/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10791/texp/0",
@@ -1878,7 +1878,7 @@
   {
    "id": "qid10792/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10792/texp/0",
@@ -1908,7 +1908,7 @@
   {
    "id": "qid10793/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10793/texp/0",
@@ -2193,37 +2193,37 @@
   {
    "id": "qid10800/tqst/0",
    "ja": "次のパソコンでの電子メールのやりとりについての説明のうち、<red>間違っている</red>と思われるものを選べ。",
-   "en": ""
+   "en": "Which statement about e-mail on a computer seems <red>wrong</red>?"
   },
   {
    "id": "qid10800/tans/0",
    "ja": "急ぎの用事に向いている",
-   "en": ""
+   "en": "It's good for urgent matters."
   },
   {
    "id": "qid10800/tans/1",
    "ja": "同じ文面を一度にたくさんの人に送ることができる",
-   "en": ""
+   "en": "You can send the same message to many people at once."
   },
   {
    "id": "qid10800/tans/2",
    "ja": "仕組み上、完全に秘密を守ることができない",
-   "en": ""
+   "en": "By design, it can't keep secrets completely."
   },
   {
    "id": "qid10800/texp/0",
    "ja": "メールは、パソコンの普及に伴って急速に普及し、情報の新しい伝達手段として、ビジネスでも個人でも、必須のツールになっています。\nしかし、使用されるようになってからの年月が浅いため、いまだにマナーの基準が確立されていないのが現状です。\nメールの場合、一度に多くの相手に対して発信することが可能という特色があります。\nまた、その配送システムの特性により、秘密が守られるとは限らないという点なども、よく理解したうえで使用する必要があります。\nメールチェックの時間や頻度は、人によって違いがあるため、送信側は、相手がいつ読んだかを確認できません。\n急ぎの場合にはメールだけに頼らず、電話やファックスも併用するのがよいでしょう。",
-   "en": ""
+   "en": "E-mail spread quickly with personal computers and has become an essential tool for business and private use.\nBut it's still fairly new, so standard manners aren't settled yet.\nOne feature of e-mail is that you can send to many people at once.\nAlso, because of how it's delivered, secrecy isn't guaranteed; understand this before using it.\nPeople check mail at different times, so the sender can't tell when it was read.\nFor urgent matters, don't rely on e-mail alone; use the phone or fax too."
   },
   {
    "id": "qid10800/tex1/0",
    "ja": "急ぎの場合にはメールだけに頼らず、電話やファックスを併用しましょう。",
-   "en": ""
+   "en": "For urgent matters, don't rely on e-mail alone; use the phone or fax too."
   },
   {
    "id": "qid10800/tqs1/0",
    "ja": "電子メールのやりとりで、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about e-mail?"
   },
   {
    "id": "qid10802/data/2",
@@ -2238,7 +2238,7 @@
   {
    "id": "qid10802/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid10802/texp/0",
@@ -2268,7 +2268,7 @@
   {
    "id": "qid10803/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10803/texp/0",
@@ -2298,7 +2298,7 @@
   {
    "id": "qid10804/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10804/texp/0",
@@ -2403,37 +2403,37 @@
   {
    "id": "qid10807/tqst/0",
    "ja": "次のうち、病院にお見舞いに行く際の態度として、最もふさわしいものはどれか。",
-   "en": ""
+   "en": "Which is the best way to go when visiting someone in hospital?"
   },
   {
    "id": "qid10807/tans/0",
    "ja": "清潔な格好でと言われたので、伸ばしている髪を束ねて行った。",
-   "en": ""
+   "en": "Told to look clean, I tied back my long hair."
   },
   {
    "id": "qid10807/tans/1",
    "ja": "元気づけようと、派手な色のシャツを身につけて行った。",
-   "en": ""
+   "en": "To cheer them up, I wore a brightly colored shirt."
   },
   {
    "id": "qid10807/tans/2",
    "ja": "恋人の好きな香水をたっぷりとつけて行った。",
-   "en": ""
+   "en": "I put on plenty of my partner's favorite perfume."
   },
   {
    "id": "qid10807/texp/0",
    "ja": "病気やけがで入院した人を見舞うかどうかは、家族または実情に詳しい人に、容体を確認したうえで判断します。\n病院へのお見舞いは、必ず面会時間内に、それも短時間で切りあげるのが原則です。\n多人数で押しかけたり、子ども連れで行ったりすると、病人を疲れさせ、周囲の人にも迷惑がかかります。\n服装はシンプルでさわやかな感じにし、派手な色やデザインのものは避けましょう。喪服を連想させる黒い服も嫌われます。\n長い髪は束ね、化粧やアクセサリーも控えめに、香水なども使わないようにします。",
-   "en": ""
+   "en": "Whether to visit someone in hospital should be decided after checking their condition with family or someone who knows.\nAs a rule, visit only during visiting hours and keep it short.\nGoing in a big group or with children tires the patient and disturbs others.\nDress simply and freshly; avoid bright colors and loud designs. Black clothes that suggest mourning are disliked too.\nTie back long hair, keep makeup and accessories modest, and skip perfume."
   },
   {
    "id": "qid10807/tex1/0",
    "ja": "お見舞いの際には、長い髪は束ね、化粧も控えめにします。",
-   "en": ""
+   "en": "When visiting a patient, tie back long hair and keep makeup modest."
   },
   {
    "id": "qid10807/tqs1/0",
    "ja": "病院にお見舞いに行く態度としてふさわしいのは？",
-   "en": ""
+   "en": "Which is the best way to visit someone in hospital?"
   },
   {
    "id": "qid10808/data/2",
@@ -2443,42 +2443,42 @@
   {
    "id": "qid10808/tqst/0",
    "ja": "入院中の知人を見舞う際に持参する花として、最もふさわしいものは、次のうちどれか。",
-   "en": ""
+   "en": "Which flowers are best to bring to a friend in hospital?"
   },
   {
    "id": "qid10808/tans/0",
    "ja": "ガーベラの花束",
-   "en": ""
+   "en": "A bouquet of gerberas"
   },
   {
    "id": "qid10808/tans/1",
    "ja": "シクラメンの鉢植え",
-   "en": ""
+   "en": "A potted cyclamen"
   },
   {
    "id": "qid10808/tans/2",
    "ja": "菊のアレンジメント",
-   "en": ""
+   "en": "A chrysanthemum arrangement"
   },
   {
    "id": "qid10808/tans/3",
    "ja": "椿の切り花",
-   "en": ""
+   "en": "Cut camellias"
   },
   {
    "id": "qid10808/texp/0",
    "ja": "お見舞いの品は、病人の気持ちを慰め、退屈な時間を紛らすようなもの、病院生活に役立つものなどがよいでしょう。\n<img 1L>花を贈る場合は、花粉の多いものや香りの強い花は避け、切り花なら花瓶を持参したほうがよいでしょう。\n鉢植えは根づくことから、病気が長引くことを連想させるため避けます。\nまた、シクラメンは「死」「苦」の語呂から、菊は葬儀の際に飾られることが多いことから、避けるべきとされます。\nそして、椿などの花が丸ごと落ちる種類の花も避けます。",
-   "en": ""
+   "en": "Good get-well gifts comfort the patient, pass the time, or help with hospital life.\n<img 1L>If giving flowers, avoid ones with lots of pollen or strong scent, and bring a vase for cut flowers.\nPotted plants \"take root,\" suggesting a long illness, so avoid them.\nCyclamen (\"shikuramen\") sounds like \"death\" (shi) and \"suffering\" (ku), and chrysanthemums are often used at funerals, so avoid both.\nAlso avoid flowers like camellias that drop their whole heads."
   },
   {
    "id": "qid10808/tex1/0",
    "ja": "シクラメンは「死」「苦」の語呂から、椿は花が丸ごと落ちることから、菊は葬儀の印象が強いことから、避けるべきとされます。",
-   "en": ""
+   "en": "Avoid cyclamen, whose name sounds like \"death\" and \"suffering,\" camellias, which drop whole heads, and chrysanthemums, linked to funerals."
   },
   {
    "id": "qid10808/tqs1/0",
    "ja": "入院中の知人のお見舞いにふさわしい花は？",
-   "en": ""
+   "en": "Which flowers suit a hospital visit?"
   },
   {
    "id": "qid10809/data/2",
@@ -2488,42 +2488,42 @@
   {
    "id": "qid10809/tqst/0",
    "ja": "病気のお見舞いを贈る際に使う袋として、ふさわしいものはどれか。",
-   "en": ""
+   "en": "Which envelope is right for a get-well gift?"
   },
   {
    "id": "qid10809/tans/0",
    "ja": "(白無地袋)",
-   "en": ""
+   "en": "(Plain white envelope)"
   },
   {
    "id": "qid10809/tans/1",
    "ja": "(黒白の蝶結び)",
-   "en": ""
+   "en": "(Black-white bow knot)"
   },
   {
    "id": "qid10809/tans/2",
    "ja": "(紅白の蝶結び)",
-   "en": ""
+   "en": "(Red-white bow knot)"
   },
   {
    "id": "qid10809/tans/3",
    "ja": "(双銀の結び切り)",
-   "en": ""
+   "en": "(Silver tight knot)"
   },
   {
    "id": "qid10809/texp/0",
    "ja": "お見舞いの品は、病人の気持ちを慰め、退屈な時間を紛らすようなもの、病院生活に役立つものが喜ばれ、活用範囲の広い現金やギフト券も使われます。\nその際には、白無地袋や紅白の結び切りが使われ、表書きとしては、「御見舞」「お見舞い」「祈御全快」「祈御快気」「祈御快癒」「お伺い」などが使われます。",
-   "en": ""
+   "en": "Get-well gifts that comfort the patient, pass the time, or help with hospital life are welcome, and versatile cash and gift cards are used too.\nUse a plain white envelope or one with a red-white tight knot, inscribed \"Omimai\" (get well), \"Praying for full recovery,\" or \"Oukagai\" (inquiry)."
   },
   {
    "id": "qid10809/tex1/0",
    "ja": "お見舞いを贈る際には、白無地袋や紅白の結び切りが使われます。",
-   "en": ""
+   "en": "For get-well gifts, use a plain white envelope or a red-white tight knot."
   },
   {
    "id": "qid10809/tqs1/0",
    "ja": "お見舞いを贈る際の袋にふさわしいのは？",
-   "en": ""
+   "en": "Which envelope suits a get-well gift?"
   },
   {
    "id": "qid10810/data/2",
@@ -2533,37 +2533,37 @@
   {
    "id": "qid10810/tqst/0",
    "ja": "病院でのお見舞いの際の注意点として<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> when visiting someone in hospital?"
   },
   {
    "id": "qid10810/tans/0",
    "ja": "元気づけようと、大声で話をもりあげた",
-   "en": ""
+   "en": "Talking loudly to liven things up and cheer them"
   },
   {
    "id": "qid10810/tans/1",
    "ja": "心配だったが、病状についてはこちらからは尋ねないようにした",
-   "en": ""
+   "en": "Not asking about their condition, though worried"
   },
   {
    "id": "qid10810/tans/2",
    "ja": "ほかの患者さんに迷惑になるかもしれないので、子どもを連れていくのはやめた",
-   "en": ""
+   "en": "Not bringing children, since they might bother other patients"
   },
   {
    "id": "qid10810/texp/0",
    "ja": "病院へのお見舞いは、必ず面会時間内にし、短時間で切り上げるのが原則です。\n多人数で押しかけたり、子ども連れで行ったりすると、病人を疲れさせ、周囲の人にも迷惑がかかります。\n病人をあせらせたり、羨ましがらせたりするような話題は不適当です。また、病状を詮索したり、治療方針に口出ししたりするのも厳禁です。\n会話の際には、できるだけ同室の人の耳障りにならないよう、小声で話しましょう。",
-   "en": ""
+   "en": "As a rule, visit only during visiting hours and keep it short.\nGoing in a big group or with children tires the patient and disturbs others.\nAvoid topics that make the patient anxious or envious. Prying into their condition or meddling in their treatment is strictly off-limits.\nWhen talking, keep your voice down so as not to bother others in the room."
   },
   {
    "id": "qid10810/tex1/0",
    "ja": "個室以外では、同室の人の耳障りにならないよう、小声で話しましょう。",
-   "en": ""
+   "en": "Unless it's a private room, speak quietly so as not to bother others."
   },
   {
    "id": "qid10810/tqs1/0",
    "ja": "お見舞いの際の注意点で、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> when visiting a patient?"
   },
   {
    "id": "qid10811/data/2",
@@ -2573,37 +2573,37 @@
   {
    "id": "qid10811/tqst/0",
    "ja": "病院へお見舞いに行く際、<red>ふさわしくない</red>行動はどれか。",
-   "en": ""
+   "en": "Which is <red>inappropriate</red> when visiting someone in hospital?"
   },
   {
    "id": "qid10811/tans/0",
    "ja": "面会時間のあいだじゅう、仕事の話をした",
-   "en": ""
+   "en": "Talking about work for the whole visiting time"
   },
   {
    "id": "qid10811/tans/1",
    "ja": "事前に、相手の家族に容体を確認した",
-   "en": ""
+   "en": "Checking their condition with their family beforehand"
   },
   {
    "id": "qid10811/tans/2",
    "ja": "大勢で行くと迷惑かと思い、一人で向かった",
-   "en": ""
+   "en": "Going alone, since a big group might be a bother"
   },
   {
    "id": "qid10811/texp/0",
    "ja": "病気やけがで入院した人のお見舞いは、家族または実情に詳しい人に、容体を確認したうえでするかどうか判断します。\n病院へのお見舞いは、必ず面会時間内にし、短時間で切り上げるのが原則です。\n多人数で押しかけたり、子ども連れで行ったりすると、病人を疲れさせ、周囲の人にも迷惑がかかります。\n病人をあせらせたり、羨ましがらせたりするような話題は不適当です。\nまた、個室以外では、できるだけ同室の人の耳障りにならないよう、小声で話します。\nなお、病院に入ったら、携帯電話の電源を切っておくのは常識です。",
-   "en": ""
+   "en": "Whether to visit someone in hospital should be decided after checking their condition with family or someone who knows.\nAs a rule, visit only during visiting hours and keep it short.\nGoing in a big group or with children tires the patient and disturbs others.\nAvoid topics that make the patient anxious or envious.\nUnless it's a private room, speak quietly so as not to bother others.\nAnd of course, turn off your cell phone in the hospital."
   },
   {
    "id": "qid10811/tex1/0",
    "ja": "病人をあせらせたり、羨ましがらせたりするような話題は不適当です。",
-   "en": ""
+   "en": "Avoid topics that make the patient anxious or envious."
   },
   {
    "id": "qid10811/tqs1/0",
    "ja": "病院にお見舞いに行く際に、<red>ふさわしくない</red>のは？",
-   "en": ""
+   "en": "Which is <red>inappropriate</red> on a hospital visit?"
   },
   {
    "id": "qid10812/data/2",
@@ -2613,42 +2613,42 @@
   {
    "id": "qid10812/tqst/0",
    "ja": "病気やけがなどでの入院中にもらったお見舞いに対するお返しを、一般に何と呼んでいるか。",
-   "en": ""
+   "en": "What's the return gift for get-well gifts received in hospital generally called?"
   },
   {
    "id": "qid10812/tans/0",
    "ja": "快気祝い",
-   "en": ""
+   "en": "Kaiki-iwai"
   },
   {
    "id": "qid10812/tans/1",
    "ja": "松の葉",
-   "en": ""
+   "en": "Matsu no ha"
   },
   {
    "id": "qid10812/tans/2",
    "ja": "お花料",
-   "en": ""
+   "en": "Ohanaryo"
   },
   {
    "id": "qid10812/tans/3",
    "ja": "寸志",
-   "en": ""
+   "en": "Sunshi"
   },
   {
    "id": "qid10812/texp/0",
    "ja": "お見舞いのお返しとしては、「快気祝い」として、お礼と報告を兼ねた挨拶状を添えて贈ります。\n時期的には退院後、床上げのとき、職場復帰のときなどで、金額的にはお見舞いの<f 1/2>～<f 1/3>くらいです。\n「あとに残らない」という意味で、贈る物は消耗品などを選びます。\nその他、お世話になった人を招き、祝い膳を囲むこともあります。",
-   "en": ""
+   "en": "The return for get-well gifts is a \"kaiki-iwai\" (recovery celebration), sent with a letter of thanks and news.\nIt's sent after leaving hospital, on getting back on your feet, or on returning to work, and is worth about <f 1/2> to <f 1/3> of the gift.\nSo that it \"won't linger,\" choose consumables.\nSome people also invite those who helped them to a celebration meal."
   },
   {
    "id": "qid10812/tex1/0",
    "ja": "お見舞いのお返しは「快気祝い」で、挨拶状を添えて贈ります。",
-   "en": ""
+   "en": "The return gift for get-well gifts is \"kaiki-iwai,\" sent with a letter."
   },
   {
    "id": "qid10812/tqs1/0",
    "ja": "お見舞いに対するお返しを何という？",
-   "en": ""
+   "en": "What's the return for get-well gifts called?"
   },
   {
    "id": "qid10814/data/2",
@@ -2658,37 +2658,37 @@
   {
    "id": "qid10814/tqst/0",
    "ja": "公共施設での移動の際のマナーとして、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about getting around in public facilities?"
   },
   {
    "id": "qid10814/tans/0",
    "ja": "上りエスカレーターの場合は、先に親が乗り、子どもを導くようにする",
-   "en": ""
+   "en": "On an up escalator, the parent gets on first and leads the child."
   },
   {
    "id": "qid10814/tans/1",
    "ja": "エスカレーターに乗るときは、ベビーカーはたたんで、子どもは抱いて乗る",
-   "en": ""
+   "en": "On an escalator, fold the stroller and carry the child."
   },
   {
    "id": "qid10814/tans/2",
    "ja": "ドアの出入りは、出る人が先で、入る人があとになるようにする",
-   "en": ""
+   "en": "At doors, people going out go first, then people coming in."
   },
   {
    "id": "qid10814/texp/0",
    "ja": "駅などへの設置が進んでいるエスカレーターは、ちょっとした気配りで、人の流れがスムーズになります。\n子どもや高齢者を伴っているときは、上りの場合は先に乗せ、下のステップから支えるような形をとります。\n反対に、下りの場合は、後ろに従えるような形に乗せ、よろめいたときなど、受け止められるような態勢をとります。\nベビーカーに乳幼児を乗せたまま、エスカレーターを利用するのは、たいへん危険です。\n面倒でも、ベビーカーは必ずたたみ、子どもは抱いて乗ります。",
-   "en": ""
+   "en": "With escalators in more and more stations, a little care keeps people moving smoothly.\nWith a child or older person going up, let them on first and support them from the step below.\nGoing down, have them get on behind you so you can catch them if they stumble.\nRiding an escalator with a baby in a stroller is very dangerous.\nEven if it's a bother, always fold the stroller and carry the child."
   },
   {
    "id": "qid10814/tex1/0",
    "ja": "上りエスカレーターに子どもを伴って乗るときは、子どもを先に乗せます。",
-   "en": ""
+   "en": "With a child on an up escalator, let the child on first."
   },
   {
    "id": "qid10814/tqs1/0",
    "ja": "公共施設での移動のマナーで、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about getting around in public?"
   },
   {
    "id": "qid10816/data/2",
@@ -2698,37 +2698,37 @@
   {
    "id": "qid10816/tqst/0",
    "ja": "ホテルを利用する際の心得として、<red>ふさわしくない</red>ものは、次のうちどれか。",
-   "en": ""
+   "en": "Which is <red>inappropriate</red> when staying at a hotel?"
   },
   {
    "id": "qid10816/tans/0",
    "ja": "近くに友人が来ているということだったので、部屋に招いて談笑した",
-   "en": ""
+   "en": "A friend was nearby, so I invited them up to my room to chat."
   },
   {
    "id": "qid10816/tans/1",
    "ja": "廊下に出るときは、スリッパから靴に履き替えた",
-   "en": ""
+   "en": "I changed from slippers to shoes to go into the hallway."
   },
   {
    "id": "qid10816/tans/2",
    "ja": "浴室にあった石けんがよい香りだったので持ち帰った",
-   "en": ""
+   "en": "The soap in the bathroom smelled nice, so I took it home."
   },
   {
    "id": "qid10816/texp/0",
    "ja": "ホテルでは、自室以外の場所を、すべて公共スペースと考えます。\nしたがって、廊下やロビーなどに出るときも、パジャマにスリッパといったスタイルは禁物です。\n食事のときは略礼装くらいを基準とし、特に男性は、ネクタイにジャケットが基本です。\nメインダイニングのディナーでは、服装規定を設けている所もあります。\nまた、寝室であるホテルの部屋には、来客を通さないのが原則です。\n来客に会うときは、ロビーやラウンジなどを利用します。\n部屋に備え付けの便箋や封筒のほか、アメニティ用品は持ち帰ってもかまいませんが、タオルやバスローブはホテルの備品ですので、持ち帰らないようにします。",
-   "en": ""
+   "en": "In a hotel, think of everywhere outside your room as public space.\nSo don't go into the hallway or lobby in pajamas and slippers.\nFor meals, dress semi-formally; men should wear a tie and jacket.\nSome main dining rooms have a dress code for dinner.\nAs a rule, don't bring visitors into your room, which is a bedroom.\nMeet visitors in the lobby or lounge.\nYou may take home the stationery and amenities, but towels and bathrobes belong to the hotel, so leave them."
   },
   {
    "id": "qid10816/tex1/0",
    "ja": "ホテルの部屋には、来客を通さないのが原則です。",
-   "en": ""
+   "en": "As a rule, don't bring visitors into your hotel room."
   },
   {
    "id": "qid10816/tqs1/0",
    "ja": "ホテルを利用する心得で、<red>ふさわしくない</red>のは？",
-   "en": ""
+   "en": "Which is <red>inappropriate</red> at a hotel?"
   },
   {
    "id": "qid10818/data/2",
@@ -2738,37 +2738,37 @@
   {
    "id": "qid10818/tqst/0",
    "ja": "美術館や博物館を利用するときの態度として、ふさわしいものはどれか。\n次の中から選べ。",
-   "en": ""
+   "en": "Which is the right way to behave at an art gallery or museum?"
   },
   {
    "id": "qid10818/tans/0",
    "ja": "気に入った展示物があったので、人波がとぎれるのを待ってもう一度鑑賞した",
-   "en": ""
+   "en": "I waited for the crowd to thin to look at a piece I liked again."
   },
   {
    "id": "qid10818/tans/1",
    "ja": "買い物のあとだったので、大きな手荷物を持ったまま入った",
-   "en": ""
+   "en": "I'd been shopping, so I went in carrying big bags."
   },
   {
    "id": "qid10818/tans/2",
    "ja": "偶然会った友人と、昔話に花が咲いた",
-   "en": ""
+   "en": "I ran into a friend and we chatted about old times."
   },
   {
    "id": "qid10818/texp/0",
    "ja": "美術館や博物館は、作品を鑑賞するのが目的ですので、雰囲気を壊さないようにします。\n手荷物やコートは、ロッカーなどを利用し、鑑賞の邪魔にならないよう配慮します。\n館内には順路を示す表示があり、その流れにそって進みます。\n逆行するのはもちろん、いつまでも、同じ場所を動かないのも迷惑です。\nじっくり観たい作品があれば、ひとまず流れの後ろに回るなどします。\nまた、ほかの人の前を横切るときには、「失礼します」などと、一声かけるのが礼儀です。\n声高に批判したり、知ったかぶりの知識をひけらかしたり、関係のない話に興じたりするのは、マナー違反です。\n無断で作品を撮影したり、手を触れたりすることは、絶対にしてはいけません。",
-   "en": ""
+   "en": "Galleries and museums are for appreciating works, so don't spoil the mood.\nUse lockers for bags and coats so they don't get in the way.\nFollow the signs showing the route through the building.\nGoing backward, or staying in one spot too long, bothers others.\nIf you want a closer look at a piece, go to the back of the line first.\nWhen passing in front of someone, it's polite to say \"Excuse me.\"\nLoud criticism, showing off knowledge, and chatting about other things are bad manners.\nNever photograph or touch works without permission."
   },
   {
    "id": "qid10818/tex1/0",
    "ja": "手荷物はロッカーを利用するべきで、また関係のない話に興じることは避けるべきです。",
-   "en": ""
+   "en": "Use lockers for your bags, and avoid chatting about other things."
   },
   {
    "id": "qid10818/tqs1/0",
    "ja": "美術館や博物館を利用するのにふさわしい態度は？",
-   "en": ""
+   "en": "Which is right at a gallery or museum?"
   },
   {
    "id": "qid10819/data/2",
@@ -2778,37 +2778,37 @@
   {
    "id": "qid10819/tqst/0",
    "ja": "コンサートホールや劇場での鑑賞態度として、<red>ふさわしくない</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>inappropriate</red> behavior at a concert hall or theater?"
   },
   {
    "id": "qid10819/tans/0",
    "ja": "一緒に来た知人が楽しめるよう、演目の説明をしながら観た",
-   "en": ""
+   "en": "I explained the program to my friend during the show so they'd enjoy it."
   },
   {
    "id": "qid10819/tans/1",
    "ja": "開演時間に遅れないよう、30分前に劇場に到着するようにした",
-   "en": ""
+   "en": "I arrived 30 minutes early so I wouldn't be late."
   },
   {
    "id": "qid10819/tans/2",
    "ja": "咳をするときは、ハンカチを口に当てて、できるだけ大きな音が出ないようにした",
-   "en": ""
+   "en": "I coughed into my handkerchief to keep it as quiet as possible."
   },
   {
    "id": "qid10819/texp/0",
    "ja": "劇場やコンサートホールへは、開演時間に遅れないよう、余裕をもって出かけます。\n手荷物やコートはクロークに預け、時計のアラーム音、携帯電話の電源なども、事前に切ります。\n座席は先に確認し、５分前の予鈴が鳴ったら、速やかに所定の座席につきます。\n着席している人の前を通るときには「失礼します」と一声かけます。\n公演が始まったら、雑音を出さないよう、バッグの開け閉めや身動きにも気を配りたいものです。\n咳を防ぐのは難しいですが、ハンカチを口に当てるだけでも違います。\n録音や録画のための機器の持ち込みは禁止されていることも多く、入場時に会場の係員に預けることになる場合もあります。",
-   "en": ""
+   "en": "Leave early enough not to be late for a theater or concert.\nCheck bags and coats at the cloakroom, and turn off watch alarms and cell phones beforehand.\nFind your seat in advance, and take it promptly at the five-minute bell.\nWhen passing seated people, say \"Excuse me.\"\nOnce the show starts, avoid noise, even opening bags or shifting around.\nA cough is hard to stop, but covering your mouth with a handkerchief helps.\nRecording devices are often banned and may have to be left with staff at the entrance."
   },
   {
    "id": "qid10819/tex1/0",
    "ja": "公演が始まったら、声を出さないよう、気を配りたいものです。",
-   "en": ""
+   "en": "Once the show starts, be careful not to talk."
   },
   {
    "id": "qid10819/tqs1/0",
    "ja": "劇場などの鑑賞態度として、<red>ふさわしくない</red>のは？",
-   "en": ""
+   "en": "Which is <red>inappropriate</red> at a theater?"
   },
   {
    "id": "qid10820/data/2",
@@ -2818,37 +2818,37 @@
   {
    "id": "qid10820/tqst/0",
    "ja": "電車に関するマナーとして、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> train manners?"
   },
   {
    "id": "qid10820/tans/0",
    "ja": "電車が駅についたら、できるだけすばやく、降りる人を待たずに電車に乗り込む",
-   "en": ""
+   "en": "When the train stops, get on quickly without waiting for people to get off."
   },
   {
    "id": "qid10820/tans/1",
    "ja": "入り口付近に立ち止まらないで、順に奥に進む",
-   "en": ""
+   "en": "Don't stop near the door; move further in."
   },
   {
    "id": "qid10820/tans/2",
    "ja": "降りるときは、少し前から準備しておく",
-   "en": ""
+   "en": "Get ready a little before your stop."
   },
   {
    "id": "qid10820/texp/0",
    "ja": "身近な交通機関である電車ですが、乗降の仕方や車内のマナーなど、問題点も多いようです。\n乗るときは、降りる人がすんでから、入り口付近に立ち止まらないで、順に奥へ進みます。\nドア付近に固まって、話に興じるグループを見かけますが、ほかの乗降客の邪魔になるばかりか、そのマナー感覚が疑われます。\n降りるときは、少し前から準備しておき、混んでいるときは、「降ります」と、一声かけるようにします。\n空席を見つけて、脇目もふらず、突進するのは恥ずかしいことです。",
-   "en": ""
+   "en": "Trains are an everyday way to travel, but getting on and off and manners inside cause many problems.\nWhen boarding, wait for people to get off, then move inside without stopping by the door.\nGroups chatting by the doors block other passengers and make people question their manners.\nGet ready a little before your stop, and when it's crowded say \"Getting off.\"\nRushing headlong for an empty seat is embarrassing."
   },
   {
    "id": "qid10820/tex1/0",
    "ja": "電車に乗るときは、降りる人がすんでから、乗り込みましょう。",
-   "en": ""
+   "en": "When boarding a train, wait until people have gotten off."
   },
   {
    "id": "qid10820/tqs1/0",
    "ja": "電車に関するマナーで、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> train manners?"
   },
   {
    "id": "qid10821/data/2",
@@ -2858,27 +2858,27 @@
   {
    "id": "qid10821/tqst/0",
    "ja": "先にお辞儀してから、「おはようございます」と声をかけるのが、正しいあいさつの仕方である。",
-   "en": ""
+   "en": "The correct way to greet is to bow first, then say \"Good morning.\""
   },
   {
    "id": "qid10821/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid10821/texp/0",
    "ja": "あいさつは、ことばに動作が伴うのが普通で、それがお辞儀という形になります。\nことばを先に言ってからお辞儀するのが正式で、目上の人に対して、あるいはお礼の場合などには、この「語先後礼」を心がけます。\nなお、親しい人との気軽なあいさつでは、ことばを述べながらお辞儀してもかまいません。",
-   "en": ""
+   "en": "A greeting usually pairs words with an action, the bow.\nThe formal way is to speak first and then bow; with superiors or when thanking someone, keep to this \"words first, bow after.\"\nWith people you're close to, it's fine to bow while speaking."
   },
   {
    "id": "qid10821/tex1/0",
    "ja": "あいさつは、ことばを先に言ってからお辞儀するのが正式な形です。",
-   "en": ""
+   "en": "The formal greeting is to say the words first, then bow."
   },
   {
    "id": "qid10821/tqs1/0",
    "ja": "先にお辞儀してから、「おはようございます」と声をかけるのが、正しいあいさつの仕方である。",
-   "en": ""
+   "en": "The correct way to greet is to bow first, then say \"Good morning.\""
   },
   {
    "id": "qid10822/data/2",
@@ -2888,37 +2888,37 @@
   {
    "id": "qid10822/tqst/0",
    "ja": "あいさつの仕方について、次のうちから正しいものを選べ。",
-   "en": ""
+   "en": "Which is the right way to greet someone?"
   },
   {
    "id": "qid10822/tans/0",
    "ja": "大切なお客様を見かけたが、相手に同伴者がいたので、軽く会釈だけした。",
-   "en": ""
+   "en": "I saw an important client with a companion, so I just nodded lightly."
   },
   {
    "id": "qid10822/tans/1",
    "ja": "洗面所で上司に会ったので、深々と頭を下げてあいさつした。",
-   "en": ""
+   "en": "I met my boss in the restroom, so I bowed deeply."
   },
   {
    "id": "qid10822/tans/2",
    "ja": "駅で上司に会ったが、上司からあいさつされるまで黙っていた。",
-   "en": ""
+   "en": "I met my boss at the station but stayed quiet until they greeted me."
   },
   {
    "id": "qid10822/texp/0",
    "ja": "あいさつは心を込めてするものですが、丁寧でありさえすればよいというものでもなく、場所柄やタイミングを考える必要があります。\n相手が急いでいるときや、同伴者がいるとき、人込みの中などでは、長々とした丁重なあいさつは、迷惑なものです。\n職場内で上司や先輩に出会ったとき、知人と道で出くわしたときなども、軽い会釈くらいが適当です。\n洗面所でのあいさつは、あまり感心できません。\n洗面所はプライベートな空間ですので、とりあえず目礼ですませ、場所を変えて、後ほど改めてあいさつすべきです。\nまた、あいさつは、目下から先にするのが原則ですが、あまりこだわらずに自分からする習慣をつけたいものです。",
-   "en": ""
+   "en": "Greet sincerely, but politeness alone isn't enough; think about place and timing.\nWhen someone is in a hurry, with a companion, or in a crowd, a long formal greeting is a bother.\nMeeting a boss or senior at work or an acquaintance on the street, a light nod is enough.\nGreeting in the restroom isn't good.\nThe restroom is a private space, so just nod with your eyes and greet properly later somewhere else.\nAs a rule, juniors greet first, but it's good to make a habit of greeting first anyway."
   },
   {
    "id": "qid10822/tex1/0",
    "ja": "相手が急いでいるときや、同伴者がいるときは、丁重なあいさつは迷惑なものです。",
-   "en": ""
+   "en": "When someone is in a hurry or with a companion, a formal greeting is a bother."
   },
   {
    "id": "qid10822/tqs1/0",
    "ja": "あいさつの仕方について、正しいのは？",
-   "en": ""
+   "en": "Which is the right way to greet?"
   },
   {
    "id": "qid10825/data/2",
@@ -2928,37 +2928,37 @@
   {
    "id": "qid10825/tqst/0",
    "ja": "集合住宅に住んでいる場合、近隣とのつきあいの心得として、<red>ふさわしくない</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>inappropriate</red> when living in an apartment building?"
   },
   {
    "id": "qid10825/tans/0",
    "ja": "近隣の人が緑で癒されるよう、ベランダいっぱいにガーデニングをした。",
-   "en": ""
+   "en": "I filled my balcony with plants so the neighbors could enjoy the green."
   },
   {
    "id": "qid10825/tans/1",
    "ja": "来客の車を住宅の前に駐車する必要があったので、メモを貼っておいた。",
-   "en": ""
+   "en": "A visitor had to park in front of the building, so I left a note."
   },
   {
    "id": "qid10825/tans/2",
    "ja": "廊下や階段などの共有スペースに、自転車などの私物を置かないようにした。",
-   "en": ""
+   "en": "I kept bikes and other belongings out of the shared halls and stairs."
   },
   {
    "id": "qid10825/texp/0",
    "ja": "建物の構造によって、近隣とのつきあい方は違ってくるものです。\n団地やマンションなどの集合住宅の場合、挨拶を交わす範囲は、階段を一緒に使う家、同じフロアの家などです。\n集合住宅で特に問題になるのは、共有スペースの使い方です。\n例えば、廊下や階段を私物で占拠しない、エレベーターの乗降をスムーズにする、などです。\nベランダは、占有スペースであると同時に、公共スペースでもあります。\n洗濯物のしずくをたらさない、植木鉢の落下を防止するなど、相応の対策をとります。\nまた、ベランダは非常時に避難路として使われる可能性もあるので、物をいっぱい並べておいてはいけません。",
-   "en": ""
+   "en": "How you get along with neighbors depends on the building.\nIn an apartment complex, you greet the homes sharing your stairs or floor.\nThe big issue in apartments is shared spaces.\nFor example, don't fill halls or stairs with belongings, and get on and off elevators smoothly.\nA balcony is both private and shared space.\nTake care: don't let laundry drip, and keep pots from falling.\nBalconies may also be escape routes in an emergency, so don't crowd them with things."
   },
   {
    "id": "qid10825/tex1/0",
    "ja": "ベランダは避難路として使われることもあるので、物を並べないようにしましょう。",
-   "en": ""
+   "en": "Balconies may be escape routes, so don't crowd them with things."
   },
   {
    "id": "qid10825/tqs1/0",
    "ja": "集合住宅に住む場合、近隣とのつきあいとして<red>ふさわしくない</red>のは？",
-   "en": ""
+   "en": "Which is <red>inappropriate</red> in an apartment building?"
   },
   {
    "id": "qid10950/data/2",
@@ -2968,32 +2968,32 @@
   {
    "id": "qid10950/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10950/tans/0",
    "ja": "客お客様,A,",
-   "en": ""
+   "en": "客Guest,A,"
   },
   {
    "id": "qid10950/tans/1",
    "ja": "招主人,B,",
-   "en": ""
+   "en": "招Host,B,"
   },
   {
    "id": "qid10950/texp/0",
    "ja": "席次の基本的なきまりは、出入り口から遠い、最も奥まった席を上座とし、出入り口に最も近い席を下座とすることです。\n<img 1L>この問題の和室では、出入り口が右側にあり、出入り口から見て、横長に机が置かれています。\n出入り口から離れた奥の席が落ち着きますので、お客様を奥にご案内し、くつろいでいただきましょう。\nお客様を迎える家の主人は、出入り口に近い下座に座ります。",
-   "en": ""
+   "en": "The basic rule of seating: the seat farthest from the door is the seat of honor, and the one nearest the door is the lowest.\n<img 1L>In this Japanese room, the door is on the right, and the table runs crosswise as seen from the door.\nThe back seat away from the door is the most restful, so seat the guest at the back to relax.\nThe host sits in the lower seat near the door."
   },
   {
    "id": "qid10950/tex1/0",
    "ja": "お客様を奥にご案内し、主人は出入り口に近い席に座ります。",
-   "en": ""
+   "en": "Seat the guest at the back; the host sits near the door."
   },
   {
    "id": "qid10950/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10951/data/2",
@@ -3003,32 +3003,32 @@
   {
    "id": "qid10951/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10951/tans/0",
    "ja": "客お客様,A,",
-   "en": ""
+   "en": "客Guest,A,"
   },
   {
    "id": "qid10951/tans/1",
    "ja": "招主人,B,",
-   "en": ""
+   "en": "招Host,B,"
   },
   {
    "id": "qid10951/texp/0",
    "ja": "席次の基本的なきまりは、出入り口から遠い、最も奥まった席を上座とし、出入り口に最も近い席を下座とすることです。\n<img 1L>この問題の和室では、出入り口が右側にあり、出入り口から見て、たて長に机が置かれています。\n出入り口から離れた奥の席が落ち着きますので、お客様を奥にご案内し、くつろいでいただきましょう。\nお客様を迎える家の主人は、出入り口に近い下座に座ります。",
-   "en": ""
+   "en": "The basic rule of seating: the seat farthest from the door is the seat of honor, and the one nearest the door is the lowest.\n<img 1L>In this Japanese room, the door is on the right, and the table runs lengthwise as seen from the door.\nThe back seat away from the door is the most restful, so seat the guest at the back to relax.\nThe host sits in the lower seat near the door."
   },
   {
    "id": "qid10951/tex1/0",
    "ja": "お客様を奥にご案内し、主人は出入り口に近い席に座ります。",
-   "en": ""
+   "en": "Seat the guest at the back; the host sits near the door."
   },
   {
    "id": "qid10951/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10953/data/2",
@@ -3038,32 +3038,32 @@
   {
    "id": "qid10953/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10953/tans/0",
    "ja": "客お客様,A,",
-   "en": ""
+   "en": "客Guest,A,"
   },
   {
    "id": "qid10953/tans/1",
    "ja": "招主人,B,",
-   "en": ""
+   "en": "招Host,B,"
   },
   {
    "id": "qid10953/texp/0",
    "ja": "床の間がある和室では、一般的に、床の間のある側が上座です。\n<img 1L>この問題の和室では、出入り口から見て左奥に床の間があり、横長に机が置かれています。\nお客様を床の間に近い上座にご案内し、家の主人は出入り口に近い下座に座ります。",
-   "en": ""
+   "en": "In a Japanese room with a tokonoma alcove, the alcove side is generally the seat of honor.\n<img 1L>In this room, the alcove is at the back left as seen from the door, and the table runs crosswise.\nSeat the guest in the place of honor near the alcove; the host sits in the lower seat near the door."
   },
   {
    "id": "qid10953/tex1/0",
    "ja": "お客様を床の間に近い上座にご案内します。",
-   "en": ""
+   "en": "Seat the guest in the place of honor near the alcove."
   },
   {
    "id": "qid10953/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10954/data/2",
@@ -3073,32 +3073,32 @@
   {
    "id": "qid10954/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10954/tans/0",
    "ja": "客お客様,A,",
-   "en": ""
+   "en": "客Guest,A,"
   },
   {
    "id": "qid10954/tans/1",
    "ja": "招主人,B,",
-   "en": ""
+   "en": "招Host,B,"
   },
   {
    "id": "qid10954/texp/0",
    "ja": "この問題のように、床の間を背にすることができるときは、その席が上座となります。\n<img 1L>この問題の和室では、出入り口から見て左奥に床の間があります。\n床の間を背にする上座にお客様をご案内し、家の主人は出入り口に近い下座に座ります。",
-   "en": ""
+   "en": "When a seat can have its back to the tokonoma alcove, as here, it's the seat of honor.\n<img 1L>In this room, the alcove is at the back left as seen from the door.\nSeat the guest with their back to the alcove; the host sits in the lower seat near the door."
   },
   {
    "id": "qid10954/tex1/0",
    "ja": "床の間を背にする席が上座となります。",
-   "en": ""
+   "en": "The seat with its back to the alcove is the seat of honor."
   },
   {
    "id": "qid10954/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10955/data/2",
@@ -3108,32 +3108,32 @@
   {
    "id": "qid10955/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10955/tans/0",
    "ja": "客お客様,A,",
-   "en": ""
+   "en": "客Guest,A,"
   },
   {
    "id": "qid10955/tans/1",
    "ja": "招主人,B,",
-   "en": ""
+   "en": "招Host,B,"
   },
   {
    "id": "qid10955/texp/0",
    "ja": "この問題の和室では、出入り口から見て正面左に床の間があり、その右に床脇棚があります。\n<img 1L>お客様を床の間に近い上座にご案内し、家の主人はその向かいの席、つまり、床脇棚に近い席に座ります。",
-   "en": ""
+   "en": "In this room, the tokonoma alcove is at the front left as seen from the door, with decorative shelves to its right.\n<img 1L>Seat the guest in the place of honor near the alcove; the host sits opposite, near the shelves."
   },
   {
    "id": "qid10955/tex1/0",
    "ja": "お客様を床の間に近い上座にご案内します。",
-   "en": ""
+   "en": "Seat the guest in the place of honor near the alcove."
   },
   {
    "id": "qid10955/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10956/data/2",
@@ -3143,32 +3143,32 @@
   {
    "id": "qid10956/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10956/tans/0",
    "ja": "客お客様,B,",
-   "en": ""
+   "en": "客Guest,B,"
   },
   {
    "id": "qid10956/tans/1",
    "ja": "招主人,A,",
-   "en": ""
+   "en": "招Host,A,"
   },
   {
    "id": "qid10956/texp/0",
    "ja": "この問題の和室では、出入り口から見て正面右に床の間があり、その左に床脇棚があります。\n<img 1L>お客様を床の間に近い上座にご案内し、家の主人はその向かいの席、つまり、床脇棚に近い席に座ります。",
-   "en": ""
+   "en": "In this room, the tokonoma alcove is at the front right as seen from the door, with decorative shelves to its left.\n<img 1L>Seat the guest in the place of honor near the alcove; the host sits opposite, near the shelves."
   },
   {
    "id": "qid10956/tex1/0",
    "ja": "お客様を床の間に近い上座にご案内します。",
-   "en": ""
+   "en": "Seat the guest in the place of honor near the alcove."
   },
   {
    "id": "qid10956/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10957/data/2",
@@ -3178,42 +3178,42 @@
   {
    "id": "qid10957/tqst/0",
    "ja": "それぞれ、どの位置に座るのが適切か。",
-   "en": ""
+   "en": "Where should each person sit?"
   },
   {
    "id": "qid10957/tans/0",
    "ja": "部長,A,",
-   "en": ""
+   "en": "Director,A,"
   },
   {
    "id": "qid10957/tans/1",
    "ja": "課長,B,",
-   "en": ""
+   "en": "Manager,B,"
   },
   {
    "id": "qid10957/tans/2",
    "ja": "係長,C,",
-   "en": ""
+   "en": "Supervisor,C,"
   },
   {
    "id": "qid10957/tans/3",
    "ja": "新卒社員,D,",
-   "en": ""
+   "en": "New hire,D,"
   },
   {
    "id": "qid10957/texp/0",
    "ja": "出入り口から遠く、最も奥まった席が上座で、出入り口に最も近い席が下座です。\n<img 1L>この問題の場合は、上座が１で、下座は４です。\n２番目の席は出入り口からやや遠い２です。\nそして、３番目は出入り口からやや近い３となります。",
-   "en": ""
+   "en": "The seat farthest from the door, deepest in the room, is the seat of honor, and the one nearest the door is the lowest.\n<img 1L>Here, the top seat is 1 and the lowest is 4.\nSecond is 2, a little farther from the door.\nThird is 3, a little nearer the door."
   },
   {
    "id": "qid10957/tex1/0",
    "ja": "出入り口から遠い席が上座で、出入り口に近い席が下座です。",
-   "en": ""
+   "en": "The seat far from the door is the seat of honor; the one near the door is the lowest."
   },
   {
    "id": "qid10957/tqs1/0",
    "ja": "それぞれ、どの位置に座るのが適切か。",
-   "en": ""
+   "en": "Where should each person sit?"
   },
   {
    "id": "qid10958/data/2",
@@ -3223,42 +3223,42 @@
   {
    "id": "qid10958/tqst/0",
    "ja": "それぞれ、どの位置に座るのが適切か。",
-   "en": ""
+   "en": "Where should each person sit?"
   },
   {
    "id": "qid10958/tans/0",
    "ja": "部長,A,",
-   "en": ""
+   "en": "Director,A,"
   },
   {
    "id": "qid10958/tans/1",
    "ja": "課長,C,",
-   "en": ""
+   "en": "Manager,C,"
   },
   {
    "id": "qid10958/tans/2",
    "ja": "係長,B,",
-   "en": ""
+   "en": "Supervisor,B,"
   },
   {
    "id": "qid10958/tans/3",
    "ja": "新卒社員,D,",
-   "en": ""
+   "en": "New hire,D,"
   },
   {
    "id": "qid10958/texp/0",
    "ja": "出入り口から遠く、最も奥まった席が上座で、出入り口に最も近い席が下座です。\n<img 1L>この問題の場合は、上座が１で、下座は４です。\n２番目の席は出入り口からやや遠い２です。\nそして、３番目は出入り口からやや近い３となります。",
-   "en": ""
+   "en": "The seat farthest from the door, deepest in the room, is the seat of honor, and the one nearest the door is the lowest.\n<img 1L>Here, the top seat is 1 and the lowest is 4.\nSecond is 2, a little farther from the door.\nThird is 3, a little nearer the door."
   },
   {
    "id": "qid10958/tex1/0",
    "ja": "出入り口から遠い席が上座で、出入り口に近い席が下座です。",
-   "en": ""
+   "en": "The seat far from the door is the seat of honor; the one near the door is the lowest."
   },
   {
    "id": "qid10958/tqs1/0",
    "ja": "それぞれ、どの位置に座るのが適切か。",
-   "en": ""
+   "en": "Where should each person sit?"
   },
   {
    "id": "qid10959/data/2",
@@ -3268,42 +3268,42 @@
   {
    "id": "qid10959/tqst/0",
    "ja": "それぞれ、どの位置に座るのが適切か。",
-   "en": ""
+   "en": "Where should each person sit?"
   },
   {
    "id": "qid10959/tans/0",
    "ja": "部長,B,",
-   "en": ""
+   "en": "Director,B,"
   },
   {
    "id": "qid10959/tans/1",
    "ja": "課長,A,",
-   "en": ""
+   "en": "Manager,A,"
   },
   {
    "id": "qid10959/tans/2",
    "ja": "係長,C,",
-   "en": ""
+   "en": "Supervisor,C,"
   },
   {
    "id": "qid10959/tans/3",
    "ja": "新卒社員,D,",
-   "en": ""
+   "en": "New hire,D,"
   },
   {
    "id": "qid10959/texp/0",
    "ja": "和室に床の間があり、床の間を背にすることができるときは、その席が上座となります。\n<img 1L>２番目は床の間に近く、出入り口から離れた２で、３番目は出入り口にやや近い３、そして、出入り口に最も近い４が下座です。",
-   "en": ""
+   "en": "When a Japanese room has a tokonoma alcove and a seat can have its back to it, that seat is the seat of honor.\n<img 1L>Second is 2, near the alcove and away from the door; third is 3, a little nearer the door; and 4, nearest the door, is the lowest."
   },
   {
    "id": "qid10959/tex1/0",
    "ja": "床の間を背にする席が上座、出入り口に近い席が下座です。",
-   "en": ""
+   "en": "The seat with its back to the alcove is the seat of honor; the one near the door is the lowest."
   },
   {
    "id": "qid10959/tqs1/0",
    "ja": "それぞれ、どの位置に座るのが適切か。",
-   "en": ""
+   "en": "Where should each person sit?"
   },
   {
    "id": "qid10962/data/2",
@@ -3313,42 +3313,42 @@
   {
    "id": "qid10962/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10962/tans/0",
    "ja": "客課長,A,",
-   "en": ""
+   "en": "客Manager,A,"
   },
   {
    "id": "qid10962/tans/1",
    "ja": "客係長,B,",
-   "en": ""
+   "en": "客Supervisor,B,"
   },
   {
    "id": "qid10962/tans/2",
    "ja": "招課長,C,",
-   "en": ""
+   "en": "招Manager,C,"
   },
   {
    "id": "qid10962/tans/3",
    "ja": "招係長,D,",
-   "en": ""
+   "en": "招Supervisor,D,"
   },
   {
    "id": "qid10962/texp/0",
    "ja": "このような和室では、お客様には出入り口から遠い側に並んで座っていただきます。\n招待する側は、出入り口の側に並びます。\n<img 1L>出入り口から最も遠い１が上座となり、出入り口に最も近い４が下座となります。\nこの場合、お客様である取引先の課長に１をおすすめし、その隣の２に取引先の係長に座っていただきます。\n向かい合って、自社の課長が３に、自社の係長が４に座ります。",
-   "en": ""
+   "en": "In a Japanese room like this, the guests sit side by side on the side away from the door.\nThe hosts sit on the door side.\n<img 1L>Seat 1, farthest from the door, is the seat of honor, and 4, nearest the door, is the lowest.\nHere, offer seat 1 to the client's manager, with the client's supervisor next to them in 2.\nFacing them, your own manager sits in 3 and your supervisor in 4."
   },
   {
    "id": "qid10962/tex1/0",
    "ja": "お客様には出入り口から遠い側に並んで座っていただきます。",
-   "en": ""
+   "en": "The guests sit side by side on the side away from the door."
   },
   {
    "id": "qid10962/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10963/data/2",
@@ -3358,42 +3358,42 @@
   {
    "id": "qid10963/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10963/tans/0",
    "ja": "客課長,B,",
-   "en": ""
+   "en": "客Manager,B,"
   },
   {
    "id": "qid10963/tans/1",
    "ja": "客係長,D,",
-   "en": ""
+   "en": "客Supervisor,D,"
   },
   {
    "id": "qid10963/tans/2",
    "ja": "招課長,A,",
-   "en": ""
+   "en": "招Manager,A,"
   },
   {
    "id": "qid10963/tans/3",
    "ja": "招係長,C,",
-   "en": ""
+   "en": "招Supervisor,C,"
   },
   {
    "id": "qid10963/texp/0",
    "ja": "このような和室では、お客様には出入り口から遠い側に並んで座っていただきます。\n招待する人は、出入り口に近い側に並びます。\n<img 1L>出入り口から最も遠い１が上座となり、出入り口に最も近い４が下座となります。\nこの場合、お客様である取引先の課長に１をおすすめし、その隣の２に取引先の係長に座っていただきます。\n向かい合って、自社の課長が３に、自社の係長が４に座ります。",
-   "en": ""
+   "en": "In a Japanese room like this, the guests sit side by side on the side away from the door.\nThe hosts sit on the side nearer the door.\n<img 1L>Seat 1, farthest from the door, is the seat of honor, and 4, nearest the door, is the lowest.\nHere, offer seat 1 to the client's manager, with the client's supervisor next to them in 2.\nFacing them, your own manager sits in 3 and your supervisor in 4."
   },
   {
    "id": "qid10963/tex1/0",
    "ja": "お客様には出入り口から遠い側に並んで座っていただきます。",
-   "en": ""
+   "en": "The guests sit side by side on the side away from the door."
   },
   {
    "id": "qid10963/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10964/data/2",
@@ -3403,42 +3403,42 @@
   {
    "id": "qid10964/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10964/tans/0",
    "ja": "客課長,A,",
-   "en": ""
+   "en": "客Manager,A,"
   },
   {
    "id": "qid10964/tans/1",
    "ja": "客係長,B,",
-   "en": ""
+   "en": "客Supervisor,B,"
   },
   {
    "id": "qid10964/tans/2",
    "ja": "招課長,C,",
-   "en": ""
+   "en": "招Manager,C,"
   },
   {
    "id": "qid10964/tans/3",
    "ja": "招係長,D,",
-   "en": ""
+   "en": "招Supervisor,D,"
   },
   {
    "id": "qid10964/texp/0",
    "ja": "この部屋では、出入り口から見て、床の間が左奥にあり、机が横長に置かれています。\nこのような和室では、お客様に床の間のある側に並んで座っていただきます。\n招待する人は、出入り口に近い側に並びます。\n<img 1L>上座は、床の間に最も近く、出入り口から最も遠い１です。\n逆に、床の間から最も遠く、出入り口に最も近い４が下座となります。\nこの場合、お客様である取引先の課長に１をおすすめし、その隣の２に取引先の係長に座っていただきます。\n向かい合って、自社の課長が３に、自社の係長が４に座ります。",
-   "en": ""
+   "en": "In this room, the tokonoma alcove is at the back left as seen from the door, and the table runs crosswise.\nIn a room like this, the guests sit side by side on the alcove side.\nThe hosts sit on the side nearer the door.\n<img 1L>The seat of honor is 1, nearest the alcove and farthest from the door.\nThe lowest is 4, farthest from the alcove and nearest the door.\nHere, offer seat 1 to the client's manager, with the client's supervisor next to them in 2.\nFacing them, your own manager sits in 3 and your supervisor in 4."
   },
   {
    "id": "qid10964/tex1/0",
    "ja": "お客様に床の間のある側に並んで座っていただきます。",
-   "en": ""
+   "en": "The guests sit side by side on the alcove side."
   },
   {
    "id": "qid10964/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10965/data/2",
@@ -3448,42 +3448,42 @@
   {
    "id": "qid10965/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10965/tans/0",
    "ja": "客課長,A,",
-   "en": ""
+   "en": "客Manager,A,"
   },
   {
    "id": "qid10965/tans/1",
    "ja": "客係長,C,",
-   "en": ""
+   "en": "客Supervisor,C,"
   },
   {
    "id": "qid10965/tans/2",
    "ja": "招課長,B,",
-   "en": ""
+   "en": "招Manager,B,"
   },
   {
    "id": "qid10965/tans/3",
    "ja": "招係長,D,",
-   "en": ""
+   "en": "招Supervisor,D,"
   },
   {
    "id": "qid10965/texp/0",
    "ja": "床の間を背にすることができるときは、その席が上座となります。この問題では、床の間に最も近い１が上座です。\n<img 1L>お客様には、床の間を背にする側に並んで座っていただきます。\n招待する人は出入り口に近い側に並びます。\n下座は、出入り口に最も近い４です。\nこの場合、お客様である取引先の課長に１をおすすめし、その隣の２に取引先の係長に座っていただきます。\n向かい合って、自社の課長が３に、自社の係長が４に座ります。",
-   "en": ""
+   "en": "When a seat can have its back to the tokonoma alcove, it's the seat of honor. Here, 1, nearest the alcove, is the top seat.\n<img 1L>The guests sit side by side with their backs to the alcove.\nThe hosts sit on the side nearer the door.\nThe lowest seat is 4, nearest the door.\nHere, offer seat 1 to the client's manager, with the client's supervisor next to them in 2.\nFacing them, your own manager sits in 3 and your supervisor in 4."
   },
   {
    "id": "qid10965/tex1/0",
    "ja": "お客様に床の間を背にする側に並んで座っていただきます。",
-   "en": ""
+   "en": "The guests sit side by side with their backs to the alcove."
   },
   {
    "id": "qid10965/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10966/data/2",
@@ -3493,42 +3493,42 @@
   {
    "id": "qid10966/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10966/tans/0",
    "ja": "客課長,A,",
-   "en": ""
+   "en": "客Manager,A,"
   },
   {
    "id": "qid10966/tans/1",
    "ja": "客係長,B,",
-   "en": ""
+   "en": "客Supervisor,B,"
   },
   {
    "id": "qid10966/tans/2",
    "ja": "招課長,C,",
-   "en": ""
+   "en": "招Manager,C,"
   },
   {
    "id": "qid10966/tans/3",
    "ja": "招係長,D,",
-   "en": ""
+   "en": "招Supervisor,D,"
   },
   {
    "id": "qid10966/texp/0",
    "ja": "この部屋では、出入り口から見て、床の間が正面左奥にあり、机が横長に置かれています。\nこのような和室では、お客様に床の間を背にする奥の側に並んで座っていただきます。招待する人は出入り口に近い側に並びます。\n<img 1L>上座は出入り口から遠い席であることが原則ですが、床の間がある場合には、床の間を背にする１が最上席となります。招待する側もお客様の席次の並びと向かい合う形で上座、下座が決まります。\nこの場合、お客様である取引先の課長に１をおすすめし、その隣の２に取引先の係長に座っていただきます。\n向かい合って、自社の課長が３に、自社の係長が４に座ります。",
-   "en": ""
+   "en": "In this room, the tokonoma alcove is at the front left as seen from the door, and the table runs crosswise.\nIn a room like this, the guests sit side by side at the back, with their backs to the alcove. The hosts sit on the side nearer the door.\n<img 1L>As a rule, the seat of honor is far from the door, but with an alcove, seat 1, backing onto it, is the top seat. The hosts' order mirrors the guests' across the table.\nHere, offer seat 1 to the client's manager, with the client's supervisor next to them in 2.\nFacing them, your own manager sits in 3 and your supervisor in 4."
   },
   {
    "id": "qid10966/tex1/0",
    "ja": "お客様に床の間を背にする側に並んで座っていただきます。",
-   "en": ""
+   "en": "The guests sit side by side with their backs to the alcove."
   },
   {
    "id": "qid10966/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10967/data/2",
@@ -3538,42 +3538,42 @@
   {
    "id": "qid10967/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10967/tans/0",
    "ja": "客課長,B,",
-   "en": ""
+   "en": "客Manager,B,"
   },
   {
    "id": "qid10967/tans/1",
    "ja": "客係長,D,",
-   "en": ""
+   "en": "客Supervisor,D,"
   },
   {
    "id": "qid10967/tans/2",
    "ja": "招課長,A,",
-   "en": ""
+   "en": "招Manager,A,"
   },
   {
    "id": "qid10967/tans/3",
    "ja": "招係長,C,",
-   "en": ""
+   "en": "招Supervisor,C,"
   },
   {
    "id": "qid10967/texp/0",
    "ja": "この部屋では、出入り口から見て、床の間が正面右奥にあり、その左に床脇棚があります。そして、机がたて長に置かれています。\nこのような和室では、お客様に床の間のある側に並んで座っていただきます。招待する人は、床脇棚のある側に並びます。\n<img 1L>上座は、床の間に最も近い１です。\nこの場合、お客様である取引先の課長に１をおすすめし、その隣の２に取引先の係長に座っていただきます。\n向かい合って、自社の課長が３に、自社の係長が４に座ります。",
-   "en": ""
+   "en": "In this room, the tokonoma alcove is at the front right as seen from the door, with decorative shelves to its left, and the table runs lengthwise.\nIn a room like this, the guests sit side by side on the alcove side. The hosts sit on the shelf side.\n<img 1L>The seat of honor is 1, nearest the alcove.\nHere, offer seat 1 to the client's manager, with the client's supervisor next to them in 2.\nFacing them, your own manager sits in 3 and your supervisor in 4."
   },
   {
    "id": "qid10967/tex1/0",
    "ja": "お客様に床の間のある側に並んで座っていただきます。",
-   "en": ""
+   "en": "The guests sit side by side on the alcove side."
   },
   {
    "id": "qid10967/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10968/data/2",
@@ -3583,32 +3583,32 @@
   {
    "id": "qid10968/tqst/0",
    "ja": "どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan?"
   },
   {
    "id": "qid10968/tans/0",
    "ja": "課長,A,",
-   "en": ""
+   "en": "Manager,A,"
   },
   {
    "id": "qid10968/tans/1",
    "ja": "係長,D,",
-   "en": ""
+   "en": "Supervisor,D,"
   },
   {
    "id": "qid10968/texp/0",
    "ja": "タクシーのように職業的な運転手のいる車では、後部座席のドアから入って最も奥の席、つまり、運転手の後ろの席が最上席です。\n<img 1L>タクシーに２人で乗るとき、下位の人は、ドアに近い２の席に座ります。\nただし、同乗する２人の立場があまりにも離れているときは、下位の人が配慮して、並んで座ることを辞退することもあります。例えば、新卒社員が会長をタクシーでご案内するときなどは、「私は助手席に」と控えめにふるまい、会長に後部座席をすすめられたら、２に座るようにするとよいでしょう。",
-   "en": ""
+   "en": "In a car with a professional driver, like a taxi, the top seat is the far rear seat, behind the driver.\n<img 1L>When two ride in a taxi, the junior person sits in seat 2, near the door.\nBut if the two are far apart in rank, the junior may modestly decline to sit beside them. For example, a new hire taking the chairman by taxi might say \"I'll sit up front,\" and take seat 2 if the chairman insists on the back."
   },
   {
    "id": "qid10968/tex1/0",
    "ja": "運転手の後ろの席が最上席です。２番目は後部ドアに近い席です。",
-   "en": ""
+   "en": "The seat behind the driver is the top seat; second is the rear seat by the door."
   },
   {
    "id": "qid10968/tqs1/0",
    "ja": "どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan?"
   },
   {
    "id": "qid10969/data/2",
@@ -3618,42 +3618,42 @@
   {
    "id": "qid10969/tqst/0",
    "ja": "どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan?"
   },
   {
    "id": "qid10969/tans/0",
    "ja": "部長,A,",
-   "en": ""
+   "en": "Director,A,"
   },
   {
    "id": "qid10969/tans/1",
    "ja": "課長,D,",
-   "en": ""
+   "en": "Manager,D,"
   },
   {
    "id": "qid10969/tans/2",
    "ja": "係長,B,",
-   "en": ""
+   "en": "Supervisor,B,"
   },
   {
    "id": "qid10969/tans/3",
    "ja": "新卒社員,C,",
-   "en": ""
+   "en": "New hire,C,"
   },
   {
    "id": "qid10969/texp/0",
    "ja": "タクシーのように職業的な運転手のいる車に４人で乗るときは、助手席が末席となります。\n<img 1L>後部座席の席次は、ドアから入って最も奥の席、つまり、運転手の後ろの席が最上席となり、第２席はドアに近い２の席です。\n２人にはさまれる３の席が第３席です。助手席は、全体の末席となります。\nけれども、目上の方の中には、助手席や、後部座席のドアに近い２の席を好む方もいらっしゃいます。また、３の席は、足もとが高くなっていて両側からはさまれるので、服装などによっては、座りにくいということもあるでしょう。\nお互いに配慮しながら、臨機応変に対応しましょう。",
-   "en": ""
+   "en": "When four ride in a car with a professional driver, like a taxi, the front passenger seat is the lowest.\n<img 1L>In the back, the top seat is the far one behind the driver, and second is seat 2 by the door.\nSeat 3, between two people, is third. The front passenger seat is last overall.\nHowever, some seniors prefer the front seat or seat 2 by the rear door. Seat 3 also has a raised floor and is squeezed in, which can be hard depending on clothing.\nBe considerate of each other and stay flexible."
   },
   {
    "id": "qid10969/tex1/0",
    "ja": "運転手の後ろの席が最上席です。",
-   "en": ""
+   "en": "The seat behind the driver is the top seat."
   },
   {
    "id": "qid10969/tqs1/0",
    "ja": "どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan?"
   },
   {
    "id": "qid10970/data/2",
@@ -3663,32 +3663,32 @@
   {
    "id": "qid10970/tqst/0",
    "ja": "どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan?"
   },
   {
    "id": "qid10970/tans/0",
    "ja": "課長,A,",
-   "en": ""
+   "en": "Manager,A,"
   },
   {
    "id": "qid10970/tans/1",
    "ja": "新卒社員,B,",
-   "en": ""
+   "en": "New hire,B,"
   },
   {
    "id": "qid10970/texp/0",
    "ja": "電車では、進行方向を向く窓際の席が、通路側の席よりも上席とされます。\n<img 1L>窓際の席は、通路側よりも奥まって落ち着き、眺めがよいというのがその理由です。\nけれども、通路側の席を好む方もいらっしゃいますので、目上の方の意向を伺い、状況に合わせて対応しましょう。",
-   "en": ""
+   "en": "On a train, the window seat facing forward is ranked above the aisle seat.\n<img 1L>The window seat is tucked away, more restful, and has a better view.\nBut some people prefer the aisle, so ask your senior's wishes and adapt."
   },
   {
    "id": "qid10970/tex1/0",
    "ja": "進行方向を向く窓際の席が上席とされます。",
-   "en": ""
+   "en": "The forward-facing window seat is the seat of honor."
   },
   {
    "id": "qid10970/tqs1/0",
    "ja": "どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan?"
   },
   {
    "id": "qid10971/data/2",
@@ -3698,32 +3698,32 @@
   {
    "id": "qid10971/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10971/tans/0",
    "ja": "客お客様,B,",
-   "en": ""
+   "en": "客Guest,B,"
   },
   {
    "id": "qid10971/tans/1",
    "ja": "招主人,C,",
-   "en": ""
+   "en": "招Host,C,"
   },
   {
    "id": "qid10971/texp/0",
    "ja": "この洋室には、出入り口から見て、右奥に長いす(ソファー)が置かれ、それと向かい合って１人掛けのひじ掛けいす(アームチェア)が２つ置かれています。\n<img 1L>このような場合、長いすが最上席です。\nお客様には長いすをおすすめし、ゆったりと座っていただきましょう。\n末席は、出入り口に近い１人掛けのひじ掛いすです。\nお客様を迎える家の主人は、末席に座るとよいでしょう。",
-   "en": ""
+   "en": "In this Western-style room, a sofa is at the back right as seen from the door, facing two armchairs.\n<img 1L>In this case, the sofa is the top seat.\nOffer the guest the sofa so they can sit comfortably.\nThe lowest seat is the armchair nearest the door.\nThe host should take the lowest seat."
   },
   {
    "id": "qid10971/tex1/0",
    "ja": "お客様には長いすをおすすめします。",
-   "en": ""
+   "en": "Offer the guest the sofa."
   },
   {
    "id": "qid10971/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10972/data/2",
@@ -3733,32 +3733,32 @@
   {
    "id": "qid10972/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10972/tans/0",
    "ja": "客お客様,B,",
-   "en": ""
+   "en": "客Guest,B,"
   },
   {
    "id": "qid10972/tans/1",
    "ja": "招主人,C,",
-   "en": ""
+   "en": "招Host,C,"
   },
   {
    "id": "qid10972/texp/0",
    "ja": "この洋室には、出入り口から見て、右奥に長いす(ソファー)が置かれ、それと向かい合って１人掛けのひじ掛けいす(アームチェア)が２つ置かれています。\nそして、最も入り口に近い場所に、背もたれやひじ掛けのないいす(スツール)が置かれています。\n<img 1L>このような場合、長いすが最上席です。\nお客様には長いすをおすすめし、ゆったりと座っていただきましょう。\nスツールは補助的な扱いとなります。\n来客が１人の場合は、お客様に長いすをおすすめし、家の主人は、出入り口に近い１人掛けのひじ掛けいすに座るとよいでしょう。",
-   "en": ""
+   "en": "In this Western-style room, a sofa is at the back right as seen from the door, facing two armchairs.\nA stool with no back or arms is nearest the door.\n<img 1L>In this case, the sofa is the top seat.\nOffer the guest the sofa so they can sit comfortably.\nThe stool is only an extra seat.\nWith one guest, offer them the sofa; the host should sit in the armchair nearest the door."
   },
   {
    "id": "qid10972/tex1/0",
    "ja": "お客様には長いすをおすすめします。",
-   "en": ""
+   "en": "Offer the guest the sofa."
   },
   {
    "id": "qid10972/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10973/data/2",
@@ -3768,32 +3768,32 @@
   {
    "id": "qid10973/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10973/tans/0",
    "ja": "客お客様,A,",
-   "en": ""
+   "en": "客Guest,A,"
   },
   {
    "id": "qid10973/tans/1",
    "ja": "招主人,C,",
-   "en": ""
+   "en": "招Host,C,"
   },
   {
    "id": "qid10973/texp/0",
    "ja": "この洋室には、出入り口から見て、正面に長いす(ソファー)が置かれ、それと向かい合って１人掛けのひじ掛けいす(アームチェア)が１つ、その隣の最も出入り口に近い場所に、背もたれやひじ掛けのないいす(スツール)が置かれています。\n<img 1L>このような場合、長いすが最上席です。\nお客様には長いすをおすすめし、ゆったりと座っていただきましょう。\nスツールは補助的な扱いとなります。\n来客が１人の場合は、お客様に長いすをおすすめし、家の主人は、出入り口に近い１人掛けのひじ掛けいすに座るとよいでしょう。",
-   "en": ""
+   "en": "In this Western-style room, a sofa faces the door; opposite it are one armchair and, nearest the door, a stool with no back or arms.\n<img 1L>In this case, the sofa is the top seat.\nOffer the guest the sofa so they can sit comfortably.\nThe stool is only an extra seat.\nWith one guest, offer them the sofa; the host should sit in the armchair nearest the door."
   },
   {
    "id": "qid10973/tex1/0",
    "ja": "お客様には長いすをおすすめします。",
-   "en": ""
+   "en": "Offer the guest the sofa."
   },
   {
    "id": "qid10973/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10974/data/2",
@@ -3803,37 +3803,37 @@
   {
    "id": "qid10974/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10974/tans/0",
    "ja": "客部長,B,",
-   "en": ""
+   "en": "客Director,B,"
   },
   {
    "id": "qid10974/tans/1",
    "ja": "招会長,A,",
-   "en": ""
+   "en": "招Chairman,A,"
   },
   {
    "id": "qid10974/tans/2",
    "ja": "招部長,C,",
-   "en": ""
+   "en": "招Director,C,"
   },
   {
    "id": "qid10974/texp/0",
    "ja": "この問題のように、会長が、会長室に取引先の部長をお迎えする場合、会長席のある側に自社の人が並んで座ります。\n<img 1L>この場合、出入り口から遠い２に、自社においては上位の会長が座り、３に部長が座ります。\n出入り口側にある長いすが最上席となり、訪ねてきた取引先の部長には、長いすをおすすめします。",
-   "en": ""
+   "en": "When a chairman welcomes a client's director to the chairman's office, as here, your own people sit on the side with the chairman's desk.\n<img 1L>Here, the chairman, senior in your company, sits in 2, away from the door, and your director in 3.\nThe sofa on the door side is the top seat, so offer it to the visiting director."
   },
   {
    "id": "qid10974/tex1/0",
    "ja": "会長席のある側に自社の人が座ります。",
-   "en": ""
+   "en": "Your own people sit on the side with the chairman's desk."
   },
   {
    "id": "qid10974/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10975/data/2",
@@ -3843,32 +3843,32 @@
   {
    "id": "qid10975/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10975/tans/0",
    "ja": "客社員,B,",
-   "en": ""
+   "en": "客Employee,B,"
   },
   {
    "id": "qid10975/tans/1",
    "ja": "招社員,D,",
-   "en": ""
+   "en": "招Employee,D,"
   },
   {
    "id": "qid10975/texp/0",
    "ja": "会議室では、出入り口から遠い側に他社の人をご案内し、\n<img 1L>出入り口に近い側に、向かい合って自社の人が座ります。",
-   "en": ""
+   "en": "In a meeting room, seat visitors from other companies on the side away from the door,\n<img 1L>and your own people sit facing them on the side near the door."
   },
   {
    "id": "qid10975/tex1/0",
    "ja": "出入り口から遠い側に他社の人をご案内します。",
-   "en": ""
+   "en": "Seat visitors on the side away from the door."
   },
   {
    "id": "qid10975/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10976/data/2",
@@ -3878,32 +3878,32 @@
   {
    "id": "qid10976/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10976/tans/0",
    "ja": "客社員,B,",
-   "en": ""
+   "en": "客Employee,B,"
   },
   {
    "id": "qid10976/tans/1",
    "ja": "招社員,A,",
-   "en": ""
+   "en": "招Employee,A,"
   },
   {
    "id": "qid10976/texp/0",
    "ja": "会議室では、出入り口から遠い側に他社の人をご案内し、出入り口に近い側に自社の人が座ります。\n<img 1L>この会議室では、出入り口から最も遠い１の席が最上席となります。\n訪ねてきた他社の社員を最上席に案内し、向かい合って自社の社員が座ります。",
-   "en": ""
+   "en": "In a meeting room, seat visitors from other companies on the side away from the door; your own people sit on the side near the door.\n<img 1L>In this room, seat 1, farthest from the door, is the top seat.\nShow the visitor to the top seat, and your own employee sits facing them."
   },
   {
    "id": "qid10976/tex1/0",
    "ja": "この会議室では、出入り口から最も遠い席が上席です。",
-   "en": ""
+   "en": "In this meeting room, the seat farthest from the door is the top seat."
   },
   {
    "id": "qid10976/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10977/data/2",
@@ -3913,42 +3913,42 @@
   {
    "id": "qid10977/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10977/tans/0",
    "ja": "客課長,B,",
-   "en": ""
+   "en": "客Manager,B,"
   },
   {
    "id": "qid10977/tans/1",
    "ja": "客係長,D,",
-   "en": ""
+   "en": "客Supervisor,D,"
   },
   {
    "id": "qid10977/tans/2",
    "ja": "招課長,A,",
-   "en": ""
+   "en": "招Manager,A,"
   },
   {
    "id": "qid10977/tans/3",
    "ja": "招係長,C,",
-   "en": ""
+   "en": "招Supervisor,C,"
   },
   {
    "id": "qid10977/texp/0",
    "ja": "会議室では、出入り口から遠い側に他社の人をご案内し、出入り口に近い側に自社の人が座ります。\n<img 1L>この会議室では、出入り口から最も遠い席が最上席となります。\n取引先の課長を１にご案内し、その隣の２に取引先の係長に座っていただきます。\n向かい合って自社の課長が３に座り、係長はその隣の４に座ります。",
-   "en": ""
+   "en": "In a meeting room, seat visitors from other companies on the side away from the door; your own people sit on the side near the door.\n<img 1L>In this room, the seat farthest from the door is the top seat.\nShow the client's manager to 1, with the client's supervisor next to them in 2.\nYour own manager sits facing them in 3, and your supervisor next to them in 4."
   },
   {
    "id": "qid10977/tex1/0",
    "ja": "この会議室では、出入り口から最も遠い席が上席です。",
-   "en": ""
+   "en": "In this meeting room, the seat farthest from the door is the top seat."
   },
   {
    "id": "qid10977/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10978/data/2",
@@ -3958,52 +3958,52 @@
   {
    "id": "qid10978/tqst/0",
    "ja": "それぞれ、どの位置に座るのが適切か。",
-   "en": ""
+   "en": "Where should each person sit?"
   },
   {
    "id": "qid10978/tans/0",
    "ja": "会長,A,",
-   "en": ""
+   "en": "Chairman,A,"
   },
   {
    "id": "qid10978/tans/1",
    "ja": "社長,C,",
-   "en": ""
+   "en": "President,C,"
   },
   {
    "id": "qid10978/tans/2",
    "ja": "部長,B,",
-   "en": ""
+   "en": "Director,B,"
   },
   {
    "id": "qid10978/tans/3",
    "ja": "課長,E,",
-   "en": ""
+   "en": "Manager,E,"
   },
   {
    "id": "qid10978/tans/4",
    "ja": "係長,D,",
-   "en": ""
+   "en": "Supervisor,D,"
   },
   {
    "id": "qid10978/tans/5",
    "ja": "幹事,F,",
-   "en": ""
+   "en": "Organizer,F,"
   },
   {
    "id": "qid10978/texp/0",
    "ja": "中華料理で円卓を囲む場合、出入り口から最も遠い奥の席が最上席です。\n<img 1L>最も上位の人には１の席に座っていただきます。\n第２席は、最上位の人から見て左隣で、第３席は右隣です。\n第４席は、第２席の人の左隣となり、第５席は第３席の人の右隣です。\n末席は、出入り口に最も近い６です。\n<img 1R>この問題の場合は、会長に最上席の１をおすすめし、社長はその左隣の２の席に、部長は右隣の３の席に座っていただきます。\n課長は、社長の隣の４に、係長は部長の隣の５に座ります。\n幹事は、出入り口に最も近く、お店の人とやりとりのしやすい６に座るとよいでしょう。",
-   "en": ""
+   "en": "At a round table for Chinese food, the seat farthest from the door is the top seat.\n<img 1L>The most senior person sits in 1.\nSecond is to their left, and third to their right.\nFourth is left of the second, and fifth is right of the third.\nThe lowest is 6, nearest the door.\n<img 1R>Here, offer the chairman the top seat, 1; the president sits to the left in 2 and the director to the right in 3.\nThe manager sits next to the president in 4, and the supervisor next to the director in 5.\nThe organizer should take 6, nearest the door and easiest for dealing with staff."
   },
   {
    "id": "qid10978/tex1/0",
    "ja": "中華料理で円卓を囲む場合、出入り口から最も遠い席が最上席です。",
-   "en": ""
+   "en": "At a round table for Chinese food, the seat farthest from the door is the top seat."
   },
   {
    "id": "qid10978/tqs1/0",
    "ja": "それぞれ、どの位置に座るのが適切か。",
-   "en": ""
+   "en": "Where should each person sit?"
   }
  ]
 }

@@ -398,7 +398,7 @@
   {
    "id": "qid20393/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20393/texp/0",
@@ -958,7 +958,7 @@
   {
    "id": "qid20413/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20413/texp/0",
@@ -988,7 +988,7 @@
   {
    "id": "qid20414/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid20414/texp/0",
@@ -1968,7 +1968,7 @@
   {
    "id": "qid20439/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20439/texp/0",
@@ -3148,7 +3148,7 @@
   {
    "id": "qid20473/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid20473/texp/0",
@@ -3813,12 +3813,12 @@
   {
    "id": "qid20491/tans/1",
    "ja": "モッツァレラ",
-   "en": ""
+   "en": "Mozzarella"
   },
   {
    "id": "qid20491/tans/2",
    "ja": "カマンベール",
-   "en": ""
+   "en": "Camembert"
   },
   {
    "id": "qid20491/tans/3",
@@ -3853,7 +3853,7 @@
   {
    "id": "qid20492/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20492/texp/0",
@@ -3888,7 +3888,7 @@
   {
    "id": "qid20493/tans/1",
    "ja": "白菜",
-   "en": ""
+   "en": "Napa cabbage"
   },
   {
    "id": "qid20493/tans/2",

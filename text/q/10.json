@@ -233,7 +233,7 @@
   {
    "id": "qid11848/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11848/texp/0",
@@ -263,7 +263,7 @@
   {
    "id": "qid11849/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11849/texp/0",
@@ -293,7 +293,7 @@
   {
    "id": "qid11850/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11850/texp/0",
@@ -798,17 +798,17 @@
   {
    "id": "qid11863/tans/1",
    "ja": "背泳ぎ",
-   "en": ""
+   "en": "Backstroke"
   },
   {
    "id": "qid11863/tans/2",
    "ja": "平泳ぎ",
-   "en": ""
+   "en": "Breaststroke"
   },
   {
    "id": "qid11863/tans/3",
    "ja": "バタフライ",
-   "en": ""
+   "en": "Butterfly"
   },
   {
    "id": "qid11863/texp/0",
@@ -1023,7 +1023,7 @@
   {
    "id": "qid11867/tans/3",
    "ja": "カーリング",
-   "en": ""
+   "en": "Curling"
   },
   {
    "id": "qid11867/texp/0",
@@ -1088,7 +1088,7 @@
   {
    "id": "qid11869/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11869/texp/0",
@@ -1403,7 +1403,7 @@
   {
    "id": "qid11877/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11877/texp/0",
@@ -1478,7 +1478,7 @@
   {
    "id": "qid11879/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11879/texp/0",
@@ -1508,7 +1508,7 @@
   {
    "id": "qid11880/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11880/texp/0",
@@ -1718,7 +1718,7 @@
   {
    "id": "qid11887/tans/2",
    "ja": "ピカソ",
-   "en": ""
+   "en": "Picasso"
   },
   {
    "id": "qid11887/tans/3",
@@ -1913,7 +1913,7 @@
   {
    "id": "qid11894/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11894/texp/0",
@@ -2083,17 +2083,17 @@
   {
    "id": "qid11899/tans/1",
    "ja": "リュージュ",
-   "en": ""
+   "en": "Luge"
   },
   {
    "id": "qid11899/tans/2",
    "ja": "スケルトン",
-   "en": ""
+   "en": "Skeleton"
   },
   {
    "id": "qid11899/tans/3",
    "ja": "ショートトラック",
-   "en": ""
+   "en": "Short track"
   },
   {
    "id": "qid11899/texp/0",
@@ -2178,12 +2178,12 @@
   {
    "id": "qid11901/tans/2",
    "ja": "ドイツ",
-   "en": ""
+   "en": "Germany"
   },
   {
    "id": "qid11901/tans/3",
    "ja": "フランス",
-   "en": ""
+   "en": "France"
   },
   {
    "id": "qid11901/texp/0",
@@ -2423,7 +2423,7 @@
   {
    "id": "qid11907/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11907/texp/0",
@@ -2488,7 +2488,7 @@
   {
    "id": "qid11910/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11910/texp/0",
@@ -3063,7 +3063,7 @@
   {
    "id": "qid11923/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11923/texp/0",
@@ -4588,7 +4588,7 @@
   {
    "id": "qid11956/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11956/texp/0",

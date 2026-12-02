@@ -948,7 +948,7 @@
   {
    "id": "qid20020/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20020/texp/0",
@@ -988,7 +988,7 @@
   {
    "id": "qid20025/tans/2",
    "ja": "change",
-   "en": ""
+   "en": "change"
   },
   {
    "id": "qid20025/texp/0",
@@ -1573,7 +1573,7 @@
   {
    "id": "qid20045/tans/3",
    "ja": "<x>８月",
-   "en": ""
+   "en": "<x>8th month"
   },
   {
    "id": "qid20045/texp/0",
@@ -1773,12 +1773,12 @@
   {
    "id": "qid20066/tans/1",
    "ja": "ウォッカ",
-   "en": ""
+   "en": "Vodka"
   },
   {
    "id": "qid20066/tans/2",
    "ja": "ジン",
-   "en": ""
+   "en": "Gin"
   },
   {
    "id": "qid20066/tans/3",
@@ -2103,7 +2103,7 @@
   {
    "id": "qid20075/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20075/texp/0",
@@ -2503,7 +2503,7 @@
   {
    "id": "qid20088/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20088/texp/0",
@@ -2663,7 +2663,7 @@
   {
    "id": "qid20094/tans/2",
    "ja": "韓国",
-   "en": ""
+   "en": "South Korea"
   },
   {
    "id": "qid20094/texp/0",
@@ -3758,7 +3758,7 @@
   {
    "id": "qid20156/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20156/texp/0",
@@ -3828,7 +3828,7 @@
   {
    "id": "qid20160/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20160/texp/0",
@@ -4023,7 +4023,7 @@
   {
    "id": "qid20165/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20165/texp/0",

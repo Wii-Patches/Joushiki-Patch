@@ -728,7 +728,7 @@
   {
    "id": "qid11193/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11193/texp/0",
@@ -933,7 +933,7 @@
   {
    "id": "qid11198/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11198/texp/0",
@@ -1048,12 +1048,12 @@
   {
    "id": "qid11200/tans/0",
    "ja": "歌川広重",
-   "en": ""
+   "en": "Utagawa Hiroshige"
   },
   {
    "id": "qid11200/tans/1",
    "ja": "葛飾北斎",
-   "en": ""
+   "en": "Katsushika Hokusai"
   },
   {
    "id": "qid11200/texp/0",
@@ -1463,7 +1463,7 @@
   {
    "id": "qid11218/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11218/texp/0",
@@ -1788,7 +1788,7 @@
   {
    "id": "qid11228/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11228/texp/0",
@@ -1863,7 +1863,7 @@
   {
    "id": "qid11233/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11233/texp/0",
@@ -2148,7 +2148,7 @@
   {
    "id": "qid11248/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11248/texp/0",
@@ -2798,12 +2798,12 @@
   {
    "id": "qid11266/tans/0",
    "ja": "マスターズ",
-   "en": ""
+   "en": "The Masters"
   },
   {
    "id": "qid11266/tans/1",
    "ja": "全米オープン",
-   "en": ""
+   "en": "US Open"
   },
   {
    "id": "qid11266/tans/2",
@@ -2813,7 +2813,7 @@
   {
    "id": "qid11266/tans/3",
    "ja": "全英オープン",
-   "en": ""
+   "en": "Wimbledon"
   },
   {
    "id": "qid11266/texp/0",
@@ -2888,7 +2888,7 @@
   {
    "id": "qid11268/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11268/texp/0",
@@ -3088,7 +3088,7 @@
   {
    "id": "qid11273/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11273/texp/0",
@@ -3163,7 +3163,7 @@
   {
    "id": "qid11278/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11278/texp/0",
@@ -3283,7 +3283,7 @@
   {
    "id": "qid11281/tans/1",
    "ja": "(チューリップ)",
-   "en": ""
+   "en": "(Tulip)"
   },
   {
    "id": "qid11281/tans/2",
@@ -3458,7 +3458,7 @@
   {
    "id": "qid11288/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11288/texp/0",
@@ -3743,7 +3743,7 @@
   {
    "id": "qid11298/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11298/texp/0",
@@ -3978,7 +3978,7 @@
   {
    "id": "qid11303/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11303/texp/0",
@@ -4178,7 +4178,7 @@
   {
    "id": "qid11308/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11308/texp/0",
@@ -4418,7 +4418,7 @@
   {
    "id": "qid11313/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11313/texp/0",
@@ -4663,7 +4663,7 @@
   {
    "id": "qid11319/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11319/texp/0",
@@ -4993,17 +4993,17 @@
   {
    "id": "qid11328/tans/1",
    "ja": "トマト",
-   "en": ""
+   "en": "Tomatoes"
   },
   {
    "id": "qid11328/tans/2",
    "ja": "キャベツ",
-   "en": ""
+   "en": "Cabbage"
   },
   {
    "id": "qid11328/tans/3",
    "ja": "ブロッコリー",
-   "en": ""
+   "en": "Broccoli"
   },
   {
    "id": "qid11328/texp/0",

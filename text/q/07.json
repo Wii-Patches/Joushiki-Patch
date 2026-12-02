@@ -98,7 +98,7 @@
   {
    "id": "qid11473/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11473/texp/0",
@@ -723,7 +723,7 @@
   {
    "id": "qid11487/tans/1",
    "ja": "ハマチ",
-   "en": ""
+   "en": "Hamachi (young yellowtail)"
   },
   {
    "id": "qid11487/tans/2",
@@ -1013,7 +1013,7 @@
   {
    "id": "qid11493/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11493/texp/0",
@@ -1398,7 +1398,7 @@
   {
    "id": "qid11502/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11502/texp/0",
@@ -1523,12 +1523,12 @@
   {
    "id": "qid11505/tans/1",
    "ja": "カーリング",
-   "en": ""
+   "en": "Curling"
   },
   {
    "id": "qid11505/tans/2",
    "ja": "ショートトラック",
-   "en": ""
+   "en": "Short track"
   },
   {
    "id": "qid11505/tans/3",
@@ -1958,7 +1958,7 @@
   {
    "id": "qid11518/tans/3",
    "ja": "障害物競走",
-   "en": ""
+   "en": "Steeplechase"
   },
   {
    "id": "qid11518/texp/0",
@@ -2023,7 +2023,7 @@
   {
    "id": "qid11523/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11523/texp/0",
@@ -2273,7 +2273,7 @@
   {
    "id": "qid11528/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11528/texp/0",
@@ -2693,7 +2693,7 @@
   {
    "id": "qid11537/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11537/texp/0",
@@ -2938,7 +2938,7 @@
   {
    "id": "qid11544/tans/0",
    "ja": "<x>東",
-   "en": ""
+   "en": "<x>East"
   },
   {
    "id": "qid11544/tans/1",
@@ -2953,7 +2953,7 @@
   {
    "id": "qid11544/tans/3",
    "ja": "<x>北",
-   "en": ""
+   "en": "<x>North"
   },
   {
    "id": "qid11544/texp/0",
@@ -3063,7 +3063,7 @@
   {
    "id": "qid11547/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11547/texp/0",
@@ -3598,7 +3598,7 @@
   {
    "id": "qid11562/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11562/texp/0",
@@ -3773,7 +3773,7 @@
   {
    "id": "qid11566/tans/2",
    "ja": "タイ",
-   "en": ""
+   "en": "Thailand"
   },
   {
    "id": "qid11566/tans/3",
@@ -3843,7 +3843,7 @@
   {
    "id": "qid11571/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11571/texp/0",
@@ -4098,7 +4098,7 @@
   {
    "id": "qid11580/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11580/texp/0",
@@ -4178,7 +4178,7 @@
   {
    "id": "qid11582/tans/2",
    "ja": "ストックオプション",
-   "en": ""
+   "en": "Stock option"
   },
   {
    "id": "qid11582/tans/3",
@@ -4213,7 +4213,7 @@
   {
    "id": "qid11584/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11584/texp/0",
@@ -4583,7 +4583,7 @@
   {
    "id": "qid11593/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11593/texp/0",

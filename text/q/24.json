@@ -13,7 +13,7 @@
   {
    "id": "qid20167/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20167/texp/0",
@@ -53,7 +53,7 @@
   {
    "id": "qid20168/tans/2",
    "ja": "ウォッカ",
-   "en": ""
+   "en": "Vodka"
   },
   {
    "id": "qid20168/texp/0",
@@ -893,7 +893,7 @@
   {
    "id": "qid20239/tans/0",
    "ja": "ハッカー",
-   "en": ""
+   "en": "Hacker"
   },
   {
    "id": "qid20239/tans/1",
@@ -988,7 +988,7 @@
   {
    "id": "qid20241/tans/2",
    "ja": "トパーズ",
-   "en": ""
+   "en": "Topaz"
   },
   {
    "id": "qid20241/texp/0",
@@ -1188,7 +1188,7 @@
   {
    "id": "qid20247/tans/0",
    "ja": "比重",
-   "en": ""
+   "en": "Specific gravity"
   },
   {
    "id": "qid20247/tans/1",
@@ -2578,7 +2578,7 @@
   {
    "id": "qid20334/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20334/texp/0",
@@ -2608,7 +2608,7 @@
   {
    "id": "qid20335/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid20335/texp/0",
@@ -2903,7 +2903,7 @@
   {
    "id": "qid20348/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid20348/texp/0",
@@ -2978,7 +2978,7 @@
   {
    "id": "qid20350/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20350/texp/0",
@@ -3053,7 +3053,7 @@
   {
    "id": "qid20352/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20352/texp/0",
@@ -3083,7 +3083,7 @@
   {
    "id": "qid20353/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid20353/texp/0",

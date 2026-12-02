@@ -8,32 +8,32 @@
   {
    "id": "qid10979/tqst/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10979/tans/0",
    "ja": "客お客様,B,",
-   "en": ""
+   "en": "客Guest,B,"
   },
   {
    "id": "qid10979/tans/1",
    "ja": "招主人,A,",
-   "en": ""
+   "en": "招Host,A,"
   },
   {
    "id": "qid10979/texp/0",
    "ja": "お客様には、「眺めがよいので」とことばを添えて１の席をおすすめし、庭の景色を楽しんでいただきましょう。\n<img 1L>主人は、庭を背にして座ります。\n上座を考えるときは、出入り口からの距離だけでなく、眺めや、光の具合、冷暖房の位置などを考慮し、総合的な状況によって判断することが大切です。\n席次の基本的なきまりから外れるときは、その席をおすすめする理由をさりげなく添えるとよいでしょう。",
-   "en": ""
+   "en": "Offer the guest seat 1, adding \"It has a nice view,\" so they can enjoy the garden.\n<img 1L>The host sits with their back to the garden.\nWhen deciding the seat of honor, consider not only distance from the door but also the view, light, and heating and cooling, and judge the whole situation.\nWhen you depart from the basic seating rule, it's good to mention casually why you're offering that seat."
   },
   {
    "id": "qid10979/tex1/0",
    "ja": "お客様には庭の見渡せる席をおすすめします。",
-   "en": ""
+   "en": "Offer the guest the seat with a view of the garden."
   },
   {
    "id": "qid10979/tqs1/0",
    "ja": "お客様をどの席にご案内したらよいか。",
-   "en": ""
+   "en": "Where should you seat the guest?"
   },
   {
    "id": "qid10980/data/2",
@@ -43,42 +43,42 @@
   {
    "id": "qid10980/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10980/tans/0",
    "ja": "客課長,B,",
-   "en": ""
+   "en": "客Manager,B,"
   },
   {
    "id": "qid10980/tans/1",
    "ja": "客係長,D,",
-   "en": ""
+   "en": "客Supervisor,D,"
   },
   {
    "id": "qid10980/tans/2",
    "ja": "招課長,A,",
-   "en": ""
+   "en": "招Manager,A,"
   },
   {
    "id": "qid10980/tans/3",
    "ja": "招係長,C,",
-   "en": ""
+   "en": "招Supervisor,C,"
   },
   {
    "id": "qid10980/texp/0",
    "ja": "お客様には、「眺めがよいので」とことばを添えて１や２の席をおすすめし、庭の景色を楽しんでいただきましょう。\n<img 1L>この場合、お客様である取引先の課長に、庭の見える側の奥の１の席をおすすめし、その隣の２の席に取引先の係長に座っていただきます。\n自社の課長は、庭を背にして、取引先の課長と向かい合う形で３に座り、その隣の４に、自社の係長が座ります。\n上座を考えるときは、出入り口からの距離だけでなく、眺めや、光の具合、冷暖房の位置などを考慮し、総合的な状況によって判断することが大切です。\n席次の基本的なきまりから外れるときは、その席をおすすめする理由をさりげなく添えるとよいでしょう。",
-   "en": ""
+   "en": "Offer the guests seats 1 and 2, adding \"It has a nice view,\" so they can enjoy the garden.\n<img 1L>Here, offer the client's manager seat 1 at the back on the garden side, with the client's supervisor next to them in 2.\nYour manager sits in 3 with their back to the garden, facing the client's manager, and your supervisor next to them in 4.\nWhen deciding the seat of honor, consider not only distance from the door but also the view, light, and heating and cooling, and judge the whole situation.\nWhen you depart from the basic seating rule, it's good to mention casually why you're offering that seat."
   },
   {
    "id": "qid10980/tex1/0",
    "ja": "お客様には庭の見える側に座っていただきます。",
-   "en": ""
+   "en": "Seat the guests on the side with a view of the garden."
   },
   {
    "id": "qid10980/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10982/data/2",
@@ -88,37 +88,37 @@
   {
    "id": "qid10982/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10982/tans/0",
    "ja": "客部長,B,",
-   "en": ""
+   "en": "客Director,B,"
   },
   {
    "id": "qid10982/tans/1",
    "ja": "客係長,E,",
-   "en": ""
+   "en": "客Supervisor,E,"
   },
   {
    "id": "qid10982/tans/2",
    "ja": "招係長,D,",
-   "en": ""
+   "en": "招Supervisor,D,"
   },
   {
    "id": "qid10982/texp/0",
    "ja": "取引先の部長と係長が訪ねてきて、自社の係長が対応する状況です。\nこの洋室には、出入り口から見て、右奥に長いす(ソファー)が置かれ、それと向かい合って１人掛けのひじ掛けいす(アームチェア)が２つ置かれています。\n<img 1L>このような場合、長いすが最上席です。\n取引先の部長に、長いすの奥の１の席をおすすめし、取引先の係長には長いすの手前の２の席に部長と並んで座っていただきます。\n自社の係長は、出入り口に近い３のひじ掛けいすに座ります。",
-   "en": ""
+   "en": "A client's director and supervisor have come, and your supervisor is receiving them.\nIn this Western-style room, a sofa is at the back right as seen from the door, facing two armchairs.\n<img 1L>In this case, the sofa is the top seat.\nOffer the director the far seat on the sofa, 1, and the client's supervisor the near seat, 2, beside the director.\nYour supervisor sits in armchair 3, near the door."
   },
   {
    "id": "qid10982/tex1/0",
    "ja": "取引先の部長に、長いすの奥の席をおすすめします。",
-   "en": ""
+   "en": "Offer the client's director the far seat on the sofa."
   },
   {
    "id": "qid10982/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10983/data/2",
@@ -128,37 +128,37 @@
   {
    "id": "qid10983/tqst/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid10983/tans/0",
    "ja": "客部長,C,",
-   "en": ""
+   "en": "客Director,C,"
   },
   {
    "id": "qid10983/tans/1",
    "ja": "客係長,A,",
-   "en": ""
+   "en": "客Supervisor,A,"
   },
   {
    "id": "qid10983/tans/2",
    "ja": "招係長,E,",
-   "en": ""
+   "en": "招Supervisor,E,"
   },
   {
    "id": "qid10983/texp/0",
    "ja": "取引先の部長と係長が訪ねてきて、自社の係長が対応する状況です。\nこの洋室には、出入り口から見て、正面に長いす(ソファー)が置かれ、それと向かい合って１人掛けのひじ掛けいす(アームチェア)が１つ、その隣の最も出入り口に近い場所に、背もたれやひじ掛けのないいす(スツール)が置かれています。\nこのような場合、長いすが最上席です。\n<img 1L>取引先の部長に、長いすの、出入り口から最も遠い１の席をおすすめし、取引先の係長には長いすの２の席に部長と並んで座っていただきます。\n自社の係長は、出入り口に近い３のひじ掛けいすに座ります。\nスツールは、補助的な扱いとなります。",
-   "en": ""
+   "en": "A client's director and supervisor have come, and your supervisor is receiving them.\nIn this Western-style room, a sofa faces the door; opposite it are one armchair and, nearest the door, a stool with no back or arms.\nIn this case, the sofa is the top seat.\n<img 1L>Offer the director seat 1 on the sofa, farthest from the door, and the client's supervisor seat 2 beside the director.\nYour supervisor sits in armchair 3, near the door.\nThe stool is only an extra seat."
   },
   {
    "id": "qid10983/tex1/0",
    "ja": "取引先の部長に、長いすの出入り口から遠い席をおすすめします。",
-   "en": ""
+   "en": "Offer the client's director the sofa seat farthest from the door."
   },
   {
    "id": "qid10983/tqs1/0",
    "ja": "この場合、どのような座席割りが適切か。",
-   "en": ""
+   "en": "What's the right seating plan here?"
   },
   {
    "id": "qid11001/data/2",
@@ -168,42 +168,42 @@
   {
    "id": "qid11001/tqst/0",
    "ja": "第１回大会では日本代表チームが優勝に輝いた、世界一をきそう、国・地域別野球大会の略称は何か。",
-   "en": ""
+   "en": "Japan won the first one: what's the abbreviation of the world championship of national baseball teams?"
   },
   {
    "id": "qid11001/tans/0",
    "ja": "WBC",
-   "en": ""
+   "en": "WBC"
   },
   {
    "id": "qid11001/tans/1",
    "ja": "WRC",
-   "en": ""
+   "en": "WRC"
   },
   {
    "id": "qid11001/tans/2",
    "ja": "WTO",
-   "en": ""
+   "en": "WTO"
   },
   {
    "id": "qid11001/tans/3",
    "ja": "WWW",
-   "en": ""
+   "en": "WWW"
   },
   {
    "id": "qid11001/texp/0",
    "ja": "WBC(ワールド・ベースボール・クラシック)の第１回がおこなわれたのは2006年(平成18年)の３月です。\n日本代表チームは、決勝戦でキューバ代表に勝利し、見事初代世界一となりました。\n第２回大会は2009年に、以降は４年ごとに開催される予定です。",
-   "en": ""
+   "en": "The first WBC (World Baseball Classic) was held in March 2006.\nJapan beat Cuba in the final to become the first world champion.\nThe second is in 2009, and it's planned every four years after that."
   },
   {
    "id": "qid11001/tex1/0",
    "ja": "日本代表チームは、決勝戦でキューバ代表に勝利し、見事初代世界一となりました。",
-   "en": ""
+   "en": "Japan beat Cuba in the final to become the first world champion."
   },
   {
    "id": "qid11001/tqs1/0",
    "ja": "世界一をきそう、国・地域別野球大会は？",
-   "en": ""
+   "en": "What's the world championship for national baseball teams?"
   },
   {
    "id": "qid11002/data/2",
@@ -213,37 +213,37 @@
   {
    "id": "qid11002/tqst/0",
    "ja": "フットサルに関する説明で、正しいのはどれか。",
-   "en": ""
+   "en": "Which is true about futsal?"
   },
   {
    "id": "qid11002/tans/0",
    "ja": "１チームは５人で構成",
-   "en": ""
+   "en": "Each team has 5 players."
   },
   {
    "id": "qid11002/tans/1",
    "ja": "キーパーは、どのエリアでも手がつかえる",
-   "en": ""
+   "en": "The keeper can use their hands anywhere."
   },
   {
    "id": "qid11002/tans/2",
    "ja": "日本が発祥の地",
-   "en": ""
+   "en": "It started in Japan."
   },
   {
    "id": "qid11002/texp/0",
    "ja": "フットサルは５人制でおこなう、サッカーから派生したスポーツです。\nコートはサッカーの約９分の１、フィールドプレーヤーのスライディングタックルが反則になるなど、いくつか違う点はあるものの、基本的にサッカーと同じルールでおこなわれます。\nヨーロッパや南米で高い人気を誇っていますが、サッカーよりも手軽に楽しめるとあって、近年では日本でも人気が高まっています。",
-   "en": ""
+   "en": "Futsal is a five-a-side sport that grew out of soccer.\nThe court is about a ninth the size of a soccer field, and sliding tackles by field players are fouls; despite some differences, it basically follows soccer rules.\nIt's hugely popular in Europe and South America, and since it's easier to play than soccer, it has grown popular in Japan in recent years."
   },
   {
    "id": "qid11002/tex1/0",
    "ja": "フットサルとサッカーにはルール上においていくつかの違いがあります。",
-   "en": ""
+   "en": "Futsal and soccer have some differences in their rules."
   },
   {
    "id": "qid11002/tqs1/0",
    "ja": "フットサルについて、正しいのは？",
-   "en": ""
+   "en": "Which is true about futsal?"
   },
   {
    "id": "qid11003/data/2",
@@ -253,42 +253,42 @@
   {
    "id": "qid11003/tqst/0",
    "ja": "バスケットボールで、ボールをゴールに叩き込むシュートを何というか。",
-   "en": ""
+   "en": "In basketball, what's the shot where you slam the ball through the hoop?"
   },
   {
    "id": "qid11003/tans/0",
    "ja": "ダンクシュート",
-   "en": ""
+   "en": "Dunk shot"
   },
   {
    "id": "qid11003/tans/1",
    "ja": "レイアップシュート",
-   "en": ""
+   "en": "Layup"
   },
   {
    "id": "qid11003/tans/2",
    "ja": "フリースロー",
-   "en": ""
+   "en": "Free throw"
   },
   {
    "id": "qid11003/tans/3",
    "ja": "ダブルクラッチ",
-   "en": ""
+   "en": "Double clutch"
   },
   {
    "id": "qid11003/texp/0",
    "ja": "バスケットボールで、ゴールに叩き込むようにシュートする豪快なプレイをダンクシュートといいます。\n「ダンク」とはもともとパンなどを飲み物に浸すという意味です。\n飲み物のカップをゴールに、パンをボールに見立てているわけです。",
-   "en": ""
+   "en": "In basketball, the powerful play of slamming the ball through the hoop is called a dunk shot.\n\"Dunk\" originally means dipping bread into a drink.\nThe hoop is the cup, and the ball is the bread."
   },
   {
    "id": "qid11003/tex1/0",
    "ja": "「ダンク」とはもともとパンなどを飲み物に浸すという意味です。",
-   "en": ""
+   "en": "\"Dunk\" originally means dipping bread into a drink."
   },
   {
    "id": "qid11003/tqs1/0",
    "ja": "バスケットで、ボールをゴールに叩き込むシュートは？",
-   "en": ""
+   "en": "What's the basketball shot slammed through the hoop?"
   },
   {
    "id": "qid11004/data/2",
@@ -298,42 +298,42 @@
   {
    "id": "qid11004/tqst/0",
    "ja": "バレーボールで、サービス権の有無に関係なくポイントが加算されていくルールを何というか。",
-   "en": ""
+   "en": "In volleyball, what's the rule where points are scored whether or not you have the serve?"
   },
   {
    "id": "qid11004/tans/0",
    "ja": "ラリーポイント制",
-   "en": ""
+   "en": "Rally point system"
   },
   {
    "id": "qid11004/tans/1",
    "ja": "アタックポイント制",
-   "en": ""
+   "en": "Attack point system"
   },
   {
    "id": "qid11004/tans/2",
    "ja": "リベロポイント制",
-   "en": ""
+   "en": "Libero point system"
   },
   {
    "id": "qid11004/tans/3",
    "ja": "タイブレークポイント制",
-   "en": ""
+   "en": "Tiebreak point system"
   },
   {
    "id": "qid11004/texp/0",
    "ja": "バレーボールにおいて、サービス権に関係なく、ラリー(長く続くボールの打ち合い)に勝ったチームにポイントが入るルールを、ラリーポイント制といいます。\n逆に、サービス権を持っているチームがラリーに勝った場合にポイントが入るルールを、サイドアウト制と呼んでいます。\nサイドアウト制では、サービス権を奪ったうえで再度ラリーに勝たないとポイントが入りません。\n現在の国際ルールでは、ラリーポイント制が採用されています。",
-   "en": ""
+   "en": "In volleyball, the rule where the team that wins a rally scores, regardless of who served, is the rally point system.\nThe rule where only the serving team can score by winning a rally is called side-out scoring.\nUnder side-out scoring, you must win the serve back and then win another rally to score.\nToday's international rules use rally point scoring."
   },
   {
    "id": "qid11004/tex1/0",
    "ja": "ラリーポイント制はラリーに勝った側にポイントが入るルールです。",
-   "en": ""
+   "en": "Under rally point scoring, whoever wins the rally scores."
   },
   {
    "id": "qid11004/tqs1/0",
    "ja": "バレーボールで、サービス権に関係なくポイントが加算されるルールは？",
-   "en": ""
+   "en": "Which volleyball rule scores points regardless of serve?"
   },
   {
    "id": "qid11005/data/2",
@@ -343,42 +343,42 @@
   {
    "id": "qid11005/tqst/0",
    "ja": "テニスで、サーブしたボールがサービスエリアに入らないことを何というか。",
-   "en": ""
+   "en": "In tennis, what's it called when a serve misses the service box?"
   },
   {
    "id": "qid11005/tans/0",
    "ja": "フォールト",
-   "en": ""
+   "en": "Fault"
   },
   {
    "id": "qid11005/tans/1",
    "ja": "レット",
-   "en": ""
+   "en": "Let"
   },
   {
    "id": "qid11005/tans/2",
    "ja": "ポーチ",
-   "en": ""
+   "en": "Poach"
   },
   {
    "id": "qid11005/tans/3",
    "ja": "エース",
-   "en": ""
+   "en": "Ace"
   },
   {
    "id": "qid11005/texp/0",
    "ja": "テニスにおけるサーブの失敗を、フォールトといいます。\nテニスでは、サーブはサービスエリアと呼ばれる所定のエリアにボールを入れなければ、失敗(フォールト)となります。\n２回つづけてフォールトになると「ダブルフォールト」となり、相手にポイントが与えられます。",
-   "en": ""
+   "en": "A failed serve in tennis is called a fault.\nA serve must land in the area called the service box, or it's a fault.\nTwo faults in a row is a \"double fault,\" and the opponent gets the point."
   },
   {
    "id": "qid11005/tex1/0",
    "ja": "テニスにおけるサーブの失敗を、フォールトといいます。",
-   "en": ""
+   "en": "A failed serve in tennis is called a fault."
   },
   {
    "id": "qid11005/tqs1/0",
    "ja": "テニスで、サーブがサービスエリアに入らないのは？",
-   "en": ""
+   "en": "What's a serve that misses the service box?"
   },
   {
    "id": "qid11006/data/2",
@@ -388,42 +388,42 @@
   {
    "id": "qid11006/tqst/0",
    "ja": "ゴルフの競技方法の１つで、１ホールごとに勝敗を決め、勝ったホールの多いほうを勝者とする競技方法を何というか。",
-   "en": ""
+   "en": "In golf, what's the format where each hole is won or lost and whoever wins more holes wins?"
   },
   {
    "id": "qid11006/tans/0",
    "ja": "マッチプレー",
-   "en": ""
+   "en": "Match play"
   },
   {
    "id": "qid11006/tans/1",
    "ja": "イーブンプレー",
-   "en": ""
+   "en": "Even play"
   },
   {
    "id": "qid11006/tans/2",
    "ja": "バトルプレー",
-   "en": ""
+   "en": "Battle play"
   },
   {
    "id": "qid11006/tans/3",
    "ja": "スクラッチプレー",
-   "en": ""
+   "en": "Scratch play"
   },
   {
    "id": "qid11006/texp/0",
    "ja": "ゴルフで、１ホールごとに勝敗を決め、勝ちホールの数で優勝を決定する競技方法のことを、マッチプレーといいます。\nこれに対して、所定の全ホールを最小打数でまわった者を勝ちとする方法を、ストロークプレーといいます。",
-   "en": ""
+   "en": "In golf, the format where each hole is won or lost and the winner is decided by holes won is match play.\nThe format where whoever plays all the holes in the fewest strokes wins is stroke play."
   },
   {
    "id": "qid11006/tex1/0",
    "ja": "ゴルフには、マッチプレーのほかに、ストロークプレーという競技方法もあります。",
-   "en": ""
+   "en": "Besides match play, golf also has stroke play."
   },
   {
    "id": "qid11006/tqs1/0",
    "ja": "１ホールごとに勝敗を決めるゴルフの競技方法は？",
-   "en": ""
+   "en": "Which golf format decides each hole separately?"
   },
   {
    "id": "qid11007/data/2",
@@ -433,42 +433,42 @@
   {
    "id": "qid11007/tqst/0",
    "ja": "次にあげる種目のうち、「フィールド競技」では<red>ない</red>のはどれか。",
-   "en": ""
+   "en": "Which of these is <red>not</red> a \"field event\"?"
   },
   {
    "id": "qid11007/tans/0",
    "ja": "障害物競走",
-   "en": ""
+   "en": "Steeplechase"
   },
   {
    "id": "qid11007/tans/1",
    "ja": "槍投げ",
-   "en": ""
+   "en": "Javelin"
   },
   {
    "id": "qid11007/tans/2",
    "ja": "三段跳び",
-   "en": ""
+   "en": "Triple jump"
   },
   {
    "id": "qid11007/tans/3",
    "ja": "棒高跳び",
-   "en": ""
+   "en": "Pole vault"
   },
   {
    "id": "qid11007/texp/0",
    "ja": "陸上競技のうち、トラックの内側で行われるものをフィールド競技といいます。\n走り高跳び、棒高跳び、走り幅跳び、三段跳びなどの跳躍競技と、砲丸投げ、円盤投げ、槍投げ、ハンマー投げなどの投擲競技が、これにあたります。",
-   "en": ""
+   "en": "In track and field, events held inside the track are field events.\nThey include jumps like the high jump, pole vault, long jump, and triple jump, and throws like the shot put, discus, javelin, and hammer."
   },
   {
    "id": "qid11007/tex1/0",
    "ja": "障害物競走はトラック競技にあたります。",
-   "en": ""
+   "en": "The steeplechase is a track event."
   },
   {
    "id": "qid11007/tqs1/0",
    "ja": "「フィールド競技」で<red>ない</red>のは？",
-   "en": ""
+   "en": "Which is <red>not</red> a \"field event\"?"
   },
   {
    "id": "qid11008/data/2",
@@ -478,42 +478,42 @@
   {
    "id": "qid11008/tqst/0",
    "ja": "水泳の個人メドレーの、最初の泳法は何か。",
-   "en": ""
+   "en": "In the individual medley in swimming, which stroke comes first?"
   },
   {
    "id": "qid11008/tans/0",
    "ja": "バタフライ",
-   "en": ""
+   "en": "Butterfly"
   },
   {
    "id": "qid11008/tans/1",
    "ja": "自由形",
-   "en": ""
+   "en": "Freestyle"
   },
   {
    "id": "qid11008/tans/2",
    "ja": "平泳ぎ",
-   "en": ""
+   "en": "Breaststroke"
   },
   {
    "id": "qid11008/tans/3",
    "ja": "背泳ぎ",
-   "en": ""
+   "en": "Backstroke"
   },
   {
    "id": "qid11008/texp/0",
    "ja": "水泳の個人メドレーは、バタフライ、背泳ぎ、平泳ぎ、自由形の順で泳ぎます。\nちなみに、４人が一つのチームとなるメドレーリレーでは、背泳ぎ、平泳ぎ、バタフライ、自由形の順で泳ぎます。",
-   "en": ""
+   "en": "The individual medley goes butterfly, backstroke, breaststroke, then freestyle.\nBy the way, in the medley relay with four swimmers, the order is backstroke, breaststroke, butterfly, then freestyle."
   },
   {
    "id": "qid11008/tex1/0",
    "ja": "水泳の個人メドレーは、バタフライ、背泳ぎ、平泳ぎ、自由形の順で泳ぎます。",
-   "en": ""
+   "en": "The individual medley goes butterfly, backstroke, breaststroke, then freestyle."
   },
   {
    "id": "qid11008/tqs1/0",
    "ja": "水泳の個人メドレーの最初の泳法は？",
-   "en": ""
+   "en": "What's the first stroke in the individual medley?"
   },
   {
    "id": "qid11009/data/2",
@@ -523,42 +523,42 @@
   {
    "id": "qid11009/tqst/0",
    "ja": "バドミントンにおける「セッティング」とは、何のことか。",
-   "en": ""
+   "en": "What is \"setting\" in badminton?"
   },
   {
    "id": "qid11009/tans/0",
    "ja": "延長戦",
-   "en": ""
+   "en": "Extra play"
   },
   {
    "id": "qid11009/tans/1",
    "ja": "サーブ",
-   "en": ""
+   "en": "Serve"
   },
   {
    "id": "qid11009/tans/2",
    "ja": "コート",
-   "en": ""
+   "en": "Court"
   },
   {
    "id": "qid11009/tans/3",
    "ja": "ダブルス",
-   "en": ""
+   "en": "Doubles"
   },
   {
    "id": "qid11009/texp/0",
    "ja": "セッティングとは、延長戦を行うことのできる権利です。\n１ゲームを獲得するのに必要な得点の１点、または２点前で、双方の得点が同点になった場合、追いつかれた側が延長戦を行うかどうかを決められます。\nセッティングが適用されると、一定の得点を先取したほうが勝ち、という延長戦が行われます。",
-   "en": ""
+   "en": "Setting is the right to extend a game.\nIf the score is tied one or two points before game point, the side that was caught up decides whether to extend.\nIf setting is used, the game is extended until one side reaches a set number of points first."
   },
   {
    "id": "qid11009/tex1/0",
    "ja": "セッティングとは、延長戦を行うかどうか決めることができる権利のことです。",
-   "en": ""
+   "en": "Setting is the right to decide whether to extend a game."
   },
   {
    "id": "qid11009/tqs1/0",
    "ja": "バドミントンの「セッティング」は、何のこと？",
-   "en": ""
+   "en": "What is \"setting\" in badminton?"
   },
   {
    "id": "qid11010/data/2",
@@ -568,42 +568,42 @@
   {
    "id": "qid11010/tqst/0",
    "ja": "ラグビーの試合終了を意味するのはどれか。",
-   "en": ""
+   "en": "Which term means the end of a rugby match?"
   },
   {
    "id": "qid11010/tans/0",
    "ja": "ノーサイド",
-   "en": ""
+   "en": "No side"
   },
   {
    "id": "qid11010/tans/1",
    "ja": "ノックオン",
-   "en": ""
+   "en": "Knock-on"
   },
   {
    "id": "qid11010/tans/2",
    "ja": "コンバート",
-   "en": ""
+   "en": "Convert"
   },
   {
    "id": "qid11010/tans/3",
    "ja": "モール",
-   "en": ""
+   "en": "Maul"
   },
   {
    "id": "qid11010/texp/0",
    "ja": "ラグビーの試合終了を意味するのは「ノーサイド」です。\n「試合では２つのチームに分かれてはげしく戦うが、ゲームが終われば敵・味方どちらのサイドにも立たず、おたがいの健闘をたたえあう」ということから、こうよばれるようになりました。",
-   "en": ""
+   "en": "The end of a rugby match is \"no side.\"\nThe name comes from the idea that two teams fight fiercely during the match, but once it's over nobody is on either side, and both praise each other's efforts."
   },
   {
    "id": "qid11010/tex1/0",
    "ja": "ノーサイドには、「敵・味方どちらのサイドにも立たない」という意味があります。",
-   "en": ""
+   "en": "\"No side\" means standing on neither side."
   },
   {
    "id": "qid11010/tqs1/0",
    "ja": "ラグビーの試合終了を意味するのは？",
-   "en": ""
+   "en": "What means the end of a rugby match?"
   },
   {
    "id": "qid11011/data/2",
@@ -613,42 +613,42 @@
   {
    "id": "qid11011/tqst/0",
    "ja": "スノーボードの水上版ともいわれる、このスポーツを何というか。",
-   "en": ""
+   "en": "What is this sport, called the water version of snowboarding?"
   },
   {
    "id": "qid11011/tans/0",
    "ja": "ウェイクボード",
-   "en": ""
+   "en": "Wakeboarding"
   },
   {
    "id": "qid11011/tans/1",
    "ja": "ボディボード",
-   "en": ""
+   "en": "Bodyboarding"
   },
   {
    "id": "qid11011/tans/2",
    "ja": "シーカヤック",
-   "en": ""
+   "en": "Sea kayaking"
   },
   {
    "id": "qid11011/tans/3",
    "ja": "ウインドサーフィン",
-   "en": ""
+   "en": "Windsurfing"
   },
   {
    "id": "qid11011/texp/0",
    "ja": "ウェイクボードは、水上スキーとサーフィンを足したようなスポーツです。\n水上スキーと同じように、モーターボートでひっぱってもらい水上をすべるのですが、水上スキーにくらべて低速なため、女性やこどもでも楽しめるのが特徴です。\n1984年にアメリカ西海岸で誕生し、日本では1990年代から流行しています。",
-   "en": ""
+   "en": "Wakeboarding is like water skiing plus surfing.\nLike water skiing, you're towed across the water by a motorboat, but it's slower, so women and children can enjoy it too.\nIt was born on the U.S. West Coast in 1984 and has been popular in Japan since the 1990s."
   },
   {
    "id": "qid11011/tex1/0",
    "ja": "ウェイクボードは、水上スキーとサーフィンを足したようなスポーツです。",
-   "en": ""
+   "en": "Wakeboarding is like water skiing plus surfing."
   },
   {
    "id": "qid11011/tqs1/0",
    "ja": "スノーボードの水上版ともいわれるスポーツは？",
-   "en": ""
+   "en": "Which sport is like snowboarding on water?"
   },
   {
    "id": "qid11012/data/2",
@@ -658,42 +658,42 @@
   {
    "id": "qid11012/tqst/0",
    "ja": "ストーンとよばれる石をすべらせてきそう、氷上のスポーツを何というか。",
-   "en": ""
+   "en": "What's the ice sport where you slide stones at a target?"
   },
   {
    "id": "qid11012/tans/0",
    "ja": "カーリング",
-   "en": ""
+   "en": "Curling"
   },
   {
    "id": "qid11012/tans/1",
    "ja": "スケルトン",
-   "en": ""
+   "en": "Skeleton"
   },
   {
    "id": "qid11012/tans/2",
    "ja": "リュージュ",
-   "en": ""
+   "en": "Luge"
   },
   {
    "id": "qid11012/tans/3",
    "ja": "ショートトラック",
-   "en": ""
+   "en": "Short track"
   },
   {
    "id": "qid11012/texp/0",
    "ja": "氷の上で取っ手のついた丸くて重い石(ストーン)をすべらせて、標的である半径1.83ｍの円(ハウス)の中に入れるスポーツ、それがカーリングです。\n一度手からはなたれたストーンに直接ふれることはできないため、ブラシやほうき(ブルーム)で氷をこすって、進路や速度を調整します。\n両チーム合計16投を１回(エンド)とし、エンド終了ごとに、ストーンがハウスの中心(ティー)にもっとも近いチームに得点が入り、合計得点で勝敗が決まります。",
-   "en": ""
+   "en": "Curling is a sport where you slide a heavy round stone with a handle across the ice into a target circle (the house) 1.83 m in radius.\nOnce released, the stone can't be touched, so players sweep the ice with brooms to adjust its path and speed.\nOne end is 16 throws by both teams; after each end, the team with a stone closest to the center (the tee) scores, and total points decide the winner."
   },
   {
    "id": "qid11012/tex1/0",
    "ja": "カーリングは、スコットランドが発祥とされています。",
-   "en": ""
+   "en": "Curling is said to have started in Scotland."
   },
   {
    "id": "qid11012/tqs1/0",
    "ja": "ストーンをすべらせてきそう、氷上のスポーツは？",
-   "en": ""
+   "en": "Which ice sport has you slide stones?"
   },
   {
    "id": "qid11013/data/2",
@@ -703,42 +703,42 @@
   {
    "id": "qid11013/tqst/0",
    "ja": "なぎなた競技の試合にあって、剣道に<red>ない</red>決まり手は何か。",
-   "en": ""
+   "en": "Which winning strike exists in naginata but <red>not</red> in kendo?"
   },
   {
    "id": "qid11013/tans/0",
    "ja": "すね",
-   "en": ""
+   "en": "Shin"
   },
   {
    "id": "qid11013/tans/1",
    "ja": "小手",
-   "en": ""
+   "en": "Wrist (kote)"
   },
   {
    "id": "qid11013/tans/2",
    "ja": "胴",
-   "en": ""
+   "en": "Torso (do)"
   },
   {
    "id": "qid11013/tans/3",
    "ja": "突き",
-   "en": ""
+   "en": "Thrust (tsuki)"
   },
   {
    "id": "qid11013/texp/0",
    "ja": "なぎなた競技は、木製のなぎなたをつかい、剣道のような防具にすねあてをつけて相手を打つ・突く・払うなどして、勝負をきそいます。\nその決まり手には、面、胴、小手、すね、突きがあります。",
-   "en": ""
+   "en": "In naginata, competitors use wooden halberds and wear kendo-style armor plus shin guards, striking, thrusting, and sweeping at each other.\nWinning strikes are head, torso, wrist, shin, and thrust."
   },
   {
    "id": "qid11013/tex1/0",
    "ja": "なぎなた競技は、すねあてをつけ、相手を打つ・突く・払うなどする競技です。",
-   "en": ""
+   "en": "In naginata, players wear shin guards and strike, thrust, and sweep."
   },
   {
    "id": "qid11013/tqs1/0",
    "ja": "なぎなた競技にあって剣道に<red>ない</red>決まり手は？",
-   "en": ""
+   "en": "Which naginata strike is <red>not</red> in kendo?"
   },
   {
    "id": "qid11014/data/2",
@@ -748,42 +748,42 @@
   {
    "id": "qid11014/tqst/0",
    "ja": "レスリングの種目で、腰から下を使わずに行うものはどれか。",
-   "en": ""
+   "en": "Which wrestling style is fought without using anything below the waist?"
   },
   {
    "id": "qid11014/tans/0",
    "ja": "グレコローマンスタイル",
-   "en": ""
+   "en": "Greco-Roman"
   },
   {
    "id": "qid11014/tans/1",
    "ja": "ストロングスタイル",
-   "en": ""
+   "en": "Strong style"
   },
   {
    "id": "qid11014/tans/2",
    "ja": "セメントスタイル",
-   "en": ""
+   "en": "Cement style"
   },
   {
    "id": "qid11014/tans/3",
    "ja": "ローリングスタイル",
-   "en": ""
+   "en": "Rolling style"
   },
   {
    "id": "qid11014/texp/0",
    "ja": "レスリングで、腰から下を使わずに、上半身だけで闘う種目をグレコローマンスタイルといいます。腰から下への攻撃や、足技の使用が禁じられています。\n上肢、下肢のどこを使って攻撃・防御をしてもよい種目は、フリースタイルと呼ばれます。",
-   "en": ""
+   "en": "The wrestling style fought with the upper body only, without anything below the waist, is Greco-Roman. Attacks below the waist and leg techniques are banned.\nThe style where you can attack and defend with arms and legs is called freestyle."
   },
   {
    "id": "qid11014/tex1/0",
    "ja": "グレコローマンスタイルは、上半身だけで闘うレスリング種目です。",
-   "en": ""
+   "en": "Greco-Roman is wrestling with the upper body only."
   },
   {
    "id": "qid11014/tqs1/0",
    "ja": "レスリングで、腰から下を使わないのは？",
-   "en": ""
+   "en": "Which wrestling style doesn't use below the waist?"
   },
   {
    "id": "qid11016/data/2",
@@ -793,42 +793,42 @@
   {
    "id": "qid11016/tqst/0",
    "ja": "テニスの四大大会の中で、「ウィンブルドン」とよばれるのはどれか。",
-   "en": ""
+   "en": "Which of tennis's Grand Slams is called \"Wimbledon\"?"
   },
   {
    "id": "qid11016/tans/0",
    "ja": "全英テニス選手権大会",
-   "en": ""
+   "en": "The Championships (All England)"
   },
   {
    "id": "qid11016/tans/1",
    "ja": "全豪オープンテニス大会",
-   "en": ""
+   "en": "Australian Open"
   },
   {
    "id": "qid11016/tans/2",
    "ja": "全仏オープンテニス大会",
-   "en": ""
+   "en": "French Open"
   },
   {
    "id": "qid11016/tans/3",
    "ja": "全米オープンテニス大会",
-   "en": ""
+   "en": "US Open"
   },
   {
    "id": "qid11016/texp/0",
    "ja": "ウィンブルドンは、正式には全英テニス選手権大会といい、イギリスのロンドン南部のウィンブルドンで、毎年６月末から７月にかけて開催されます。\n世界でもっとも古くから開催されているテニス大会としても知られ、日本人では1934年(昭和９年)に混合ダブルスで三木龍喜選手が、1975年(昭和50年)に女子ダブルスで沢松和子選手が、2003年(平成15年)には杉山愛選手が優勝しています。",
-   "en": ""
+   "en": "Wimbledon, formally The Championships, is held every year from late June into July at Wimbledon in south London.\nIt's the oldest tennis tournament in the world. Japanese winners include Ryuki Miki in mixed doubles in 1934, Kazuko Sawamatsu in women's doubles in 1975, and Ai Sugiyama in 2003."
   },
   {
    "id": "qid11016/tex1/0",
    "ja": "全英テニス選手権大会はイギリスのロンドン南部のウィンブルドンで、毎年６月末から開催されます。",
-   "en": ""
+   "en": "The Championships are held at Wimbledon in south London from late June each year."
   },
   {
    "id": "qid11016/tqs1/0",
    "ja": "「ウィンブルドン」とよばれるのは？",
-   "en": ""
+   "en": "Which is called \"Wimbledon\"?"
   },
   {
    "id": "qid11017/data/2",
@@ -838,42 +838,42 @@
   {
    "id": "qid11017/tqst/0",
    "ja": "３対３の６人でネットをはさんでおこなう、東南アジアでさかんな、足をつかった球技は何か。",
-   "en": ""
+   "en": "What's the foot ball game, popular in Southeast Asia, played three against three over a net?"
   },
   {
    "id": "qid11017/tans/0",
    "ja": "セパタクロー",
-   "en": ""
+   "en": "Sepak takraw"
   },
   {
    "id": "qid11017/tans/1",
    "ja": "ラクロス",
-   "en": ""
+   "en": "Lacrosse"
   },
   {
    "id": "qid11017/tans/2",
    "ja": "インディアカ",
-   "en": ""
+   "en": "Indiaca"
   },
   {
    "id": "qid11017/tans/3",
    "ja": "カバディ",
-   "en": ""
+   "en": "Kabaddi"
   },
   {
    "id": "qid11017/texp/0",
    "ja": "３人ずつ２チームがネットをはさみ、籐またはプラスチック製のボールを相手コートに返しあう球技を、セパタクローといいます。\n手や腕をつかうと反則で、足や胸、頭を巧みにつかってボールをあやつります。\n1000年以上も前にタイやマレーシアでおこなわれていた遊びがもとになっており、1965年に国際ルールが制定されていまのような形になりました。",
-   "en": ""
+   "en": "Sepak takraw is a ball game where two teams of three, across a net, return a rattan or plastic ball into the other court.\nUsing hands or arms is a foul; players skillfully use feet, chest, and head.\nIt comes from a game played in Thailand and Malaysia over 1,000 years ago and took its current form with international rules in 1965."
   },
   {
    "id": "qid11017/tex1/0",
    "ja": "1000年以上も前にタイやマレーシアでおこなわれていた遊びがもとになっています。",
-   "en": ""
+   "en": "It comes from a game played in Thailand and Malaysia over 1,000 years ago."
   },
   {
    "id": "qid11017/tqs1/0",
    "ja": "東南アジアでさかんな、足をつかっておこなう球技は？",
-   "en": ""
+   "en": "What's the Southeast Asian foot ball game?"
   },
   {
    "id": "qid11026/data/2",
@@ -928,42 +928,42 @@
   {
    "id": "qid11035/tqst/0",
    "ja": "「安宅の関」を舞台に、義経と弁慶が登場する歌舞伎十八番の１つは、次のうちどれか。",
-   "en": ""
+   "en": "Which of the Kabuki Eighteen features Yoshitsune and Benkei at the Ataka barrier?"
   },
   {
    "id": "qid11035/tans/0",
    "ja": "『勧進帳』",
-   "en": ""
+   "en": "\"Kanjincho\""
   },
   {
    "id": "qid11035/tans/1",
    "ja": "『矢の根』",
-   "en": ""
+   "en": "\"Ya no Ne\""
   },
   {
    "id": "qid11035/tans/2",
    "ja": "『暫』",
-   "en": ""
+   "en": "\"Shibaraku\""
   },
   {
    "id": "qid11035/tans/3",
    "ja": "『鳴神』",
-   "en": ""
+   "en": "\"Narukami\""
   },
   {
    "id": "qid11035/texp/0",
    "ja": "安宅の関が舞台の義経と弁慶の登場する歌舞伎脚本は、『勧進帳』です。\n兄源頼朝に追われた義経が、山伏姿で弁慶らと逃げおちる途中、安宅の関での弁慶の忠臣ぶりと関守の富樫左衛門の情けをえがいた話です。\n1840年に初演され、市川家に伝わる「得意芸」である歌舞伎十八番の１つです。",
-   "en": ""
+   "en": "The kabuki play with Yoshitsune and Benkei at the Ataka barrier is \"Kanjincho.\"\nFleeing his brother Minamoto no Yoritomo disguised as mountain monks, Yoshitsune and Benkei reach the Ataka barrier, where Benkei's loyalty and guard Togashi's compassion are shown.\nFirst performed in 1840, it's one of the Kabuki Eighteen, the specialties of the Ichikawa family."
   },
   {
    "id": "qid11035/tex1/0",
    "ja": "『勧進帳』は、1840年の初演が好評を得たことから、歌舞伎十八番に加わりました。",
-   "en": ""
+   "en": "\"Kanjincho\" joined the Kabuki Eighteen after its popular 1840 debut."
   },
   {
    "id": "qid11035/tqs1/0",
    "ja": "「安宅の関」を舞台にした歌舞伎の脚本は？",
-   "en": ""
+   "en": "Which kabuki play is set at the Ataka barrier?"
   },
   {
    "id": "qid11036/data/2",
@@ -973,42 +973,42 @@
   {
    "id": "qid11036/tqst/0",
    "ja": "『心中天網島』『曾根崎心中』などで知られる江戸時代の浄瑠璃作者はだれか。",
-   "en": ""
+   "en": "Which Edo-period joruri playwright wrote \"The Love Suicides at Amijima\" and \"The Love Suicides at Sonezaki\"?"
   },
   {
    "id": "qid11036/tans/0",
    "ja": "近松門左衛門",
-   "en": ""
+   "en": "Chikamatsu Monzaemon"
   },
   {
    "id": "qid11036/tans/1",
    "ja": "井原西鶴",
-   "en": ""
+   "en": "Ihara Saikaku"
   },
   {
    "id": "qid11036/tans/2",
    "ja": "坂田藤十郎",
-   "en": ""
+   "en": "Sakata Tojuro"
   },
   {
    "id": "qid11036/tans/3",
    "ja": "俵屋宗達",
-   "en": ""
+   "en": "Tawaraya Sotatsu"
   },
   {
    "id": "qid11036/texp/0",
    "ja": "近松門左衛門は、江戸前・中期の浄瑠璃・歌舞伎作者です。\n『曾根崎心中』『心中天網島』『女殺油地獄』など、義理人情の葛藤から生まれる悲劇ものを多く著しました。",
-   "en": ""
+   "en": "Chikamatsu Monzaemon was a joruri and kabuki playwright of the early-to-mid Edo period.\nHe wrote many tragedies born of the clash between duty and feeling, like \"The Love Suicides at Sonezaki,\" \"The Love Suicides at Amijima,\" and \"The Woman-Killer and the Hell of Oil.\""
   },
   {
    "id": "qid11036/tex1/0",
    "ja": "近松門左衛門は、江戸前・中期の浄瑠璃・歌舞伎作者です。",
-   "en": ""
+   "en": "Chikamatsu Monzaemon was a joruri and kabuki playwright of the early-to-mid Edo period."
   },
   {
    "id": "qid11036/tqs1/0",
    "ja": "『曾根崎心中』で知られる浄瑠璃作者は？",
-   "en": ""
+   "en": "Which joruri playwright wrote \"Sonezaki\"?"
   },
   {
    "id": "qid11037/data/2",
@@ -1018,42 +1018,42 @@
   {
    "id": "qid11037/tqst/0",
    "ja": "落語や講談などが演じられる場所のことを、何というか。",
-   "en": ""
+   "en": "What's the venue where rakugo and kodan storytelling are performed?"
   },
   {
    "id": "qid11037/tans/0",
    "ja": "寄席",
-   "en": ""
+   "en": "Yose"
   },
   {
    "id": "qid11037/tans/1",
    "ja": "桟敷",
-   "en": ""
+   "en": "Sajiki"
   },
   {
    "id": "qid11037/tans/2",
    "ja": "楽屋",
-   "en": ""
+   "en": "Gakuya"
   },
   {
    "id": "qid11037/tans/3",
    "ja": "名跡",
-   "en": ""
+   "en": "Myoseki"
   },
   {
    "id": "qid11037/texp/0",
    "ja": "寄席とは、落語、講談、浪曲、義太夫などの大衆芸能を興行する娯楽場のことをいいます。\n江戸に常設の寄席が出来たのは延享４年(1747年)とされ、そのころの出し物は子ども踊り、物真似が中心でした。",
-   "en": ""
+   "en": "A yose is a hall for popular entertainment like rakugo, kodan, rokyoku, and gidayu.\nEdo's first permanent yose is said to have opened in 1747, featuring mostly children's dances and impressions."
   },
   {
    "id": "qid11037/tex1/0",
    "ja": "寄席は、落語、講談などの大衆芸能を興行する娯楽場のことです。",
-   "en": ""
+   "en": "A yose is a hall for popular entertainment like rakugo and kodan."
   },
   {
    "id": "qid11037/tqs1/0",
    "ja": "落語や講談が演じられる場所は？",
-   "en": ""
+   "en": "Where are rakugo and kodan performed?"
   },
   {
    "id": "qid11038/data/2",
@@ -1108,42 +1108,42 @@
   {
    "id": "qid11039/tqst/0",
    "ja": "インドネシアのバリ島でおこなわれる独特の合唱音楽と舞踊を何というか。",
-   "en": ""
+   "en": "What's the unique chanting music and dance of Bali, Indonesia?"
   },
   {
    "id": "qid11039/tans/0",
    "ja": "ケチャ",
-   "en": ""
+   "en": "Kecak"
   },
   {
    "id": "qid11039/tans/1",
    "ja": "ワヤン",
-   "en": ""
+   "en": "Wayang"
   },
   {
    "id": "qid11039/tans/2",
    "ja": "ガムラン",
-   "en": ""
+   "en": "Gamelan"
   },
   {
    "id": "qid11039/tans/3",
    "ja": "ブラフマー",
-   "en": ""
+   "en": "Brahma"
   },
   {
    "id": "qid11039/texp/0",
    "ja": "インドネシアのバリ島でおこなわれる合唱音楽と舞踊をケチャといいます。\n<img 1L>複雑なリズムを楽器をつかわず男声大合唱で表現する伝統音楽で、グループごとに車座にすわった数十人の男性が、「チャッチャッ」「ボーン」などのことばを、ことなるリズムで歌います。\n車座の中央では、古代インドの叙事詩「ラーマーヤナ」を題材とした舞踊が演じられます。",
-   "en": ""
+   "en": "Kecak is the chanting music and dance of Bali, Indonesia.\n<img 1L>It's traditional music that expresses complex rhythms with a big male chorus and no instruments: dozens of men seated in circles chant sounds like \"chak-chak\" and \"bong\" in different rhythms.\nIn the middle of the circle, a dance based on the ancient Indian epic \"Ramayana\" is performed."
   },
   {
    "id": "qid11039/tex1/0",
    "ja": "ケチャは、男声の大合唱による伝統音楽と舞踊からなります。",
-   "en": ""
+   "en": "Kecak is traditional music by a big male chorus, plus dance."
   },
   {
    "id": "qid11039/tqs1/0",
    "ja": "バリ島でおこなわれる民族舞踊は？",
-   "en": ""
+   "en": "What's the folk dance of Bali?"
   },
   {
    "id": "qid11040/data/2",
@@ -1153,42 +1153,42 @@
   {
    "id": "qid11040/tqst/0",
    "ja": "代表作『富嶽三十六景』で知られる江戸後期の浮世絵師は、次のうちだれか。",
-   "en": ""
+   "en": "Which late-Edo ukiyo-e artist is famous for \"Thirty-six Views of Mount Fuji\"?"
   },
   {
    "id": "qid11040/tans/0",
    "ja": "葛飾北斎",
-   "en": ""
+   "en": "Katsushika Hokusai"
   },
   {
    "id": "qid11040/tans/1",
    "ja": "菱川師宣",
-   "en": ""
+   "en": "Hishikawa Moronobu"
   },
   {
    "id": "qid11040/tans/2",
    "ja": "東洲斎写楽",
-   "en": ""
+   "en": "Toshusai Sharaku"
   },
   {
    "id": "qid11040/tans/3",
    "ja": "歌川広重",
-   "en": ""
+   "en": "Utagawa Hiroshige"
   },
   {
    "id": "qid11040/texp/0",
    "ja": "葛飾北斎は、江戸生まれの浮世絵師です。\n代表作に『富嶽三十六景』『北斎漫画』などがあり、その画風はヨーロッパ印象派の発生に大きな影響を与えたとされています。",
-   "en": ""
+   "en": "Katsushika Hokusai was an ukiyo-e artist born in Edo.\nHis major works include \"Thirty-six Views of Mount Fuji\" and \"Hokusai Manga,\" and his style is said to have greatly influenced the birth of European Impressionism."
   },
   {
    "id": "qid11040/tex1/0",
    "ja": "葛飾北斎の代表作には『富嶽三十六景』『北斎漫画』などがあります。",
-   "en": ""
+   "en": "Hokusai's major works include \"Thirty-six Views of Mount Fuji\" and \"Hokusai Manga.\""
   },
   {
    "id": "qid11040/tqs1/0",
    "ja": "『富嶽三十六景』で知られる浮世絵師は？",
-   "en": ""
+   "en": "Who made \"Thirty-six Views of Mount Fuji\"?"
   },
   {
    "id": "qid11041/data/2",
@@ -1198,42 +1198,42 @@
   {
    "id": "qid11041/tqst/0",
    "ja": "スペイン内戦の悲劇をえがいた壁画『ゲルニカ』などで知られる、スペインの画家はだれか。",
-   "en": ""
+   "en": "Which Spanish painter is known for \"Guernica,\" the mural of the Spanish Civil War's tragedy?"
   },
   {
    "id": "qid11041/tans/0",
    "ja": "ピカソ",
-   "en": ""
+   "en": "Picasso"
   },
   {
    "id": "qid11041/tans/1",
    "ja": "ドガ",
-   "en": ""
+   "en": "Degas"
   },
   {
    "id": "qid11041/tans/2",
    "ja": "ルノアール",
-   "en": ""
+   "en": "Renoir"
   },
   {
    "id": "qid11041/tans/3",
    "ja": "モネ",
-   "en": ""
+   "en": "Monet"
   },
   {
    "id": "qid11041/texp/0",
    "ja": "パブロ=ピカソは、スペインの画家で、主にフランスで活躍しました。\nバルセロナで絵を学び、貧乏にうちひしがれた人々を青中心の色彩でえがいた「青の時代」や、旅芸人や曲芸師などをバラ色をつかってえがいた「バラ色の時代」などをへて、『アビニョンの娘たち』をえがき、ブラックらとともにキュビスム(立体派)の運動をおし進めたことで知られています。\nその後も、シュールレアリスム(超現実主義)をとり入れ、スペイン内戦の悲劇をえがいた大壁画『ゲルニカ』を発表するなど、20世紀美術の先頭に立って活躍した芸術家です。",
-   "en": ""
+   "en": "Pablo Picasso was a Spanish painter who worked mainly in France.\nHe studied in Barcelona and went through his \"Blue Period,\" painting the poor in blues, and his \"Rose Period,\" painting traveling performers and acrobats in pinks, before painting \"Les Demoiselles d'Avignon\" and leading the Cubist movement with Braque.\nLater he took in Surrealism and painted the great mural \"Guernica\" on the tragedy of the Spanish Civil War, standing at the front of 20th-century art."
   },
   {
    "id": "qid11041/tex1/0",
    "ja": "パブロ=ピカソは、スペイン出身で、主にフランスで活躍しました。",
-   "en": ""
+   "en": "Pablo Picasso was from Spain and worked mainly in France."
   },
   {
    "id": "qid11041/tqs1/0",
    "ja": "壁画『ゲルニカ』などで知られる、スペインの画家は？",
-   "en": ""
+   "en": "Which Spanish painter made \"Guernica\"?"
   },
   {
    "id": "qid11043/data/2",
@@ -2628,7 +2628,7 @@
   {
    "id": "qid11080/tans/0",
    "ja": "トパーズ",
-   "en": ""
+   "en": "Topaz"
   },
   {
    "id": "qid11080/tans/1",
@@ -3338,17 +3338,17 @@
   {
    "id": "qid11099/tans/0",
    "ja": "ウォッカ",
-   "en": ""
+   "en": "Vodka"
   },
   {
    "id": "qid11099/tans/1",
    "ja": "ジン",
-   "en": ""
+   "en": "Gin"
   },
   {
    "id": "qid11099/tans/2",
    "ja": "ラム",
-   "en": ""
+   "en": "Rum"
   },
   {
    "id": "qid11099/tans/3",

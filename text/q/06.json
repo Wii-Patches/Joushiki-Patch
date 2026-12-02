@@ -13,7 +13,7 @@
   {
    "id": "qid11329/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11329/texp/0",
@@ -468,7 +468,7 @@
   {
    "id": "qid11339/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11339/texp/0",
@@ -618,7 +618,7 @@
   {
    "id": "qid11342/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11342/texp/0",
@@ -1028,7 +1028,7 @@
   {
    "id": "qid11354/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11354/texp/0",
@@ -1223,7 +1223,7 @@
   {
    "id": "qid11366/tans/0",
    "ja": "最高裁判所",
-   "en": ""
+   "en": "Supreme Court"
   },
   {
    "id": "qid11366/tans/1",
@@ -1283,7 +1283,7 @@
   {
    "id": "qid11367/tans/3",
    "ja": "検察庁",
-   "en": ""
+   "en": "Public Prosecutors Office"
   },
   {
    "id": "qid11367/texp/0",
@@ -1638,7 +1638,7 @@
   {
    "id": "qid11378/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11378/texp/0",
@@ -1918,7 +1918,7 @@
   {
    "id": "qid11384/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11384/texp/0",
@@ -2323,7 +2323,7 @@
   {
    "id": "qid11395/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11395/texp/0",
@@ -2353,7 +2353,7 @@
   {
    "id": "qid11396/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11396/texp/0",
@@ -2443,7 +2443,7 @@
   {
    "id": "qid11398/tans/3",
    "ja": "著作権",
-   "en": ""
+   "en": "Copyright"
   },
   {
    "id": "qid11398/texp/0",
@@ -2808,7 +2808,7 @@
   {
    "id": "qid11414/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11414/texp/0",
@@ -3043,7 +3043,7 @@
   {
    "id": "qid11420/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid11420/texp/0",
@@ -3163,7 +3163,7 @@
   {
    "id": "qid11426/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11426/texp/0",
@@ -3623,7 +3623,7 @@
   {
    "id": "qid11441/tans/0",
    "ja": "牛",
-   "en": ""
+   "en": "Cattle"
   },
   {
    "id": "qid11441/tans/1",
@@ -4058,7 +4058,7 @@
   {
    "id": "qid11450/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11450/texp/0",
@@ -4088,7 +4088,7 @@
   {
    "id": "qid11452/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11452/texp/0",
@@ -4283,7 +4283,7 @@
   {
    "id": "qid11458/tans/0",
    "ja": "○",
-   "en": ""
+   "en": "True"
   },
   {
    "id": "qid11458/texp/0",

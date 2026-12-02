@@ -228,12 +228,12 @@
   {
    "id": "qid13127/tans/0",
    "ja": "キャベツ",
-   "en": ""
+   "en": "Cabbage"
   },
   {
    "id": "qid13127/tans/1",
    "ja": "レタス",
-   "en": ""
+   "en": "Lettuce"
   },
   {
    "id": "qid13127/tans/2",
@@ -388,7 +388,7 @@
   {
    "id": "qid13132/tans/0",
    "ja": "トマト",
-   "en": ""
+   "en": "Tomatoes"
   },
   {
    "id": "qid13132/tans/1",
@@ -433,7 +433,7 @@
   {
    "id": "qid13133/tans/1",
    "ja": "タイ",
-   "en": ""
+   "en": "Thailand"
   },
   {
    "id": "qid13133/tans/2",
@@ -468,7 +468,7 @@
   {
    "id": "qid13134/tans/0",
    "ja": "ボラ",
-   "en": ""
+   "en": "Bora (mullet)"
   },
   {
    "id": "qid13134/tans/1",
@@ -1753,12 +1753,12 @@
   {
    "id": "qid13173/tans/1",
    "ja": "じゃがいも",
-   "en": ""
+   "en": "Potatoes"
   },
   {
    "id": "qid13173/tans/2",
    "ja": "さつまいも",
-   "en": ""
+   "en": "Sweet potatoes"
   },
   {
    "id": "qid13173/texp/0",
@@ -2798,7 +2798,7 @@
   {
    "id": "qid13205/tans/2",
    "ja": "飴",
-   "en": ""
+   "en": "Candy"
   },
   {
    "id": "qid13205/texp/0",
@@ -3538,7 +3538,7 @@
   {
    "id": "qid13244/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid13244/texp/0",
@@ -3568,7 +3568,7 @@
   {
    "id": "qid13245/tans/0",
    "ja": "×",
-   "en": ""
+   "en": "False"
   },
   {
    "id": "qid13245/texp/0",
@@ -3648,7 +3648,7 @@
   {
    "id": "qid13249/tans/2",
    "ja": "アイスクリーム",
-   "en": ""
+   "en": "Ice cream"
   },
   {
    "id": "qid13249/tans/3",
