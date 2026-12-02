@@ -12,6 +12,7 @@ import shutil
 import subprocess
 import sys
 
+import font
 import pack
 import patch
 import text
@@ -48,6 +49,11 @@ def build(disc, out):
             recs.append((name, new or rec))
         changed.append(write(out, "files/" + text.QDB, pack.build(recs)))
         print(f"  {n} questions translated")
+    for name in sorted(os.listdir(os.path.join(files, "core"))):
+        if ".brfnt" in name:
+            new = font.proportional(open(os.path.join(files, "core", name), "rb").read())
+            if new:
+                changed.append(write(out, "files/core/" + name, new))
     changed.append(write(out, "sys/main.dol", patch.apply(open(os.path.join(disc, "sys/main.dol"), "rb").read())))
     # A bootable copy: changed files plus hard links to the rest of the disc.
     full = os.path.join(out, "disc")
