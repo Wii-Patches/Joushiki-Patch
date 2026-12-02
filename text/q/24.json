@@ -3948,37 +3948,37 @@
   {
    "id": "qid20377/tqst/0",
    "ja": "ボウリングで、右隣のレーンの人と同時に投球を始めそうになったとき、適切な行動はどれか。",
-   "en": ""
+   "en": "In bowling, if you're about to bowl at the same time as the person in the lane to your right, what should you do?"
   },
   {
    "id": "qid20377/tans/0",
    "ja": "一度助走路から降りて、投げ終わるまで待つ",
-   "en": ""
+   "en": "Step off the approach and wait for them"
   },
   {
    "id": "qid20377/tans/1",
    "ja": "待たせないように、急いで投球する",
-   "en": ""
+   "en": "Bowl quickly so they don't wait"
   },
   {
    "id": "qid20377/tans/2",
    "ja": "その場で構えたまま静止して待っている",
-   "en": ""
+   "en": "Freeze in your stance and wait"
   },
   {
    "id": "qid20377/texp/0",
    "ja": "ボウリングは、レーン同士が近いので、隣のレーンの人と同時に投球すると、手や足同士が当たったり、ボールが当たったりすることがあり危険です。\n<img 1L>また、その人の集中力を妨げることにもなります。\n投球の前には、両隣を見てから助走路に入りましょう。\nもし、同時に助走路に立ってしまったときは、一般にレーンに向かって左側の人が助走路から降り、右側の人に譲るのがマナーです。",
-   "en": ""
+   "en": "Bowling lanes are close together, so bowling at the same time as the person next to you is dangerous: your hands, feet, or balls can collide.\n<img 1L>It also breaks their concentration.\nBefore bowling, look both ways before stepping onto the approach.\nIf you end up on the approach at the same time, the general courtesy is for the person on the left, facing the lanes, to step off and let the person on the right go first."
   },
   {
    "id": "qid20377/tex1/0",
    "ja": "右隣の人に譲って、待つのがマナーです。",
-   "en": ""
+   "en": "The courtesy is to let the person on your right go first and wait."
   },
   {
    "id": "qid20377/tqs1/0",
    "ja": "ボウリングで、右隣りのレーンと同時に投球しそうなとき、適切な行動はどれ？",
-   "en": ""
+   "en": "What should you do if you're about to bowl at the same time as the lane to your right?"
   },
   {
    "id": "qid20378/data/2",
@@ -3988,37 +3988,37 @@
   {
    "id": "qid20378/tqst/0",
    "ja": "ボウリングにおいて、「ロフトボール」とは何か。",
-   "en": ""
+   "en": "In bowling, what's a \"loft ball\"?"
   },
   {
    "id": "qid20378/tans/0",
    "ja": "ボールを高い位置から投げること",
-   "en": ""
+   "en": "Releasing the ball from too high"
   },
   {
    "id": "qid20378/tans/1",
    "ja": "ボールについた油をふき取ること",
-   "en": ""
+   "en": "Wiping oil off the ball"
   },
   {
    "id": "qid20378/tans/2",
    "ja": "ボールに回転をかけて投げること",
-   "en": ""
+   "en": "Putting spin on the ball"
   },
   {
    "id": "qid20378/texp/0",
    "ja": "ボウリングの投球のときには、腰を落としてレーンにできるだけ近い位置でボールを離すようにします。\n腰より高い位置でボールを離すと、レーンにドスンと放り投げるようになってしまいます。このような投げ方を「ロフトボール」といい、レーンを傷めてしまうため、また、腕にも負担がかかるため、よくない投げ方とされています。\nロフトボールは、ボールの指穴がきつめのときに、また軽すぎるときに起こりやすいので、ボールを選ぶ際には注意しましょう。\nなお、戻ってきたボールにときどき油がついていることがありますが、転がり方が不規則に変化する原因になるので、投球の前にふき取っておきましょう。",
-   "en": ""
+   "en": "When bowling, bend your knees and release the ball as close to the lane as you can.\nReleasing it higher than your waist makes it thud down onto the lane. This is called \"lofting,\" and it's considered a bad throw since it damages the lane and strains your arm.\nLofting happens more easily when the finger holes are too tight or the ball is too light, so be careful when choosing a ball.\nReturned balls sometimes have oil on them, which makes them roll unpredictably, so wipe it off before bowling."
   },
   {
    "id": "qid20378/tex1/0",
    "ja": "ボールを高い位置から投げることを「ロフトボール」といい、レーンを傷めるのでよくない投げ方とされています。",
-   "en": ""
+   "en": "Releasing the ball from too high is called a \"loft ball\"; it damages the lane, so it's a bad throw."
   },
   {
    "id": "qid20378/tqs1/0",
    "ja": "ボウリングで、「ロフトボール」とは？",
-   "en": ""
+   "en": "What's a \"loft ball\" in bowling?"
   },
   {
    "id": "qid20380/data/2",

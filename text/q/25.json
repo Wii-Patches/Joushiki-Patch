@@ -8,42 +8,42 @@
   {
    "id": "qid20382/tqst/0",
    "ja": "次のうち、「スノーボード」はどれか。",
-   "en": ""
+   "en": "Which of these is a snowboard?"
   },
   {
    "id": "qid20382/tans/0",
    "ja": "(スノーボード)",
-   "en": ""
+   "en": "(Snowboard)"
   },
   {
    "id": "qid20382/tans/1",
    "ja": "(スケートボード)",
-   "en": ""
+   "en": "(Skateboard)"
   },
   {
    "id": "qid20382/tans/2",
    "ja": "(スキー)",
-   "en": ""
+   "en": "(Skis)"
   },
   {
    "id": "qid20382/tans/3",
    "ja": "(スケルトン用そり)",
-   "en": ""
+   "en": "(Skeleton sled)"
   },
   {
    "id": "qid20382/texp/0",
    "ja": "スノーボードとは、雪上を滑走するための一枚板、またはそれを使ったスポーツのことをいいます。「スノボ」と略され、1990年代中ごろから一般化しました。\n競技スポーツでもあり、冬季オリンピックの正式種目にもなっています。\nボードには、アルペン用とフリースタイル用の２種類があり、前者は安定性が高く高速のターンに適したつくりになっています。後者はさまざまな滑り方ができるようにボードの前後双方に進めるつくりになっているのが特徴です。",
-   "en": ""
+   "en": "A snowboard is a single board for sliding on snow, or the sport using it. In Japan it's shortened to \"snobo,\" and it became widespread from the mid-1990s.\nIt's also a competitive sport and an official Winter Olympic event.\nThere are two kinds of board, alpine and freestyle; alpine boards are very stable and built for high-speed turns, while freestyle boards can go either direction to allow all kinds of riding."
   },
   {
    "id": "qid20382/tex1/0",
    "ja": "スノーボードは、雪の上を滑るための一枚板のことです。",
-   "en": ""
+   "en": "A snowboard is a single board for sliding on snow."
   },
   {
    "id": "qid20382/tqs1/0",
    "ja": "「スノーボード」はどれ？",
-   "en": ""
+   "en": "Which is a snowboard?"
   },
   {
    "id": "qid20383/data/2",
@@ -53,42 +53,42 @@
   {
    "id": "qid20383/tqst/0",
    "ja": "次のうち、「ホタルイカのぬた」はどれか。",
-   "en": ""
+   "en": "Which of these is \"hotaru-ika no nuta\" (firefly squid with vinegared miso)?"
   },
   {
    "id": "qid20383/tans/0",
    "ja": "(ぬた)",
-   "en": ""
+   "en": "(Nuta)"
   },
   {
    "id": "qid20383/tans/1",
    "ja": "(するめ)",
-   "en": ""
+   "en": "(Dried squid)"
   },
   {
    "id": "qid20383/tans/2",
    "ja": "(刺身)",
-   "en": ""
+   "en": "(Sashimi)"
   },
   {
    "id": "qid20383/tans/3",
    "ja": "(イカリング)",
-   "en": ""
+   "en": "(Squid rings)"
   },
   {
    "id": "qid20383/texp/0",
    "ja": "ホタルイカは、体長７cmほどのイカの一種です。\n<img 1L>晩春から初夏にかけて産卵のため沿岸部を浮遊する性質があり、富山湾沿岸に現れるものは特に有名です。\nその際、体表にある発光器が青白く発光するようすは非常に美しく、ホタルイカ漁のようすを見学する遊覧船もあります。\n「ぬた」は、魚介類やネギ・ウドなどの野菜を、酢味噌で和えた料理です。「ぬたなます」「ぬた和え」とも呼ばれます。",
-   "en": ""
+   "en": "The firefly squid is a kind of squid about 7cm long.\n<img 1L>From late spring to early summer it drifts near the coast to spawn, and those that appear off Toyama Bay are especially famous.\nThe pale blue glow of the light organs on their bodies is beautiful, and there are sightseeing boats to watch the firefly squid fishing.\n\"Nuta\" is a dish of seafood or vegetables like green onion and udo dressed with vinegared miso. It's also called \"nuta-namasu\" or \"nuta-ae.\""
   },
   {
    "id": "qid20383/tex1/0",
    "ja": "ホタルイカは体長７cmほどのイカの一種です。",
-   "en": ""
+   "en": "The firefly squid is a kind of squid about 7cm long."
   },
   {
    "id": "qid20383/tqs1/0",
    "ja": "「ホタルイカのぬた」はどれ？",
-   "en": ""
+   "en": "Which is \"firefly squid nuta\"?"
   },
   {
    "id": "qid20384/data/2",
@@ -98,7 +98,7 @@
   {
    "id": "qid20384/tqst/0",
    "ja": "次の飲み物の中で、カフェインを<red>含まない</red>ものはどれか。",
-   "en": ""
+   "en": "Which of these drinks <red>doesn't</red> contain caffeine?"
   },
   {
    "id": "qid20384/tans/0",
@@ -123,17 +123,17 @@
   {
    "id": "qid20384/texp/0",
    "ja": "麦茶は、大麦を殻ごと炒ったものを、煮出したり水出ししたりしてつくる飲み物です。\n茶といっても緑茶や紅茶のような茶葉を原料とするものとは異なりカフェインは含まれていません。",
-   "en": ""
+   "en": "Mugicha is a drink made by boiling or steeping roasted barley, husks and all, in water.\nIt's called \"tea,\" but unlike green or black tea, which are made from tea leaves, it contains no caffeine."
   },
   {
    "id": "qid20384/tex1/0",
    "ja": "麦茶には、カフェインは含まれていません。",
-   "en": ""
+   "en": "Mugicha (barley tea) contains no caffeine."
   },
   {
    "id": "qid20384/tqs1/0",
    "ja": "カフェインを<red>含まない</red>のは？",
-   "en": ""
+   "en": "Which <red>doesn't</red> contain caffeine?"
   },
   {
    "id": "qid20385/data/2",
@@ -143,42 +143,42 @@
   {
    "id": "qid20385/tqst/0",
    "ja": "この鍋は、何の料理のためのものか。",
-   "en": ""
+   "en": "What dish is this pan for?"
   },
   {
    "id": "qid20385/tans/0",
    "ja": "ジンギスカン",
-   "en": ""
+   "en": "Jingisukan"
   },
   {
    "id": "qid20385/tans/1",
    "ja": "湯豆腐",
-   "en": ""
+   "en": "Yudofu"
   },
   {
    "id": "qid20385/tans/2",
    "ja": "しゃぶしゃぶ",
-   "en": ""
+   "en": "Shabu-shabu"
   },
   {
    "id": "qid20385/tans/3",
    "ja": "たこ焼き",
-   "en": ""
+   "en": "Takoyaki"
   },
   {
    "id": "qid20385/texp/0",
    "ja": "ジンギスカンとは、羊肉を使った焼肉料理のことで、ジンギスカン鍋と呼ばれる専用の鉄製の鍋に、もやしやキャベツなどの野菜と羊肉をのせ、鉄板焼のようにして調理します。\n主に北海道で親しまれている料理で、起源には諸説ありますが、中国の羊肉料理などを参考に、1920年代ごろ考案されたといわれています。\nまた、この名前ですが、羊肉といえばモンゴル、モンゴルといえばジンギスカン(チンギス=ハン)、といったイメージから命名されたようで、モンゴル帝国の創始者であるチンギス=ハンとの直接の関係はありません。",
-   "en": ""
+   "en": "Jingisukan is a grilled mutton dish, cooked like teppanyaki with mutton and vegetables like bean sprouts and cabbage on a special iron pan called a jingisukan pan.\nIt's mainly loved in Hokkaido; there are various theories on its origin, but it's said to have been devised around the 1920s, inspired by Chinese mutton dishes and the like.\nThe name seems to come from the image that mutton means Mongolia, and Mongolia means Genghis Khan (Jingisukan in Japanese); it has no direct connection to Genghis Khan, founder of the Mongol Empire."
   },
   {
    "id": "qid20385/tex1/0",
    "ja": "ジンギスカンは、羊肉をこのような鉄製の鍋で、鉄板焼のように調理します。",
-   "en": ""
+   "en": "Jingisukan is mutton cooked like teppanyaki on an iron pan like this."
   },
   {
    "id": "qid20385/tqs1/0",
    "ja": "この鍋が使われる料理は？",
-   "en": ""
+   "en": "What dish is this pan used for?"
   },
   {
    "id": "qid20386/data/2",
@@ -188,37 +188,37 @@
   {
    "id": "qid20386/tqst/0",
    "ja": "モンゴルの歴史上の人物「ジンギスカン」について、正しい説明はどれか。",
-   "en": ""
+   "en": "Which is true about the Mongolian historical figure Genghis Khan?"
   },
   {
    "id": "qid20386/tans/0",
    "ja": "チンギス=ハンとも呼ばれる",
-   "en": ""
+   "en": "He's also called Chinggis Khan"
   },
   {
    "id": "qid20386/tans/1",
    "ja": "13世紀初頭、モンゴル帝国を滅ぼした",
-   "en": ""
+   "en": "He destroyed the Mongol Empire in the early 1200s"
   },
   {
    "id": "qid20386/tans/2",
    "ja": "羊肉の焼肉料理ジンギスカンを大衆に広めた",
-   "en": ""
+   "en": "He popularized the grilled mutton dish named after him"
   },
   {
    "id": "qid20386/texp/0",
    "ja": "ジンギスカン(チンギス=ハン)は、13世紀初頭、内陸アジアのモンゴルの部族を統一して、モンゴル帝国を成立させた人物です。最近は、原語での発音により近いとされる「チンギス=ハン」と書くのが一般的です。\nちなみに、羊肉を使った焼肉料理をジンギスカンといいますが、これは日本で考えられた料理で、チンギス=ハンとは関係ありません。",
-   "en": ""
+   "en": "Genghis Khan (Chinggis Khan) united the Mongol tribes of Inner Asia in the early 13th century and founded the Mongol Empire. Recently, \"Chinggis Khan,\" said to be closer to the original pronunciation, has become the more common spelling.\nThe grilled mutton dish called \"Jingisukan\" was devised in Japan and has nothing to do with him."
   },
   {
    "id": "qid20386/tex1/0",
    "ja": "モンゴル帝国を成立させたジンギスカンは、最近では原語での発音により近いとされる「チンギス=ハン」という言い方で呼ばれます。",
-   "en": ""
+   "en": "Genghis Khan, founder of the Mongol Empire, is now often called \"Chinggis Khan,\" closer to the original pronunciation."
   },
   {
    "id": "qid20386/tqs1/0",
    "ja": "「ジンギスカン」について正しい説明は？",
-   "en": ""
+   "en": "Which is true about Genghis Khan?"
   },
   {
    "id": "qid20388/data/2",
@@ -228,7 +228,7 @@
   {
    "id": "qid20388/tqst/0",
    "ja": "観劇などに使用する、低倍率、小型の双眼鏡を何というか。",
-   "en": ""
+   "en": "What are small, low-magnification binoculars used at the theater and the like called?"
   },
   {
    "id": "qid20388/tans/0",
@@ -243,17 +243,17 @@
   {
    "id": "qid20388/texp/0",
    "ja": "舞台を見るときなどに使う小さな双眼鏡をオペラグラスといいます。この名前は、主にヨーロッパのオペラハウスで使われていたことに由来しており、広い視野を確保するために、倍率は３倍程度と低めに設定されているのが特徴です。",
-   "en": ""
+   "en": "Small binoculars used to watch the stage are called opera glasses. The name comes from their use mainly in European opera houses, and their magnification is kept low, about 3x, to give a wide field of view."
   },
   {
    "id": "qid20388/tex1/0",
    "ja": "広い視野を確保するために、倍率は低めに設定されています。",
-   "en": ""
+   "en": "Their magnification is kept low to give a wide field of view."
   },
   {
    "id": "qid20388/tqs1/0",
    "ja": "観劇に使用する、小型の双眼鏡は？",
-   "en": ""
+   "en": "What are small theater binoculars called?"
   },
   {
    "id": "qid20389/data/2",
@@ -263,42 +263,42 @@
   {
    "id": "qid20389/tqst/0",
    "ja": "このように、光を床や壁などに当てて、その反射光によって照らす照明のことを何というか。",
-   "en": ""
+   "en": "What's lighting like this, which shines on floors or walls and lights the room with the reflected light, called?"
   },
   {
    "id": "qid20389/tans/0",
    "ja": "間接照明",
-   "en": ""
+   "en": "Indirect lighting"
   },
   {
    "id": "qid20389/tans/1",
    "ja": "密接照明",
-   "en": ""
+   "en": "Close lighting"
   },
   {
    "id": "qid20389/tans/2",
    "ja": "隣接照明",
-   "en": ""
+   "en": "Adjacent lighting"
   },
   {
    "id": "qid20389/tans/3",
    "ja": "近接照明",
-   "en": ""
+   "en": "Proximate lighting"
   },
   {
    "id": "qid20389/texp/0",
    "ja": "一般住宅で使用される照明としては、主に「直接照明」「間接照明」「補助照明」の三つがあります。\n「直接照明」は光源から出た光が面を直接照らす照明方式です。照明効率はよいのですが、強い影ができます。スポットライト、ダウンライトなどがあります。\n「間接照明」は光源から出た光を床・天井・壁などに当て、それらの反射光によって面を照らす照明方式です。照明効率は悪いのですが、光が拡散され、影がなく柔らかな雰囲気が得られます。\n「補助照明」は影になる部分を補うための照明です。例えば、机で勉強している場合に部屋の照明が背中側にあると手元が暗くなります。このときに前面から手元を照らすために使用される照明がこれにあたります。\n間接照明は柔らかな光でリラックスできる空間をつくるということで、最近は日本の住宅でも寝室などに取り入れられてきています。",
-   "en": ""
+   "en": "Homes mainly use three kinds of lighting: direct, indirect, and supplementary.\nDirect lighting shines light from the source straight onto surfaces. It's efficient but casts strong shadows. Spotlights and downlights are examples.\nIndirect lighting shines light from the source onto floors, ceilings, walls, and so on, lighting surfaces with the reflected light. It's less efficient, but the light is diffused, giving a soft, shadowless mood.\nSupplementary lighting fills in shadowed areas. For example, studying at a desk with the room light behind you leaves your hands in shadow; a light shining on your hands from the front is this type.\nIndirect lighting creates a relaxing space with soft light, so it's recently been used in Japanese homes too, in bedrooms and elsewhere."
   },
   {
    "id": "qid20389/tex1/0",
    "ja": "反射光線だけを利用する照明方式を間接照明といいます。",
-   "en": ""
+   "en": "Lighting that uses only reflected light is called indirect lighting."
   },
   {
    "id": "qid20389/tqs1/0",
    "ja": "このような照明を何という？",
-   "en": ""
+   "en": "What's this kind of lighting called?"
   },
   {
    "id": "qid20390/data/2",
@@ -308,7 +308,7 @@
   {
    "id": "qid20390/tqst/0",
    "ja": "このような装飾を、何というか。",
-   "en": ""
+   "en": "What's this kind of decoration called?"
   },
   {
    "id": "qid20390/tans/0",
@@ -328,17 +328,17 @@
   {
    "id": "qid20390/texp/0",
    "ja": "さまざまな色の光を発するネオン管を利用した広告や装飾をネオンサインといいます。\nネオン管は、細いガラス管の両端に電極を取り付け、ネオンなどの不活性ガスを封入したもので、放電によって発光します。封入するガスの種類を変えたり、ガラス管自体に色を付けたり、内部に蛍光塗料を塗ったりすることで、さまざまな色を出すことができます。さらに、ガラス管を変形させることで文字はもちろん、多種多様な形を表すことができます。\nネオンサインは、1910年フランスの科学者ジョルジュ=クロードによって発表されました。その後、1920年代にはアメリカで普及し始め日本でも同じころから使われだしました。",
-   "en": ""
+   "en": "Ads and decorations using neon tubes that glow in various colors are called neon signs.\nA neon tube is a thin glass tube with electrodes at both ends, filled with an inert gas like neon, which glows when electricity is discharged through it. Changing the gas, coloring the glass, or coating the inside with fluorescent paint gives all kinds of colors. Bending the glass can form not just letters but all sorts of shapes.\nNeon signs were unveiled by French scientist Georges Claude in 1910. They began to spread in America in the 1920s, and came into use in Japan around the same time."
   },
   {
    "id": "qid20390/tex1/0",
    "ja": "さまざまな色の光を発するネオン管を利用した広告や装飾をネオンサインといいます。",
-   "en": ""
+   "en": "Ads and decorations using neon tubes that glow in various colors are called neon signs."
   },
   {
    "id": "qid20390/tqs1/0",
    "ja": "このような装飾を、何という？",
-   "en": ""
+   "en": "What's this decoration called?"
   },
   {
    "id": "qid20392/data/2",
@@ -348,42 +348,42 @@
   {
    "id": "qid20392/tqst/0",
    "ja": "英語でくちづけのことをキス(kiss)というが、フランス語では何というか。",
-   "en": ""
+   "en": "In English, a kiss is \"kiss.\" What is it in French?"
   },
   {
    "id": "qid20392/tans/0",
    "ja": "ベーゼ",
-   "en": ""
+   "en": "Baiser"
   },
   {
    "id": "qid20392/tans/1",
    "ja": "クス",
-   "en": ""
+   "en": "Kuss"
   },
   {
    "id": "qid20392/tans/2",
    "ja": "バーチョ",
-   "en": ""
+   "en": "Bacio"
   },
   {
    "id": "qid20392/tans/3",
    "ja": "ベソ",
-   "en": ""
+   "en": "Beso"
   },
   {
    "id": "qid20392/texp/0",
    "ja": "日本では、キスということばが定着する前は、「口付け」や「接吻」などのことばが使われていました。\nちなみに、クスはドイツ語、バーチョはイタリア語、ベソはスペイン語で、いずれもキスの意味です。",
-   "en": ""
+   "en": "In Japan, before the word \"kiss\" took hold, words like \"kuchizuke\" and \"seppun\" were used.\nKuss is German, bacio is Italian, and beso is Spanish; all mean kiss."
   },
   {
    "id": "qid20392/tex1/0",
    "ja": "クスはドイツ語、バーチョはイタリア語、ベソはスペイン語で、いずれもキスの意味です。",
-   "en": ""
+   "en": "Kuss is German, bacio is Italian, and beso is Spanish; all mean kiss."
   },
   {
    "id": "qid20392/tqs1/0",
    "ja": "「キス」をフランス語でいうと？",
-   "en": ""
+   "en": "What's \"kiss\" in French?"
   },
   {
    "id": "qid20393/data/2",
@@ -393,7 +393,7 @@
   {
    "id": "qid20393/tqst/0",
    "ja": "日本には、合法な賭博場としてのカジノが存在する。",
-   "en": ""
+   "en": "Japan has casinos as legal gambling venues."
   },
   {
    "id": "qid20393/tans/0",
@@ -403,17 +403,17 @@
   {
    "id": "qid20393/texp/0",
    "ja": "現在日本では、公営ギャンブルと呼ばれる、公営競技(競馬・競輪・競艇・オートレース)と、公営くじ(宝くじ・スポーツ振興くじ＝toto)以外のギャンブルは禁止されています。\nカジノとは、カードゲーム、ルーレット、スロットマシーンなどでギャンブルを行うための施設で、日本では設置することができません。",
-   "en": ""
+   "en": "In Japan today, all gambling is banned except public gambling: public races (horse, bicycle, boat, and motorcycle racing) and public lotteries (lotteries and the \"toto\" sports lottery).\nA casino is a venue for gambling on card games, roulette, slot machines, and so on, and can't be set up in Japan."
   },
   {
    "id": "qid20393/tex1/0",
    "ja": "現在、日本では公営ギャンブル以外のギャンブルは禁止されています。",
-   "en": ""
+   "en": "In Japan today, all gambling except public gambling is banned."
   },
   {
    "id": "qid20393/tqs1/0",
    "ja": "日本には、合法な賭博場としてのカジノが存在する。",
-   "en": ""
+   "en": "Japan has casinos as legal gambling venues."
   },
   {
    "id": "qid20394/data/2",
@@ -423,7 +423,7 @@
   {
    "id": "qid20394/tqst/0",
    "ja": "外国のカジノで行われるゲームにはさまざまな種類があるが、次のうちカードを<red>使わない</red>ゲームはどれか。",
-   "en": ""
+   "en": "Foreign casinos have many kinds of games. Which of these <red>doesn't</red> use cards?"
   },
   {
    "id": "qid20394/tans/0",
@@ -433,32 +433,32 @@
   {
    "id": "qid20394/tans/1",
    "ja": "バカラ",
-   "en": ""
+   "en": "Baccarat"
   },
   {
    "id": "qid20394/tans/2",
    "ja": "ブラックジャック",
-   "en": ""
+   "en": "Blackjack"
   },
   {
    "id": "qid20394/tans/3",
    "ja": "ポーカー",
-   "en": ""
+   "en": "Poker"
   },
   {
    "id": "qid20394/texp/0",
    "ja": "ルーレットとは、ディーラーがウィールと呼ばれる数字盤にボールを投げ入れ、そのボールが落ちる番号を予想して賭けるゲームです。\nバカラ・ブラックジャック・ポーカーはいずれもカードを使うゲームです。\nバカラはバンカーとプレイヤーのどちらのカードの合計が９に近くなるかを予想するゲーム、ブラックジャックはカードの合計が相手より21に近ければ勝ちとなるゲーム、ポーカーは５枚のカードの組合せで役をつくりその強さを競うゲームです。",
-   "en": ""
+   "en": "In roulette, the dealer throws a ball into a numbered wheel, and you bet on the number where the ball will land.\nBaccarat, blackjack, and poker all use cards.\nIn baccarat you guess whether the banker's or player's cards will total closer to 9; in blackjack you win if your cards total closer to 21 than the dealer's; and in poker you compete on the strength of hands made from 5 cards."
   },
   {
    "id": "qid20394/tex1/0",
    "ja": "ディーラーがウィールと呼ばれる数字盤にボールを投げ入れ、そのボールが落ちる番号を予想して賭けるゲームです。",
-   "en": ""
+   "en": "The dealer throws a ball into a numbered wheel, and you bet on where it will land."
   },
   {
    "id": "qid20394/tqs1/0",
    "ja": "カードを<red>使わない</red>のは？",
-   "en": ""
+   "en": "Which <red>doesn't</red> use cards?"
   },
   {
    "id": "qid20395/data/2",
@@ -468,42 +468,42 @@
   {
    "id": "qid20395/tqst/0",
    "ja": "釣り竿一式の中で「リール」と呼ばれる部分はどこか。",
-   "en": ""
+   "en": "Which part of a fishing rig is called the \"reel\"?"
   },
   {
    "id": "qid20395/tans/0",
    "ja": "B(リール)",
-   "en": ""
+   "en": "B(Reel)"
   },
   {
    "id": "qid20395/tans/1",
    "ja": "D(釣り針)",
-   "en": ""
+   "en": "D(Hook)"
   },
   {
    "id": "qid20395/tans/2",
    "ja": "A(浮き)",
-   "en": ""
+   "en": "A(Float)"
   },
   {
    "id": "qid20395/tans/3",
    "ja": "C(おもり)",
-   "en": ""
+   "en": "C(Sinker)"
   },
   {
    "id": "qid20395/texp/0",
    "ja": "リールは釣り糸を巻き付けておいて、必要に応じて出し入れする道具です。獲物がかかったときには糸を巻き取りますが、逃げようとする獲物が急に強い力で引いたときには糸が切れないように送り出す機構も備えています。\nリールには大きく分けると２種類あります。\n仕掛けを遠くに飛ばすのに向き、主として投げ釣りに使われる「スピニングリール」と、巻き上げる力が強く、船釣りやバスフィッシングに使われる「ベイトリール」です。\nまた、フライフィッシングには専用の「フライリール」を使います。これは糸を収納するのが主な目的で巻き取る力は強くありません。",
-   "en": ""
+   "en": "A reel holds the fishing line, letting it out and winding it in as needed. When a fish bites, it winds in the line, and it also lets line out so it doesn't snap if the fish suddenly pulls hard trying to escape.\nThere are two main kinds of reel:\nthe \"spinning reel,\" good for casting far and mainly used for surf casting, and the \"baitcasting reel,\" with strong winding power, used for boat fishing and bass fishing.\nFly fishing uses a special \"fly reel.\" It's mainly for storing line and doesn't wind strongly."
   },
   {
    "id": "qid20395/tex1/0",
    "ja": "リールは釣り糸を巻き付けておいて、必要に応じて出し入れする道具です。",
-   "en": ""
+   "en": "A reel holds the fishing line, letting it out and winding it in as needed."
   },
   {
    "id": "qid20395/tqs1/0",
    "ja": "「リール」はどこの部分？",
-   "en": ""
+   "en": "Which part is the \"reel\"?"
   },
   {
    "id": "qid20396/data/2",
@@ -513,42 +513,42 @@
   {
    "id": "qid20396/tqst/0",
    "ja": "釣りにおいて、「浮き」の主な役割として最も<red>ふさわしくない</red>ものはどれか。",
-   "en": ""
+   "en": "In fishing, which is <red>NOT</red> a main job of a float?"
   },
   {
    "id": "qid20396/tans/0",
    "ja": "魚をおびき寄せる",
-   "en": ""
+   "en": "Attracting fish"
   },
   {
    "id": "qid20396/tans/1",
    "ja": "釣り針を一定の深さに沈める",
-   "en": ""
+   "en": "Holding the hook at a set depth"
   },
   {
    "id": "qid20396/tans/2",
    "ja": "針が沈んでいる位置を知らせる",
-   "en": ""
+   "en": "Showing where the hook is"
   },
   {
    "id": "qid20396/tans/3",
    "ja": "魚がかかったかどうかを知らせる",
-   "en": ""
+   "en": "Showing when a fish bites"
   },
   {
    "id": "qid20396/texp/0",
    "ja": "浮き釣りは馴染みやすいので、釣りの初心者に適しています。\n浮きの役割の中でも重要なのが、針の位置と当たりを視覚的に確認できることです。\nさらに、浮きより下にくる釣り糸の長さを調整することで一定の深さに釣り針を保つ役割もあります。\n「魚をおびき寄せる」のは、餌の役割です。",
-   "en": ""
+   "en": "Float fishing is easy to get into, so it suits beginners.\nThe float's most important jobs are letting you see where the hook is and when a fish bites.\nBy adjusting the length of line below the float, it also keeps the hook at a set depth.\n\"Attracting fish\" is the bait's job."
   },
   {
    "id": "qid20396/tex1/0",
    "ja": "「魚をおびき寄せる」のは、餌の役割です。",
-   "en": ""
+   "en": "\"Attracting fish\" is the bait's job."
   },
   {
    "id": "qid20396/tqs1/0",
    "ja": "釣り道具「浮き」の役割として<red>ふさわしくない</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> a job of a float?"
   },
   {
    "id": "qid20397/data/2",
@@ -558,42 +558,42 @@
   {
    "id": "qid20397/tqst/0",
    "ja": "フライフィッシングに用いる「フライ」はどれか。",
-   "en": ""
+   "en": "Which of these is a \"fly\" used in fly fishing?"
   },
   {
    "id": "qid20397/tans/0",
    "ja": "(フライ)",
-   "en": ""
+   "en": "(Fly)"
   },
   {
    "id": "qid20397/tans/1",
    "ja": "(ワーム)",
-   "en": ""
+   "en": "(Worm)"
   },
   {
    "id": "qid20397/tans/2",
    "ja": "(ルアー)",
-   "en": ""
+   "en": "(Lure)"
   },
   {
    "id": "qid20397/tans/3",
    "ja": "(蚊)",
-   "en": ""
+   "en": "(Mosquito)"
   },
   {
    "id": "qid20397/texp/0",
    "ja": "フライフィッシングでつかわれるフライは、水辺の昆虫に似せた擬似餌です。フライは基本的には自作します。釣り場である渓流に生息する昆虫を観察したり図鑑を参考にしたりして、動物の毛や鳥の羽根、化学繊維などを材料にしてつくります。\n針を隠すように羽根を付けるなどの工夫を施してつくるのもフライフィッシングの面白さの一つです。\n主な獲物はヤマメ・イワナやニジマスですが、それぞれの釣り場には解禁期間が設定されています。一般的には春先(３月末)から初秋(９月末)ごろが多いようです。",
-   "en": ""
+   "en": "The flies used in fly fishing are artificial baits made to look like waterside insects. Basically you make your own. Anglers study insects living in the streams where they fish, or refer to field guides, and make flies from animal hair, bird feathers, synthetic fibers, and so on.\nCrafting touches like attaching feathers to hide the hook is part of the fun of fly fishing.\nThe main catches are yamame, iwana char, and rainbow trout, and each fishing spot has an open season, often from early spring (late March) to early autumn (late September)."
   },
   {
    "id": "qid20397/tex1/0",
    "ja": "フライは、水辺の昆虫に似せた擬似餌です。",
-   "en": ""
+   "en": "A fly is an artificial bait made to look like a waterside insect."
   },
   {
    "id": "qid20397/tqs1/0",
    "ja": "フライフィッシングに使う「フライ」は？",
-   "en": ""
+   "en": "Which is a fly-fishing \"fly\"?"
   },
   {
    "id": "qid20401/data/2",
@@ -603,42 +603,42 @@
   {
    "id": "qid20401/tqst/0",
    "ja": "次のうち、「水上スキー」はどれか。",
-   "en": ""
+   "en": "Which of these is water skiing?"
   },
   {
    "id": "qid20401/tans/0",
    "ja": "(水上スキー)",
-   "en": ""
+   "en": "(Water skiing)"
   },
   {
    "id": "qid20401/tans/1",
    "ja": "(ヨット)",
-   "en": ""
+   "en": "(Sailing)"
   },
   {
    "id": "qid20401/tans/2",
    "ja": "(ウィンドサーフィン)",
-   "en": ""
+   "en": "(Windsurfing)"
   },
   {
    "id": "qid20401/tans/3",
    "ja": "(モーターボート)",
-   "en": ""
+   "en": "(Motorboating)"
   },
   {
    "id": "qid20401/texp/0",
    "ja": "水上スキーとは、モーターボートに引っ張られながらスキーで水面を滑るウォータースポーツのことです。\n筋力よりもバランス感覚を要する全身運動で、ほかのスポーツのトレーニングにも適しています。\n競技スポーツでもあり、水面のブイを蛇行しながら回るスラローム、アクロバティックな技術を競うトリック、飛距離を競うジャンプの３種目があります。",
-   "en": ""
+   "en": "Water skiing is a water sport where you glide over the water on skis while being towed by a motorboat.\nIt's a full-body workout needing more balance than strength, and it's good training for other sports too.\nIt's also a competitive sport with 3 events: slalom, weaving around buoys on the water; tricks, competing on acrobatic skills; and jump, competing on distance."
   },
   {
    "id": "qid20401/tex1/0",
    "ja": "水上スキーは、モーターボートに引っ張られながら水面を滑るスポーツです。",
-   "en": ""
+   "en": "Water skiing is gliding over the water while being towed by a motorboat."
   },
   {
    "id": "qid20401/tqs1/0",
    "ja": "「水上スキー」はどれ？",
-   "en": ""
+   "en": "Which is water skiing?"
   },
   {
    "id": "qid20403/data/2",
@@ -648,42 +648,42 @@
   {
    "id": "qid20403/tqst/0",
    "ja": "一般的な回転寿司店で、客席にあるこの装置はどんなときに使うものか。",
-   "en": ""
+   "en": "At a typical conveyor-belt sushi restaurant, what's this device at your seat used for?"
   },
   {
    "id": "qid20403/tans/0",
    "ja": "茶をいれるとき",
-   "en": ""
+   "en": "Making tea"
   },
   {
    "id": "qid20403/tans/1",
    "ja": "手を洗うとき",
-   "en": ""
+   "en": "Washing your hands"
   },
   {
    "id": "qid20403/tans/2",
    "ja": "店員を呼ぶとき",
-   "en": ""
+   "en": "Calling staff"
   },
   {
    "id": "qid20403/tans/3",
    "ja": "皿を洗うとき",
-   "en": ""
+   "en": "Washing plates"
   },
   {
    "id": "qid20403/texp/0",
    "ja": "回転寿司では、湯呑みに粉末の茶やティーバッグを入れ、ここから湯を注ぎ茶をいれるのが一般的です。\n呼び出しボタンと間違えないように注意しましょう。\nちなみに、このような自動給茶装置と寿司コンベアが一体化した装置が完成したのは1974年で、これをきっかけに回転寿司店の省力化が進みました。",
-   "en": ""
+   "en": "At conveyor-belt sushi restaurants, you usually put powdered tea or a tea bag in your cup and pour hot water from here to make tea.\nBe careful not to mistake it for the call button.\nA device combining an automatic tea dispenser with the sushi conveyor was completed in 1974, and it helped conveyor-belt sushi restaurants save labor."
   },
   {
    "id": "qid20403/tex1/0",
    "ja": "湯呑みに粉末の茶やティーバッグを入れ、ここから湯を注ぎ茶をいれます。",
-   "en": ""
+   "en": "Put powdered tea or a tea bag in your cup and pour hot water from here to make tea."
   },
   {
    "id": "qid20403/tqs1/0",
    "ja": "回転寿司店のこの装置はいつ使う？",
-   "en": ""
+   "en": "When is this device used at a conveyor-belt sushi restaurant?"
   },
   {
    "id": "qid20404/data/2",
@@ -693,37 +693,37 @@
   {
    "id": "qid20404/tqst/0",
    "ja": "一般的な回転寿司店での行動として、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is the <red>wrong</red> thing to do at a typical conveyor-belt sushi restaurant?"
   },
   {
    "id": "qid20404/tans/0",
    "ja": "皿は十分にあるので、回っている皿から寿司だけを取った。",
-   "en": ""
+   "en": "There are plenty of plates, so I took just the sushi off one."
   },
   {
    "id": "qid20404/tans/1",
    "ja": "取った皿の寿司をすべて食べ終える前に、次の皿を取った。",
-   "en": ""
+   "en": "I took another plate before finishing the last one."
   },
   {
    "id": "qid20404/tans/2",
    "ja": "席に座ってすぐ、皿を取って寿司を食べ始めた。",
-   "en": ""
+   "en": "I sat down and started taking plates right away."
   },
   {
    "id": "qid20404/texp/0",
    "ja": "回転寿司店では皿の枚数によって料金の計算をするので、寿司は必ず皿と一緒に取らなければなりません。\nまた、一皿ごとの値段は、ネタに関わらず均一の店と、ネタによって異なる店があります。値段が異なる場合は、皿の色や模様によって区別されることがほとんどです。\nいずれにせよ、手元の皿を見て自分が食べた分の料金が計算できるので、懐具合と相談しながら安心して寿司を楽しめるというわけです。",
-   "en": ""
+   "en": "At conveyor-belt sushi restaurants, the bill is calculated by the number of plates, so you must always take the sushi with its plate.\nSome restaurants charge the same for every plate whatever the topping, and some vary the price by topping. When prices vary, they're almost always marked by the plate's color or pattern.\nEither way, you can work out what you owe from the plates in front of you, so you can enjoy sushi with peace of mind while keeping an eye on your wallet."
   },
   {
    "id": "qid20404/tex1/0",
    "ja": "皿の枚数で料金の計算をするので、寿司は必ず皿と一緒に取らなければなりません。",
-   "en": ""
+   "en": "The bill is calculated by the number of plates, so always take the sushi with its plate."
   },
   {
    "id": "qid20404/tqs1/0",
    "ja": "回転寿司店での行動として、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is the <red>wrong</red> thing to do at conveyor-belt sushi?"
   },
   {
    "id": "qid20405/data/2",
@@ -733,42 +733,42 @@
   {
    "id": "qid20405/tqst/0",
    "ja": "全品均一価格でない場合、次の回転寿司のネタのうち、同じ値段では<red>ない</red>と思われるものはどれか。",
-   "en": ""
+   "en": "If not everything is the same price, which of these conveyor-belt sushi items is probably <red>not</red> the same price as the others?"
   },
   {
    "id": "qid20405/tans/0",
    "ja": "(エビ)",
-   "en": ""
+   "en": "(Shrimp)"
   },
   {
    "id": "qid20405/tans/1",
    "ja": "(イカ)",
-   "en": ""
+   "en": "(Squid)"
   },
   {
    "id": "qid20405/tans/2",
    "ja": "(タマゴ)",
-   "en": ""
+   "en": "(Egg)"
   },
   {
    "id": "qid20405/tans/3",
    "ja": "(みそ汁)",
-   "en": ""
+   "en": "(Miso soup)"
   },
   {
    "id": "qid20405/texp/0",
    "ja": "回転寿司店の料金システムは大きく二つに分けられます。\n一つは、すべてのネタが一皿100円というように、全品均一価格の場合。もう一つはネタによって一皿の値段が異なる場合です。\n<img 1L>後者の場合は、値段ごとに皿の色や模様が区別されています。\nどの皿がいくらなのかは店によって異なるので、食べ始める前によく確認しておくのがよいでしょう。",
-   "en": ""
+   "en": "Conveyor-belt sushi pricing falls into two main systems.\nOne is a flat price for everything, like 100 yen a plate. The other varies the price per plate by topping.\n<img 1L>In the latter, plates of different prices are marked by color or pattern.\nWhich plate costs what varies by restaurant, so check carefully before you start eating."
   },
   {
    "id": "qid20405/tex1/0",
    "ja": "回転寿司店では、一般的に値段ごとに皿の色や模様が区別されています。",
-   "en": ""
+   "en": "At conveyor-belt sushi, plates are generally marked by color or pattern for each price."
   },
   {
    "id": "qid20405/tqs1/0",
    "ja": "一つだけ値段が違うものはどれ？",
-   "en": ""
+   "en": "Which one is a different price?"
   },
   {
    "id": "qid20406/data/2",
@@ -778,37 +778,37 @@
   {
    "id": "qid20406/tqst/0",
    "ja": "日本の回転寿司店では、客から見てどちらの方向に寿司が流れる店が多いか。",
-   "en": ""
+   "en": "At Japanese conveyor-belt sushi restaurants, which way does the sushi usually flow, as seen by the customer?"
   },
   {
    "id": "qid20406/tans/0",
    "ja": "右から左",
-   "en": ""
+   "en": "Right to left"
   },
   {
    "id": "qid20406/tans/1",
    "ja": "左から右",
-   "en": ""
+   "en": "Left to right"
   },
   {
    "id": "qid20406/tans/2",
    "ja": "どちらも同じくらい",
-   "en": ""
+   "en": "About equal"
   },
   {
    "id": "qid20406/texp/0",
    "ja": "回転寿司のほとんどが右回り、つまり客から見て右から左に流れているようです。\n日本人の多くが右利きで、利き目も右であるというのがその理由とされています。\n利き目が右の場合、右から左に動くもののほうが認識しやすいため動いている皿を見やすいということ、また、選んだ皿を左手で手元に取って右手の箸で食べるという動きが効率がよいということからのようです。",
-   "en": ""
+   "en": "Nearly all conveyor-belt sushi runs clockwise, that is, right to left as seen by the customer.\nThe reason given is that most Japanese people are right-handed and right-eye dominant.\nIt seems that with a dominant right eye, things moving right to left are easier to recognize, so moving plates are easier to see, and taking the plate you chose with your left hand and eating with chopsticks in your right is an efficient motion."
   },
   {
    "id": "qid20406/tex1/0",
    "ja": "日本人の多くが右利きで、利き目も右であるというのがその理由とされています。",
-   "en": ""
+   "en": "The reason given is that most Japanese people are right-handed and right-eye dominant."
   },
   {
    "id": "qid20406/tqs1/0",
    "ja": "日本の回転寿司店では、客から見てどちらの方向に寿司が流れる店が多い？",
-   "en": ""
+   "en": "Which way does the sushi usually flow at Japanese conveyor-belt sushi restaurants?"
   },
   {
    "id": "qid20408/data/2",
@@ -818,42 +818,42 @@
   {
    "id": "qid20408/tqst/0",
    "ja": "新しく墓を建てるときに必要な「永代使用料」とはどういうものか。",
-   "en": ""
+   "en": "In Japan, what's the \"eidai shiyoryo\" (perpetual use fee) needed when building a new grave?"
   },
   {
    "id": "qid20408/tans/0",
    "ja": "墓を建てる土地の使用権利料",
-   "en": ""
+   "en": "A fee for the right to use the grave plot"
   },
   {
    "id": "qid20408/tans/1",
    "ja": "墓の土地を購入するための料金",
-   "en": ""
+   "en": "The price of buying the grave plot"
   },
   {
    "id": "qid20408/tans/2",
    "ja": "墓の管理に必要な料金",
-   "en": ""
+   "en": "A fee for maintaining the grave"
   },
   {
    "id": "qid20408/tans/3",
    "ja": "墓石の材料費と製作費の合計",
-   "en": ""
+   "en": "The cost of the gravestone's stone and making"
   },
   {
    "id": "qid20408/texp/0",
    "ja": "永代使用料は、墓を設置する「土地」を使用する権利料です。土地の「使用権」を買うのであって、所有権が発生するわけではありません。そのため転売はできません。また、墓を移転したり、使用をやめたりしたときにもその代金は返ってきません。\n永代使用料は、墓地の立地、広さや墓地のスタイル、運営母体などによって千差万別ですが、一般的には、安い順に公営、民営、寺院となります。また、地価と同様に都市部は高く、郊外へ行くにしたがって安くなるというのが相場です。\n権利料には「永代使用料」という形式ではなく、50年間など使用年数が決められていて、契約更新が必要な場合もあります。",
-   "en": ""
+   "en": "The perpetual use fee is a fee for the right to use the \"land\" where the grave is set up. You're buying the \"right to use\" the land, not ownership of it, so you can't resell it, and you don't get the money back if you move the grave or stop using it.\nThe fee varies hugely by the cemetery's location, size, style, operator, and so on, but generally, from cheapest: public, private, and temple cemeteries. As with land prices, it's higher in cities and cheaper as you go out to the suburbs.\nSometimes the right isn't \"perpetual\"; the number of years, such as 50, is fixed, and the contract must be renewed."
   },
   {
    "id": "qid20408/tex1/0",
    "ja": "永代使用料は、墓を設置する土地を使用する権利料です。",
-   "en": ""
+   "en": "The perpetual use fee is a fee for the right to use the land where the grave is set up."
   },
   {
    "id": "qid20408/tqs1/0",
    "ja": "新しく墓を建てるときに必要な「永代使用料」とは？",
-   "en": ""
+   "en": "What's the \"perpetual use fee\" for a new grave?"
   },
   {
    "id": "qid20410/data/2",
@@ -863,42 +863,42 @@
   {
    "id": "qid20410/tqst/0",
    "ja": "多くの墓石に使われている花崗岩の通称はどれか。",
-   "en": ""
+   "en": "In Japan, what's granite, used for many gravestones, commonly called?"
   },
   {
    "id": "qid20410/tans/0",
    "ja": "御影石",
-   "en": ""
+   "en": "Mikage stone"
   },
   {
    "id": "qid20410/tans/1",
    "ja": "大理石",
-   "en": ""
+   "en": "Marble"
   },
   {
    "id": "qid20410/tans/2",
    "ja": "小松石",
-   "en": ""
+   "en": "Komatsu stone"
   },
   {
    "id": "qid20410/tans/3",
    "ja": "黒曜石",
-   "en": ""
+   "en": "Obsidian"
   },
   {
    "id": "qid20410/texp/0",
    "ja": "御影石という呼び名は、神戸の御影周辺が花崗岩の産地として有名だったことからきています。硬度が高く、吸水性が低いなど耐久性に優れていることから墓石としてよく使われています。磨くと光沢が出るという特徴もあります。",
-   "en": ""
+   "en": "The name \"mikage stone\" comes from the area around Mikage in Kobe, once famous for producing granite. It's hard, absorbs little water, and is very durable, so it's often used for gravestones. It also takes a shine when polished."
   },
   {
    "id": "qid20410/tex1/0",
    "ja": "神戸の御影周辺が花崗岩の産地として有名だったことからきています。",
-   "en": ""
+   "en": "It comes from the area around Mikage in Kobe, once famous for granite."
   },
   {
    "id": "qid20410/tqs1/0",
    "ja": "花崗岩の通称は？",
-   "en": ""
+   "en": "What's granite commonly called in Japan?"
   },
   {
    "id": "qid20412/data/2",
@@ -908,42 +908,42 @@
   {
    "id": "qid20412/tqst/0",
    "ja": "大久保利通、志賀直哉、吉田茂などの墓があることで有名な霊園(墓地)はどれか。",
-   "en": ""
+   "en": "Which cemetery is famous for the graves of Okubo Toshimichi, Shiga Naoya, Yoshida Shigeru, and others?"
   },
   {
    "id": "qid20412/tans/0",
    "ja": "青山霊園",
-   "en": ""
+   "en": "Aoyama Cemetery"
   },
   {
    "id": "qid20412/tans/1",
    "ja": "多磨霊園",
-   "en": ""
+   "en": "Tama Cemetery"
   },
   {
    "id": "qid20412/tans/2",
    "ja": "雑司ヶ谷霊園",
-   "en": ""
+   "en": "Zoshigaya Cemetery"
   },
   {
    "id": "qid20412/tans/3",
    "ja": "八柱霊園",
-   "en": ""
+   "en": "Yahashira Cemetery"
   },
   {
    "id": "qid20412/texp/0",
    "ja": "青山霊園は東京都営の霊園で、東京都内の一等地、港区南青山にあります。\n明治時代に造成され、ほかにも、国木田独歩、尾崎紅葉、斎藤茂吉、乃木希典など著名人の墓があることでも知られており、自然豊かな公園としても親しまれています。\n都立霊園のなかでも使用料は高く、2007年度の募集では１ｍ<SUP>2</SUP>あたり約283万円で、同じ都立霊園である多磨霊園の約62万円の４倍以上になっています。",
-   "en": ""
+   "en": "Aoyama Cemetery is a cemetery run by the Tokyo Metropolitan Government on prime land in Minami-Aoyama, Minato Ward, Tokyo.\nIt was built in the Meiji period, is also known for the graves of famous people like Kunikida Doppo, Ozaki Koyo, Saito Mokichi, and Nogi Maresuke, and is loved as a park full of nature.\nIts fees are high even among metropolitan cemeteries: in the 2007 offering, about 2.83 million yen per m<SUP>2</SUP>, over 4 times the roughly 620,000 yen of Tama Cemetery, another metropolitan cemetery."
   },
   {
    "id": "qid20412/tex1/0",
    "ja": "青山霊園は東京都営の霊園で、東京都内の一等地、港区南青山にあります。",
-   "en": ""
+   "en": "Aoyama Cemetery is run by the Tokyo Metropolitan Government, on prime land in Minami-Aoyama, Minato Ward."
   },
   {
    "id": "qid20412/tqs1/0",
    "ja": "大久保利通、志賀直哉、吉田茂などの墓がある霊園はどれ？",
-   "en": ""
+   "en": "Which cemetery has the graves of Okubo Toshimichi, Shiga Naoya, and Yoshida Shigeru?"
   },
   {
    "id": "qid20413/data/2",
@@ -953,7 +953,7 @@
   {
    "id": "qid20413/tqst/0",
    "ja": "国内でも、高級なホテルに泊まった場合は、チップが必要である。",
-   "en": ""
+   "en": "Even in Japan, you need to tip when staying at a luxury hotel."
   },
   {
    "id": "qid20413/tans/0",
@@ -963,17 +963,17 @@
   {
    "id": "qid20413/texp/0",
    "ja": "日本ではチップの習慣がなく、基本的に高級ホテルであっても渡す必要はありません。代わりに、ホテル内での飲食などに一律にサービス料が加算されています。感謝の気持ちはことばで伝えるのがいいでしょう。\n欧米などではチップが当たり前になっていますが、それは、サービスを受け持っている従業員の給与が低いためということもあるようです。感謝の気持ちを現金で表すものと考えればいいのではないでしょうか。\n日本でも、旅館で部屋係に「心付け」として現金を渡す宿泊客もいます。",
-   "en": ""
+   "en": "Japan has no tipping custom, so basically there's no need to tip even at luxury hotels. Instead, a service charge is added to food and drink in the hotel. It's best to express your thanks in words.\nIn the West, tipping is the norm, partly because staff who provide service are paid low wages. Think of it as expressing thanks in cash.\nIn Japan too, some guests give cash to their room attendant at a ryokan as \"kokorozuke.\""
   },
   {
    "id": "qid20413/tex1/0",
    "ja": "チップの習慣がない日本では、基本的には渡す必要はありません。",
-   "en": ""
+   "en": "Japan has no tipping custom, so basically there's no need to tip."
   },
   {
    "id": "qid20413/tqs1/0",
    "ja": "国内でも、高級なホテルに泊まった場合は、チップが必要である。",
-   "en": ""
+   "en": "Even in Japan, you need to tip when staying at a luxury hotel."
   },
   {
    "id": "qid20414/data/2",
@@ -983,7 +983,7 @@
   {
    "id": "qid20414/tqst/0",
    "ja": "ホテルの自室で食事ができるルームサービスを受け取るときは、バスローブ姿でもマナー違反ではない。",
-   "en": ""
+   "en": "It's not bad manners to receive room service in your hotel room wearing a bathrobe."
   },
   {
    "id": "qid20414/tans/0",
@@ -993,17 +993,17 @@
   {
    "id": "qid20414/texp/0",
    "ja": "客室内であれば、バスローブや寝巻きを着用していても大丈夫です。ただし、着衣の乱れを直すなど、最低限の身だしなみは整えておきましょう。\nまた、ホテルでは客室以外は公共の場所と考えるべきで、スリッパやパジャマ姿などで、廊下やロビーを歩き回ることはマナー違反になります。",
-   "en": ""
+   "en": "Inside your room, a bathrobe or nightwear is fine. But keep at least a minimum of decency, like straightening your clothes.\nIn a hotel, everywhere outside your room should be considered a public place, so walking around the halls or lobby in slippers or pajamas is bad manners."
   },
   {
    "id": "qid20414/tex1/0",
    "ja": "客室内であれば、バスローブや寝巻きを着用していても大丈夫です。ただし、最低限の身だしなみは整えておきましょう。",
-   "en": ""
+   "en": "Inside your room, a bathrobe or nightwear is fine. But keep at least a minimum of decency."
   },
   {
    "id": "qid20414/tqs1/0",
    "ja": "ホテルの自室で食事ができるルームサービスを受け取るときは、バスローブ姿でもマナー違反ではない。",
-   "en": ""
+   "en": "It's not bad manners to receive room service in your hotel room wearing a bathrobe."
   },
   {
    "id": "qid20415/data/2",
@@ -1013,17 +1013,17 @@
   {
    "id": "qid20415/tqst/0",
    "ja": "高級ホテルでは、専属の客室係が世話をしてくれることがあるが、この専属の客室係のことを何というか。",
-   "en": ""
+   "en": "At luxury hotels, a dedicated room attendant may look after you. What's this attendant called?"
   },
   {
    "id": "qid20415/tans/0",
    "ja": "バトラー",
-   "en": ""
+   "en": "Butler"
   },
   {
    "id": "qid20415/tans/1",
    "ja": "ベルボーイ",
-   "en": ""
+   "en": "Bellboy"
   },
   {
    "id": "qid20415/tans/2",
@@ -1033,22 +1033,22 @@
   {
    "id": "qid20415/tans/3",
    "ja": "ハウスキーパー",
-   "en": ""
+   "en": "Housekeeper"
   },
   {
    "id": "qid20415/texp/0",
    "ja": "バトラーとは本来は「執事」のことです。\nホテルのバトラーとは、担当する宿泊者に合わせて身の回りの世話をし、心地よく過ごせるように努める専属の客室係のことです。日本ではまだ馴染みが薄いかもしれませんが、欧米などの高級ホテルではよく見られるサービスです。\n「ベルボーイ」は宿泊客のチェックイン時に、荷物を持って部屋まで案内する係、「ソムリエ」はレストランで、客の相談にのってワインを選ぶ専門職、「ハウスキーパー」は客室の管理を担当する係です。",
-   "en": ""
+   "en": "\"Butler\" originally means a head servant in a household.\nA hotel butler is a dedicated room attendant who looks after the guests in their care, tailoring their service so the guests have a comfortable stay. It may still be unfamiliar in Japan, but it's a common service at luxury hotels in the West.\nA \"bellboy\" carries guests' bags and shows them to their room at check-in, a \"sommelier\" is a specialist who helps restaurant guests choose wine, and a \"housekeeper\" looks after the guest rooms."
   },
   {
    "id": "qid20415/tex1/0",
    "ja": "バトラーとは本来「執事」という意味で、欧米の高級ホテルによく見られるサービスです。",
-   "en": ""
+   "en": "\"Butler\" originally means a head servant; it's a common service at luxury hotels in the West."
   },
   {
    "id": "qid20415/tqs1/0",
    "ja": "高級ホテルの専属客室係を何という？",
-   "en": ""
+   "en": "What's a luxury hotel's dedicated room attendant called?"
   },
   {
    "id": "qid20416/data/2",
@@ -1058,42 +1058,42 @@
   {
    "id": "qid20416/tqst/0",
    "ja": "ホテルの部屋の種類で、スイートルームとはどのような部屋のことか。",
-   "en": ""
+   "en": "What kind of hotel room is a suite?"
   },
   {
    "id": "qid20416/tans/0",
    "ja": "居間、寝室が続いている部屋",
-   "en": ""
+   "en": "A connected living room and bedroom"
   },
   {
    "id": "qid20416/tans/1",
    "ja": "最上階にある部屋",
-   "en": ""
+   "en": "A room on the top floor"
   },
   {
    "id": "qid20416/tans/2",
    "ja": "カップル専用の部屋",
-   "en": ""
+   "en": "A room for couples only"
   },
   {
    "id": "qid20416/tans/3",
    "ja": "王様の部屋",
-   "en": ""
+   "en": "A king's room"
   },
   {
    "id": "qid20416/texp/0",
    "ja": "ホテルで、寝室と居間など二部屋以上の続き部屋がある客室のことをスイートルームといいます。\n「スイート」の綴りは「甘い」という意味の「sweet」ではなく、「一続きの、一そろいの」という意味の「suite」です。",
-   "en": ""
+   "en": "A hotel room with two or more connected rooms, like a bedroom and living room, is called a suite.\n\"Suite\" isn't spelled \"sweet,\" as in sugary, but \"suite,\" meaning \"a connected set.\""
   },
   {
    "id": "qid20416/tex1/0",
    "ja": "スイート(suite)は、英語で一続き、という意味です。",
-   "en": ""
+   "en": "\"Suite\" means a connected set."
   },
   {
    "id": "qid20416/tqs1/0",
    "ja": "ホテルの部屋の種類で、スイートルームとはどのような部屋？",
-   "en": ""
+   "en": "What kind of hotel room is a suite?"
   },
   {
    "id": "qid20417/data/2",
@@ -1103,12 +1103,12 @@
   {
    "id": "qid20417/tqst/0",
    "ja": "ホテル宿泊の際に、観劇のチケット予約などの相談にのってくれるスタッフは、次のうちどれか。",
-   "en": ""
+   "en": "When staying at a hotel, which staff member can help with things like booking theater tickets?"
   },
   {
    "id": "qid20417/tans/0",
    "ja": "コンシェルジュ",
-   "en": ""
+   "en": "Concierge"
   },
   {
    "id": "qid20417/tans/1",
@@ -1118,27 +1118,27 @@
   {
    "id": "qid20417/tans/2",
    "ja": "ドアマン",
-   "en": ""
+   "en": "Doorman"
   },
   {
    "id": "qid20417/tans/3",
    "ja": "ルームメイド",
-   "en": ""
+   "en": "Room maid"
   },
   {
    "id": "qid20417/texp/0",
    "ja": "コンシェルジュとは、ホテルなどで、観光名所の紹介・チケットの手配・レストランの予約・旅のプランづくりなど、宿泊客のあらゆるリクエストに応えるサービス係のことです。\nコンシェルジュの善し悪しがホテルの評判を左右するくらい重要な仕事です。\n「ソムリエ」はレストランなどで、客の相談にのってワインを選ぶ専門職、「ドアマン」はドアボーイともいい、出入り口に立って客の送り迎えをする係、「ルームメイド」はホテルの部屋を掃除し整える係のことです。",
-   "en": ""
+   "en": "A concierge is a hotel staff member who handles all kinds of guest requests, like recommending sights, arranging tickets, booking restaurants, and planning trips.\nIt's such an important job that a concierge can make or break a hotel's reputation.\nA \"sommelier\" is a specialist who helps restaurant guests choose wine, a \"doorman\" stands at the entrance to greet and see off guests, and a \"room maid\" cleans and tidies hotel rooms."
   },
   {
    "id": "qid20417/tex1/0",
    "ja": "コンシェルジュとは、ホテルで宿泊客のさまざまな要望に応える相談係のことです。",
-   "en": ""
+   "en": "A concierge is a hotel staff member who handles all kinds of guest requests."
   },
   {
    "id": "qid20417/tqs1/0",
    "ja": "チケット予約などの相談にのってくれるスタッフは？",
-   "en": ""
+   "en": "Which staff member helps with booking tickets?"
   },
   {
    "id": "qid20418/data/2",
@@ -1148,42 +1148,42 @@
   {
    "id": "qid20418/tqst/0",
    "ja": "ホテルからチェックイン開始の時刻は15時と言われた場合、<red>適切でない</red>行動はどれか。",
-   "en": ""
+   "en": "If a hotel says check-in starts at 3 p.m., which is <red>NOT</red> appropriate?"
   },
   {
    "id": "qid20418/tans/0",
    "ja": "<o>連絡せずに13時に到着した。",
-   "en": ""
+   "en": "<o>Arriving at 1 p.m. without calling"
   },
   {
    "id": "qid20418/tans/1",
    "ja": "<x>連絡せずに16時に到着した。",
-   "en": ""
+   "en": "<x>Arriving at 4 p.m. without calling"
   },
   {
    "id": "qid20418/tans/2",
    "ja": "<x>連絡して19時に到着した。",
-   "en": ""
+   "en": "<x>Calling, then arriving at 7 p.m."
   },
   {
    "id": "qid20418/tans/3",
    "ja": "<x>連絡して22時に到着した。",
-   "en": ""
+   "en": "<x>Calling, then arriving at 10 p.m."
   },
   {
    "id": "qid20418/texp/0",
    "ja": "チェックイン開始の時刻は、その時間にホテルに到着しなければいけないという時間ではありません。それ以降チェックインできるという時間です。通常は予約時におよその到着時刻を伝えておくことになります。\n一般的に18時までにチェックインすることを目安にしているホテルが多いので、18時以降になる場合や、予定の到着時刻より遅くなりそうなときは連絡を入れたほうがいいでしょう。連絡せずに遅れるとキャンセルされてしまうこともあります。\nちなみに業界用語で、連絡なしで宿泊しないこと(無断不泊)をノーショウといいます。",
-   "en": ""
+   "en": "The check-in start time isn't a time you must arrive by; it's the time from which you can check in. You usually give a rough arrival time when booking.\nMany hotels generally expect check-in by 6 p.m., so call if you'll be after 6 p.m. or later than your planned arrival. If you're late without calling, your booking may be canceled.\nIn industry jargon, not showing up without calling is called a \"no-show.\""
   },
   {
    "id": "qid20418/tex1/0",
    "ja": "チェックイン開始の時刻は、それまでに到着が必要、という時間ではなく、それ以降チェックインできるという時間です。",
-   "en": ""
+   "en": "The check-in start time isn't a time you must arrive by; it's when you can start checking in."
   },
   {
    "id": "qid20418/tqs1/0",
    "ja": "チェックイン開始が15時の場合、<red>適切でない</red>行動はどれ？",
-   "en": ""
+   "en": "If check-in starts at 3 p.m., which is <red>NOT</red> appropriate?"
   },
   {
    "id": "qid20419/data/2",
@@ -1193,37 +1193,37 @@
   {
    "id": "qid20419/tqst/0",
    "ja": "友人と二人で国内のホテルを予約する場合、同じ部屋で別々のベッドに寝たいときは、どの部屋のタイプを選べばよいか。",
-   "en": ""
+   "en": "When booking a hotel in Japan for you and a friend, which room type do you choose to sleep in separate beds in the same room?"
   },
   {
    "id": "qid20419/tans/0",
    "ja": "<x>シングル",
-   "en": ""
+   "en": "<x>Single"
   },
   {
    "id": "qid20419/tans/1",
    "ja": "<o>ツイン",
-   "en": ""
+   "en": "<o>Twin"
   },
   {
    "id": "qid20419/tans/2",
    "ja": "<x>ダブル",
-   "en": ""
+   "en": "<x>Double"
   },
   {
    "id": "qid20419/texp/0",
    "ja": "日本では、ツインというと一部屋に２台のシングルベッドが用意された部屋、ダブルというと一部屋に１台のダブルベッドが用意された部屋のことをさします。\n海外のホテルでは、ツインは二人用の部屋という意味にすぎないので宿泊予約の際にはベッドの数を確認したほうがよいでしょう。",
-   "en": ""
+   "en": "In Japan, a twin means a room with 2 single beds, and a double means a room with 1 double bed.\nAt hotels abroad, \"twin\" may just mean a room for two people, so it's best to check the number of beds when booking."
   },
   {
    "id": "qid20419/tex1/0",
    "ja": "ツインは一人用のベッドが２台、ダブルはダブルサイズのベッドが１台ある部屋です。",
-   "en": ""
+   "en": "A twin has 2 single beds, and a double has 1 double bed."
   },
   {
    "id": "qid20419/tqs1/0",
    "ja": "同じ部屋で別々のベッドに寝たいときは、どのタイプ？",
-   "en": ""
+   "en": "Which room type has separate beds in the same room?"
   },
   {
    "id": "qid20420/data/2",
@@ -1233,37 +1233,37 @@
   {
    "id": "qid20420/tqst/0",
    "ja": "ホテルのサービスの一つ「ミニバー」とは何のことか。",
-   "en": ""
+   "en": "What's the hotel service called a \"minibar\"?"
   },
   {
    "id": "qid20420/tans/0",
    "ja": "客室に置いてある有料の飲み物のこと",
-   "en": ""
+   "en": "Drinks in your room that you pay for"
   },
   {
    "id": "qid20420/tans/1",
    "ja": "ホテルに併設されている小さめのバーのこと",
-   "en": ""
+   "en": "A small bar attached to the hotel"
   },
   {
    "id": "qid20420/tans/2",
    "ja": "客室から飲み物を注文できるサービスのこと",
-   "en": ""
+   "en": "A service for ordering drinks from your room"
   },
   {
    "id": "qid20420/texp/0",
    "ja": "ミニバーとは、客室内に置いてあるウイスキーなどのミニチュアボトルやおつまみ類、冷蔵庫に入ったアルコールやソフトドリンクなどのことをいいます。\n<img 1L>一部、ミネラルウォーターなどホテルからの無料提供品が置いてあることもあります。\n支払い方法の多くは自己申告制で、利用したものを備え付けの伝票に記し、チェックアウトのときに支払います。料金にはサービス料が加算されます。",
-   "en": ""
+   "en": "A minibar means the miniature bottles of whisky and the like, snacks, and alcohol and soft drinks in the fridge kept in your room.\n<img 1L>Some items, like mineral water, may be provided free by the hotel.\nPayment is mostly self-reported: you note what you used on the slip provided and pay at checkout. A service charge is added."
   },
   {
    "id": "qid20420/tex1/0",
    "ja": "ミニバーとは、ホテルの客室内に置いてあるドリンク類のことです。",
-   "en": ""
+   "en": "A minibar means the drinks kept in your hotel room."
   },
   {
    "id": "qid20420/tqs1/0",
    "ja": "「ミニバー」とは何のこと？",
-   "en": ""
+   "en": "What's a \"minibar\"?"
   },
   {
    "id": "qid20421/data/2",
@@ -1273,37 +1273,37 @@
   {
    "id": "qid20421/tqst/0",
    "ja": "ホテルの朝食で「アメリカンブレックファスト」といえば、どのような朝食のことか。",
-   "en": ""
+   "en": "At a hotel, what kind of breakfast is an \"American breakfast\"?"
   },
   {
    "id": "qid20421/tans/0",
    "ja": "ジュース、トースト、コーヒー、卵料理",
-   "en": ""
+   "en": "Juice, toast, coffee, and eggs"
   },
   {
    "id": "qid20421/tans/1",
    "ja": "クロワッサン、カフェオレ",
-   "en": ""
+   "en": "Croissant and cafe au lait"
   },
   {
    "id": "qid20421/tans/2",
    "ja": "コーヒーのみ",
-   "en": ""
+   "en": "Coffee only"
   },
   {
    "id": "qid20421/texp/0",
    "ja": "アメリカンブレックファストとは、飲み物、パンやシリアル類、卵料理、肉料理、フルーツなど豊富なメニューの朝食スタイルのことです。ビュッフェ形式で提供されることもあります。\nコンチネンタルブレックファストは、飲み物とパンといった簡単な朝食のことです。",
-   "en": ""
+   "en": "An American breakfast is a breakfast style with a large menu: drinks, bread or cereal, eggs, meat, fruit, and more. It's sometimes served as a buffet.\nA continental breakfast is a simple breakfast of drinks and bread."
   },
   {
    "id": "qid20421/tex1/0",
    "ja": "アメリカンブレックファストとは、豊富なメニューの朝食スタイルのことです。",
-   "en": ""
+   "en": "An American breakfast is a breakfast style with a large menu."
   },
   {
    "id": "qid20421/tqs1/0",
    "ja": "「アメリカンブレックファスト」とは、どんな朝食？",
-   "en": ""
+   "en": "What's an \"American breakfast\"?"
   },
   {
    "id": "qid20422/data/2",
@@ -1313,42 +1313,42 @@
   {
    "id": "qid20422/tqst/0",
    "ja": "ホテルで働くスタッフの役割のうち、ナイトマネージャーの仕事は、次のうちどれか。",
-   "en": ""
+   "en": "Which of these is the job of a hotel's night manager?"
   },
   {
    "id": "qid20422/tans/0",
    "ja": "夜間、総支配人の代役を務める",
-   "en": ""
+   "en": "Standing in for the general manager at night"
   },
   {
    "id": "qid20422/tans/1",
    "ja": "夜間のパーティーを取り仕切る",
-   "en": ""
+   "en": "Running parties at night"
   },
   {
    "id": "qid20422/tans/2",
    "ja": "ホテルの周辺のバーを紹介する",
-   "en": ""
+   "en": "Recommending bars near the hotel"
   },
   {
    "id": "qid20422/tans/3",
    "ja": "夜間、ホテル内の警備をする",
-   "en": ""
+   "en": "Guarding the hotel at night"
   },
   {
    "id": "qid20422/texp/0",
    "ja": "ナイトマネージャーとは、夜間のホテルの最高責任者、総支配人の代役です。\nとっさの判断を求められることもあるため、各部署の支配人クラスやベテランホテルマンが交代で担当します。\n巡回やフロントでの対応はもちろん、病気になった宿泊客への対応、宿泊客同士のトラブル解決など、臨機応変に対応しなければならない立場です。",
-   "en": ""
+   "en": "The night manager is the hotel's top person in charge at night, standing in for the general manager.\nSince quick decisions may be needed, department managers and veteran hotel staff take turns.\nBesides patrols and front desk duties, they must handle anything that comes up, like guests who fall ill and disputes between guests."
   },
   {
    "id": "qid20422/tex1/0",
    "ja": "ナイトマネージャーとは、夜間のホテルの総責任者です。",
-   "en": ""
+   "en": "The night manager is the hotel's top person in charge at night."
   },
   {
    "id": "qid20422/tqs1/0",
    "ja": "ナイトマネージャーの仕事は？",
-   "en": ""
+   "en": "What's a night manager's job?"
   },
   {
    "id": "qid20423/data/2",
@@ -1358,37 +1358,37 @@
   {
    "id": "qid20423/tqst/0",
    "ja": "ミュージカルについて、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about musicals?"
   },
   {
    "id": "qid20423/tans/0",
    "ja": "ストーリーとは無関係に、幕間にのみ歌が歌われるのが特徴である。",
-   "en": ""
+   "en": "Songs are sung only between acts, unrelated to the story."
   },
   {
    "id": "qid20423/tans/1",
    "ja": "芝居、音楽、ダンスを融合させた演劇である。",
-   "en": ""
+   "en": "They're theater combining drama, music, and dance."
   },
   {
    "id": "qid20423/tans/2",
    "ja": "19世紀後半の喜劇的なオペラを原型としている。",
-   "en": ""
+   "en": "They grew out of late-19th-century comic opera."
   },
   {
    "id": "qid20423/texp/0",
    "ja": "ミュージカルとは、芝居、音楽(歌)、ダンスを融合させた演劇のことです。歌もせりふの一部で、せりふだけでなく、歌によっても会話やストーリーが進行します。\nミュージカルの原型は19世紀後半のオペレッタなど喜劇的なオペラです。その後、アメリカで、ショー的要素中心の単純な筋立ての作品が上演され始め、第一次大戦後は、社会性を加味した複雑なストーリーを描く現代的なミュージカルへと発展してきました。",
-   "en": ""
+   "en": "A musical is theater combining drama, music (song), and dance. Songs are part of the script, and the dialogue and story move forward through songs as well as spoken lines.\nMusicals grew out of comic operas like the operettas of the late 19th century. Later, America began staging works with simple plots focused on show elements, and after World War I they developed into modern musicals with complex stories that include social themes."
   },
   {
    "id": "qid20423/tex1/0",
    "ja": "せりふだけでなく、歌によっても会話やストーリーが進行します。",
-   "en": ""
+   "en": "The dialogue and story move forward through songs as well as spoken lines."
   },
   {
    "id": "qid20423/tqs1/0",
    "ja": "ミュージカルについて、<red>間違っている</red>ものはどれ？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about musicals?"
   },
   {
    "id": "qid20424/data/2",
@@ -1398,42 +1398,42 @@
   {
    "id": "qid20424/tqst/0",
    "ja": "次のうち、もともとはミュージカルで使われていた曲はどれか。",
-   "en": ""
+   "en": "Which of these songs was originally from a musical?"
   },
   {
    "id": "qid20424/tans/0",
    "ja": "『ドレミの歌』",
-   "en": ""
+   "en": "\"Do-Re-Mi\""
   },
   {
    "id": "qid20424/tans/1",
    "ja": "『サンタ･ルチア』",
-   "en": ""
+   "en": "\"Santa Lucia\""
   },
   {
    "id": "qid20424/tans/2",
    "ja": "『きよしこの夜』",
-   "en": ""
+   "en": "\"Silent Night\""
   },
   {
    "id": "qid20424/tans/3",
    "ja": "『大きな古時計』",
-   "en": ""
+   "en": "\"My Grandfather's Clock\""
   },
   {
    "id": "qid20424/texp/0",
    "ja": "『サウンド・オブ・ミュージック』は、第二次世界大戦直前のオーストリア、ザルツブルクを舞台に、妻を亡くした退役海軍大佐トラップの７人の子どもの家庭教師となった、歌の大好きな修道女見習いのマリアを主人公に、その周囲で起こるさまざまな出来事を描いた名作です。\n作品の中には、『ドレミの歌』や『エーデルワイス』など、今なお世界中で愛され続けている名曲がちりばめられています。\n1965年には映画化され、アカデミー賞５部門(作品賞、監督賞、音響賞、編集賞、編曲賞)を受賞しました。",
-   "en": ""
+   "en": "\"The Sound of Music\" is a classic set in Salzburg, Austria, just before World War II, about Maria, a song-loving novice nun who becomes governess to the 7 children of Captain von Trapp, a widowed retired naval officer, and the events around her.\nIt's filled with songs still loved worldwide, like \"Do-Re-Mi\" and \"Edelweiss.\"\nIt was made into a film in 1965 and won 5 Academy Awards (Best Picture, Director, Sound, Editing, and Scoring)."
   },
   {
    "id": "qid20424/tex1/0",
    "ja": "『ドレミの歌』は『サウンド・オブ・ミュージック』というミュージカルで使われた曲です。",
-   "en": ""
+   "en": "\"Do-Re-Mi\" is a song from the musical \"The Sound of Music.\""
   },
   {
    "id": "qid20424/tqs1/0",
    "ja": "もともとはミュージカルで使われていた曲はどれ？",
-   "en": ""
+   "en": "Which song was originally from a musical?"
   },
   {
    "id": "qid20425/data/2",
@@ -1443,7 +1443,7 @@
   {
    "id": "qid20425/tqst/0",
    "ja": "アメリカで、ミュージカルが上演される劇場が多数ある「ブロードウェイ」は、どこにあるか。",
-   "en": ""
+   "en": "Where is Broadway, home to many theaters staging musicals in America?"
   },
   {
    "id": "qid20425/tans/0",
@@ -1453,37 +1453,37 @@
   {
    "id": "qid20425/tans/1",
    "ja": "<o>40.8802,-73.9160,ニューヨーク",
-   "en": ""
+   "en": "<o>40.8802,-73.9160,New York"
   },
   {
    "id": "qid20425/tans/2",
    "ja": "<x>33.9068,-84.4189,アトランタ",
-   "en": ""
+   "en": "<x>33.9068,-84.4189,Atlanta"
   },
   {
    "id": "qid20425/tans/3",
    "ja": "<x>37.9615,-122.4755,サンフランシスコ",
-   "en": ""
+   "en": "<x>37.9615,-122.4755,San Francisco"
   },
   {
    "id": "qid20425/tans/4",
    "ja": "<x>29.9544,-90.1075,ニューオリンズ",
-   "en": ""
+   "en": "<x>29.9544,-90.1075,New Orleans"
   },
   {
    "id": "qid20425/texp/0",
    "ja": "ブロードウェイといえば、ニューヨークにあるミュージカルの聖地です。\nニューヨークでは常に多くのミュージカルが上演されています。人気のミュージカルの場合、半年以上先でないとチケットが入手できないこともあります。",
-   "en": ""
+   "en": "Broadway in New York is the mecca of musicals.\nMany musicals are always running in New York. For popular ones, you sometimes can't get tickets for over 6 months."
   },
   {
    "id": "qid20425/tex1/0",
    "ja": "ブロードウェイは、ニューヨークにあるミュージカルの聖地です。",
-   "en": ""
+   "en": "Broadway in New York is the mecca of musicals."
   },
   {
    "id": "qid20425/tqs1/0",
    "ja": "「ブロードウェイ」は、どこにある？",
-   "en": ""
+   "en": "Where is Broadway?"
   },
   {
    "id": "qid20426/data/2",
@@ -1493,37 +1493,37 @@
   {
    "id": "qid20426/tqst/0",
    "ja": "ミュージカル『CATS』は、どのような物語か。",
-   "en": ""
+   "en": "What's the story of the musical \"CATS\"?"
   },
   {
    "id": "qid20426/tans/0",
    "ja": "ゴミ捨て場に集まる野良猫たちの物語",
-   "en": ""
+   "en": "Stray cats gathering at a junkyard"
   },
   {
    "id": "qid20426/tans/1",
    "ja": "猫のように気まぐれな女性の物語",
-   "en": ""
+   "en": "A woman as fickle as a cat"
   },
   {
    "id": "qid20426/tans/2",
    "ja": "猫と少女の交流を描いた物語",
-   "en": ""
+   "en": "A friendship between a cat and a girl"
   },
   {
    "id": "qid20426/texp/0",
    "ja": "『CATS』は、都会のゴミ捨て場に集まり、飼い猫になることを拒否して自力で生きている猫たちの姿を描いた作品です。\nロンドンで初演された1981年以来、20年以上愛され、ニューヨークでの連続上演回数7485回は、2006年１月『オペラ座の怪人』に抜かれるまでのロングラン公演記録でした。\nまた、1983年、演劇界の優秀な作品に贈られるトニー賞の７部門を受賞しています。\n日本では劇団四季によって1983年に初演されました。",
-   "en": ""
+   "en": "\"CATS\" depicts cats who gather at a city junkyard, refuse to become pets, and live on their own.\nIt's been loved for over 20 years since it premiered in London in 1981, and its 7,485 consecutive performances in New York were the long-run record until \"The Phantom of the Opera\" passed it in January 2006.\nIn 1983 it won 7 Tony Awards, given to outstanding works in theater.\nIn Japan, it premiered in 1983, staged by the Shiki Theatre Company."
   },
   {
    "id": "qid20426/tex1/0",
    "ja": "『CATS』は、ゴミ捨て場を舞台にした猫の物語です。",
-   "en": ""
+   "en": "\"CATS\" is a story about cats set in a junkyard."
   },
   {
    "id": "qid20426/tqs1/0",
    "ja": "ミュージカル『CATS』はどのような物語？",
-   "en": ""
+   "en": "What's the story of \"CATS\"?"
   },
   {
    "id": "qid20428/data/2",
@@ -1533,7 +1533,7 @@
   {
    "id": "qid20428/tqst/0",
    "ja": "このように、スキー板をハの字にする滑り方を、何というか。",
-   "en": ""
+   "en": "What's this way of skiing with the skis in a V shape called?"
   },
   {
    "id": "qid20428/tans/0",
@@ -1548,17 +1548,17 @@
   {
    "id": "qid20428/texp/0",
    "ja": "プルークボーゲンは、スキー板の後ろを開いて「ハの字」にしてスピードをコントロールしながら、膝の伸縮と体重移動によって回転する滑り方のことです。\n初心者は、これをマスターしたあと、回転のとき以外はスキー板を平行にするシュテムターンという滑り方へと進んでいきます。",
-   "en": ""
+   "en": "The snowplow (Pflugbogen) is a way of skiing where you open the backs of your skis into a V to control speed, turning by bending and straightening your knees and shifting your weight.\nAfter mastering it, beginners move on to the stem turn, where the skis stay parallel except when turning."
   },
   {
    "id": "qid20428/tex1/0",
    "ja": "プルークボーゲンは、膝の伸縮と体重移動によって回転する滑り方です。",
-   "en": ""
+   "en": "The snowplow is a way of skiing that turns by bending your knees and shifting your weight."
   },
   {
    "id": "qid20428/tqs1/0",
    "ja": "スキー板をハの字にする滑り方は？",
-   "en": ""
+   "en": "What's skiing with the skis in a V called?"
   },
   {
    "id": "qid20429/data/2",
@@ -1568,7 +1568,7 @@
   {
    "id": "qid20429/tqst/0",
    "ja": "凹凸のある斜面をスキーで滑り降り、タイムとターンやエアの技を競うスポーツを何というか。",
-   "en": ""
+   "en": "What's the sport of skiing down a bumpy slope, competing on time and turn and air skills, called?"
   },
   {
    "id": "qid20429/tans/0",
@@ -1588,17 +1588,17 @@
   {
    "id": "qid20429/texp/0",
    "ja": "モーグルとは、フリースタイルスキーの一種です。\n凹凸の深い急斜面を滑降し、ターン技術、途中２回のジャンプでエアの技、そしてゴールまでのタイムを競います。\n普通は一人ずつ滑降し、ターン点、エア点、タイム点の合計得点で順位を決めますが、ワールドカップなどでは二人同時に滑り、トーナメント方式で勝敗を決していくデュアル競技も行われます。",
-   "en": ""
+   "en": "Moguls is a type of freestyle skiing.\nSkiers race down a steep slope full of deep bumps, competing on turn technique, air tricks on 2 jumps along the way, and time to the finish.\nUsually skiers go one at a time and are ranked by total turn, air, and time points, but at the World Cup and elsewhere there's also a dual event, where two ski at once in a knockout tournament."
   },
   {
    "id": "qid20429/tex1/0",
    "ja": "モーグルは、フリースタイルスキーの一種です。",
-   "en": ""
+   "en": "Moguls is a type of freestyle skiing."
   },
   {
    "id": "qid20429/tqs1/0",
    "ja": "凹凸のある斜面をスキーで滑り降り、タイムと技を競うスポーツを何という？",
-   "en": ""
+   "en": "What's skiing down a bumpy slope, competing on time and tricks, called?"
   },
   {
    "id": "qid20430/data/2",
@@ -1608,42 +1608,42 @@
   {
    "id": "qid20430/tqst/0",
    "ja": "フランスのボージョレ地区でその年につくられた赤ワイン「ボージョレヌーボー」が解禁になるのはいつか。",
-   "en": ""
+   "en": "When is \"Beaujolais Nouveau,\" the year's new red wine from France's Beaujolais region, released?"
   },
   {
    "id": "qid20430/tans/0",
    "ja": "<x>９月の第１火曜日",
-   "en": ""
+   "en": "<x>1st Tuesday of September"
   },
   {
    "id": "qid20430/tans/1",
    "ja": "<x>10月の第２水曜日",
-   "en": ""
+   "en": "<x>2nd Wednesday of October"
   },
   {
    "id": "qid20430/tans/2",
    "ja": "<o>11月の第３木曜日",
-   "en": ""
+   "en": "<o>3rd Thursday of November"
   },
   {
    "id": "qid20430/tans/3",
    "ja": "<x>12月の第４金曜日",
-   "en": ""
+   "en": "<x>4th Friday of December"
   },
   {
    "id": "qid20430/texp/0",
    "ja": "ヌーボーはフランス語で新しいという意味です。ボージョレヌーボーとは、フランス南東部のボージョレ地方でつくられた赤ワインの新酒のことです。昔から秋の収穫を祝うワイン祭りに捧げられていました。\n普通のワインとは異なり、短期間に発酵熟成させる製法でつくられるため、口当たりがよく飲み口も軽めになっています。また、ボージョレヌーボーはガメイ種という品種のブドウを使うことが決められています。",
-   "en": ""
+   "en": "\"Nouveau\" is French for \"new.\" Beaujolais Nouveau is the new red wine made in the Beaujolais region of southeastern France. It was long offered at wine festivals celebrating the autumn harvest.\nUnlike ordinary wine, it's fermented and aged in a short time, so it's smooth and light to drink. Beaujolais Nouveau must be made from the Gamay grape."
   },
   {
    "id": "qid20430/tex1/0",
    "ja": "ボージョレヌーボーは、昔から秋の収穫を祝うワイン祭りに捧げられていました。",
-   "en": ""
+   "en": "Beaujolais Nouveau was long offered at wine festivals celebrating the autumn harvest."
   },
   {
    "id": "qid20430/tqs1/0",
    "ja": "「ボージョレヌーボー」が解禁になるのはいつ？",
-   "en": ""
+   "en": "When is \"Beaujolais Nouveau\" released?"
   },
   {
    "id": "qid20432/data/2",
@@ -1653,42 +1653,42 @@
   {
    "id": "qid20432/tqst/0",
    "ja": "野球の試合を、同日、同じ球場、同じチームの組み合わせで２試合行うことを何というか。",
-   "en": ""
+   "en": "What's it called when the same two baseball teams play two games on the same day at the same ballpark?"
   },
   {
    "id": "qid20432/tans/0",
    "ja": "ダブルヘッダー",
-   "en": ""
+   "en": "Doubleheader"
   },
   {
    "id": "qid20432/tans/1",
    "ja": "ダブルスコア",
-   "en": ""
+   "en": "Double score"
   },
   {
    "id": "qid20432/tans/2",
    "ja": "ダブルスチール",
-   "en": ""
+   "en": "Double steal"
   },
   {
    "id": "qid20432/tans/3",
    "ja": "ダブルプレー",
-   "en": ""
+   "en": "Double play"
   },
   {
    "id": "qid20432/texp/0",
    "ja": "同じチーム同士が同じ日に同じ球場で２回続けて試合をすることをダブルヘッダーといいます。\n日本のプロ野球ではあまり行われませんが、試合数の多いメジャーリーグではよくあります。アメリカには屋根付きの球場が少ないため、雨天中止が多いことも関係しています。\nそのため、試合中止となってダブルヘッダーが増え、選手に負担がかかることのないように、雨が降っても２時間以上天候の回復を待つこともあります。\nなお、ダブルスコアは一方のチームの得点が他方の得点の２倍になること、ダブルスチールは二人の走者が同時に盗塁すること、ダブルプレーは守備側が連続した動作で二つのアウトを取ることです。",
-   "en": ""
+   "en": "Two games in a row between the same teams on the same day at the same ballpark is called a doubleheader.\nThey're rare in Japanese pro baseball but common in Major League Baseball, which has many games. It's also because few American ballparks have roofs, so rainouts are frequent.\nSo that rainouts don't lead to more doubleheaders and wear out the players, they sometimes wait over 2 hours for the weather to clear even when it rains.\nA double score is when one team scores twice as many runs as the other, a double steal is when two runners steal at once, and a double play is when the defense gets two outs in one continuous play."
   },
   {
    "id": "qid20432/tex1/0",
    "ja": "日本のプロ野球ではあまり行われませんが、試合数が多いメジャーリーグではよくあります。",
-   "en": ""
+   "en": "They're rare in Japanese pro baseball but common in the Major Leagues, which have many games."
   },
   {
    "id": "qid20432/tqs1/0",
    "ja": "同日に、同じ球場、同じチームの組み合わせで、２試合行うことを何という？",
-   "en": ""
+   "en": "What's two games between the same teams on the same day called?"
   },
   {
    "id": "qid20433/data/2",
@@ -1698,42 +1698,42 @@
   {
    "id": "qid20433/tqst/0",
    "ja": "東京ドームで、打球が外野フェア地域の天井からぶら下がっている照明に当たった場合、どのような判定になるか。",
-   "en": ""
+   "en": "At Tokyo Dome, what's the ruling if a batted ball hits a light hanging from the ceiling over fair territory in the outfield?"
   },
   {
    "id": "qid20433/tans/0",
    "ja": "ホームラン",
-   "en": ""
+   "en": "Home run"
   },
   {
    "id": "qid20433/tans/1",
    "ja": "ファール",
-   "en": ""
+   "en": "Foul"
   },
   {
    "id": "qid20433/tans/2",
    "ja": "アウト",
-   "en": ""
+   "en": "Out"
   },
   {
    "id": "qid20433/tans/3",
    "ja": "ツーベースヒット",
-   "en": ""
+   "en": "Double"
   },
   {
    "id": "qid20433/texp/0",
    "ja": "野球では、使用する球場ごとに構造や条件などが異なる部分があり、統一ルールを適用するのが難しい場合、球場単位で特別ルールが設けられます。\n例えば、東京ドームの場合、天井に当たったフライはボールの落下地点でフェアかファールか判定され、直接捕球すればアウトになります。ただし、外野のフェア地域内にある照明やスピーカーなどの懸垂物に当たった場合はホームランとなります。",
-   "en": ""
+   "en": "In baseball, ballparks differ in structure and conditions, so where uniform rules are hard to apply, each ballpark sets special ground rules.\nFor example, at Tokyo Dome, a fly ball that hits the ceiling is ruled fair or foul by where it lands, and it's an out if caught directly. But if it hits a hanging object like a light or speaker over fair territory in the outfield, it's a home run."
   },
   {
    "id": "qid20433/tex1/0",
    "ja": "使用する球場単位で特別ルールが設けられる場合があります。",
-   "en": ""
+   "en": "Each ballpark sometimes sets its own special ground rules."
   },
   {
    "id": "qid20433/tqs1/0",
    "ja": "東京ドームで、打球が外野フェア地域の天井の照明に当たったら、どのような判定になる？",
-   "en": ""
+   "en": "At Tokyo Dome, what's the ruling if a ball hits an outfield ceiling light?"
   },
   {
    "id": "qid20434/data/2",
@@ -1743,7 +1743,7 @@
   {
    "id": "qid20434/tqst/0",
    "ja": "この音は、どの虫の鳴き声か。",
-   "en": ""
+   "en": "Which insect makes this sound?"
   },
   {
    "id": "qid20434/tans/0",
@@ -1753,37 +1753,37 @@
   {
    "id": "qid20434/tans/1",
    "ja": "スズムシ",
-   "en": ""
+   "en": "Bell cricket"
   },
   {
    "id": "qid20434/tans/2",
    "ja": "クツワムシ",
-   "en": ""
+   "en": "Kutsuwamushi katydid"
   },
   {
    "id": "qid20434/tans/3",
    "ja": "マツムシ",
-   "en": ""
+   "en": "Pine cricket"
   },
   {
    "id": "qid20434/tans/4",
    "ja": "ウマオイムシ",
-   "en": ""
+   "en": "Umaoi katydid"
   },
   {
    "id": "qid20434/texp/0",
    "ja": "スズムシは「リーン、リーン」と鳴きます。\nクツワムシは、はねをすり合わせて「ガチャガチャ」とにぎやかに鳴くため、別名ガチャガチャとも呼ばれます。\nマツムシは「チンチロリン」と美しく鳴き、鳴く虫の代表として古くから親しまれています。\nウマオイムシは「スイーッチョン」と澄んだ音色で鳴きます。",
-   "en": ""
+   "en": "The bell cricket chirps \"riin, riin.\"\nThe kutsuwamushi katydid rubs its wings to make a noisy \"gacha-gacha\" sound, so it's also nicknamed \"gachagacha.\"\nThe pine cricket sings a beautiful \"chin-chirorin,\" and has long been loved as a classic singing insect.\nThe umaoi katydid sings a clear \"suiitchon.\""
   },
   {
    "id": "qid20434/tex1/0",
    "ja": "この「リーン、リーン」という清らかな鳴き声は、スズムシのものです。",
-   "en": ""
+   "en": "This clear \"riin, riin\" is the song of the bell cricket."
   },
   {
    "id": "qid20434/tqs1/0",
    "ja": "これは、どの虫の鳴き声？",
-   "en": ""
+   "en": "Which insect makes this sound?"
   },
   {
    "id": "qid20435/data/2",
@@ -1833,7 +1833,7 @@
   {
    "id": "qid20436/tqst/0",
    "ja": "アメリカ合衆国大統領直属の政府機関「アメリカ中央情報局」をアルファベット３文字で何というか。",
-   "en": ""
+   "en": "What 3 letters stand for the US Central Intelligence Agency, a government agency reporting directly to the President?"
   },
   {
    "id": "qid20436/tans/0",
@@ -1853,17 +1853,17 @@
   {
    "id": "qid20436/texp/0",
    "ja": "CIA(Central Intelligence Agency)は、アメリカ中央情報局のことです。\n外交や国防政策の決定に必要な情報収集などを主要な任務とする大統領直属の政府機関です。\nなお、アメリカの連邦捜査局のことは、FBI(Federal Bureau of Investigation)といいます。犯罪捜査などを行うための組織でアメリカの司法省に属します。連邦法違反の犯罪を主に扱うので、州を越えて活動します。",
-   "en": ""
+   "en": "The CIA (Central Intelligence Agency) is the US government agency reporting directly to the President, whose main task is gathering intelligence needed for foreign and defense policy decisions.\nThe US Federal Bureau of Investigation is the FBI. It investigates crimes and belongs to the US Department of Justice. It mainly handles violations of federal law, so it works across state lines."
   },
   {
    "id": "qid20436/tex1/0",
    "ja": "CIAは、外交や国防政策の決定に必要な情報収集などを主要な任務とする、大統領直属の政府機関です。",
-   "en": ""
+   "en": "The CIA reports directly to the President and mainly gathers intelligence for foreign and defense policy."
   },
   {
    "id": "qid20436/tqs1/0",
    "ja": "「アメリカ中央情報局」をアルファベット３文字でいうと？",
-   "en": ""
+   "en": "What 3 letters stand for the Central Intelligence Agency?"
   },
   {
    "id": "qid20437/data/2",
@@ -1873,42 +1873,42 @@
   {
    "id": "qid20437/tqst/0",
    "ja": "欧米の伝統行事である「ハロウィーン」はいつか。\n次の中から選べ。",
-   "en": ""
+   "en": "When is Halloween, the traditional Western event?\nChoose from these."
   },
   {
    "id": "qid20437/tans/0",
    "ja": "<x>10月１日",
-   "en": ""
+   "en": "<x>October 1"
   },
   {
    "id": "qid20437/tans/1",
    "ja": "<o>10月31日",
-   "en": ""
+   "en": "<o>October 31"
   },
   {
    "id": "qid20437/tans/2",
    "ja": "<x>11月１日",
-   "en": ""
+   "en": "<x>November 1"
   },
   {
    "id": "qid20437/tans/3",
    "ja": "<x>11月30日",
-   "en": ""
+   "en": "<x>November 30"
   },
   {
    "id": "qid20437/texp/0",
    "ja": "ハロウィーンとは、万聖節(11月１日)の前夜祭にあたる10月31日に行われる欧米の伝統行事です。\nアイルランドでは10月最後の月曜日がハロウィーンの祝日になっています。また、この日に続く１週間は学校が休みとなり、「ハロウィーン休み」と呼ばれています。",
-   "en": ""
+   "en": "Halloween is a traditional Western event held on October 31, the eve of All Saints' Day (November 1).\nIn Ireland, the last Monday of October is a Halloween public holiday, and schools close for the following week, called the \"Halloween break.\""
   },
   {
    "id": "qid20437/tex1/0",
    "ja": "ハロウィーンは、万聖節(11月１日)の前夜祭にあたる10月31日に行われる伝統行事です。",
-   "en": ""
+   "en": "Halloween is held on October 31, the eve of All Saints' Day (November 1)."
   },
   {
    "id": "qid20437/tqs1/0",
    "ja": "「ハロウィーン」はいつ？",
-   "en": ""
+   "en": "When is Halloween?"
   },
   {
    "id": "qid20438/data/2",
@@ -1918,42 +1918,42 @@
   {
    "id": "qid20438/tqst/0",
    "ja": "回転寿司に関する記述として、正しいものはどれか。",
-   "en": ""
+   "en": "Which is true about conveyor-belt sushi?"
   },
   {
    "id": "qid20438/tans/0",
    "ja": "通常、回る寿司を皿ごと客が取る",
-   "en": ""
+   "en": "Customers usually take the sushi, plate and all"
   },
   {
    "id": "qid20438/tans/1",
    "ja": "日本にしか存在しない",
-   "en": ""
+   "en": "It only exists in Japan"
   },
   {
    "id": "qid20438/tans/2",
    "ja": "寿司以外の品が回ることはない",
-   "en": ""
+   "en": "Nothing but sushi goes around"
   },
   {
    "id": "qid20438/tans/3",
    "ja": "一般的に料金は時間制である",
-   "en": ""
+   "en": "You're usually charged by time"
   },
   {
    "id": "qid20438/texp/0",
    "ja": "回転寿司は、通常一皿いくらと値段が決まっています。\nメニューは寿司だけに限らず、みそ汁や吸い物、茶碗蒸しなどのほか、おつまみ類、サラダ、麺類、デザートなど、店によってさまざまなものがあります。\nまた、回転寿司は海外各地にも進出しています。",
-   "en": ""
+   "en": "At conveyor-belt sushi restaurants, each plate usually has a set price.\nThe menu isn't limited to sushi; depending on the restaurant, there's miso soup, clear soup, chawanmushi, snacks, salads, noodles, desserts, and more.\nConveyor-belt sushi has also spread to many places overseas."
   },
   {
    "id": "qid20438/tex1/0",
    "ja": "回転寿司店は、コンベア上を流れてくる寿司の皿を客自らが取る形態が一般的です。",
-   "en": ""
+   "en": "At conveyor-belt sushi, customers usually take the plates as they come along the conveyor themselves."
   },
   {
    "id": "qid20438/tqs1/0",
    "ja": "回転寿司について、正しいものはどれ？",
-   "en": ""
+   "en": "Which is true about conveyor-belt sushi?"
   },
   {
    "id": "qid20439/data/2",
@@ -1963,7 +1963,7 @@
   {
    "id": "qid20439/tqst/0",
    "ja": "「フローラル系の香り」とは、レモンやライムなどの柑橘類の香りのことである。",
-   "en": ""
+   "en": "A \"floral\" scent means the scent of citrus like lemon or lime."
   },
   {
    "id": "qid20439/tans/0",
@@ -1973,17 +1973,17 @@
   {
    "id": "qid20439/texp/0",
    "ja": "フローラル系の香りは、多くは花から抽出した優しく甘い香りのことをいいます。複数の花の香りをあわせたものが主流で、女性用の香水の半分以上は、フローラル系の香りです。\nまた、柑橘系の香りは、シトラス系といい、新鮮で軽い香りが特徴です。 \nそのほかには、みずみずしい若草のような香りのグリーン系や、中近東のスパイスや動物系香料を使ったオリエンタル系、澄み切った自然の香りが特徴のオゾン系などがあります。",
-   "en": ""
+   "en": "Floral scents are mostly gentle, sweet scents extracted from flowers. Blends of several flowers are the norm, and over half of women's perfumes are floral.\nCitrus scents are called \"citrus,\" and are fresh and light.\nOthers include \"green,\" fresh like young grass; \"oriental,\" using Middle Eastern spices and animal notes; and \"ozonic,\" with a clear, natural scent."
   },
   {
    "id": "qid20439/tex1/0",
    "ja": "フローラル系の香りは、多くは花から抽出した優しく甘い香りのことです。",
-   "en": ""
+   "en": "Floral scents are mostly gentle, sweet scents extracted from flowers."
   },
   {
    "id": "qid20439/tqs1/0",
    "ja": "「フローラル系の香り」とは、レモンやライムなどの柑橘類の香りのことである。",
-   "en": ""
+   "en": "A \"floral\" scent means the scent of citrus like lemon or lime."
   },
   {
    "id": "qid20440/data/2",
@@ -1993,37 +1993,37 @@
   {
    "id": "qid20440/tqst/0",
    "ja": "香水をつけるときの注意として、最も<red>適切でない</red>ものはどれか。",
-   "en": ""
+   "en": "Which is the <red>LEAST</red> appropriate way to wear perfume?"
   },
   {
    "id": "qid20440/tans/0",
    "ja": "香りに慣れたので、よく香るよう衣服のすそにたっぷりとつけた。",
-   "en": ""
+   "en": "I got used to it, so I put lots on my hem to smell it more."
   },
   {
    "id": "qid20440/tans/1",
    "ja": "手首の素肌に直接つけた。",
-   "en": ""
+   "en": "I put it directly on the bare skin of my wrist."
   },
   {
    "id": "qid20440/tans/2",
    "ja": "ハンカチに、染みにならないように控えめにつけた。",
-   "en": ""
+   "en": "I put a little on my handkerchief so it wouldn't stain."
   },
   {
    "id": "qid20440/texp/0",
    "ja": "香水は素肌に直接つけるのが一番よい方法です。代表的な場所は、首やうなじ、手首、ウエスト、ひざの裏などです。\n洋服のすそやハンカチにつける方法もありますが、染みにならないよう注意する必要があります。\nつけるときには、ほかの人に不快感を与えないよう十分注意しましょう。ほのかに香る程度につけるのが上品で、好感をもたれます。",
-   "en": ""
+   "en": "The best way to wear perfume is directly on bare skin. Typical spots are the neck, nape, wrists, waist, and backs of the knees.\nYou can also put it on a hem or handkerchief, but take care not to stain them.\nWhen putting it on, be careful not to make others uncomfortable. Wearing just a hint of scent is elegant and makes a good impression."
   },
   {
    "id": "qid20440/tex1/0",
    "ja": "ほのかに香る程度につけるのが、好感をもたれる秘訣です。",
-   "en": ""
+   "en": "The secret to a good impression is wearing just a hint of scent."
   },
   {
    "id": "qid20440/tqs1/0",
    "ja": "香水をつけるときの注意で、最も<red>適切でない</red>のはどれ？",
-   "en": ""
+   "en": "Which is the <red>LEAST</red> appropriate way to wear perfume?"
   },
   {
    "id": "qid20441/data/2",
@@ -2078,22 +2078,22 @@
   {
    "id": "qid20442/tqst/0",
    "ja": "囲碁において、先手の最初の一手として、正しいものは次のうちどれか。",
-   "en": ""
+   "en": "In go, which is a correct first move by the first player?"
   },
   {
    "id": "qid20442/texp/0",
    "ja": "囲碁は縦19本・横19本の線が直交した盤の、交点の部分に黒と白の碁石を交互に打ち、陣地を多くつくっていくゲームです。先手が黒石、後手が白石と決まっています。\n<img 1R>囲碁は古くから多くの人に親しまれたため、ここから生まれた慣用表現も多くあります。「一目置く」や、「だめ押し」、「傍目八目」、「定石」、「捨て石」などは囲碁に由来したことばです。",
-   "en": ""
+   "en": "Go is a game where players take turns placing black and white stones on the intersections of a board of 19 vertical and 19 horizontal lines, aiming to claim more territory. The first player always plays black, and the second white.\n<img 1R>Go has been loved by many people since ancient times, so many Japanese idioms come from it, like \"itchi oku\" (give a stone's handicap, i.e. defer to someone), \"dameoshi\" (make doubly sure), \"okame hachimoku\" (onlookers see more), \"joseki\" (standard practice), and \"sute-ishi\" (a sacrificed stone)."
   },
   {
    "id": "qid20442/tex1/0",
    "ja": "囲碁は、先手が黒の碁石を線が交わる所に置くところから始まります。",
-   "en": ""
+   "en": "Go begins with the first player placing a black stone where the lines cross."
   },
   {
    "id": "qid20442/tqs1/0",
    "ja": "囲碁の先手の一手として正しいのは？",
-   "en": ""
+   "en": "Which is a correct first move in go?"
   },
   {
    "id": "qid20443/data/2",
@@ -2103,42 +2103,42 @@
   {
    "id": "qid20443/tqst/0",
    "ja": "将棋において、桂馬の駒が動ける場所はどこか。",
-   "en": ""
+   "en": "In shogi, where can the knight (keima) move?"
   },
   {
    "id": "qid20443/tans/0",
    "ja": "A(二ます前の両隣)",
-   "en": ""
+   "en": "A(2 forward, 1 to either side)"
   },
   {
    "id": "qid20443/tans/1",
    "ja": "C(一ます前)",
-   "en": ""
+   "en": "C(1 forward)"
   },
   {
    "id": "qid20443/tans/2",
    "ja": "B(一ます前の両隣)",
-   "en": ""
+   "en": "B(1 forward, 1 to either side)"
   },
   {
    "id": "qid20443/tans/3",
    "ja": "D(両隣)",
-   "en": ""
+   "en": "D(1 to either side)"
   },
   {
    "id": "qid20443/texp/0",
    "ja": "「桂馬」は将棋の駒の中では、最も特殊な動きをする駒です。\n<img 1L>自分の位置から上に二ます進んだ位置から一ます右か左に進めます。\nこのとき、自分の前に駒があっても飛び越えて進めますが、後ろに戻ることはできません。\nまた、相手陣の三段目に入ると、裏返して成ることもでき、金と同じ動きになります。\nただし、二段以内に入った場合は、金に成らないと次の移動先がなくなるため必ず成らなければいけません。",
-   "en": ""
+   "en": "The knight (keima) moves in the most unusual way of all shogi pieces.\n<img 1L>It moves two squares up, then one square left or right.\nIt can jump over pieces in front of it, but it can't move backward.\nWhen it enters the third rank of the opponent's camp, it can be flipped over to promote, moving like a gold general.\nBut if it enters the last two ranks, it has nowhere to move next unless it promotes to gold, so it must promote."
   },
   {
    "id": "qid20443/tex1/0",
    "ja": "桂馬は、上に二ます進んだ位置から一ます右か左に進めます。",
-   "en": ""
+   "en": "The knight moves two squares up, then one square left or right."
   },
   {
    "id": "qid20443/tqs1/0",
    "ja": "この「桂馬」の動ける場所は？",
-   "en": ""
+   "en": "Where can this knight move?"
   },
   {
    "id": "qid20444/data/2",
@@ -2148,42 +2148,42 @@
   {
    "id": "qid20444/tqst/0",
    "ja": "将棋の「歩兵」の駒の裏は、次のうちどれか。",
-   "en": ""
+   "en": "Which of these is the back of the shogi pawn (fuhyo)?"
   },
   {
    "id": "qid20444/tans/0",
    "ja": "(「歩兵」の裏)",
-   "en": ""
+   "en": "(Back of the pawn)"
   },
   {
    "id": "qid20444/tans/1",
    "ja": "(「飛車」の裏)",
-   "en": ""
+   "en": "(Back of the rook)"
   },
   {
    "id": "qid20444/tans/2",
    "ja": "(「桂馬」の裏)",
-   "en": ""
+   "en": "(Back of the knight)"
   },
   {
    "id": "qid20444/tans/3",
    "ja": "(「角行」の裏)",
-   "en": ""
+   "en": "(Back of the bishop)"
   },
   {
    "id": "qid20444/texp/0",
    "ja": "「歩兵」は前方に一ますずつ進むことしかできませんが、「歩のない将棋は負け将棋」といわれるように、それをどう生かすかが戦略の鍵となります。\nさて、将棋のルールでは相手陣の三段目以内に入ると裏返して成ることができます。\n<img 1L>「香車」「桂馬」「銀」は、成ると「金」と同じ動き方ができます。したがって駒の裏には「金」と書かれています。\n<img 1L><img 1L>「飛車」と「角行」が成ると、自身の働きをもったまま「王」の動き方もできるようになります。「飛車」の裏には「龍王」や「龍」、「角行」の裏には「龍馬」や「馬」と書かれています。\n<img 1L>「歩兵」が成ると、「金」の動き方ができるようになります。「歩兵」の裏には、大抵の場合「と」のような文字が書かれています。そこから「ときん」と呼ばれることが多いのですが、このような文字が書かれている理由ははっきりしていません。\n代表的な説には、「金」の略字、「登」が「と」となった、「金」と同じ「コン・キン」と読む「今」をくずした字を当てた、などがあります。",
-   "en": ""
+   "en": "The pawn can only move forward one square at a time, but as the saying \"shogi without pawns is lost shogi\" goes, how you use it is key to strategy.\nUnder shogi rules, a piece can be flipped over to promote when it enters the opponent's last three ranks.\n<img 1L>The lance, knight, and silver move like a gold general when promoted, so the backs of these pieces say \"gold.\"\n<img 1L><img 1L>A promoted rook or bishop keeps its own moves and can also move like the king. The rook's back says \"dragon king\" or \"dragon,\" and the bishop's says \"dragon horse\" or \"horse.\"\n<img 1L>A promoted pawn moves like a gold general. Its back usually has a character like \"to,\" so it's often called \"tokin,\" but nobody's sure why.\nLeading theories say it's a cursive form of \"gold,\" that the character \"to\" came from another character read \"to,\" or that it's a stylized form of a character read \"kon/kin\" like \"gold.\""
   },
   {
    "id": "qid20444/tex1/0",
    "ja": "「歩兵」の駒の裏には、「と」のような文字が書かれています。",
-   "en": ""
+   "en": "The back of the pawn has a character like \"to.\""
   },
   {
    "id": "qid20444/tqs1/0",
    "ja": "「歩兵」の裏はどれ？",
-   "en": ""
+   "en": "Which is the back of the pawn?"
   },
   {
    "id": "qid20445/data/2",
@@ -2193,42 +2193,42 @@
   {
    "id": "qid20445/tqst/0",
    "ja": "チェスにおいて、「ポーン」と呼ばれる駒はどれか。",
-   "en": ""
+   "en": "In chess, which piece is the \"pawn\"?"
   },
   {
    "id": "qid20445/tans/0",
    "ja": "(ポーン)",
-   "en": ""
+   "en": "(Pawn)"
   },
   {
    "id": "qid20445/tans/1",
    "ja": "(キング)",
-   "en": ""
+   "en": "(King)"
   },
   {
    "id": "qid20445/tans/2",
    "ja": "(ナイト)",
-   "en": ""
+   "en": "(Knight)"
   },
   {
    "id": "qid20445/tans/3",
    "ja": "(ビショップ)",
-   "en": ""
+   "en": "(Bishop)"
   },
   {
    "id": "qid20445/texp/0",
    "ja": "<img 1R>チェスは、それぞれ動きが決まっている６種類の駒を、縦横８ますのボードの上で交互に一手ずつ動かしながら、相手のキングを先に追い詰めて逃げられない状態、チェックメイトにすれば勝ちとなるゲームです。ただし、ルール上引き分けになる場合もあります。また、将棋のように取った相手の駒を使うことはできません。\nチェスは将棋と同じように、インドのゲーム「チャトランガ」が起源だといわれています。８世紀から９世紀にかけてヨーロッパに伝わったチャトランガが、徐々に変化して現在のチェスが生まれたと考えられています。\n世界中に愛好家がおり、国際チェス連盟には160を超える国が加盟しています。",
-   "en": ""
+   "en": "<img 1R>Chess is a game where players take turns moving pieces of 6 kinds, each with set moves, on an 8x8 board, and the first to trap the opponent's king so it can't escape, checkmate, wins. Some situations are ruled a draw. Unlike shogi, you can't use captured pieces.\nChess, like shogi, is said to come from the Indian game \"chaturanga.\" Chaturanga is thought to have reached Europe in the 8th to 9th centuries and gradually changed into today's chess.\nIt has fans all over the world, and over 160 countries belong to the International Chess Federation."
   },
   {
    "id": "qid20445/tex1/0",
    "ja": "チェスには、それぞれ動きが決まっている６種類の駒があります。",
-   "en": ""
+   "en": "Chess has 6 kinds of pieces, each with set moves."
   },
   {
    "id": "qid20445/tqs1/0",
    "ja": "チェスで「ポーン」と呼ばれる駒はどれ？",
-   "en": ""
+   "en": "Which chess piece is the \"pawn\"?"
   },
   {
    "id": "qid20446/data/2",
@@ -2238,42 +2238,42 @@
   {
    "id": "qid20446/tqst/0",
    "ja": "トランプゲームの「ポーカー」のルールとして、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about the rules of poker?"
   },
   {
    "id": "qid20446/tans/0",
    "ja": "Ｋが最も強く、Ａが最も弱い",
-   "en": ""
+   "en": "K is highest and A is lowest"
   },
   {
    "id": "qid20446/tans/1",
    "ja": "手札は５枚である",
-   "en": ""
+   "en": "You hold 5 cards"
   },
   {
    "id": "qid20446/tans/2",
    "ja": "フルハウスという役がある",
-   "en": ""
+   "en": "There's a hand called a full house"
   },
   {
    "id": "qid20446/tans/3",
    "ja": "フラッシュがストレートより強い",
-   "en": ""
+   "en": "A flush beats a straight"
   },
   {
    "id": "qid20446/texp/0",
    "ja": "ポーカーは、トランプゲームの中でも心理的な駆け引きなどさまざまな要素が絡み合うゲームで、世界的に人気があります。\nその起源は、中世ペルシャのアスナスにあるという説が有力ですが、諸説あり、はっきりしたことはわかっていません。\n<img 1L>ポーカーの遊び方にはさまざまな種類がありますが、基本的には相手より強い役をつくったものが勝ちとなります。\n一般的なポーカーで使用される役は、強い順に、ロイヤルストレートフラッシュ、ストレートフラッシュ、フォーカード、フルハウス、フラッシュ、ストレート、スリーカード、ツーペア、ワンペア、ノーペアです。\n同じ強さの役の場合は、役を構成するカードのランクが高いほうが勝ちになります。それも同じ場合は役以外のカードのランクを比べます。\nなお、カードのランクはＡが一番高く、以下Ｋ、Ｑ、Ｊ、10の順で、２が一番低くなります。",
-   "en": ""
+   "en": "Poker is a card game that mixes many elements like psychological bluffing, and it's popular worldwide.\nThe leading theory is that it comes from as nas of medieval Persia, but there are other theories and nobody's sure.\n<img 1L>There are many ways to play poker, but basically whoever makes a stronger hand than the others wins.\nIn ordinary poker, the hands from strongest are: royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, one pair, and no pair.\nIf hands are equal, the one with higher-ranked cards wins. If those are equal too, the other cards are compared.\nCards rank with A highest, then K, Q, J, 10, and so on, with 2 lowest."
   },
   {
    "id": "qid20446/tex1/0",
    "ja": "カードのランクはＡが一番高く、以下Ｋ、Ｑ、Ｊ、10の順で、２が一番低くなります。",
-   "en": ""
+   "en": "Cards rank with A highest, then K, Q, J, 10, and so on, with 2 lowest."
   },
   {
    "id": "qid20446/tqs1/0",
    "ja": "「ポーカー」のルールとして、<red>間違っている</red>ものは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about poker rules?"
   },
   {
    "id": "qid20447/data/2",
@@ -2283,42 +2283,42 @@
   {
    "id": "qid20447/tqst/0",
    "ja": "集めた手札の数の合計が21以内で、相手より大きい数になっていれば勝ちとなるトランプゲームを何というか。",
-   "en": ""
+   "en": "What's the card game where you win if your cards total 21 or less and higher than your opponent's?"
   },
   {
    "id": "qid20447/tans/0",
    "ja": "ブラックジャック",
-   "en": ""
+   "en": "Blackjack"
   },
   {
    "id": "qid20447/tans/1",
    "ja": "７並べ",
-   "en": ""
+   "en": "Sevens"
   },
   {
    "id": "qid20447/tans/2",
    "ja": "大富豪",
-   "en": ""
+   "en": "Daifugo"
   },
   {
    "id": "qid20447/tans/3",
    "ja": "ページワン",
-   "en": ""
+   "en": "Page One"
   },
   {
    "id": "qid20447/texp/0",
    "ja": "ルールが簡単で勝負も早いので、世界中で人気が高いカードゲームが「ブラックジャック」です。\n手札の合計が21を超えないようにしながら、できるだけ高い数字をねらうゲームです。２～９のカードはその数字、10、Ｊ、Ｑ、Ｋはすべて10として数え、Ａは、１または11のどちらかを選択できます。\nゲームは、ディーラーとプレイヤーに分かれ、プレイヤーが複数いても勝負はディーラーとの１対１の勝負になります。\nディーラーはプレイヤーにカードを表向きで２枚ずつ配り、自分のカードは１枚目は表にし、２枚目は伏せておきます。プレイヤーは自分の手札をみて、カードをもう１枚引くヒットか、引かずにそのまま勝負するスタンドかを選びます。\n全プレイヤーがスタンドしたら、ディーラーは伏せていたカードをめくり、17以上になるまでカードを引きます。プレイヤーは手札が21以内で、ディーラーより大きい数になっていれば勝ちとなります。",
-   "en": ""
+   "en": "With simple rules and quick games, blackjack is a card game popular worldwide.\nYou aim for the highest total you can without going over 21. Cards 2 to 9 count as their number, 10, J, Q, and K all count as 10, and A counts as 1 or 11, your choice.\nPlayers split into the dealer and players, and even with several players, each plays one-on-one against the dealer.\nThe dealer deals each player 2 cards face up, and deals themselves one face up and one face down. Players look at their hands and choose to \"hit\" and draw another card or \"stand\" and play as they are.\nWhen all players have stood, the dealer flips their face-down card and draws until reaching 17 or more. Players win if their total is 21 or less and higher than the dealer's."
   },
   {
    "id": "qid20447/tex1/0",
    "ja": "ルールが簡単で勝負も早いので、世界中で人気が高いカードゲームです。",
-   "en": ""
+   "en": "With simple rules and quick games, it's a card game popular worldwide."
   },
   {
    "id": "qid20447/tqs1/0",
    "ja": "手札の数の合計が21以内で、相手より大きいと勝ちとなるトランプゲームは？",
-   "en": ""
+   "en": "What's the card game where you aim for 21 without going over?"
   },
   {
    "id": "qid20448/data/2",
@@ -2328,37 +2328,37 @@
   {
    "id": "qid20448/tqst/0",
    "ja": "トランプのカードで、スペードのエースのマークだけがクラブやハート・ダイヤよりも大きく描かれているのはなぜか。",
-   "en": ""
+   "en": "Why is only the ace of spades drawn bigger than the clubs, hearts, and diamonds?"
   },
   {
    "id": "qid20448/tans/0",
    "ja": "トランプに税金がかけられていたため",
-   "en": ""
+   "en": "Because playing cards were taxed"
   },
   {
    "id": "qid20448/tans/1",
    "ja": "貴族の細かな紋章が描かれていたため",
-   "en": ""
+   "en": "Because a noble's detailed crest was drawn"
   },
   {
    "id": "qid20448/tans/2",
    "ja": "イギリスの皇太子を意味しているため",
-   "en": ""
+   "en": "Because it stands for the British crown prince"
   },
   {
    "id": "qid20448/texp/0",
    "ja": "かつて、イギリス政府がトランプの流行に目をつけ、トランプに税金をかけはじめたとき、納税した証拠として政府が刷ったスペードのエースを製造会社に渡したり、スタンプを押したりしました。このカードは当時「デューティー・エース(税金のエース)」と呼ばれたそうです。\nマークが大きくなったのは、王冠のデザインや製造会社名を入れることが義務づけられたり、カードの偽造を防ぐためにデザインを複雑にしていったりしたためです。",
-   "en": ""
+   "en": "When the British government noticed the popularity of playing cards and began taxing them, it gave manufacturers government-printed aces of spades, or stamped them, as proof the tax had been paid. These cards were called \"duty aces.\"\nThe symbol grew bigger because including a crown design and the maker's name became mandatory, and the design was made more elaborate to prevent forgeries."
   },
   {
    "id": "qid20448/tex1/0",
    "ja": "スペードのエースのマークが大きいのは、イギリスでトランプに税金がかけられたことがきっかけです。",
-   "en": ""
+   "en": "The big ace of spades came about because playing cards were taxed in Britain."
   },
   {
    "id": "qid20448/tqs1/0",
    "ja": "スペードのエースのマークだけが大きい理由は？",
-   "en": ""
+   "en": "Why is only the ace of spades big?"
   },
   {
    "id": "qid20449/data/2",
@@ -2368,7 +2368,7 @@
   {
    "id": "qid20449/tqst/0",
    "ja": "トランプのカードのうち、「Ｋ」はキング、「Ｑ」はクイーンと呼ばれるが、「Ｊ」は一般的に何と呼ばれるか。",
-   "en": ""
+   "en": "In playing cards, \"K\" is called the King and \"Q\" the Queen. What's \"J\" generally called?"
   },
   {
    "id": "qid20449/tans/0",
@@ -2383,17 +2383,17 @@
   {
    "id": "qid20449/texp/0",
    "ja": "トランプは東洋で発祥しヨーロッパに持ち込まれて発展したといわれていますが、その起源についての定説はありません。\nトランプは52枚で一組のものが一般的ですが、現在でも、フランスやドイツでは32枚、イタリアでは40枚、スペインでは48枚で一組のものが市販されており、国や地域によって違いがあります。\nトランプには、四つのマークがあり、それぞれ、スペードは貴族、ハートは僧侶や聖職者、ダイヤは商人、クラブは農民を示しています。\nまた絵札のＫは王様、国王を、Ｑは女王、王妃を、Ｊは兵士などを表しています。\n日本には室町時代末に伝わりました。",
-   "en": ""
+   "en": "Playing cards are said to have started in the East and developed after being brought to Europe, but there's no settled theory on their origin.\nA deck of 52 is common, but decks of 32 in France and Germany, 40 in Italy, and 48 in Spain are still sold today, so they vary by country and region.\nThere are four suits: spades stand for nobles, hearts for priests and clergy, diamonds for merchants, and clubs for farmers.\nOf the face cards, K is the king, Q the queen, and J a soldier or similar.\nThey reached Japan at the end of the Muromachi period."
   },
   {
    "id": "qid20449/tex1/0",
    "ja": "「Ｊ」は、兵士などを表しています。",
-   "en": ""
+   "en": "\"J\" stands for a soldier or similar."
   },
   {
    "id": "qid20449/tqs1/0",
    "ja": "トランプの「Ｊ」は何と呼ぶ？",
-   "en": ""
+   "en": "What's the \"J\" card called?"
   },
   {
    "id": "qid20454/data/2",
@@ -2448,42 +2448,42 @@
   {
    "id": "qid20455/tqst/0",
    "ja": "寿司屋に行くときに、最も控えたほうがよいのは、次のうちどれか。",
-   "en": ""
+   "en": "When going to a sushi restaurant, which of these is best avoided?"
   },
   {
    "id": "qid20455/tans/0",
    "ja": "香水をつけていく",
-   "en": ""
+   "en": "Wearing perfume"
   },
   {
    "id": "qid20455/tans/1",
    "ja": "指輪をしていく",
-   "en": ""
+   "en": "Wearing a ring"
   },
   {
    "id": "qid20455/tans/2",
    "ja": "白い洋服を着ていく",
-   "en": ""
+   "en": "Wearing white clothes"
   },
   {
    "id": "qid20455/tans/3",
    "ja": "爪を伸ばしていく",
-   "en": ""
+   "en": "Having long nails"
   },
   {
    "id": "qid20455/texp/0",
    "ja": "食事は味だけでなくその香りもまた重要な要素です。強い香水をつけたり、たばこを吸ったりするのは、周りの人が食事を楽しむことの妨げとなり、マナーに反するといえましょう。\n特に寿司屋のカウンター席に座るような場合、ほかの客との距離が近いため注意が必要です。",
-   "en": ""
+   "en": "With food, aroma matters as much as taste. Wearing strong perfume or smoking keeps those around you from enjoying their meal and goes against good manners.\nTake special care when sitting at the counter of a sushi restaurant, where you're close to other customers."
   },
   {
    "id": "qid20455/tex1/0",
    "ja": "強い香りは周囲の迷惑になるので、控えたほうがよいでしょう。",
-   "en": ""
+   "en": "Strong scents bother those around you, so it's best to avoid them."
   },
   {
    "id": "qid20455/tqs1/0",
    "ja": "寿司屋に行くとき、控えたほうがよいのは？",
-   "en": ""
+   "en": "What's best avoided when going to a sushi restaurant?"
   },
   {
    "id": "qid20456/data/2",
@@ -2493,37 +2493,37 @@
   {
    "id": "qid20456/tqst/0",
    "ja": "寿司屋で値段が「時価」と書いてある場合、どのようなことを意味しているか。",
-   "en": ""
+   "en": "At a sushi restaurant, what does it mean when a price says \"market price\"?"
   },
   {
    "id": "qid20456/tans/0",
    "ja": "仕入れ値によって値段が違うということ",
-   "en": ""
+   "en": "The price depends on what they paid"
   },
   {
    "id": "qid20456/tans/1",
    "ja": "常連かどうかによって値段が違うということ",
-   "en": ""
+   "en": "The price depends on whether you're a regular"
   },
   {
    "id": "qid20456/tans/2",
    "ja": "昼か夜かによって値段が違うということ",
-   "en": ""
+   "en": "The price depends on lunch or dinner"
   },
   {
    "id": "qid20456/texp/0",
    "ja": "寿司のネタにする魚介類は、漁獲量によって相場が変化するため、特に小規模店などは一定の利幅を確保するために時価を用いることがあります。\n希少価値が高く、相場の変動が激しいネタだけを時価としたり、すべてのネタを時価としたりしているなど、店によってさまざまです。\nまた、一部には、接待で利用されることが多いため、接待される側に気を遣わせないように値段を表示しないという理由もあるようです。",
-   "en": ""
+   "en": "The price of seafood used for sushi changes with the size of the catch, so small restaurants in particular sometimes use market prices to keep a steady margin.\nIt varies by restaurant: some use market price only for rare toppings with volatile prices, and some for all toppings.\nAlso, since some restaurants are often used for business entertaining, they reportedly don't show prices so the guests being entertained won't feel awkward."
   },
   {
    "id": "qid20456/tex1/0",
    "ja": "魚介類は漁獲量によって相場が変化するため、一定の利幅を確保するために時価を用いることがあります。",
-   "en": ""
+   "en": "Seafood prices change with the catch, so market prices are sometimes used to keep a steady margin."
   },
   {
    "id": "qid20456/tqs1/0",
    "ja": "寿司屋の「時価」は、どういう意味？",
-   "en": ""
+   "en": "What does \"market price\" mean at a sushi restaurant?"
   },
   {
    "id": "qid20457/data/2",
@@ -2533,42 +2533,42 @@
   {
    "id": "qid20457/tqst/0",
    "ja": "アボカド、カニかまぼこなどを巻くアメリカ生まれの寿司を何というか。",
-   "en": ""
+   "en": "What's the American-born sushi roll with avocado, imitation crab, and so on called?"
   },
   {
    "id": "qid20457/tans/0",
    "ja": "カリフォルニアロール",
-   "en": ""
+   "en": "California roll"
   },
   {
    "id": "qid20457/tans/1",
    "ja": "サンフランシスコロール",
-   "en": ""
+   "en": "San Francisco roll"
   },
   {
    "id": "qid20457/tans/2",
    "ja": "シアトルロール",
-   "en": ""
+   "en": "Seattle roll"
   },
   {
    "id": "qid20457/tans/3",
    "ja": "ニューヨークロール",
-   "en": ""
+   "en": "New York roll"
   },
   {
    "id": "qid20457/texp/0",
    "ja": "カリフォルニアロールは、その名の通りアメリカは西海岸、カリフォルニアで1960年代初めに考案された巻き寿司のことをいいます。\n<img 1L>具材にはアボカドとカニかまぼこなどを用い、海苔を外巻きにせず内側に巻き込みます。また、外側に露出したシャリの部分には、トビコなどの魚卵や白ゴマをまぶすのが一般的な作り方です。",
-   "en": ""
+   "en": "The California roll, as the name says, is a sushi roll devised in the early 1960s in California, on America's West Coast.\n<img 1L>It's filled with avocado, imitation crab, and so on, with the nori rolled inside instead of outside. The rice on the outside is usually coated with fish roe like tobiko, or white sesame."
   },
   {
    "id": "qid20457/tex1/0",
    "ja": "カリフォルニアロールは、海苔を外巻きにせず内側に巻き込むのが特徴です。",
-   "en": ""
+   "en": "The California roll is known for having the nori rolled inside instead of outside."
   },
   {
    "id": "qid20457/tqs1/0",
    "ja": "アボカド、カニかまぼこなどを巻く寿司は？",
-   "en": ""
+   "en": "What's the sushi roll with avocado and imitation crab called?"
   },
   {
    "id": "qid20458/data/2",
@@ -2623,42 +2623,42 @@
   {
    "id": "qid20459/tqst/0",
    "ja": "寿司の食べ方に関するマナーについて、次の文章のうち正しいものはどれか。",
-   "en": ""
+   "en": "Which statement about manners for eating sushi is correct?"
   },
   {
    "id": "qid20459/tans/0",
    "ja": "<x>箸で食べるのはマナー違反",
-   "en": ""
+   "en": "<x>Eating with chopsticks is bad manners"
   },
   {
    "id": "qid20459/tans/1",
    "ja": "<x>手で食べるのはマナー違反",
-   "en": ""
+   "en": "<x>Eating with your hands is bad manners"
   },
   {
    "id": "qid20459/tans/2",
    "ja": "<o>箸でも手でも好きなほうでよい",
-   "en": ""
+   "en": "<o>Chopsticks or hands, whichever you like"
   },
   {
    "id": "qid20459/tans/3",
    "ja": "<x>箸でも手でもマナー違反",
-   "en": ""
+   "en": "<x>Both chopsticks and hands are bad manners"
   },
   {
    "id": "qid20459/texp/0",
    "ja": "寿司の食べ方には、特に決まりはないので、箸を使っても指でつまんでも、自分の食べやすい方法でかまいません。\nただし、箸だとつまみそこねて、ネタを落としてしまったり、握りを崩してしまったりすることもあるので、箸でうまく食べる自信のない人は、指でつまんで食べるほうがいいかもしれません。",
-   "en": ""
+   "en": "There's no special rule for eating sushi, so use chopsticks or your fingers, whichever is easier for you.\nBut with chopsticks you might fumble and drop the topping or break the sushi apart, so if you're not confident with chopsticks, it may be better to eat with your fingers."
   },
   {
    "id": "qid20459/tex1/0",
    "ja": "寿司の食べ方には、特に決まりはありません。",
-   "en": ""
+   "en": "There's no special rule for eating sushi."
   },
   {
    "id": "qid20459/tqs1/0",
    "ja": "寿司の食べ方で、正しいのは？",
-   "en": ""
+   "en": "Which is correct about eating sushi?"
   },
   {
    "id": "qid20460/data/2",
@@ -2668,37 +2668,37 @@
   {
    "id": "qid20460/tqst/0",
    "ja": "温泉の説明で「掛け流し」とはどういうことか。",
-   "en": ""
+   "en": "For hot springs, what does \"kakenagashi\" mean?"
   },
   {
    "id": "qid20460/tans/0",
    "ja": "ろ過、循環させず、湯を使い捨てにすること",
-   "en": ""
+   "en": "Water is used once, not filtered or recirculated"
   },
   {
    "id": "qid20460/tans/1",
    "ja": "高い場所から、常に滝のように流している湯のこと",
-   "en": ""
+   "en": "Water always pours down from high up like a waterfall"
   },
   {
    "id": "qid20460/tans/2",
    "ja": "湯船につかる前に、体に湯を掛けること",
-   "en": ""
+   "en": "Pouring water over yourself before getting in"
   },
   {
    "id": "qid20460/texp/0",
    "ja": "掛け流しとは、源泉の湯を浴槽に注ぎ入れ、あふれた湯をそのまま捨てる方法です。\n一方、循環式は浴槽の湯を回収し、ろ過・殺菌して再利用する方法です。湯量不足を解消し、清掃の手間も省けることから、温泉施設の７割前後が循環方式といわれています。",
-   "en": ""
+   "en": "Kakenagashi means pouring water from the hot spring source into the bath and letting the overflow drain away.\nRecirculating systems, on the other hand, collect the bathwater, filter and sterilize it, and reuse it. Since it solves water shortages and saves on cleaning, about 70% of hot spring facilities are said to use recirculation."
   },
   {
    "id": "qid20460/tex1/0",
    "ja": "掛け流しとは、湯を使いまわさない方法です。",
-   "en": ""
+   "en": "Kakenagashi means the water isn't reused."
   },
   {
    "id": "qid20460/tqs1/0",
    "ja": "温泉の説明で「掛け流し」とはどういうこと？",
-   "en": ""
+   "en": "What does \"kakenagashi\" mean for a hot spring?"
   },
   {
    "id": "qid20461/data/2",
@@ -2708,42 +2708,42 @@
   {
    "id": "qid20461/tqst/0",
    "ja": "「湯の花」の説明として正しいものは、次のうちどれか。",
-   "en": ""
+   "en": "Which correctly describes \"yunohana\" (hot spring flowers)?"
   },
   {
    "id": "qid20461/tans/0",
    "ja": "温泉の成分が固まったもの",
-   "en": ""
+   "en": "Solidified hot spring minerals"
   },
   {
    "id": "qid20461/tans/1",
    "ja": "温泉地に咲く黄色い花のこと",
-   "en": ""
+   "en": "Yellow flowers that bloom at hot springs"
   },
   {
    "id": "qid20461/tans/2",
    "ja": "「ミス草津温泉」の別名",
-   "en": ""
+   "en": "Another name for \"Miss Kusatsu Onsen\""
   },
   {
    "id": "qid20461/tans/3",
    "ja": "桜の花びらが温泉に散ること",
-   "en": ""
+   "en": "Cherry petals falling into a hot spring"
   },
   {
    "id": "qid20461/texp/0",
    "ja": "湯の花とは、高温の源泉が湧き口や樋を通って冷えていくときに、その成分が固体になって出てきたものです。\n<img 1L>温泉地では、湯の花を集めて包装したものが土産として人気で、家庭の風呂に溶かして手軽に温泉気分を楽しむことができます。\nただ、湯の花の中には硫黄や金属の硫化物を含むものがあり、風呂釜を傷めることがあるので注意が必要です。",
-   "en": ""
+   "en": "Yunohana are minerals from a hot spring that come out as solids as the hot water cools while flowing from the source or through channels.\n<img 1L>At hot spring resorts, packaged yunohana are popular souvenirs; dissolve them in your bath at home to easily enjoy a hot spring feel.\nBut some yunohana contain sulfur or metal sulfides that can damage bath boilers, so be careful."
   },
   {
    "id": "qid20461/tex1/0",
    "ja": "湯の花とは、温泉の成分が固まったものや、それからつくる入浴剤のことです。",
-   "en": ""
+   "en": "Yunohana are solidified hot spring minerals, or bath salts made from them."
   },
   {
    "id": "qid20461/tqs1/0",
    "ja": "「湯の花」はどれ？",
-   "en": ""
+   "en": "What are \"yunohana\"?"
   },
   {
    "id": "qid20462/data/2",
@@ -2753,42 +2753,42 @@
   {
    "id": "qid20462/tqst/0",
    "ja": "湯の花を採取するための施設のことを何というか。",
-   "en": ""
+   "en": "What's a facility for collecting yunohana called?"
   },
   {
    "id": "qid20462/tans/0",
    "ja": "湯畑",
-   "en": ""
+   "en": "Yubatake"
   },
   {
    "id": "qid20462/tans/1",
    "ja": "湯箱",
-   "en": ""
+   "en": "Yubako"
   },
   {
    "id": "qid20462/tans/2",
    "ja": "湯花壇",
-   "en": ""
+   "en": "Yu-kadan"
   },
   {
    "id": "qid20462/tans/3",
    "ja": "湯場",
-   "en": ""
+   "en": "Yuba"
   },
   {
    "id": "qid20462/texp/0",
    "ja": "湯畑とは、熱い源泉を引き込んで自然に冷ますことにより、湯の花を沈殿させ、それを採取するために設けられた場所のことです。\n草津温泉の中心部にあるものが有名です。",
-   "en": ""
+   "en": "A yubatake (\"hot water field\") is a place where hot spring water is channeled in and left to cool naturally, so the yunohana settle out and can be collected.\nThe one in the center of Kusatsu Onsen is famous."
   },
   {
    "id": "qid20462/tex1/0",
    "ja": "湯畑は、熱い源泉を引き込んで自然に冷ますことにより、湯の花を沈殿させる施設です。",
-   "en": ""
+   "en": "A yubatake channels in hot spring water and cools it naturally so the yunohana settle out."
   },
   {
    "id": "qid20462/tqs1/0",
    "ja": "湯の花を採取する施設は？",
-   "en": ""
+   "en": "What's the facility for collecting yunohana?"
   },
   {
    "id": "qid20463/data/2",
@@ -2798,22 +2798,22 @@
   {
    "id": "qid20463/tqst/0",
    "ja": "温泉場などで見られる「打たせ湯」は、次のうちどれか。",
-   "en": ""
+   "en": "Which of these is an \"utaseyu,\" seen at hot spring resorts?"
   },
   {
    "id": "qid20463/tans/0",
    "ja": "(打たせ湯)",
-   "en": ""
+   "en": "(Utaseyu)"
   },
   {
    "id": "qid20463/tans/1",
    "ja": "(湯畑)",
-   "en": ""
+   "en": "(Yubatake)"
   },
   {
    "id": "qid20463/tans/2",
    "ja": "(間欠泉)",
-   "en": ""
+   "en": "(Geyser)"
   },
   {
    "id": "qid20463/tans/3",
@@ -2823,17 +2823,17 @@
   {
    "id": "qid20463/texp/0",
    "ja": "打たせ湯は、高いところから滝のように落下させた湯を肩や腰に当て、マッサージ効果によって湯が当たった部分の血行促進を図る入浴法です。\n湯は頭部を避け、首すじや肩・腰・手足などに当てるようにしましょう。",
-   "en": ""
+   "en": "Utaseyu is a way of bathing where hot water falls from high up like a waterfall onto your shoulders and lower back, massaging them to boost circulation where it hits.\nAvoid your head; let it hit your neck, shoulders, lower back, arms, and legs."
   },
   {
    "id": "qid20463/tex1/0",
    "ja": "打たせ湯は、高いところから滝のように落下させた湯を肩や腰に当てる入浴法です。",
-   "en": ""
+   "en": "Utaseyu is bathing with hot water falling like a waterfall onto your shoulders and back."
   },
   {
    "id": "qid20463/tqs1/0",
    "ja": "「打たせ湯」は次のうちどれ？",
-   "en": ""
+   "en": "Which is an \"utaseyu\"?"
   },
   {
    "id": "qid20464/data/2",
@@ -2843,42 +2843,42 @@
   {
    "id": "qid20464/tqst/0",
    "ja": "松川、銀山、日光湯元、白骨などの温泉が有名な、卵の腐敗臭に似た特有のにおいをもつ湯はどれか。",
-   "en": ""
+   "en": "Which type of hot spring water, famous at Matsukawa, Ginzan, Nikko Yumoto, Shirahone, and elsewhere, has a distinctive smell like rotten eggs?"
   },
   {
    "id": "qid20464/tans/0",
    "ja": "硫黄泉",
-   "en": ""
+   "en": "Sulfur spring"
   },
   {
    "id": "qid20464/tans/1",
    "ja": "酸性泉",
-   "en": ""
+   "en": "Acidic spring"
   },
   {
    "id": "qid20464/tans/2",
    "ja": "炭酸水素塩泉",
-   "en": ""
+   "en": "Bicarbonate spring"
   },
   {
    "id": "qid20464/tans/3",
    "ja": "放射能泉",
-   "en": ""
+   "en": "Radioactive spring"
   },
   {
    "id": "qid20464/texp/0",
    "ja": "硫黄泉とは、温泉水１kg中に硫黄２㎎以上を含む泉質の温泉です。ゆで卵の腐ったような独特のにおいがするのが特徴です。婦人病や慢性の皮膚病、切り傷などに効くとされます。\n<img 1L>ただし、湯あたりを起こしやすく、肌への刺激も強いので注意が必要です。また、金属のアクセサリーなどを身につけて入浴すると、化学反応を起こす場合もあるので、注意しましょう。",
-   "en": ""
+   "en": "A sulfur spring is a hot spring with 2mg or more of sulfur per 1kg of water. It has a distinctive smell like rotten boiled eggs. It's said to be good for women's ailments, chronic skin diseases, and cuts.\n<img 1L>But it can easily make you feel faint and is harsh on the skin, so be careful. Bathing while wearing metal accessories can also cause a chemical reaction, so watch out."
   },
   {
    "id": "qid20464/tex1/0",
    "ja": "硫黄泉は、婦人病や慢性の皮膚病、切り傷などに効くとされます。",
-   "en": ""
+   "en": "Sulfur springs are said to be good for women's ailments, chronic skin diseases, and cuts."
   },
   {
    "id": "qid20464/tqs1/0",
    "ja": "卵の腐敗臭に似た特有のにおいをもつ湯はどれ？",
-   "en": ""
+   "en": "Which hot spring water smells like rotten eggs?"
   },
   {
    "id": "qid20465/data/2",
@@ -2888,42 +2888,42 @@
   {
    "id": "qid20465/tqst/0",
    "ja": "日本旅館で、部屋ごとに客の世話をする役割の人を何と呼ぶか。",
-   "en": ""
+   "en": "At a Japanese ryokan inn, what's the person who looks after the guests in each room called?"
   },
   {
    "id": "qid20465/tans/0",
    "ja": "仲居",
-   "en": ""
+   "en": "Nakai"
   },
   {
    "id": "qid20465/tans/1",
    "ja": "女将",
-   "en": ""
+   "en": "Okami"
   },
   {
    "id": "qid20465/tans/2",
    "ja": "番頭",
-   "en": ""
+   "en": "Banto"
   },
   {
    "id": "qid20465/tans/3",
    "ja": "板前",
-   "en": ""
+   "en": "Itamae"
   },
   {
    "id": "qid20465/texp/0",
    "ja": "旅館などで、部屋ごとに食事を運んだり、接待したりする人のことを仲居といいます。\nまた女将とは、その旅館の女性の責任者のことをいいます。経営者の妻や、女性経営者をさすことが多く、宿泊客へのサービスや営業において、大切な役割を担っています。\nどちらも和服姿で接客することが多いようです。",
-   "en": ""
+   "en": "At ryokan and the like, the person who brings meals to each room and serves the guests is called a nakai.\nThe okami is the woman in charge of the ryokan. It's often the owner's wife or a female owner, and she plays an important role in guest service and the business.\nBoth often serve guests in kimono."
   },
   {
    "id": "qid20465/tex1/0",
    "ja": "部屋ごとに食事を運んだり、接待をしたりするのは仲居です。",
-   "en": ""
+   "en": "The nakai brings meals to each room and serves the guests."
   },
   {
    "id": "qid20465/tqs1/0",
    "ja": "日本旅館で、部屋ごとに客の世話をする役割の人を何と呼ぶ？",
-   "en": ""
+   "en": "What's the person who looks after each room at a ryokan called?"
   },
   {
    "id": "qid20466/data/2",
@@ -2933,7 +2933,7 @@
   {
    "id": "qid20466/tqst/0",
    "ja": "大人一人分の映画の鑑賞料金は、一般的な映画館では通常いくらか。",
-   "en": ""
+   "en": "At an ordinary Japanese movie theater, what does one adult ticket usually cost?"
   },
   {
    "id": "qid20466/tans/0",
@@ -2948,27 +2948,27 @@
   {
    "id": "qid20466/tans/2",
    "ja": "<o>1800円",
-   "en": ""
+   "en": "<o>1,800 yen"
   },
   {
    "id": "qid20466/tans/3",
    "ja": "<x>2000円",
-   "en": ""
+   "en": "<x>2,000 yen"
   },
   {
    "id": "qid20466/texp/0",
    "ja": "ほとんどの映画館で大人一人の正規料金は、1800円ですが、映画を見る人を増やそうと、さまざまな割引サービスが設けられています。(2008年現在)\n映画ファン感謝デー(毎月一日)などの特定日、レディースデー、メンズデーなどの特定曜日の割引や、平日午前や夜の一定時間以降など時間帯による割引、60歳以上の人に適用されるシルバー割引などがあります。\nいずれも、実施しているかどうか、事前に映画館に確認したほうがよいでしょう。",
-   "en": ""
+   "en": "At most theaters the regular adult price is 1,800 yen, but there are all kinds of discounts to get more people watching films. (As of 2008)\nThere are discounts on certain days, like Movie Fan Appreciation Day (the 1st of every month), on certain weekdays, like Ladies' Day and Men's Day, at certain times, like weekday mornings and late evenings, and a senior discount for those 60 and over.\nCheck with the theater beforehand whether they offer them."
   },
   {
    "id": "qid20466/tex1/0",
    "ja": "ほとんどの映画館で1800円ですが、映画を見る人を増やそうと、さまざまな割引サービスが設けられています。",
-   "en": ""
+   "en": "It's 1,800 yen at most theaters, but there are all kinds of discounts to get more people watching films."
   },
   {
    "id": "qid20466/tqs1/0",
    "ja": "映画の鑑賞チケット大人一人分の値段は通常いくら？",
-   "en": ""
+   "en": "What does one adult movie ticket usually cost?"
   },
   {
    "id": "qid20468/data/2",
@@ -2978,37 +2978,37 @@
   {
    "id": "qid20468/tqst/0",
    "ja": "映画料金の割引の一つ「夫婦50割引」とは、どのようなものか。",
-   "en": ""
+   "en": "What's the Japanese movie discount called the \"Couple 50 discount\"?"
   },
   {
    "id": "qid20468/tans/0",
    "ja": "夫婦のどちらかが50歳以上なら、映画料金が二人で2000円になる",
-   "en": ""
+   "en": "If either spouse is 50+, both get in for 2,000 yen"
   },
   {
    "id": "qid20468/tans/1",
    "ja": "夫婦で映画を見ると、二人とも50％割引になる",
-   "en": ""
+   "en": "Married couples get 50% off each"
   },
   {
    "id": "qid20468/tans/2",
    "ja": "夫婦の年齢を足して50歳以上なら、飲み物や食べ物が半額になる",
-   "en": ""
+   "en": "If the couple's ages add up to 50+, snacks are half price"
   },
   {
    "id": "qid20468/texp/0",
    "ja": "「夫婦50割引」とは、夫婦のどちらかが50歳以上なら、映画料金が二人で2000円になるという割引のことです。もともと期間限定のキャンペーンでしたが好評だったため、期間終了後も多くの映画館で継続されています。\n該当する方は、利用する映画館に、このサービスの有無を確認してみるといいでしょう。なお、利用にあたっては、年齢を確認することができる身分証明書を見せる必要があります。\nこのほか現在は、高校生３人以上なら一人1000円という「高校生友情プライス」などのキャンペーンも行われています。",
-   "en": ""
+   "en": "The \"Couple 50 discount\" lets a married couple see a movie for 2,000 yen for two if either of them is 50 or older. It began as a limited-time campaign, but it was so popular that many theaters kept it after it ended.\nIf it applies to you, check whether your theater offers it. You'll need to show ID that proves your age.\nThere are other campaigns now too, like the \"high school friendship price,\" 1,000 yen each for groups of 3 or more high school students."
   },
   {
    "id": "qid20468/tex1/0",
    "ja": "利用にあたっては、年齢を確認することができる身分証明書を見せる必要があります。",
-   "en": ""
+   "en": "You'll need to show ID that proves your age."
   },
   {
    "id": "qid20468/tqs1/0",
    "ja": "「夫婦50割引」は、どんなもの？",
-   "en": ""
+   "en": "What's the \"Couple 50 discount\"?"
   },
   {
    "id": "qid20469/data/2",
@@ -3018,37 +3018,37 @@
   {
    "id": "qid20469/tqst/0",
    "ja": "映画の試写会の説明として<red>間違っている</red>ものは、次のうちどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about movie preview screenings?"
   },
   {
    "id": "qid20469/tans/0",
    "ja": "<x>一般公開前に上映される",
-   "en": ""
+   "en": "<x>They're shown before general release"
   },
   {
    "id": "qid20469/tans/1",
    "ja": "<o>試写会をすることが義務づけられている",
-   "en": ""
+   "en": "<o>They're required by law"
   },
   {
    "id": "qid20469/tans/2",
    "ja": "<x>当日まで上映される作品名が明かされない場合もある",
-   "en": ""
+   "en": "<x>Sometimes the title isn't revealed until the day"
   },
   {
    "id": "qid20469/texp/0",
    "ja": "試写会とは、映画配給会社などによって、映画の一般公開前に行われる上映会のことです。\nマスコミや関係者向けの小規模なものから、一般公募の大規模なものまでその規模はさまざまです。\n一般的には、インターネットやハガキなどで応募し、当たると無料で招待される仕組みとなっています。当日までタイトルが明かされない場合もあります。\n映画の興行側にとっては、公開前に観客の反応を試したり、マスコミで紹介してもらったりするための場でもあります。",
-   "en": ""
+   "en": "A preview screening is a showing held by the film distributor or others before a film's general release.\nThey range from small ones for the press and industry to large ones open to the public.\nUsually you apply online or by postcard, and if you win, you're invited for free. Sometimes the title isn't revealed until the day.\nFor the film's promoters, they're also a chance to test audience reactions before release and get press coverage."
   },
   {
    "id": "qid20469/tex1/0",
    "ja": "試写会は、映画の一般公開前に行われる上映会ですが、行われない場合もあります。",
-   "en": ""
+   "en": "Preview screenings are held before a film's general release, but not every film has one."
   },
   {
    "id": "qid20469/tqs1/0",
    "ja": "映画の試写会の説明として<red>間違っている</red>ものは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about preview screenings?"
   },
   {
    "id": "qid20470/data/2",
@@ -3103,37 +3103,37 @@
   {
    "id": "qid20471/tqst/0",
    "ja": "次のうち、経済産業省の業態分類による、コンビニエンスストアの定義に当てはまるものはどれか。",
-   "en": ""
+   "en": "Which fits the definition of a convenience store under the Japanese Ministry of Economy's business classification?"
   },
   {
    "id": "qid20471/tans/0",
    "ja": "営業時間が15時間である",
-   "en": ""
+   "en": "Open 15 hours a day"
   },
   {
    "id": "qid20471/tans/1",
    "ja": "飲食料品を扱っていない",
-   "en": ""
+   "en": "Doesn't sell food or drink"
   },
   {
    "id": "qid20471/tans/2",
    "ja": "売り場面積が500ｍ<sup>2</sup>である",
-   "en": ""
+   "en": "Has 500m<sup>2</sup> of floor space"
   },
   {
    "id": "qid20471/texp/0",
    "ja": "経済産業省が出している、商業統計のための各産業の定義一覧「業態分類表」によれば、コンビニエンスストアとは、飲食料品を扱っていること、売場面積が30ｍ<sup>2</sup>以上250ｍ<sup>2</sup>未満、営業時間が14時間以上または終日営業であるもの、と定義されています。",
-   "en": ""
+   "en": "According to the Ministry of Economy, Trade and Industry's \"business type classification,\" its list of industry definitions for commercial statistics, a convenience store sells food and drink, has 30m<sup>2</sup> to under 250m<sup>2</sup> of floor space, and is open 14 hours or more a day or around the clock."
   },
   {
    "id": "qid20471/tex1/0",
    "ja": "「業態分類表」によれば、最低限の営業時間は14時間です。",
-   "en": ""
+   "en": "According to the \"business type classification,\" the minimum opening hours are 14."
   },
   {
    "id": "qid20471/tqs1/0",
    "ja": "コンビニエンスストアの定義に当てはまるのは？",
-   "en": ""
+   "en": "Which fits the definition of a convenience store?"
   },
   {
    "id": "qid20473/data/2",
@@ -3143,7 +3143,7 @@
   {
    "id": "qid20473/tqst/0",
    "ja": "東京都庁内には、コンビニエンスストアがある。",
-   "en": ""
+   "en": "There's a convenience store inside the Tokyo Metropolitan Government building."
   },
   {
    "id": "qid20473/tans/0",
@@ -3153,17 +3153,17 @@
   {
    "id": "qid20473/texp/0",
    "ja": "近年、役所の庁舎内や病院、学校など公共施設内へのコンビニエンスストアの出店が増えつつあります。\n市役所への出店事例としては福岡市役所、大分市役所、大阪市役所などがあり、そのほか、外務省、東京都庁、東京高等裁判所、大阪府警などにも出店されています。",
-   "en": ""
+   "en": "In recent years, more convenience stores have been opening inside public facilities like government offices, hospitals, and schools.\nExamples at city halls include Fukuoka, Oita, and Osaka City Hall, and there are also stores in the Ministry of Foreign Affairs, the Tokyo Metropolitan Government building, the Tokyo High Court, the Osaka Prefectural Police, and more."
   },
   {
    "id": "qid20473/tex1/0",
    "ja": "近年、公共施設内へのコンビニの出店が増えつつあります。",
-   "en": ""
+   "en": "In recent years, more convenience stores have been opening inside public facilities."
   },
   {
    "id": "qid20473/tqs1/0",
    "ja": "東京都庁内には、コンビニエンスストアがある。",
-   "en": ""
+   "en": "There's a convenience store inside the Tokyo Metropolitan Government building."
   },
   {
    "id": "qid20475/data/2",
@@ -3173,42 +3173,42 @@
   {
    "id": "qid20475/tqst/0",
    "ja": "コンビニエンスストアのおでんが、一年で最も売れるのは、いつごろか。",
-   "en": ""
+   "en": "When of the year does convenience store oden sell best?"
   },
   {
    "id": "qid20475/tans/0",
    "ja": "<o>９月～10月",
-   "en": ""
+   "en": "<o>September-October"
   },
   {
    "id": "qid20475/tans/1",
    "ja": "<x>11月～12月",
-   "en": ""
+   "en": "<x>November-December"
   },
   {
    "id": "qid20475/tans/2",
    "ja": "<x>１月～２月",
-   "en": ""
+   "en": "<x>January-February"
   },
   {
    "id": "qid20475/tans/3",
    "ja": "<x>３月～４月",
-   "en": ""
+   "en": "<x>March-April"
   },
   {
    "id": "qid20475/texp/0",
    "ja": "一年中で一番おでんが売れるのは、気温が低い冬場ではなく、日によって気温の差が激しい９月から10月ごろだそうです。\nこのころは、30℃近くの残暑の日があったかと思うと、秋風が吹き25℃を下回るようなこともあります。この急激な気温の低下が、人に「寒くなった」と感じさせます。そのため、これまでとは違う何か温かいものが欲しいと思うようになり、おでんが売れる、というわけです。\nちなみにおでんの「つゆ」ですが、コンビニエンスストアでは、それぞれの地域の好みや特色を活かして味付けを変えているそうです。",
-   "en": ""
+   "en": "Oden sells best not in cold winter but around September and October, when temperatures swing sharply day to day.\nAt that time, one day may be lingering summer heat near 30°C, and the next an autumn breeze below 25°C. This sudden drop makes people feel \"it's gotten cold,\" so they start wanting something warm, and oden sells.\nConvenience stores reportedly adjust the flavor of their oden broth to suit local tastes."
   },
   {
    "id": "qid20475/tex1/0",
    "ja": "急激な気温の低下で、何か温かいものが食べたくなり、おでんが売れるようです。",
-   "en": ""
+   "en": "A sudden drop in temperature makes people want something warm, so oden sells."
   },
   {
    "id": "qid20475/tqs1/0",
    "ja": "コンビニエンスストアのおでんが、一年で最も売れるのは、いつごろ？",
-   "en": ""
+   "en": "When does convenience store oden sell best?"
   },
   {
    "id": "qid20476/data/2",
@@ -3218,37 +3218,37 @@
   {
    "id": "qid20476/tqst/0",
    "ja": "コンビニエンスストアで使える電子マネーのチャージ(入金)の説明のうち、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about charging (topping up) e-money used at Japanese convenience stores?"
   },
   {
    "id": "qid20476/tans/0",
    "ja": "チャージするときには必ず現金が必要となる",
-   "en": ""
+   "en": "You always need cash to charge it"
   },
   {
    "id": "qid20476/tans/1",
    "ja": "携帯電話にチャージして使うことができる",
-   "en": ""
+   "en": "You can charge it on your cell phone"
   },
   {
    "id": "qid20476/tans/2",
    "ja": "鉄道会社のカードにチャージして使うことができる",
-   "en": ""
+   "en": "You can charge it on a railway card"
   },
   {
    "id": "qid20476/texp/0",
    "ja": "チャージとは、電子マネーに入金して、利用できる金額をあらかじめ設定することをいいます。\n入金機や店頭で現金を入金するやり方が一般的ですが、クレジットカードからチャージすることもできます。つまり後払いが可能というわけです。\nまた登録してあるクレジットカードから、パソコンや携帯電話を通じてチャージできるものもあります。",
-   "en": ""
+   "en": "Charging means loading money onto e-money to set the amount you can spend.\nPutting in cash at a machine or the register is usual, but you can also charge from a credit card, so you can pay later.\nSome can also be charged from a registered credit card via a computer or cell phone."
   },
   {
    "id": "qid20476/tex1/0",
    "ja": "クレジットカードからチャージすることもできます。つまり後払いが可能というわけです。",
-   "en": ""
+   "en": "You can also charge from a credit card, so you can pay later."
   },
   {
    "id": "qid20476/tqs1/0",
    "ja": "コンビニで使える電子マネーのチャージの説明のうち、<red>間違っている</red>ものはどれ？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about charging e-money?"
   },
   {
    "id": "qid20477/data/2",
@@ -3258,37 +3258,37 @@
   {
    "id": "qid20477/tqst/0",
    "ja": "コーヒーの一種「エスプレッソ」とは何のことか。",
-   "en": ""
+   "en": "What's the type of coffee called \"espresso\"?"
   },
   {
    "id": "qid20477/tans/0",
    "ja": "専用の器具を用いていれる濃い味のコーヒー",
-   "en": ""
+   "en": "Strong coffee made with a special machine"
   },
   {
    "id": "qid20477/tans/1",
    "ja": "ドリップコーヒーに比べてカフェイン含有量が多いコーヒー",
-   "en": ""
+   "en": "Coffee with more caffeine than drip coffee"
   },
   {
    "id": "qid20477/tans/2",
    "ja": "ゆっくりお湯を注いで抽出するコーヒー",
-   "en": ""
+   "en": "Coffee brewed by slowly pouring hot water"
   },
   {
    "id": "qid20477/texp/0",
    "ja": "エスプレッソとは、細かく挽いた深煎りのコーヒー豆に、専用の器具を用いて蒸気の圧力で一気に熱湯を通していれる、濃い味のコーヒーのことです。\n<img 1L>味が濃いので一杯の量は少なく、普通のコーヒーカップの半分ほどの大きさのデミタスカップで飲みます。\nエスプレッソ発祥の地イタリアでは、「カフェ(caffe)」といえば、エスプレッソのことをさします。",
-   "en": ""
+   "en": "Espresso is strong coffee made by forcing hot water through finely ground, dark-roasted beans with steam pressure, using a special machine.\n<img 1L>It's strong, so servings are small, drunk from a demitasse cup about half the size of a regular coffee cup.\nIn Italy, birthplace of espresso, \"caffe\" means espresso."
   },
   {
    "id": "qid20477/tex1/0",
    "ja": "エスプレッソは、細かく挽いた深煎りのコーヒー豆に、蒸気の圧力で一気に熱湯を通していれます。",
-   "en": ""
+   "en": "Espresso is made by forcing hot water through finely ground, dark-roasted beans with steam pressure."
   },
   {
    "id": "qid20477/tqs1/0",
    "ja": "「エスプレッソ」とは何のこと？",
-   "en": ""
+   "en": "What's \"espresso\"?"
   },
   {
    "id": "qid20478/data/2",
@@ -3298,42 +3298,42 @@
   {
    "id": "qid20478/tqst/0",
    "ja": "アメリカンコーヒーは薄味だが、それは本来どのような理由からか。",
-   "en": ""
+   "en": "\"American coffee\" in Japan is weak. Originally, why?"
   },
   {
    "id": "qid20478/tans/0",
    "ja": "浅炒りの豆を使うから",
-   "en": ""
+   "en": "It uses lightly roasted beans"
   },
   {
    "id": "qid20478/tans/1",
    "ja": "多めの湯で抽出するから",
-   "en": ""
+   "en": "It's brewed with more water"
   },
   {
    "id": "qid20478/tans/2",
    "ja": "薄味の種類の豆を使うから",
-   "en": ""
+   "en": "It uses a mild variety of bean"
   },
   {
    "id": "qid20478/tans/3",
    "ja": "濃くいれたコーヒーを薄めるから",
-   "en": ""
+   "en": "Strong coffee is watered down"
   },
   {
    "id": "qid20478/texp/0",
    "ja": "アメリカンコーヒーの味が薄いのは、浅炒りの豆でいれるためです。\nコーヒー豆の焙煎方法は、浅炒り、中炒り、深炒りの３段階に分けられます。一般的に、浅炒りは酸味と甘い香りが強く、深炒りになればなるほど酸味がなくなり、苦味と香ばしさが強くなります。\n浅炒りはアメリカンコーヒーに、中炒りは多く飲まれているレギュラーコーヒーに、深炒りはエスプレッソなどに用いられます。\nちなみに、アメリカンコーヒーということばは和製英語です。英語ではweak coffee、mild coffeeといいます。",
-   "en": ""
+   "en": "American coffee tastes weak because it's made with lightly roasted beans.\nRoasting falls into 3 levels: light, medium, and dark. Generally, light roasts have strong acidity and sweet aroma, and the darker the roast, the less acidic and the more bitter and toasty.\nLight roasts are used for American coffee, medium roasts for the regular coffee most people drink, and dark roasts for espresso and the like.\nThe term \"American coffee\" is Japanese-made English. In English, it's called weak coffee or mild coffee."
   },
   {
    "id": "qid20478/tex1/0",
    "ja": "アメリカンコーヒーの味の薄さは、浅炒りした豆によるものです。",
-   "en": ""
+   "en": "American coffee's weakness comes from lightly roasted beans."
   },
   {
    "id": "qid20478/tqs1/0",
    "ja": "アメリカンコーヒーが薄い理由は？",
-   "en": ""
+   "en": "Why is \"American coffee\" weak?"
   },
   {
    "id": "qid20479/data/2",
@@ -3343,37 +3343,37 @@
   {
    "id": "qid20479/tqst/0",
    "ja": "カプチーノとは本来どのようなコーヒーのことか。最もふさわしいものを選べ。",
-   "en": ""
+   "en": "What's a cappuccino originally? Choose the best answer."
   },
   {
    "id": "qid20479/tans/0",
    "ja": "泡立てた牛乳を加えたコーヒー",
-   "en": ""
+   "en": "Coffee with frothed milk added"
   },
   {
    "id": "qid20479/tans/1",
    "ja": "生クリームをうかべたコーヒー",
-   "en": ""
+   "en": "Coffee topped with whipped cream"
   },
   {
    "id": "qid20479/tans/2",
    "ja": "砂糖で甘くしたコーヒー",
-   "en": ""
+   "en": "Coffee sweetened with sugar"
   },
   {
    "id": "qid20479/texp/0",
    "ja": "カプチーノは、温めた牛乳をエスプレッソに加え、その上に泡立てた牛乳をのせた飲み物のことです。シナモンパウダーやココアパウダーを加えることもあります。\n<img 1L>同じエスプレッソを使ったカフェマキアートは、エスプレッソに泡立てた牛乳を少量たらしたものです。",
-   "en": ""
+   "en": "A cappuccino is espresso with steamed milk added and frothed milk on top. Cinnamon or cocoa powder is sometimes added.\n<img 1L>A caffe macchiato, also made with espresso, is espresso with a small dash of frothed milk."
   },
   {
    "id": "qid20479/tex1/0",
    "ja": "カプチーノは、温めた牛乳をエスプレッソに加え、その上に泡立てた牛乳をのせた飲み物のことです。",
-   "en": ""
+   "en": "A cappuccino is espresso with steamed milk added and frothed milk on top."
   },
   {
    "id": "qid20479/tqs1/0",
    "ja": "カプチーノとは本来どんなコーヒーのこと？",
-   "en": ""
+   "en": "What's a cappuccino originally?"
   },
   {
    "id": "qid20480/data/2",
@@ -3383,37 +3383,37 @@
   {
    "id": "qid20480/tqst/0",
    "ja": "この器具を何というか。",
-   "en": ""
+   "en": "What's this device called?"
   },
   {
    "id": "qid20480/tans/0",
    "ja": "コーヒーミル",
-   "en": ""
+   "en": "Coffee grinder"
   },
   {
    "id": "qid20480/tans/1",
    "ja": "コーヒーメーカー",
-   "en": ""
+   "en": "Coffee maker"
   },
   {
    "id": "qid20480/tans/2",
    "ja": "エスプレッソマシン",
-   "en": ""
+   "en": "Espresso machine"
   },
   {
    "id": "qid20480/tans/3",
    "ja": "デミタスカップ",
-   "en": ""
+   "en": "Demitasse cup"
   },
   {
    "id": "qid20480/texp/0",
    "ja": "コーヒーミルは、コーヒー豆を挽くための器具のことです。\nコーヒー豆は、一度挽いてしまうと空気に触れて酸化し風味が落ちてしまいます。香りや風味をより楽しむためにはコーヒーをいれる直前に豆を挽くのがよいでしょう。",
-   "en": ""
+   "en": "A coffee grinder is a device for grinding coffee beans.\nOnce coffee beans are ground, contact with air oxidizes them and the flavor fades. To enjoy the aroma and flavor more, grind the beans just before brewing."
   },
   {
    "id": "qid20480/tex1/0",
    "ja": "コーヒーミルは、コーヒー豆を挽くための器具です。",
-   "en": ""
+   "en": "A coffee grinder is a device for grinding coffee beans."
   },
   {
    "id": "qid20480/tqs1/0",
@@ -3428,42 +3428,42 @@
   {
    "id": "qid20481/tqst/0",
    "ja": "ブレンドコーヒーとは、どのようなコーヒーのことか。最もふさわしいものを選べ。",
-   "en": ""
+   "en": "What's \"blend coffee\"? Choose the best answer."
   },
   {
    "id": "qid20481/tans/0",
    "ja": "数種類のコーヒー豆を使ったもの",
-   "en": ""
+   "en": "Coffee using several kinds of beans"
   },
   {
    "id": "qid20481/tans/1",
    "ja": "砂糖を加えたもの",
-   "en": ""
+   "en": "Coffee with sugar added"
   },
   {
    "id": "qid20481/tans/2",
    "ja": "ミルクを加えたもの",
-   "en": ""
+   "en": "Coffee with milk added"
   },
   {
    "id": "qid20481/tans/3",
    "ja": "いれた後によく掻き混ぜたもの",
-   "en": ""
+   "en": "Coffee stirred well after brewing"
   },
   {
    "id": "qid20481/texp/0",
    "ja": "１種類のコーヒー豆を使うストレートコーヒーは、それぞれの品種の特徴を味わう楽しみがありますが、好みが分かれる場合があります。また天候などの影響で、収穫された豆の品質や味にばらつきが出ることもあります。\nそこで、数種類のコーヒー豆をバランスよく配合したのがブレンドコーヒーです。主となる品種を決めて、それに数種類の豆を配合するのが一般的です。",
-   "en": ""
+   "en": "Straight coffee, using one kind of bean, lets you enjoy each variety's character, but tastes differ. Weather and other factors can also make the quality and taste of the harvested beans uneven.\nSo blend coffee mixes several kinds of beans in good balance. Usually one main variety is chosen and several others are mixed in."
   },
   {
    "id": "qid20481/tex1/0",
    "ja": "数種類のコーヒー豆をバランスよく配合したのがブレンドコーヒーです。",
-   "en": ""
+   "en": "Blend coffee mixes several kinds of coffee beans in good balance."
   },
   {
    "id": "qid20481/tqs1/0",
    "ja": "ブレンドコーヒーは、どんなコーヒー？",
-   "en": ""
+   "en": "What's blend coffee?"
   },
   {
    "id": "qid20482/data/2",
@@ -3473,7 +3473,7 @@
   {
    "id": "qid20482/tqst/0",
    "ja": "独特な強いにおいが有名な、この伊豆諸島の特産物を何というか。",
-   "en": ""
+   "en": "What's this Izu Islands specialty, famous for its strong, distinctive smell, called?"
   },
   {
    "id": "qid20482/tans/0",
@@ -3493,17 +3493,17 @@
   {
    "id": "qid20482/texp/0",
    "ja": "くさやとは、ムロアジやトビウオなどを開きにして、くさや汁につけてから干した干物です。\nくさや汁とは、干物をつくるときに繰り返して使う塩水の中に魚の成分が溶け込み、微生物の作用によって独特の臭気と風味をもつようになったものです。熟成には長い年月がかかるため大切に扱われています。\n伊豆諸島の特産物で、主に酒の肴として食べられています。",
-   "en": ""
+   "en": "Kusaya is dried fish made by butterflying fish like round scad or flying fish, soaking them in kusaya brine, then drying them.\nKusaya brine is the salt water used again and again to make the dried fish; fish components dissolve into it, and microbes give it its distinctive smell and flavor. It takes many years to mature, so it's treasured.\nIt's a specialty of the Izu Islands, mainly eaten as a snack with drinks."
   },
   {
    "id": "qid20482/tex1/0",
    "ja": "くさやは伊豆諸島の特産物で、主に酒の肴として食べられています。",
-   "en": ""
+   "en": "Kusaya is a specialty of the Izu Islands, mainly eaten as a snack with drinks."
   },
   {
    "id": "qid20482/tqs1/0",
    "ja": "この伊豆諸島の特産物は？",
-   "en": ""
+   "en": "What's this Izu Islands specialty?"
   },
   {
    "id": "qid20483/data/2",
@@ -3513,7 +3513,7 @@
   {
    "id": "qid20483/tqst/0",
    "ja": "日本三大珍味の一つともいわれる「このわた」は、何のはらわたを塩辛にしたものか。",
-   "en": ""
+   "en": "\"Konowata,\" said to be one of Japan's three great delicacies, is salted guts of what?"
   },
   {
    "id": "qid20483/tans/0",
@@ -3528,27 +3528,27 @@
   {
    "id": "qid20483/tans/2",
    "ja": "タコ",
-   "en": ""
+   "en": "Octopus"
   },
   {
    "id": "qid20483/tans/3",
    "ja": "サザエ",
-   "en": ""
+   "en": "Turban shell"
   },
   {
    "id": "qid20483/texp/0",
    "ja": "「このわた」とは、ナマコ(海鼠)の腸管でつくった塩辛のことで、漢字では「海鼠腸」と書きます。\n１匹のナマコに腸は１本だけなので大変貴重で、酒の肴として珍重されていますが、中でも琥珀色のものが上等とされています。",
-   "en": ""
+   "en": "Konowata is shiokara made from the intestines of the sea cucumber, written in kanji as \"sea cucumber guts.\"\nEach sea cucumber has only one intestine, so it's very precious and prized as a snack with drinks; amber-colored ones are considered the best."
   },
   {
    "id": "qid20483/tex1/0",
    "ja": "「このわた」はナマコのはらわたの塩辛です。",
-   "en": ""
+   "en": "Konowata is salted sea cucumber guts."
   },
   {
    "id": "qid20483/tqs1/0",
    "ja": "「このわた」は、何のはらわたの塩辛？",
-   "en": ""
+   "en": "Konowata is salted guts of what?"
   },
   {
    "id": "qid20484/data/2",
@@ -3558,42 +3558,42 @@
   {
    "id": "qid20484/tqst/0",
    "ja": "珍味「くちこ」はどれか。",
-   "en": ""
+   "en": "Which of these is the delicacy \"kuchiko\"?"
   },
   {
    "id": "qid20484/tans/0",
    "ja": "(くちこ)",
-   "en": ""
+   "en": "(Kuchiko)"
   },
   {
    "id": "qid20484/tans/1",
    "ja": "(スルメ)",
-   "en": ""
+   "en": "(Dried squid)"
   },
   {
    "id": "qid20484/tans/2",
    "ja": "(アジの開き)",
-   "en": ""
+   "en": "(Butterflied horse mackerel)"
   },
   {
    "id": "qid20484/tans/3",
    "ja": "(鮭とば)",
-   "en": ""
+   "en": "(Salmon jerky)"
   },
   {
    "id": "qid20484/texp/0",
    "ja": "「くちこ」は「このこ」ともいい、ナマコ(海鼠)の卵巣を塩漬けにしたものと、それをさらに干したものがあり、どちらも珍味とされています。\n腸からつくる「このわた」も貴重ですが、それよりもさらに少ない卵巣を原料にしているため、当然高価です。\n酒の肴として珍重され、干したものは温まる程度に軽く炙って、手で裂いて食べます。",
-   "en": ""
+   "en": "Kuchiko, also called \"konoko,\" is sea cucumber ovaries, either salted or salted and then dried, and both are considered delicacies.\nKonowata, made from the intestines, is precious too, but kuchiko uses the even scarcer ovaries, so naturally it's expensive.\nIt's prized as a snack with drinks; the dried kind is lightly toasted until just warm and torn apart by hand."
   },
   {
    "id": "qid20484/tex1/0",
    "ja": "「くちこ」は「このこ」ともいい、ナマコの卵巣を塩漬けにした珍味です。",
-   "en": ""
+   "en": "Kuchiko, also called \"konoko,\" is a delicacy of salted sea cucumber ovaries."
   },
   {
    "id": "qid20484/tqs1/0",
    "ja": "「くちこ」はどれ？",
-   "en": ""
+   "en": "Which is \"kuchiko\"?"
   },
   {
    "id": "qid20485/data/2",
@@ -3603,42 +3603,42 @@
   {
    "id": "qid20485/tqst/0",
    "ja": "高知県名物「酒盗」とは、どんな食べ物か。",
-   "en": ""
+   "en": "What kind of food is \"shuto,\" a specialty of Kochi Prefecture?"
   },
   {
    "id": "qid20485/tans/0",
    "ja": "カツオのわたの塩辛",
-   "en": ""
+   "en": "Salted bonito guts"
   },
   {
    "id": "qid20485/tans/1",
    "ja": "カツオの干物",
-   "en": ""
+   "en": "Dried bonito"
   },
   {
    "id": "qid20485/tans/2",
    "ja": "カツオ節",
-   "en": ""
+   "en": "Katsuobushi bonito flakes"
   },
   {
    "id": "qid20485/tans/3",
    "ja": "カツオのたたき",
-   "en": ""
+   "en": "Seared bonito"
   },
   {
    "id": "qid20485/texp/0",
    "ja": "カツオの一本釣りで有名な高知でつくられる、カツオの胃と腸の塩辛のことを「酒盗」といいます。\nこの名前は、酒の肴にすると酒がすすみ、「酒が盗まれたようになくなる」あるいは「酒を盗んででも飲みたくなる」ということからつけられたといわれています。\n近年は、ほかの魚の内臓や身を材料にした塩辛もつくられ、「酒盗」と名付けられていることもあります。",
-   "en": ""
+   "en": "\"Shuto\" is shiokara made from the stomach and intestines of bonito, made in Kochi, famous for pole-and-line bonito fishing.\nThe name, \"sake thief,\" is said to come from how it makes you drink more, so \"the sake vanishes as if stolen,\" or \"you'd steal sake just to drink it with this.\"\nRecently, shiokara made from the guts or flesh of other fish are also made and sometimes called \"shuto.\""
   },
   {
    "id": "qid20485/tex1/0",
    "ja": "酒盗という名前は、酒の肴にすると酒がすすみ、「酒が盗まれたようになくなる」ということからつけられたともいわれています。",
-   "en": ""
+   "en": "The name \"sake thief\" is said to come from how it makes \"the sake vanish as if stolen.\""
   },
   {
    "id": "qid20485/tqs1/0",
    "ja": "高知県名物「酒盗」とは、どんな食べ物？",
-   "en": ""
+   "en": "What's Kochi's specialty \"shuto\"?"
   },
   {
    "id": "qid20486/data/2",
@@ -3648,7 +3648,7 @@
   {
    "id": "qid20486/tqst/0",
    "ja": "ボラの卵巣からつくられる、この食品を何というか。",
-   "en": ""
+   "en": "What's this food made from mullet roe called?"
   },
   {
    "id": "qid20486/tans/0",
@@ -3668,17 +3668,17 @@
   {
    "id": "qid20486/texp/0",
    "ja": "<img 1R>「からすみ」とは、ボラの卵巣を塩漬けにし、圧力をかけて水分を抜き乾燥させた珍味です。その形が唐墨(中国製の墨)に似ていることから名付けられました。マグロやサワラなどの卵巣でつくられることもあります。\nねっとりとした食感で、濃厚な味わいがあり、ウニ、このわたとともに三大珍味の一つとされています。\n日本以外でも似た食品があり、台湾の「烏魚子(オーヒージー)」やイタリア、サルデーニャ島の「ボッタルガ」などが有名です。",
-   "en": ""
+   "en": "<img 1R>Karasumi is a delicacy made by salting mullet roe, pressing out the moisture, and drying it. It's named for its resemblance to \"karasumi,\" Chinese ink sticks. It's sometimes made from the roe of tuna, Spanish mackerel, and so on.\nIt has a sticky texture and rich flavor, and is counted with sea urchin and konowata among Japan's three great delicacies.\nSimilar foods exist outside Japan, like \"wuyuzi\" in Taiwan and \"bottarga\" in Sardinia, Italy."
   },
   {
    "id": "qid20486/tex1/0",
    "ja": "その形が唐墨(中国製の墨)に似ていることから名付けられました。",
-   "en": ""
+   "en": "It's named for its resemblance to Chinese ink sticks."
   },
   {
    "id": "qid20486/tqs1/0",
    "ja": "ボラの卵巣からつくられる、この食品は？",
-   "en": ""
+   "en": "What's this food made from mullet roe?"
   },
   {
    "id": "qid20487/data/2",
@@ -3723,7 +3723,7 @@
   {
    "id": "qid20488/tqst/0",
    "ja": "ヨーロッパで珍重されているキノコ「トリュフ」を探し出すために、昔から使われていた動物は次のうちどれか。",
-   "en": ""
+   "en": "Which animal has long been used to find truffles, the mushrooms prized in Europe?"
   },
   {
    "id": "qid20488/tans/0",
@@ -3733,7 +3733,7 @@
   {
    "id": "qid20488/tans/1",
    "ja": "サル",
-   "en": ""
+   "en": "Monkey"
   },
   {
    "id": "qid20488/tans/2",
@@ -3748,17 +3748,17 @@
   {
    "id": "qid20488/texp/0",
    "ja": "トリュフとは、日本名で西洋松露という、独特の香りをもつ塊状のキノコで、ヨーロッパなどで珍重されています。\nナラ林などに自生していますが、地中にできて地表からは見えないため、昔から雌のブタを使って探し出していました。トリュフの香りが雄のブタのフェロモンによく似ているためです。\nただ、ブタは見つけたトリュフを食べてしまうことがあるため、現在は訓練された犬を使うことが多くなっています。",
-   "en": ""
+   "en": "Truffles are lump-shaped mushrooms with a distinctive aroma, prized in Europe and elsewhere.\nThey grow wild in oak woods and the like, but they form underground and can't be seen from the surface, so female pigs have long been used to find them. That's because the scent of truffles closely resembles the pheromones of male pigs.\nBut pigs sometimes eat the truffles they find, so trained dogs are more often used today."
   },
   {
    "id": "qid20488/tex1/0",
    "ja": "トリュフの香りが雄のブタのフェロモンによく似ているため、昔から雌のブタを使って探し出していました。",
-   "en": ""
+   "en": "Truffles smell like male pig pheromones, so female pigs have long been used to find them."
   },
   {
    "id": "qid20488/tqs1/0",
    "ja": "「トリュフ」を探し出すために、昔から使われていた動物はどれ？",
-   "en": ""
+   "en": "Which animal has long been used to find truffles?"
   },
   {
    "id": "qid20490/data/2",
@@ -3768,7 +3768,7 @@
   {
    "id": "qid20490/tqst/0",
    "ja": "地中海沿岸やヨーロッパ近海などでとれるカタクチイワシに似た小魚を塩水に漬け、さらにオリーブ油に漬けた食品を何というか。",
-   "en": ""
+   "en": "What's the food made by salting a small fish like the Japanese anchovy, caught in the Mediterranean and European waters, then soaking it in olive oil?"
   },
   {
    "id": "qid20490/tans/0",
@@ -3783,17 +3783,17 @@
   {
    "id": "qid20490/texp/0",
    "ja": "アンチョビーとは、カタクチイワシに似た小魚のことです。また、それを塩漬けにしてから熟成させ、食用油に漬けたもののこともさします。\n塩漬けのものは、塩味と風味を付けるために料理に加えたり、そのままピザの具にしたりします。",
-   "en": ""
+   "en": "Anchovies are small fish similar to the Japanese anchovy. The word also means the food made by salting and curing them, then soaking them in oil.\nSalted anchovies are added to dishes for saltiness and flavor, or used as they are as a pizza topping."
   },
   {
    "id": "qid20490/tex1/0",
    "ja": "塩漬けのアンチョビーは、料理に加えたり、そのままピザの具にしたりします。",
-   "en": ""
+   "en": "Salted anchovies are added to dishes or used as they are as a pizza topping."
   },
   {
    "id": "qid20490/tqs1/0",
    "ja": "カタクチイワシに似た小魚を塩水に漬け、オリーブ油に漬けた食品を何という？",
-   "en": ""
+   "en": "What's small salted fish soaked in olive oil called?"
   },
   {
    "id": "qid20491/data/2",
@@ -3803,12 +3803,12 @@
   {
    "id": "qid20491/tqst/0",
    "ja": "アオカビを用いて発酵させるイタリアのチーズを何というか。",
-   "en": ""
+   "en": "What's the Italian cheese fermented with blue mold called?"
   },
   {
    "id": "qid20491/tans/0",
    "ja": "ゴルゴンゾーラ",
-   "en": ""
+   "en": "Gorgonzola"
   },
   {
    "id": "qid20491/tans/1",
@@ -3823,22 +3823,22 @@
   {
    "id": "qid20491/tans/3",
    "ja": "エダム",
-   "en": ""
+   "en": "Edam"
   },
   {
    "id": "qid20491/texp/0",
    "ja": "ゴルゴンゾーラは、イタリア、ミラノ北東のゴルゴンゾーラ地方で産するブルーチーズです。イギリスのスティルトン、フランスのロックフォールとともに、世界三大ブルーチーズといわれています。\n青カビ独特の香りと刺激がありますが、比較的塩気も少なくクリーミーな味わいです。ワインとよく合い、リゾットなどにも使われます。　",
-   "en": ""
+   "en": "Gorgonzola is a blue cheese made in the Gorgonzola area northeast of Milan, Italy. With Britain's Stilton and France's Roquefort, it's called one of the world's three great blue cheeses.\nIt has the distinctive aroma and bite of blue mold, but it's fairly mild in salt and creamy. It goes well with wine and is also used in risotto and the like."
   },
   {
    "id": "qid20491/tex1/0",
    "ja": "スティルトン、ロックフォールとともに、世界三大ブルーチーズといわれています。",
-   "en": ""
+   "en": "With Stilton and Roquefort, it's called one of the world's three great blue cheeses."
   },
   {
    "id": "qid20491/tqs1/0",
    "ja": "アオカビを用いて発酵させるイタリアのチーズを何という？",
-   "en": ""
+   "en": "What's the Italian blue mold cheese called?"
   },
   {
    "id": "qid20492/data/2",
@@ -3848,7 +3848,7 @@
   {
    "id": "qid20492/tqst/0",
    "ja": "「エスカルゴ」とは、カエルの肉のことである。",
-   "en": ""
+   "en": "\"Escargot\" is frog meat."
   },
   {
    "id": "qid20492/tans/0",
@@ -3858,17 +3858,17 @@
   {
    "id": "qid20492/texp/0",
    "ja": "エスカルゴとは、フランス語で「カタツムリ」のことです。日本では特に食用カタツムリのことをいいます。\n<img 1L>カタツムリというと、敬遠する人もいるかもしれませんが、フランスではよく食べられる食材です。\nエスカルゴは、ニンニクやパセリなどを加えたバターとともに加熱するのが一般的な調理法です。",
-   "en": ""
+   "en": "Escargot is French for \"snail.\" In Japan it especially means edible snails.\n<img 1L>Some people may shy away from snails, but they're a common food in France.\nEscargots are usually cooked with butter mixed with garlic, parsley, and so on."
   },
   {
    "id": "qid20492/tex1/0",
    "ja": "エスカルゴとは、フランス語で「カタツムリ」のことです。",
-   "en": ""
+   "en": "Escargot is French for \"snail.\""
   },
   {
    "id": "qid20492/tqs1/0",
    "ja": "「エスカルゴ」とは、カエルの肉のことである。",
-   "en": ""
+   "en": "\"Escargot\" is frog meat."
   },
   {
    "id": "qid20493/data/2",
@@ -4028,7 +4028,7 @@
   {
    "id": "qid20496/tans/2",
    "ja": "湯豆腐",
-   "en": ""
+   "en": "Yudofu"
   },
   {
    "id": "qid20496/tans/3",
