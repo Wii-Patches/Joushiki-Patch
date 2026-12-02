@@ -3878,12 +3878,12 @@
   {
    "id": "qid20493/tqst/0",
    "ja": "この中で、鍋料理の際に最後に入れるべきものはどれか。",
-   "en": ""
+   "en": "When making a hot pot, which of these should go in last?"
   },
   {
    "id": "qid20493/tans/0",
    "ja": "春菊",
-   "en": ""
+   "en": "Shungiku (garland chrysanthemum)"
   },
   {
    "id": "qid20493/tans/1",
@@ -3893,7 +3893,7 @@
   {
    "id": "qid20493/tans/2",
    "ja": "葱",
-   "en": ""
+   "en": "Green onion"
   },
   {
    "id": "qid20493/tans/3",
@@ -3903,17 +3903,17 @@
   {
    "id": "qid20493/texp/0",
    "ja": "春菊は冬が旬の野菜です。独特の香りがありビタミンＣやベータカロテンが豊富に含まれています。\n調理はさっと火を通す程度で十分なので、鍋料理では最後に入れるのがよいでしょう。\n鶏肉からはだしが出ますし、生煮えでは食べられないので最初のほうに入れましょう。\n大根・にんじんなどの根菜もしっかり味を染み込ませておきたいので、早めに入れます。\nまた、白菜の芯の部分は火が通りにくいので、白菜の葉先や葱などよりは先に入れておきます。",
-   "en": ""
+   "en": "Shungiku is a winter vegetable. It has a distinctive aroma and is rich in vitamin C and beta-carotene.\nIt only needs to be cooked briefly, so in a hot pot it's best added last.\nChicken adds flavor to the broth and can't be eaten undercooked, so put it in near the start.\nRoot vegetables like daikon and carrots should soak up plenty of flavor, so they go in early too.\nThe stems of napa cabbage take longer to cook, so add them before the leafy tips or green onion."
   },
   {
    "id": "qid20493/tex1/0",
    "ja": "春菊はさっと火を通す程度で十分なので、鍋料理では最後に入れるのがよいでしょう。",
-   "en": ""
+   "en": "Shungiku only needs brief cooking, so in a hot pot it's best added last."
   },
   {
    "id": "qid20493/tqs1/0",
    "ja": "鍋料理の際に最後に入れるべきものはどれ？",
-   "en": ""
+   "en": "What should go in a hot pot last?"
   },
   {
    "id": "qid20494/data/2",
@@ -3968,42 +3968,42 @@
   {
    "id": "qid20495/tqst/0",
    "ja": "フグを用いた鍋料理を何というか。",
-   "en": ""
+   "en": "What's a hot pot made with fugu (blowfish) called?"
   },
   {
    "id": "qid20495/tans/0",
    "ja": "てっちり",
-   "en": ""
+   "en": "Tecchiri"
   },
   {
    "id": "qid20495/tans/1",
    "ja": "てっさ",
-   "en": ""
+   "en": "Tessa"
   },
   {
    "id": "qid20495/tans/2",
    "ja": "てっぴ",
-   "en": ""
+   "en": "Teppi"
   },
   {
    "id": "qid20495/tans/3",
    "ja": "てっぽう",
-   "en": ""
+   "en": "Teppo"
   },
   {
    "id": "qid20495/texp/0",
    "ja": "「てっちり」とはフグのちり鍋、いわゆるフグちりのことです。\n<img 1L>「てっさ」は薄く引いたフグの刺し身のことです。\n<img 1R>「てっぴ」はフグの皮を湯引きにしたものをいい、いずれも関西を中心に用いられる呼び方です。\n<img 1L>ちなみにてっちりなどの「てつ」は「鉄」のことで、鉄砲の意味です。フグの毒にあたると、鉄砲に当たるのと同じように死んでしまうことから、俗にフグを「鉄砲」と呼んだことに由来します。",
-   "en": ""
+   "en": "\"Tecchiri\" is a fugu chiri hot pot, or fugu-chiri.\n<img 1L>\"Tessa\" is thinly sliced fugu sashimi.\n<img 1R>\"Teppi\" is blanched fugu skin; all of these names are used mainly in the Kansai region.\n<img 1L>The \"tetsu\" in tecchiri and the others means \"iron,\" as in a gun. Since eating poisonous fugu could kill you as surely as being shot, fugu was nicknamed \"teppo\" (gun)."
   },
   {
    "id": "qid20495/tex1/0",
    "ja": "てっちりとはフグのちり鍋、いわゆるフグちりのことです。",
-   "en": ""
+   "en": "Tecchiri is a fugu chiri hot pot, or fugu-chiri."
   },
   {
    "id": "qid20495/tqs1/0",
    "ja": "フグを用いた鍋料理を何という？",
-   "en": ""
+   "en": "What's a fugu hot pot called?"
   },
   {
    "id": "qid20496/data/2",
@@ -4013,17 +4013,17 @@
   {
    "id": "qid20496/tqst/0",
    "ja": "戦後の博多で生まれたといわれ、90年代前半には、メディアなどで広く紹介されてブームになった鍋はどれか。",
-   "en": ""
+   "en": "Which hot pot, said to have been born in postwar Hakata, became a boom in the early '90s after wide media coverage?"
   },
   {
    "id": "qid20496/tans/0",
    "ja": "もつ鍋",
-   "en": ""
+   "en": "Motsunabe"
   },
   {
    "id": "qid20496/tans/1",
    "ja": "すき焼",
-   "en": ""
+   "en": "Sukiyaki"
   },
   {
    "id": "qid20496/tans/2",
@@ -4033,22 +4033,22 @@
   {
    "id": "qid20496/tans/3",
    "ja": "寄せ鍋",
-   "en": ""
+   "en": "Yosenabe"
   },
   {
    "id": "qid20496/texp/0",
    "ja": "<img 1R>もつ鍋は、主に牛の内臓(もつ)と、ニラやもやし、キャベツなどの野菜を具とした鍋料理のことです。だし汁は醤油味や味噌味があり、調理には底の浅い鍋が使われます。\n戦後の博多で生まれたといわれており、90年代前半には、メディアなどで広く紹介されブームになりました。\n<img 1L>すき焼きは、牛肉をネギ・白滝・豆腐などとともに、醤油・砂糖などで味付けし、煮焼きしながら食べる鍋料理です。\n<img 1L>湯豆腐は、切った豆腐を昆布だしで温め、醤油や薬味をつけて食べる料理です。\n<img 1L>寄せ鍋は、だしをたっぷり入れた鍋に、肉、魚介類、野菜などさまざまな具を入れる鍋料理です。",
-   "en": ""
+   "en": "<img 1R>Motsunabe is a hot pot mainly of beef offal (motsu) with vegetables like garlic chives, bean sprouts, and cabbage. The broth is soy sauce or miso flavored, and a shallow pot is used.\nIt's said to have been born in postwar Hakata, and in the early '90s it was widely covered in the media and became a boom.\n<img 1L>Sukiyaki is a hot pot of beef with green onion, shirataki noodles, tofu, and so on, seasoned with soy sauce, sugar, and the like, and eaten as it simmers.\n<img 1L>Yudofu is cut tofu warmed in kelp broth, eaten with soy sauce and condiments.\n<img 1L>Yosenabe is a hot pot with plenty of broth and all kinds of ingredients like meat, seafood, and vegetables."
   },
   {
    "id": "qid20496/tex1/0",
    "ja": "もつ鍋は、もつとキャベツやニラなどの野菜を煮込む鍋料理です。",
-   "en": ""
+   "en": "Motsunabe is a hot pot of offal simmered with vegetables like cabbage and garlic chives."
   },
   {
    "id": "qid20496/tqs1/0",
    "ja": "戦後の博多で生まれたといわれ、90年代前半にブームになった鍋はどれ？",
-   "en": ""
+   "en": "Which hot pot from postwar Hakata became a boom in the early '90s?"
   },
   {
    "id": "qid20497/data/2",
@@ -4058,7 +4058,7 @@
   {
    "id": "qid20497/tqst/0",
    "ja": "北海道の郷土料理である「石狩鍋」の具として特徴的なものはどれか。",
-   "en": ""
+   "en": "Which is the characteristic ingredient of \"Ishikari nabe,\" a local dish of Hokkaido?"
   },
   {
    "id": "qid20497/tans/0",
@@ -4068,7 +4068,7 @@
   {
    "id": "qid20497/tans/1",
    "ja": "カニ",
-   "en": ""
+   "en": "Crab"
   },
   {
    "id": "qid20497/tans/2",
@@ -4078,22 +4078,22 @@
   {
    "id": "qid20497/tans/3",
    "ja": "ウニ",
-   "en": ""
+   "en": "Sea urchin"
   },
   {
    "id": "qid20497/texp/0",
    "ja": "北海道の石狩川といえばサケ漁で有名ですが、そのサケを使った鍋料理を石狩鍋といいます。\n<img 1L>だし汁は味噌ベースのものが多く、具材としてサケのほか、ジャガイモやタマネギ、キャベツなどを入れるのが特徴です。また味つけに牛乳やバターを使うなど、北海道の特産品を活かしたバリエーションもいろいろあります。\nまた、その歴史は意外に新しく、普及したのは戦後になってからのようです。",
-   "en": ""
+   "en": "Hokkaido's Ishikari River is famous for salmon fishing, and the hot pot made with that salmon is called Ishikari nabe.\n<img 1L>The broth is usually miso-based, and besides salmon it typically includes potatoes, onions, cabbage, and so on. There are many variations using Hokkaido specialties, like seasoning with milk or butter.\nIts history is surprisingly recent; it seems to have spread only after the war."
   },
   {
    "id": "qid20497/tex1/0",
    "ja": "石狩鍋はサケを使った鍋料理です。",
-   "en": ""
+   "en": "Ishikari nabe is a hot pot made with salmon."
   },
   {
    "id": "qid20497/tqs1/0",
    "ja": "北海道の郷土料理「石狩鍋」の具として特徴的なものはどれ？",
-   "en": ""
+   "en": "What's the characteristic ingredient of \"Ishikari nabe\"?"
   },
   {
    "id": "qid20498/data/2",
@@ -4103,7 +4103,7 @@
   {
    "id": "qid20498/tqst/0",
    "ja": "この「牡蠣の土手鍋」は、どこの郷土料理か。",
-   "en": ""
+   "en": "Where is this \"oyster dote-nabe\" a local dish?"
   },
   {
    "id": "qid20498/tans/0",
@@ -4113,37 +4113,37 @@
   {
    "id": "qid20498/tans/1",
    "ja": "34.1250,132.0621,広島県",
-   "en": ""
+   "en": "34.1250,132.0621,Hiroshima"
   },
   {
    "id": "qid20498/tans/2",
    "ja": "33.3512,130.2187,福岡県",
-   "en": ""
+   "en": "33.3512,130.2187,Fukuoka"
   },
   {
    "id": "qid20498/tans/3",
    "ja": "33.7798,134.9087,和歌山県",
-   "en": ""
+   "en": "33.7798,134.9087,Wakayama"
   },
   {
    "id": "qid20498/tans/4",
    "ja": "34.8120,138.0837,静岡県",
-   "en": ""
+   "en": "34.8120,138.0837,Shizuoka"
   },
   {
    "id": "qid20498/texp/0",
    "ja": "鍋の内側に調味した味噌を塗り付け、そこにだし汁を入れて牡蠣や野菜などの具材を煮ながら、味噌を少しずつ溶かして好みの味に仕上げて食べる鍋料理を、土手鍋、あるいは牡蠣の土手鍋といいます。\n牡蠣の養殖で有名な広島の郷土料理です。\nその名の由来は、鍋の縁に塗り付けた味噌が土手のようであるからともいわれますが、諸説あるようです。",
-   "en": ""
+   "en": "Dote-nabe, or oyster dote-nabe, is a hot pot where seasoned miso is spread on the inside of the pot, broth is added, and oysters and vegetables are simmered while the miso is gradually dissolved to taste.\nIt's a local dish of Hiroshima, famous for oyster farming.\nThe name is said to come from the miso on the pot's rim looking like a \"dote\" (embankment), but there are various theories."
   },
   {
    "id": "qid20498/tex1/0",
    "ja": "土手鍋は牡蠣の養殖で有名な広島の郷土料理です。",
-   "en": ""
+   "en": "Dote-nabe is a local dish of Hiroshima, famous for oyster farming."
   },
   {
    "id": "qid20498/tqs1/0",
    "ja": "「牡蠣の土手鍋」は、どこの郷土料理？",
-   "en": ""
+   "en": "Where is \"oyster dote-nabe\" a local dish?"
   },
   {
    "id": "qid20499/data/2",
@@ -4153,7 +4153,7 @@
   {
    "id": "qid20499/tqst/0",
    "ja": "ファストフードなどで見られる、タマネギを輪切りにして揚げたものを何というか。",
-   "en": ""
+   "en": "What are sliced onion rings fried in batter, seen at fast-food places, called?"
   },
   {
    "id": "qid20499/tans/0",
@@ -4168,17 +4168,17 @@
   {
    "id": "qid20499/texp/0",
    "ja": "オニオンリングは、輪切りにしたタマネギに衣を付けて揚げたものです。\nファストフードのサイドメニューとしても知られています。",
-   "en": ""
+   "en": "Onion rings are sliced rings of onion coated in batter and fried.\nThey're also known as a fast-food side dish."
   },
   {
    "id": "qid20499/tex1/0",
    "ja": "ファストフードのサイドメニューとしても知られています。",
-   "en": ""
+   "en": "They're also known as a fast-food side dish."
   },
   {
    "id": "qid20499/tqs1/0",
    "ja": "タマネギを輪切りにして揚げたものを何という？",
-   "en": ""
+   "en": "What are fried rings of onion called?"
   },
   {
    "id": "qid20500/data/2",
@@ -4188,42 +4188,42 @@
   {
    "id": "qid20500/tqst/0",
    "ja": "牛丼店で「つゆだく」といえば何のことか。",
-   "en": ""
+   "en": "At a Japanese gyudon shop, what does \"tsuyudaku\" mean?"
   },
   {
    "id": "qid20500/tans/0",
    "ja": "具の煮汁を多めにかけること",
-   "en": ""
+   "en": "Extra simmering sauce on top"
   },
   {
    "id": "qid20500/tans/1",
    "ja": "味噌汁をセットにすること",
-   "en": ""
+   "en": "Adding miso soup as a set"
   },
   {
    "id": "qid20500/tans/2",
    "ja": "牛丼にそばつゆをかけること",
-   "en": ""
+   "en": "Pouring soba sauce on the gyudon"
   },
   {
    "id": "qid20500/tans/3",
    "ja": "茶のこと",
-   "en": ""
+   "en": "Tea"
   },
   {
    "id": "qid20500/texp/0",
    "ja": "「つゆだく」とは、牛丼店で、具の煮汁を多めに入れてもらうことです。\n逆に少なくしてほしいときは「つゆ抜き」といったりもします。\nそのほかにも、具のタマネギを抜いてもらう「ねぎ抜き」などといった注文の仕方があるようですが、いずれもメニューにはないサービスです。\n店舗や時間帯によっては受け付けていない場合もあります。",
-   "en": ""
+   "en": "\"Tsuyudaku\" means asking a gyudon shop for extra simmering sauce from the topping.\nTo ask for less, you can say \"tsuyu-nuki.\"\nThere are other ways to order, like \"negi-nuki\" to leave out the onions, but none of these are on the menu.\nSome shops or times of day may not accept them."
   },
   {
    "id": "qid20500/tex1/0",
    "ja": "逆に少なくしてほしいときは「つゆ抜き」といったりもします。",
-   "en": ""
+   "en": "To ask for less, you can say \"tsuyu-nuki.\""
   },
   {
    "id": "qid20500/tqs1/0",
    "ja": "牛丼店で「つゆだく」といえば何のこと？",
-   "en": ""
+   "en": "What does \"tsuyudaku\" mean at a gyudon shop?"
   }
  ]
 }

@@ -8,7 +8,7 @@
   {
    "id": "qid20501/tqst/0",
    "ja": "「BLTサンド」のＢはベーコン、Ｌはレタスの頭文字だが、Ｔは何の頭文字か。",
-   "en": ""
+   "en": "In a \"BLT sandwich,\" B stands for bacon and L for lettuce. What does T stand for?"
   },
   {
    "id": "qid20501/tans/0",
@@ -18,7 +18,7 @@
   {
    "id": "qid20501/tans/1",
    "ja": "ツナ",
-   "en": ""
+   "en": "Tuna"
   },
   {
    "id": "qid20501/tans/2",
@@ -28,22 +28,22 @@
   {
    "id": "qid20501/tans/3",
    "ja": "チーズ",
-   "en": ""
+   "en": "Cheese"
   },
   {
    "id": "qid20501/texp/0",
    "ja": "BLTサンドはサンドイッチの一種で、具のベーコン(bacon)、レタス(lettuce)、トマト(tomato)の頭文字からその名前がつけられました。\nサンドイッチは、イギリスのサンドイッチ伯爵が、カードで遊びながら食事ができるように、パンに具を挟んだものをつくらせたのが始まりといわれています。",
-   "en": ""
+   "en": "A BLT is a kind of sandwich named after the first letters of its fillings: bacon, lettuce, and tomato.\nThe sandwich is said to have begun when Britain's Earl of Sandwich had fillings put between bread so he could eat while playing cards."
   },
   {
    "id": "qid20501/tex1/0",
    "ja": "BLTサンドは、ベーコン(bacon)、レタス(lettuce)、トマト(tomato)を挟んだサンドイッチです。",
-   "en": ""
+   "en": "A BLT is a sandwich with bacon, lettuce, and tomato."
   },
   {
    "id": "qid20501/tqs1/0",
    "ja": "「BLTサンド」のＢはベーコン、Ｌはレタス、ではＴは何の頭文字？",
-   "en": ""
+   "en": "In \"BLT,\" what does T stand for?"
   },
   {
    "id": "qid20503/data/2",
@@ -53,42 +53,42 @@
   {
    "id": "qid20503/tqst/0",
    "ja": "いわゆる「ライスバーガー」とは次のうちどれか。",
-   "en": ""
+   "en": "Which of these is a so-called \"rice burger\"?"
   },
   {
    "id": "qid20503/tans/0",
    "ja": "ご飯で具材を挟んだもの",
-   "en": ""
+   "en": "Fillings between rice patties"
   },
   {
    "id": "qid20503/tans/1",
    "ja": "パンでご飯を挟んだもの",
-   "en": ""
+   "en": "Rice between bread buns"
   },
   {
    "id": "qid20503/tans/2",
    "ja": "パンで餅を挟んだもの",
-   "en": ""
+   "en": "Mochi between bread buns"
   },
   {
    "id": "qid20503/tans/3",
    "ja": "ご飯にパン粉を混ぜたもの",
-   "en": ""
+   "en": "Rice mixed with breadcrumbs"
   },
   {
    "id": "qid20503/texp/0",
    "ja": "ライスバーガーとは、ハンバーガーのバンズ(パン)の替わりに、焼きおにぎりを平たくしたようなライスで具材を挟んだ食べ物です。\nきんぴらやかき揚げ、つくねなど和風の具材を挟むことが多いようです。",
-   "en": ""
+   "en": "A rice burger is a food with fillings sandwiched between patties of rice, like flattened grilled rice balls, instead of hamburger buns.\nJapanese-style fillings like kinpira, kakiage, and tsukune are common."
   },
   {
    "id": "qid20503/tex1/0",
    "ja": "ライスバーガーとは、パンの代わりに固めたご飯で具材を挟んだものです。",
-   "en": ""
+   "en": "A rice burger uses pressed rice instead of bread to sandwich the fillings."
   },
   {
    "id": "qid20503/tqs1/0",
    "ja": "「ライスバーガー」とは次のうちどれ？",
-   "en": ""
+   "en": "Which is a \"rice burger\"?"
   },
   {
    "id": "qid20505/data/2",
@@ -98,42 +98,42 @@
   {
    "id": "qid20505/tqst/0",
    "ja": "フィギュアスケートで、３回転半のジャンプを何というか。",
-   "en": ""
+   "en": "In figure skating, what's a jump with 3 and a half rotations called?"
   },
   {
    "id": "qid20505/tans/0",
    "ja": "トリプルアクセル",
-   "en": ""
+   "en": "Triple Axel"
   },
   {
    "id": "qid20505/tans/1",
    "ja": "トリプルループ",
-   "en": ""
+   "en": "Triple loop"
   },
   {
    "id": "qid20505/tans/2",
    "ja": "トリプルルッツ",
-   "en": ""
+   "en": "Triple Lutz"
   },
   {
    "id": "qid20505/tans/3",
    "ja": "トリプルサルコウ",
-   "en": ""
+   "en": "Triple Salchow"
   },
   {
    "id": "qid20505/texp/0",
    "ja": "国際スケート連盟が公認するフィギュアスケートのジャンプは、基礎点の低い順に、トウループ、サルコウ、ループ、フリップ、ルッツ、アクセルの６種類です。\nジャンプは、踏み切り、回転、着地の３要素から構成されています。\nこのうち着地は、すべてのジャンプが後ろ向きで共通です。靴のつま先に「トウピック」というジャンプしやすくするためのギザギザがついていて、前向きに着地すると引っかかって転倒の原因になるからです。\nよって、ジャンプの種類は、踏み切り方、回転数で決まります。\nトウループからルッツまでは、いずれも後ろ向きに踏み切り、後ろ向きに着地するので回転数に差はありません。踏み切る足やエッジの使い方に違いがあります。\nアクセルは前向きに踏み切るので、ほかのジャンプより半回転余分に回らなければ後ろ向きに着地できないため、難易度も高くなります。\nちなみに、「アクセル」とは、百年以上も前に初めてこのジャンプを跳んだノルウェーのアクセルパウルゼンという人の名前に由来しています。サルコウやルッツも初めて跳んだ人の名前からきています。",
-   "en": ""
+   "en": "The figure skating jumps recognized by the International Skating Union are, from lowest base value: toe loop, Salchow, loop, flip, Lutz, and Axel, 6 in all.\nA jump has 3 parts: takeoff, rotation, and landing.\nAll jumps land facing backward. The toe of the skate has jagged \"toe picks\" to help with jumping, so landing facing forward would catch them and cause a fall.\nSo the type of jump is decided by how you take off and how many rotations you make.\nThe toe loop through the Lutz all take off and land backward, so the rotations are the same; they differ in the takeoff foot and how the edges are used.\nThe Axel takes off facing forward, so you must turn an extra half rotation to land backward, making it harder.\n\"Axel\" comes from Axel Paulsen of Norway, who first performed the jump over 100 years ago. Salchow and Lutz are also named after the people who first performed them."
   },
   {
    "id": "qid20505/tex1/0",
    "ja": "アクセルジャンプは、ほかのジャンプより半回転多くなります。",
-   "en": ""
+   "en": "The Axel has half a rotation more than other jumps."
   },
   {
    "id": "qid20505/tqs1/0",
    "ja": "フィギュアスケートで、３回転半のジャンプを何という？",
-   "en": ""
+   "en": "What's a jump with 3 and a half rotations called?"
   },
   {
    "id": "qid20506/data/2",
@@ -143,37 +143,37 @@
   {
    "id": "qid20506/tqst/0",
    "ja": "趣味で滑る場合、スケート場でのマナーとして適切なものはどれか。",
-   "en": ""
+   "en": "When skating for fun, which shows good manners at a skating rink?"
   },
   {
    "id": "qid20506/tans/0",
    "ja": "フィギュアスケート用の靴をはいて滑走した。",
-   "en": ""
+   "en": "I skated in figure skates."
   },
   {
    "id": "qid20506/tans/1",
    "ja": "ブレードの長いスピードスケート用の靴をはいて滑走した。",
-   "en": ""
+   "en": "I skated in long-bladed speed skates."
   },
   {
    "id": "qid20506/tans/2",
    "ja": "うまく滑る自信がなかったので、ほかの客とは逆に、右回りで滑走した。",
-   "en": ""
+   "en": "I wasn't confident, so I skated clockwise, against everyone else."
   },
   {
    "id": "qid20506/texp/0",
    "ja": "スケート場は、大勢の人が楽しむ娯楽スペースです。したがって、マナーやルールを守ることが大切です。\nブレードが長くて薄いスピードスケート用の靴で滑走することは、転倒した場合大きな事故につながる危険性が高いので、ほとんどのスケート場で禁止されています。\n一般滑走を楽しむのであれば、フィギュア用あるいはアイスホッケー用のスケート靴を履きます。両方とも、エッジの部分を上向きにしない限りは安全で、安定感もあります。\n実際に滑るときには、スケート場のルールも確認しましょう。例えば、スケート場では滑走する方向が決められているのが普通です。多くの場合、左回りですので、逆方向に滑ったりしないようにしましょう。\nまた、必要以上にリンク内で立ち止まったり、数人で手をつないで滑ったりするようなマナーに反する行為は避けましょう。",
-   "en": ""
+   "en": "A skating rink is a recreational space enjoyed by many people, so it's important to follow manners and rules.\nSpeed skates, with long, thin blades, carry a high risk of serious accidents if you fall, so most rinks ban them.\nFor public skating, wear figure or ice hockey skates. Both are safe as long as you don't point the edges upward, and they're stable.\nWhen skating, check the rink's rules too. Rinks usually set a direction to skate, most often counterclockwise, so don't skate the wrong way.\nAlso avoid bad manners like stopping in the rink more than necessary or skating holding hands in a group."
   },
   {
    "id": "qid20506/tex1/0",
    "ja": "一般滑走を楽しむのであれば、フィギュア用あるいはアイスホッケー用のスケート靴を履きます。",
-   "en": ""
+   "en": "For public skating, wear figure or ice hockey skates."
   },
   {
    "id": "qid20506/tqs1/0",
    "ja": "趣味で滑る場合、スケート場でのマナーとして適切なものはどれ？",
-   "en": ""
+   "en": "Which shows good manners at a skating rink?"
   },
   {
    "id": "qid20507/data/2",
@@ -228,42 +228,42 @@
   {
    "id": "qid20508/tqst/0",
    "ja": "ウイスキーのシングルとダブルの違いは何か。",
-   "en": ""
+   "en": "What's the difference between a single and a double of whisky?"
   },
   {
    "id": "qid20508/tans/0",
    "ja": "量の違い",
-   "en": ""
+   "en": "The amount"
   },
   {
    "id": "qid20508/tans/1",
    "ja": "熟成年数の違い",
-   "en": ""
+   "en": "How long it's aged"
   },
   {
    "id": "qid20508/tans/2",
    "ja": "水で薄めるかどうか",
-   "en": ""
+   "en": "Whether it's watered down"
   },
   {
    "id": "qid20508/tans/3",
    "ja": "複数の銘柄をまぜるかどうか",
-   "en": ""
+   "en": "Whether brands are mixed"
   },
   {
    "id": "qid20508/texp/0",
    "ja": "シングル、ダブルはウイスキーの量を表しています。\n日本では一般に、シングルは約30<ex 5>、ダブルは約60<ex 5>とされています。\nまた、タンブラーに底から人差し指１本分注ぐとおよそ30<ex 5>に、２本分で60<ex 5>になることから、シングルのことをワンフィンガー、ダブルのことをツーフィンガーともいいます。\nちなみにシングルモルトウイスキーは、単一の蒸留所でつくられたモルトウイスキーということを表しています。",
-   "en": ""
+   "en": "Single and double refer to the amount of whisky.\nIn Japan, a single is generally about 30<ex 5> and a double about 60<ex 5>.\nPouring one finger's width from the bottom of a tumbler makes about 30<ex 5>, and two fingers about 60<ex 5>, so a single is also called \"one finger\" and a double \"two fingers.\"\nSingle malt whisky, by the way, means malt whisky made at a single distillery."
   },
   {
    "id": "qid20508/tex1/0",
    "ja": "日本では一般に、シングルは約30<ex 5>、ダブルは約60<ex 5>とされています。",
-   "en": ""
+   "en": "In Japan, a single is generally about 30<ex 5> and a double about 60<ex 5>."
   },
   {
    "id": "qid20508/tqs1/0",
    "ja": "ウイスキーのシングルとダブルの違いは？",
-   "en": ""
+   "en": "What's the difference between a single and a double?"
   },
   {
    "id": "qid20510/data/2",
@@ -273,12 +273,12 @@
   {
    "id": "qid20510/tqst/0",
    "ja": "彫りを深く見せるためには「ノーズシャドー」をどこに入れたらよいか。",
-   "en": ""
+   "en": "Where should you apply \"nose shadow\" to make your features look more defined?"
   },
   {
    "id": "qid20510/tans/0",
    "ja": "鼻の付け根",
-   "en": ""
+   "en": "The bridge of the nose"
   },
   {
    "id": "qid20510/tans/1",
@@ -288,7 +288,7 @@
   {
    "id": "qid20510/tans/2",
    "ja": "鼻の中心",
-   "en": ""
+   "en": "The middle of the nose"
   },
   {
    "id": "qid20510/tans/3",
@@ -298,17 +298,17 @@
   {
    "id": "qid20510/texp/0",
    "ja": "ノーズシャドーとは、眉頭から鼻の付け根にかけて、自然な陰影をつけるための化粧です。\n少し入れることで効果が出て、比較的平坦だといわれる日本人の顔に立体感をもたせることができます。\n色は肌より気持ち暗めがよいようです。",
-   "en": ""
+   "en": "Nose shadow is makeup that adds natural shading from the inner ends of the eyebrows down the sides of the bridge of the nose.\nA little is enough to have an effect, giving depth to Japanese faces, which are said to be relatively flat.\nA color just slightly darker than your skin seems best."
   },
   {
    "id": "qid20510/tex1/0",
    "ja": "ノーズシャドーとは、自然な陰影をつけるための化粧です。",
-   "en": ""
+   "en": "Nose shadow is makeup that adds natural shading."
   },
   {
    "id": "qid20510/tqs1/0",
    "ja": "「ノーズシャドー」はどこに入れる？",
-   "en": ""
+   "en": "Where do you apply \"nose shadow\"?"
   },
   {
    "id": "qid20517/data/2",
@@ -318,42 +318,42 @@
   {
    "id": "qid20517/tqst/0",
    "ja": "走者が一人もいない場合、一般的なセカンド(二塁手)の守備位置はどのあたりか。",
-   "en": ""
+   "en": "With no runners on base, where does the second baseman generally play?"
   },
   {
    "id": "qid20517/tans/0",
    "ja": "C(一・二塁間)",
-   "en": ""
+   "en": "C(Between 1st and 2nd)"
   },
   {
    "id": "qid20517/tans/1",
    "ja": "B(ショート守備位置)",
-   "en": ""
+   "en": "B(Shortstop's position)"
   },
   {
    "id": "qid20517/tans/2",
    "ja": "A(セカンドベース上)",
-   "en": ""
+   "en": "A(On 2nd base)"
   },
   {
    "id": "qid20517/tans/3",
    "ja": "D(マウンド)",
-   "en": ""
+   "en": "D(The mound)"
   },
   {
    "id": "qid20517/texp/0",
    "ja": "野球場の内野には四つのベースが配置されています。\n起点となるホームベースから左回りにファーストベース(一塁)・セカンドベース(二塁)・サードベース(三塁)となっています。塁と塁のあいだはすべて同じで約27.4ｍ(90フィート)です。\n内野を守る野手は、ファースト(一塁手)・セカンド(二塁手)・サード(三塁手)・ショートストップ(遊撃手)の４人です。\n走者がいない場合の一般的な守備位置は、ファーストとサードはそれぞれのベース付近、セカンドとショートストップは、ピッチャー(投手)の両脇を抜けてきた打球に対応するために、それぞれファーストベースとセカンドベースのあいだ、セカンドベースとサードベースのあいだ付近です。",
-   "en": ""
+   "en": "A baseball infield has four bases.\nStarting from home plate and going counterclockwise are first base, second base, and third base. The distance between each base is the same, about 27.4m (90 feet).\nFour fielders guard the infield: the first baseman, second baseman, third baseman, and shortstop.\nWith no runners on, the first and third basemen generally play near their bases, while the second baseman and shortstop play between first and second and between second and third, respectively, to handle balls hit past either side of the pitcher."
   },
   {
    "id": "qid20517/tex1/0",
    "ja": "一般的に、セカンドは、ファーストベースとセカンドベースのあいだにいます。",
-   "en": ""
+   "en": "The second baseman generally plays between first and second base."
   },
   {
    "id": "qid20517/tqs1/0",
    "ja": "一般的なセカンドの守備位置はどのあたり？",
-   "en": ""
+   "en": "Where does the second baseman generally play?"
   },
   {
    "id": "qid20518/data/2",
@@ -363,7 +363,7 @@
   {
    "id": "qid20518/tqst/0",
    "ja": "満塁ホームランを打つと、何点入るか。",
-   "en": ""
+   "en": "How many runs does a grand slam score?"
   },
   {
    "id": "qid20518/tans/0",
@@ -373,32 +373,32 @@
   {
    "id": "qid20518/tans/1",
    "ja": "<x>２点",
-   "en": ""
+   "en": "<x>2 runs"
   },
   {
    "id": "qid20518/tans/2",
    "ja": "<x>３点",
-   "en": ""
+   "en": "<x>3 runs"
   },
   {
    "id": "qid20518/tans/3",
    "ja": "<o>４点",
-   "en": ""
+   "en": "<o>4 runs"
   },
   {
    "id": "qid20518/texp/0",
    "ja": "野球は基本的に得点を競うゲームです。\n打者はホームベースを起点にして、ファーストベース→セカンドベース→サードベースを経由してホームベースに生還すると１点となります。\n相手のエラーなしに、打者が各ベースを回ってホームベースまで達することのできたヒットをホームランといいます。フェアゾーンの外野フェンスを越えたフェアフライはホームランとなります。\n打者がホームランを打った場合、ベース上に走者がいると、その走者もホームベースに達することができます。満塁とはファースト、セカンド、サードの各ベースに走者がいるので、打者と合わせて４点入ります。",
-   "en": ""
+   "en": "Baseball is basically a game of scoring runs.\nA batter scores 1 run by starting at home plate and returning home via first, second, and third base.\nA hit on which the batter can round all the bases and reach home without an error is a home run. A fair fly ball that clears the outfield fence in fair territory is a home run.\nWhen a batter hits a home run, any runners on base can also reach home. With the bases loaded, there are runners on first, second, and third, so with the batter, 4 runs score."
   },
   {
    "id": "qid20518/tex1/0",
    "ja": "満塁ホームランは、３人の走者とホームランを打った打者がホームベースに戻るので、４点入ります。",
-   "en": ""
+   "en": "With a grand slam, the 3 runners and the batter all come home, so 4 runs score."
   },
   {
    "id": "qid20518/tqs1/0",
    "ja": "満塁ホームランは何点入る？",
-   "en": ""
+   "en": "How many runs does a grand slam score?"
   },
   {
    "id": "qid20519/data/2",
@@ -408,37 +408,37 @@
   {
    "id": "qid20519/tqst/0",
    "ja": "野球の試合における「サヨナラホームラン」とは何のことか。",
-   "en": ""
+   "en": "In a baseball game, what's a \"sayonara home run\" (walk-off home run)?"
   },
   {
    "id": "qid20519/tans/0",
    "ja": "最終回の裏、決勝点となるホームラン",
-   "en": ""
+   "en": "A home run that wins it in the bottom of the last inning"
   },
   {
    "id": "qid20519/tans/1",
    "ja": "シーズン最終試合のホームラン",
-   "en": ""
+   "en": "A home run in the last game of the season"
   },
   {
    "id": "qid20519/tans/2",
    "ja": "その試合で引退する選手のホームラン",
-   "en": ""
+   "en": "A home run by a player retiring that game"
   },
   {
    "id": "qid20519/texp/0",
    "ja": "野球では、最終回の表が終了した時点で後攻のチームがリードしていれば、後攻のチームの勝ちが決まっているので試合終了となります。\n同点あるいは先攻のチームがリードしていれば、最終回の裏、後攻のチームの攻撃が行われます。\nこのときに後攻チームが勝ち越し点をとれれば、その時点で勝ちが決まり、試合終了となります。このように最終回の裏の攻撃が終了する前に勝敗が決まった試合を「サヨナラゲーム」といっています。\nまた、ホームランによってサヨナラゲームとなった場合は、そのホームランを「サヨナラホームラン」といいます。",
-   "en": ""
+   "en": "In baseball, if the home team is leading when the top of the last inning ends, the home team has won, so the game ends.\nIf the score is tied or the visitors lead, the home team bats in the bottom of the last inning.\nIf the home team takes the lead then, the game is won and ends right there. A game decided like this before the bottom of the last inning is over is called a \"sayonara game\" (walk-off).\nIf it's decided by a home run, that home run is called a \"sayonara home run.\""
   },
   {
    "id": "qid20519/tex1/0",
    "ja": "「サヨナラゲーム」の決勝点を挙げたホームランを「サヨナラホームラン」といいます。",
-   "en": ""
+   "en": "A home run that scores the winning run of a \"sayonara game\" is called a \"sayonara home run.\""
   },
   {
    "id": "qid20519/tqs1/0",
    "ja": "「サヨナラホームラン」とは？",
-   "en": ""
+   "en": "What's a \"sayonara home run\"?"
   },
   {
    "id": "qid20520/data/2",
@@ -448,42 +448,42 @@
   {
    "id": "qid20520/tqst/0",
    "ja": "居酒屋などで見られるメニュー「たこわさ」は次のうちどれか。",
-   "en": ""
+   "en": "Which of these is \"takowasa,\" seen on izakaya menus and the like?"
   },
   {
    "id": "qid20520/tans/0",
    "ja": "(たこわさ)",
-   "en": ""
+   "en": "(Takowasa)"
   },
   {
    "id": "qid20520/tans/1",
    "ja": "(カラストンビ)",
-   "en": ""
+   "en": "(Squid beak)"
   },
   {
    "id": "qid20520/tans/2",
    "ja": "(たこ焼き)",
-   "en": ""
+   "en": "(Takoyaki)"
   },
   {
    "id": "qid20520/tans/3",
    "ja": "(たこの刺身)",
-   "en": ""
+   "en": "(Octopus sashimi)"
   },
   {
    "id": "qid20520/texp/0",
    "ja": "「たこわさ」は、生ダコとワサビを和えて、塩、酒、みりんなどで味付けした料理です。酒の肴として人気があります。\n似た名前の「いたわさ」は、カマボコにワサビを添えたもののことで、醤油を付けて食べます。「いた」は「板カマボコ」のことです。",
-   "en": ""
+   "en": "\"Takowasa\" is raw octopus mixed with wasabi and seasoned with salt, sake, mirin, and so on. It's a popular snack with drinks.\nThe similar-sounding \"itawasa\" is kamaboko fish cake with wasabi on the side, eaten with soy sauce. \"Ita\" means board kamaboko."
   },
   {
    "id": "qid20520/tex1/0",
    "ja": "「たこわさ」は、生ダコとワサビを和えて、味付けした料理です。",
-   "en": ""
+   "en": "\"Takowasa\" is raw octopus mixed with wasabi and seasoned."
   },
   {
    "id": "qid20520/tqs1/0",
    "ja": "「たこわさ」はどれ？",
-   "en": ""
+   "en": "Which is \"takowasa\"?"
   },
   {
    "id": "qid20521/data/2",
@@ -493,7 +493,7 @@
   {
    "id": "qid20521/tqst/0",
    "ja": "イカの塩辛は、イカを味噌に漬けることでつくられる。",
-   "en": ""
+   "en": "Squid shiokara is made by soaking squid in miso."
   },
   {
    "id": "qid20521/tans/0",
@@ -503,17 +503,17 @@
   {
    "id": "qid20521/texp/0",
    "ja": "イカの塩辛は、イカの身を内臓とともに塩で漬けた食品です。酒の肴として人気があり、白いご飯にもよく合います。\n塩分により保存性が高くなるとともに、内臓に含まれる酵素により発酵し熟成していくことでうま味が増していきます。",
-   "en": ""
+   "en": "Squid shiokara is squid flesh salted together with its guts. It's popular as a snack with drinks and goes well with white rice.\nThe salt makes it keep well, and enzymes in the guts ferment and mature it, increasing its savory flavor."
   },
   {
    "id": "qid20521/tex1/0",
    "ja": "イカの塩辛は、イカの身を内臓とともに塩漬けにした食品です。",
-   "en": ""
+   "en": "Squid shiokara is squid flesh salted together with its guts."
   },
   {
    "id": "qid20521/tqs1/0",
    "ja": "イカの塩辛は、イカを味噌に漬けることでつくられる。",
-   "en": ""
+   "en": "Squid shiokara is made by soaking squid in miso."
   },
   {
    "id": "qid20522/data/2",
@@ -523,7 +523,7 @@
   {
    "id": "qid20522/tqst/0",
    "ja": "この「はんぺん」の材料として、正しくないものはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> an ingredient of this \"hanpen\"?"
   },
   {
    "id": "qid20522/tans/0",
@@ -533,32 +533,32 @@
   {
    "id": "qid20522/tans/1",
    "ja": "魚のすり身",
-   "en": ""
+   "en": "Fish paste"
   },
   {
    "id": "qid20522/tans/2",
    "ja": "山芋",
-   "en": ""
+   "en": "Mountain yam"
   },
   {
    "id": "qid20522/tans/3",
    "ja": "塩",
-   "en": ""
+   "en": "Salt"
   },
   {
    "id": "qid20522/texp/0",
    "ja": "はんぺんの材料は、スケトウダラなどの白身魚、山芋、卵白、塩などで、小麦粉は使いません。\n魚のすり身に山芋と卵白を加え調味して、空気を含ませながら混ぜたあと形を整え、湯で茹でてつくります。",
-   "en": ""
+   "en": "Hanpen is made from white fish like Alaska pollock, mountain yam, egg white, salt, and so on; no wheat flour is used.\nMountain yam and egg white are added to fish paste, seasoned, mixed to work in air, shaped, and boiled."
   },
   {
    "id": "qid20522/tex1/0",
    "ja": "はんぺんの材料は、白身魚、山芋、卵白、塩などで、小麦粉は使いません。",
-   "en": ""
+   "en": "Hanpen is made from white fish, mountain yam, egg white, salt, and so on; no wheat flour is used."
   },
   {
    "id": "qid20522/tqs1/0",
    "ja": "「はんぺん」の材料でないのは？",
-   "en": ""
+   "en": "Which is NOT an ingredient of \"hanpen\"?"
   },
   {
    "id": "qid20523/data/2",
