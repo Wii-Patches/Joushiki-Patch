@@ -2068,42 +2068,42 @@
   {
    "id": "qid13186/tqst/0",
    "ja": "長寿の祝いで「古希(古稀)」といった場合、何歳のことか。",
-   "en": ""
+   "en": "In Japan's longevity celebrations, what age is \"koki\"?"
   },
   {
    "id": "qid13186/tans/0",
    "ja": "<x>60歳",
-   "en": ""
+   "en": "<x>60"
   },
   {
    "id": "qid13186/tans/1",
    "ja": "<o>70歳",
-   "en": ""
+   "en": "<o>70"
   },
   {
    "id": "qid13186/tans/2",
    "ja": "<x>80歳",
-   "en": ""
+   "en": "<x>80"
   },
   {
    "id": "qid13186/tans/3",
    "ja": "<x>90歳",
-   "en": ""
+   "en": "<x>90"
   },
   {
    "id": "qid13186/texp/0",
    "ja": "唐の詩人杜甫『曲江詩』中の「人生七十古来稀なり(昔から70歳まで生きる人はまれ)」の句からきたことばです。",
-   "en": ""
+   "en": "It comes from a line in Tang poet Du Fu's \"Qujiang\": \"Living to seventy has been rare since ancient times.\""
   },
   {
    "id": "qid13186/tex1/0",
    "ja": "70歳のことを、唐の詩人・杜甫の句から「古希」といいます。",
-   "en": ""
+   "en": "Age 70 is called \"koki,\" from a line by Tang poet Du Fu."
   },
   {
    "id": "qid13186/tqs1/0",
    "ja": "古希とは、何歳のこと？",
-   "en": ""
+   "en": "What age is \"koki\"?"
   },
   {
    "id": "qid13187/data/2",
@@ -2113,7 +2113,7 @@
   {
    "id": "qid13187/tqst/0",
    "ja": "日本での普及初期に「活動写真」と呼ばれていたものは、次のうちどれか。",
-   "en": ""
+   "en": "In its early days in Japan, what was called \"katsudo shashin\" (moving photographs)?"
   },
   {
    "id": "qid13187/tans/0",
@@ -2123,32 +2123,32 @@
   {
    "id": "qid13187/tans/1",
    "ja": "幻灯",
-   "en": ""
+   "en": "Magic lantern"
   },
   {
    "id": "qid13187/tans/2",
    "ja": "写真展",
-   "en": ""
+   "en": "Photo exhibit"
   },
   {
    "id": "qid13187/tans/3",
    "ja": "スポーツ新聞",
-   "en": ""
+   "en": "Sports paper"
   },
   {
    "id": "qid13187/texp/0",
    "ja": "「活動写真」ということばは「動く写真」という意味で、映画初期に広く使われました。\n「幻灯」はスライドのことで、映写機にかけて拡大投影する写真フィルムです。",
-   "en": ""
+   "en": "\"Katsudo shashin\" means \"moving photographs\" and was widely used in the early days of film.\nA \"magic lantern\" shows slides, photo film projected large with a projector."
   },
   {
    "id": "qid13187/tex1/0",
    "ja": "「活動写真」は「動く写真」という意味で、映画初期に広く使われました。",
-   "en": ""
+   "en": "\"Katsudo shashin\" means \"moving photographs,\" used in film's early days."
   },
   {
    "id": "qid13187/tqs1/0",
    "ja": "「活動写真」とは何？",
-   "en": ""
+   "en": "What was \"katsudo shashin\"?"
   },
   {
    "id": "qid13188/data/2",
@@ -2158,42 +2158,42 @@
   {
    "id": "qid13188/tqst/0",
    "ja": "長寿の祝いで「白寿」といった場合、何歳のことか。",
-   "en": ""
+   "en": "In Japan's longevity celebrations, what age is \"hakuju\"?"
   },
   {
    "id": "qid13188/tans/0",
    "ja": "<x>88歳",
-   "en": ""
+   "en": "<x>88"
   },
   {
    "id": "qid13188/tans/1",
    "ja": "<x>90歳",
-   "en": ""
+   "en": "<x>90"
   },
   {
    "id": "qid13188/tans/2",
    "ja": "<o>99歳",
-   "en": ""
+   "en": "<o>99"
   },
   {
    "id": "qid13188/tans/3",
    "ja": "<x>100歳",
-   "en": ""
+   "en": "<x>100"
   },
   {
    "id": "qid13188/texp/0",
    "ja": "白寿とは99歳のことです。\n100から１を引くと99で、「百」の字から「一」をとると「白」の字になることから、このように呼ばれます。\n88歳の祝いは米寿です。「米」の字が「八十八」と分解できることから、この呼び名がつけられました。\n90歳の祝いは卒寿です。「卒」の略字体である「卆」が「九十」と分解できるところから、こう呼ばれます。\nそして100歳の祝いは、百寿、または、100年は１世紀であることから紀寿などといわれます。",
-   "en": ""
+   "en": "Hakuju is age 99.\nTake 1 from 100 and you get 99, and taking the stroke for \"one\" from the kanji for \"hundred\" gives the kanji for \"white\" (haku), hence the name.\nAge 88 is beiju, since the kanji for \"rice\" breaks down into \"eighty-eight.\"\nAge 90 is sotsuju, since the short form of \"sotsu\" breaks down into \"ninety.\"\nAge 100 is hyakuju, or kiju, since 100 years is a century."
   },
   {
    "id": "qid13188/tex1/0",
    "ja": "「百」の字から「一」をとると「白」の字になることからいわれます。",
-   "en": ""
+   "en": "Removing \"one\" from the kanji for \"hundred\" makes the kanji for \"white.\""
   },
   {
    "id": "qid13188/tqs1/0",
    "ja": "白寿とは、何歳のこと？",
-   "en": ""
+   "en": "What age is \"hakuju\"?"
   },
   {
    "id": "qid13189/data/2",
@@ -2663,12 +2663,12 @@
   {
    "id": "qid13201/tqst/0",
    "ja": "次の菓子の名前のうち、ポルトガル語からきたことばはどれか。",
-   "en": ""
+   "en": "Which of these sweets has a name that came from Portuguese?"
   },
   {
    "id": "qid13201/tans/0",
    "ja": "カステラ",
-   "en": ""
+   "en": "Castella"
   },
   {
    "id": "qid13201/tans/1",
@@ -2678,22 +2678,22 @@
   {
    "id": "qid13201/tans/2",
    "ja": "ミルフィーユ",
-   "en": ""
+   "en": "Mille-feuille"
   },
   {
    "id": "qid13201/texp/0",
    "ja": "「カステラ」は、室町末期にポルトガル人が長崎に伝えたという菓子で、カスティリャ王国の名前に由来する名です。\n「エクレア」「ミルフィーユ」はともにフランス語です。",
-   "en": ""
+   "en": "Castella is a sweet said to have been brought to Nagasaki by the Portuguese in the late Muromachi period; its name comes from the Kingdom of Castile.\n\"Eclair\" and \"mille-feuille\" are both French."
   },
   {
    "id": "qid13201/tex1/0",
    "ja": "「カステラ」の名前は、ポルトガルのカスティリャ王国の名前に由来します。",
-   "en": ""
+   "en": "The name \"castella\" comes from the Kingdom of Castile."
   },
   {
    "id": "qid13201/tqs1/0",
    "ja": "ポルトガル語からきたことばは？",
-   "en": ""
+   "en": "Which came from Portuguese?"
   },
   {
    "id": "qid13202/data/2",
@@ -2783,12 +2783,12 @@
   {
    "id": "qid13205/tqst/0",
    "ja": "次の菓子の名前のうち、ポルトガル語からきたことばはどれか。",
-   "en": ""
+   "en": "Which of these sweets has a name that came from Portuguese?"
   },
   {
    "id": "qid13205/tans/0",
    "ja": "金平糖",
-   "en": ""
+   "en": "Konpeito"
   },
   {
    "id": "qid13205/tans/1",
@@ -2803,17 +2803,17 @@
   {
    "id": "qid13205/texp/0",
    "ja": "「金平糖」は、ポルトガル語のconfeito(砂糖菓子)からきたことばです。\n「キャラメル(caramel)」は英語ですが、プリンと一緒に供される「カラメル(caramel)」と読む場合はフランス語です。\n「飴」は「甘し」の「あま」と同源の日本語です。",
-   "en": ""
+   "en": "\"Konpeito\" comes from the Portuguese \"confeito\" (sugar candy).\n\"Caramel\" read \"kyarameru\" is from English, but read \"karameru,\" as served with pudding, it's from French.\n\"Ame\" (candy) is a native Japanese word from the same root as \"amashi\" (sweet)."
   },
   {
    "id": "qid13205/tex1/0",
    "ja": "周りに角状の突起がある小粒の砂糖菓子「金平糖」は、ポルトガル語からきたことばです。",
-   "en": ""
+   "en": "\"Konpeito,\" small sugar candies with little spikes, came from Portuguese."
   },
   {
    "id": "qid13205/tqs1/0",
    "ja": "ポルトガル語からきたことばは？",
-   "en": ""
+   "en": "Which came from Portuguese?"
   },
   {
    "id": "qid13208/data/2",
@@ -3453,37 +3453,37 @@
   {
    "id": "qid13239/tqst/0",
    "ja": "季節を表すことば「二十四節気」の中で、12月22日ごろの北半球で昼間が最も短い日をさすものは、次のうちどれか。",
-   "en": ""
+   "en": "Among the \"24 solar terms,\" which marks the day around December 22 when daylight is shortest in the Northern Hemisphere?"
   },
   {
    "id": "qid13239/tans/0",
    "ja": "冬至",
-   "en": ""
+   "en": "Winter solstice"
   },
   {
    "id": "qid13239/tans/1",
    "ja": "立冬",
-   "en": ""
+   "en": "Start of winter"
   },
   {
    "id": "qid13239/tans/2",
    "ja": "大寒",
-   "en": ""
+   "en": "Major cold"
   },
   {
    "id": "qid13239/texp/0",
    "ja": "二十四節気は、太陽の黄道上の位置によって１年を24に分けて、それぞれに季節を表すことばを与えたものです。\n「冬至」は、12月22日ごろ、北半球では昼間が最も短い日です。\n「立冬」は、11月８日ごろで、このころから冬に入ります。\n「大寒」は、１月20日ごろ、１年で最も寒いころです。",
-   "en": ""
+   "en": "The 24 solar terms divide the year into 24 by the sun's position on the ecliptic, each given a seasonal name.\nThe \"winter solstice,\" around December 22, is the shortest day in the Northern Hemisphere.\nThe \"start of winter,\" around November 8, is when winter begins.\n\"Major cold,\" around January 20, is the coldest time of year."
   },
   {
    "id": "qid13239/tex1/0",
    "ja": "二十四節気の一つ「冬至」は、12月22日ごろをさします。",
-   "en": ""
+   "en": "The \"winter solstice,\" one of the 24 solar terms, falls around December 22."
   },
   {
    "id": "qid13239/tqs1/0",
    "ja": "12月22日ごろをさす、二十四節気の一つは？",
-   "en": ""
+   "en": "Which solar term falls around December 22?"
   },
   {
    "id": "qid13240/data/2",
@@ -3533,7 +3533,7 @@
   {
    "id": "qid13244/tqst/0",
    "ja": "そろいの服装で音楽に合わせて踊ったりする女子応援団員チアガールは、英語でもcheer girlという。",
-   "en": ""
+   "en": "Japan's \"cheer girl,\" a member of a uniformed squad dancing to music, is also called a \"cheer girl\" in English."
   },
   {
    "id": "qid13244/tans/0",
@@ -3543,17 +3543,17 @@
   {
    "id": "qid13244/texp/0",
    "ja": "チアガールは、英語の単語を元に日本でつくられたことば(和製英語)です。\n英語では、cheerleaderといいます。",
-   "en": ""
+   "en": "\"Cheer girl\" is a word made in Japan from English words (wasei-eigo).\nIn English it's \"cheerleader.\""
   },
   {
    "id": "qid13244/tex1/0",
    "ja": "チアガールは、英語ではcheerleaderといいます。",
-   "en": ""
+   "en": "A \"cheer girl\" is called a \"cheerleader\" in English."
   },
   {
    "id": "qid13244/tqs1/0",
    "ja": "そろいの服装で音楽に合わせて踊ったりする女子応援団員チアガールは、英語でもcheer girlという。",
-   "en": ""
+   "en": "Japan's \"cheer girl,\" a member of a uniformed squad dancing to music, is also called a \"cheer girl\" in English."
   },
   {
    "id": "qid13245/data/2",
@@ -3563,7 +3563,7 @@
   {
    "id": "qid13245/tqst/0",
    "ja": "自動車の車内にあって、運転者が後方を見るための鏡 バックミラーは、英語でもback mirrorという。",
-   "en": ""
+   "en": "Japan's \"back mirror,\" the mirror in a car for the driver to see behind, is also called a \"back mirror\" in English."
   },
   {
    "id": "qid13245/tans/0",
@@ -3573,17 +3573,17 @@
   {
    "id": "qid13245/texp/0",
    "ja": "バックミラーは、英語の単語を元に日本でつくられたことば(和製英語)です。\n英語では、運転者が後方を見るための鏡のことをrearview mirrorといいます。",
-   "en": ""
+   "en": "\"Back mirror\" is a word made in Japan from English words (wasei-eigo).\nIn English, the mirror for the driver to see behind is called a \"rearview mirror.\""
   },
   {
    "id": "qid13245/tex1/0",
    "ja": "バックミラーのことを、英語ではrearview mirrorといいます。",
-   "en": ""
+   "en": "A \"back mirror\" is called a \"rearview mirror\" in English."
   },
   {
    "id": "qid13245/tqs1/0",
    "ja": "自動車の車内にあって、運転者が後方を見るための鏡 バックミラーは、英語でもback mirrorという。",
-   "en": ""
+   "en": "Japan's \"back mirror,\" the mirror in a car for the driver to see behind, is also called a \"back mirror\" in English."
   },
   {
    "id": "qid13248/data/2",
@@ -3678,42 +3678,42 @@
   {
    "id": "qid13251/tqst/0",
    "ja": "次のうち、二つの単語の関係が、ほかの３組と異なるものはどれか。",
-   "en": ""
+   "en": "Which pair of words has a different relationship from the other three?"
   },
   {
    "id": "qid13251/tans/0",
    "ja": "<el>　big<es>large　</el>",
-   "en": ""
+   "en": "<el>　big<es>large　</el>"
   },
   {
    "id": "qid13251/tans/1",
    "ja": "<el>　hot<es>cold　</el>",
-   "en": ""
+   "en": "<el>　hot<es>cold　</el>"
   },
   {
    "id": "qid13251/tans/2",
    "ja": "<el>　hard<es>soft　</el>",
-   "en": ""
+   "en": "<el>　hard<es>soft　</el>"
   },
   {
    "id": "qid13251/tans/3",
    "ja": "<el>　first<es>last　</el>",
-   "en": ""
+   "en": "<el>　first<es>last　</el>"
   },
   {
    "id": "qid13251/texp/0",
    "ja": "big(大きい)－large(広い・規模が大きい)以外は、すべて、反対を意味する組み合わせです。\n日本語に訳すと、それぞれ以下のようになります。\nhot(暑い)－cold(寒い)\nhard(かたい)－soft(やわらかい)\nfirst(最初の)－last(最後の)",
-   "en": ""
+   "en": "Except for big and large, all the pairs are opposites.\nhot - cold\nhard - soft\nfirst - last"
   },
   {
    "id": "qid13251/tex1/0",
    "ja": "bigとlargeの組み合わせ以外は、すべて、反対を意味する組み合わせです。",
-   "en": ""
+   "en": "Except for big and large, all the pairs are opposites."
   },
   {
    "id": "qid13251/tqs1/0",
    "ja": "二つの単語の関係が、ほかの３組と異なるものは？",
-   "en": ""
+   "en": "Which pair has a different relationship?"
   },
   {
    "id": "qid13255/data/2",
@@ -3723,42 +3723,42 @@
   {
    "id": "qid13255/tqst/0",
    "ja": "64チームが参加するトーナメント戦では、優勝チームが決まるまでに何試合行われるか。(ただし、引き分け再試合、敗者復活戦はないものとする)",
-   "en": ""
+   "en": "In a tournament of 64 teams, how many games are played to decide the winner? (No replays for draws or repechage.)"
   },
   {
    "id": "qid13255/tans/0",
    "ja": "<x>32試合",
-   "en": ""
+   "en": "<x>32 games"
   },
   {
    "id": "qid13255/tans/1",
    "ja": "<o>63試合",
-   "en": ""
+   "en": "<o>63 games"
   },
   {
    "id": "qid13255/tans/2",
    "ja": "<x>64試合",
-   "en": ""
+   "en": "<x>64 games"
   },
   {
    "id": "qid13255/tans/3",
    "ja": "<x>128試合",
-   "en": ""
+   "en": "<x>128 games"
   },
   {
    "id": "qid13255/texp/0",
    "ja": "優勝するチームは１チームだけなので、残りの63チームは、いずれかの試合で必ず負けることになります。\nまた、引き分け再試合、敗者復活戦はないので、必ず１試合につき１チームが負けます。\nですから、優勝チームが決まるまでに行われる試合数は、優勝チームが決まるまでに負けるチーム数と同じ、63となります。",
-   "en": ""
+   "en": "Only one team wins, so the other 63 teams must each lose some game.\nWith no replays or repechage, exactly one team loses each game.\nSo the number of games played is the same as the number of teams that lose: 63."
   },
   {
    "id": "qid13255/tex1/0",
    "ja": "試合数は、優勝チームが決まるまでに負けるチーム数と同じ、63となります。",
-   "en": ""
+   "en": "The number of games equals the number of losing teams: 63."
   },
   {
    "id": "qid13255/tqs1/0",
    "ja": "64チームが参加するトーナメント戦では、全部で何試合行われる？",
-   "en": ""
+   "en": "How many games in a 64-team tournament?"
   },
   {
    "id": "qid13261/data/2",
@@ -3768,7 +3768,7 @@
   {
    "id": "qid13261/tqst/0",
    "ja": "次のうち、３で割り切れる数はどれか。",
-   "en": ""
+   "en": "Which of these numbers is divisible by 3?"
   },
   {
    "id": "qid13261/tans/0",
@@ -3788,17 +3788,17 @@
   {
    "id": "qid13261/texp/0",
    "ja": "516÷３＝172で、３で割り切ることができます。\n516→５＋１＋６＝12\nのように、各位の数を足すと３の倍数になる数は３で割り切れます。",
-   "en": ""
+   "en": "516 / 3 = 172, so it's divisible by 3.\n516 -> 5 + 1 + 6 = 12\nA number whose digits add up to a multiple of 3 is divisible by 3."
   },
   {
    "id": "qid13261/tex1/0",
    "ja": "各位の数を足すと３の倍数になる数は、３で割り切れます。",
-   "en": ""
+   "en": "A number whose digits add up to a multiple of 3 is divisible by 3."
   },
   {
    "id": "qid13261/tqs1/0",
    "ja": "３で割り切れるのは？",
-   "en": ""
+   "en": "Which is divisible by 3?"
   },
   {
    "id": "qid13263/data/2",
@@ -3808,7 +3808,7 @@
   {
    "id": "qid13263/tqst/0",
    "ja": "次のうち、９で割り切れる数はどれか。",
-   "en": ""
+   "en": "Which of these numbers is divisible by 9?"
   },
   {
    "id": "qid13263/tans/0",
@@ -3828,17 +3828,17 @@
   {
    "id": "qid13263/texp/0",
    "ja": "585÷９＝65で、９で割り切ることができます。\n585→５＋８＋５＝18\nのように、各位の数を足すと９の倍数になる数は９で割り切れます。",
-   "en": ""
+   "en": "585 / 9 = 65, so it's divisible by 9.\n585 -> 5 + 8 + 5 = 18\nA number whose digits add up to a multiple of 9 is divisible by 9."
   },
   {
    "id": "qid13263/tex1/0",
    "ja": "各位の数を足すと９の倍数になる数は、９で割り切れます。",
-   "en": ""
+   "en": "A number whose digits add up to a multiple of 9 is divisible by 9."
   },
   {
    "id": "qid13263/tqs1/0",
    "ja": "９で割り切れる数は？",
-   "en": ""
+   "en": "Which is divisible by 9?"
   },
   {
    "id": "qid13264/data/2",
@@ -3848,7 +3848,7 @@
   {
    "id": "qid13264/tqst/0",
    "ja": "22,459を、百の位で四捨五入した数はどれか。",
-   "en": ""
+   "en": "What's 22,459 rounded at the hundreds place?"
   },
   {
    "id": "qid13264/tans/0",
@@ -3873,17 +3873,17 @@
   {
    "id": "qid13264/texp/0",
    "ja": "四捨五入は、大まかな数を求めたいときに使います。四捨五入したい位の数字が、０～４のときは、その位から下の端数を取り去り、５～９のときは、その位の一つ上の位に１を加え、端数を取り去ります。\n22,459の百の位の数字は４なので百から下の位は切り捨てて、22,000となります。",
-   "en": ""
+   "en": "Rounding is used to get an approximate number. If the digit at the place you round is 0-4, drop everything from that place down; if it's 5-9, add 1 to the next place up and drop the rest.\nThe hundreds digit of 22,459 is 4, so everything from the hundreds down is dropped, giving 22,000."
   },
   {
    "id": "qid13264/tex1/0",
    "ja": "百の位の数字は４なので、百から下の位は切り捨て、22,000となります。",
-   "en": ""
+   "en": "The hundreds digit is 4, so it rounds down to 22,000."
   },
   {
    "id": "qid13264/tqs1/0",
    "ja": "22,459を、百の位で四捨五入した数は？",
-   "en": ""
+   "en": "What's 22,459 rounded at the hundreds?"
   },
   {
    "id": "qid13266/data/2",
@@ -3893,42 +3893,42 @@
   {
    "id": "qid13266/tqst/0",
    "ja": "次の彫刻刀のうち、三角刀はどれか。",
-   "en": ""
+   "en": "Which of these carving chisels is the \"V-gouge\"?"
   },
   {
    "id": "qid13266/tans/0",
    "ja": "(三角刀)",
-   "en": ""
+   "en": "(V-gouge)"
   },
   {
    "id": "qid13266/tans/1",
    "ja": "(丸刀)",
-   "en": ""
+   "en": "(U-gouge)"
   },
   {
    "id": "qid13266/tans/2",
    "ja": "(平刀)",
-   "en": ""
+   "en": "(Flat chisel)"
   },
   {
    "id": "qid13266/tans/3",
    "ja": "(切り出し)",
-   "en": ""
+   "en": "(Knife)"
   },
   {
    "id": "qid13266/texp/0",
    "ja": "彫刻刀には、いくつかの種類があり、どのように彫りたいかによって使い分けることが必要です。\n<img 1L>平刀はぼかすとき、<bc>\n<img 1L>切り出しは輪郭や文字を彫るとき、<bc>\n<img 1L>三角刀は細くて鋭い線を彫るとき、<bc>\n<img 1L>丸刀は一面に大きく彫るときに適しています。",
-   "en": ""
+   "en": "There are several kinds of carving chisels, used depending on how you want to carve.\n<img 1L>The flat chisel is for softening edges,<bc>\n<img 1L>the knife for carving outlines and letters,<bc>\n<img 1L>the V-gouge for carving thin, sharp lines,<bc>\n<img 1L>and the U-gouge for carving large areas."
   },
   {
    "id": "qid13266/tex1/0",
    "ja": "三角刀は細くて鋭い線を彫るのに適しています。",
-   "en": ""
+   "en": "The V-gouge is good for carving thin, sharp lines."
   },
   {
    "id": "qid13266/tqs1/0",
    "ja": "三角刀はどれ？",
-   "en": ""
+   "en": "Which is the V-gouge?"
   },
   {
    "id": "qid13267/data/2",
@@ -3938,42 +3938,42 @@
   {
    "id": "qid13267/tqst/0",
    "ja": "電気を通すプラスチックの発見で、ノーベル賞を受賞した日本人は、次のうちだれか。",
-   "en": ""
+   "en": "Which Japanese won a Nobel Prize for discovering plastic that conducts electricity?"
   },
   {
    "id": "qid13267/tans/0",
    "ja": "白川英樹",
-   "en": ""
+   "en": "Hideki Shirakawa"
   },
   {
    "id": "qid13267/tans/1",
    "ja": "田中耕一",
-   "en": ""
+   "en": "Koichi Tanaka"
   },
   {
    "id": "qid13267/tans/2",
    "ja": "野依良治",
-   "en": ""
+   "en": "Ryoji Noyori"
   },
   {
    "id": "qid13267/tans/3",
    "ja": "福井謙一",
-   "en": ""
+   "en": "Kenichi Fukui"
   },
   {
    "id": "qid13267/texp/0",
    "ja": "白川英樹氏は、「導電性高分子(電気を通すプラスチック)の発見と開発」で、2000年にノーベル化学賞を受賞しました。\nほかの三名も、ノーベル化学賞受賞者です。\n福井謙一氏は「化学反応過程の理論的研究」で、1981年に受賞。\n野依良治氏は「不斉触媒による水素化反応の研究」で、2001年に受賞。\n田中耕一氏は「生体高分子の同定および構造解析のための手法の開発」および「生体高分子の質量分析法のための穏和な脱離イオン化法の開発」で、2002年に受賞しています。",
-   "en": ""
+   "en": "Hideki Shirakawa won the 2000 Nobel Prize in Chemistry for \"the discovery and development of conductive polymers\" (plastics that conduct electricity).\nThe other three are Nobel chemistry winners too.\nKenichi Fukui won in 1981 for theoretical studies of chemical reactions.\nRyoji Noyori won in 2001 for work on chirally catalyzed hydrogenation.\nKoichi Tanaka won in 2002 for developing soft desorption ionization methods for mass spectrometry of biological macromolecules."
   },
   {
    "id": "qid13267/tex1/0",
    "ja": "白川英樹氏は、2000年にノーベル化学賞を受賞しました。",
-   "en": ""
+   "en": "Hideki Shirakawa won the Nobel Prize in Chemistry in 2000."
   },
   {
    "id": "qid13267/tqs1/0",
    "ja": "電気を通すプラスチックの発見で、ノーベル賞を受賞した日本人は？",
-   "en": ""
+   "en": "Who won a Nobel for conductive plastic?"
   },
   {
    "id": "qid13272/data/2",
@@ -3983,42 +3983,42 @@
   {
    "id": "qid13272/tqst/0",
    "ja": "ある日の１時間ごとの気温の変化を記録したグラフがある。\nこのグラフで、気温が最も大きく変化したのは、何時から何時のあいだか。",
-   "en": ""
+   "en": "This graph shows one day's temperature recorded every hour.\nBetween which hours did the temperature change the most?"
   },
   {
    "id": "qid13272/tans/0",
    "ja": "<x>12時から13時",
-   "en": ""
+   "en": "<x>12:00 to 13:00"
   },
   {
    "id": "qid13272/tans/1",
    "ja": "<o>13時から14時",
-   "en": ""
+   "en": "<o>13:00 to 14:00"
   },
   {
    "id": "qid13272/tans/2",
    "ja": "<x>14時から15時",
-   "en": ""
+   "en": "<x>14:00 to 15:00"
   },
   {
    "id": "qid13272/tans/3",
    "ja": "<x>15時から16時",
-   "en": ""
+   "en": "<x>15:00 to 16:00"
   },
   {
    "id": "qid13272/texp/0",
    "ja": "グラフには、円グラフ、棒グラフ、帯グラフ、折れ線グラフなどの種類があります。\nそのうち折れ線グラフは、気温のように時間によって変化していく数値を表すのに適しています。\n折れ線グラフでは、グラフの傾きが大きいほど、数値の変化が大きいことを表します。",
-   "en": ""
+   "en": "Kinds of graphs include pie charts, bar graphs, stacked bars, and line graphs.\nLine graphs are good for showing values that change over time, like temperature.\nOn a line graph, the steeper the line, the bigger the change."
   },
   {
    "id": "qid13272/tex1/0",
    "ja": "折れ線グラフでは、グラフの傾きが大きいほど、変化が大きいことを表します。",
-   "en": ""
+   "en": "On a line graph, the steeper the line, the bigger the change."
   },
   {
    "id": "qid13272/tqs1/0",
    "ja": "このグラフで、気温が最も大きく変化したのは？",
-   "en": ""
+   "en": "When did the temperature change most?"
   },
   {
    "id": "qid13273/data/2",
@@ -4028,42 +4028,42 @@
   {
    "id": "qid13273/tqst/0",
    "ja": "姉と妹の年齢を足すと「48」で、姉は４歳年上の場合、妹は何歳か。",
-   "en": ""
+   "en": "Two sisters' ages add up to 48, and the older is 4 years older. How old is the younger sister?"
   },
   {
    "id": "qid13273/tans/0",
    "ja": "<x>21歳",
-   "en": ""
+   "en": "<x>21"
   },
   {
    "id": "qid13273/tans/1",
    "ja": "<o>22歳",
-   "en": ""
+   "en": "<o>22"
   },
   {
    "id": "qid13273/tans/2",
    "ja": "<x>23歳",
-   "en": ""
+   "en": "<x>23"
   },
   {
    "id": "qid13273/tans/3",
    "ja": "<x>24歳",
-   "en": ""
+   "en": "<x>24"
   },
   {
    "id": "qid13273/texp/0",
    "ja": "姉と妹の年齢を足すと「48」で、姉は４歳年上の場合、\n<img 1R>48から年齢の差の４を引いた数は、妹の年齢の２倍にあたります。\nよって妹の年齢は次の計算で求められます。\n(48－４)÷２\n＝44÷２\n＝22",
-   "en": ""
+   "en": "If two sisters' ages add up to 48 and the older is 4 years older,\n<img 1R>48 minus the 4-year difference is twice the younger sister's age.\nSo her age is:\n(48 - 4) / 2\n= 44 / 2\n= 22"
   },
   {
    "id": "qid13273/tex1/0",
    "ja": "48から年齢の差の４を引いた数が、妹の年齢の２倍にあたります。",
-   "en": ""
+   "en": "48 minus the 4-year difference is twice the younger sister's age."
   },
   {
    "id": "qid13273/tqs1/0",
    "ja": "姉と妹の年齢を足すと48で、姉は４歳年上である場合、妹は何歳？",
-   "en": ""
+   "en": "The sisters' ages add up to 48 and one is 4 years older. How old is the younger?"
   },
   {
    "id": "qid13275/data/2",
@@ -4073,42 +4073,42 @@
   {
    "id": "qid13275/tqst/0",
    "ja": "同じ大きさの立方体を図のようにすき間なく積み上げた。使った立方体は全部で何個か。",
-   "en": ""
+   "en": "Same-size cubes are stacked with no gaps as shown. How many cubes are used in all?"
   },
   {
    "id": "qid13275/tans/0",
    "ja": "<x>15個",
-   "en": ""
+   "en": "<x>15"
   },
   {
    "id": "qid13275/tans/1",
    "ja": "<x>25個",
-   "en": ""
+   "en": "<x>25"
   },
   {
    "id": "qid13275/tans/2",
    "ja": "<x>30個",
-   "en": ""
+   "en": "<x>30"
   },
   {
    "id": "qid13275/tans/3",
    "ja": "<o>35個",
-   "en": ""
+   "en": "<o>35"
   },
   {
    "id": "qid13275/texp/0",
    "ja": "隠れている立方体に注意して数えます。\n隠れている数を[]で示すと、\n使った立方体は上の段から順に、以下のようになります。\n5段目:1(個)、\n4段目:[1]＋2＝3(個)、\n3段目:[1＋2]＋3＝6(個)、\n2段目:[1＋2＋3]＋4＝10(個)、\n1段目:[1＋2＋3＋4]＋5＝15(個)\n全部足すと35個になります。",
-   "en": ""
+   "en": "Count carefully, including hidden cubes.\nShowing hidden ones in [], the cubes from the top layer down are:\nLayer 5: 1\nLayer 4: [1] + 2 = 3\nLayer 3: [1 + 2] + 3 = 6\nLayer 2: [1 + 2 + 3] + 4 = 10\nLayer 1: [1 + 2 + 3 + 4] + 5 = 15\nAll together, 35 cubes."
   },
   {
    "id": "qid13275/tex1/0",
    "ja": "図に用いられた立方体を全部足すと、35個になります。",
-   "en": ""
+   "en": "Adding up all the cubes in the figure gives 35."
   },
   {
    "id": "qid13275/tqs1/0",
    "ja": "この図に使われている立方体は何個？",
-   "en": ""
+   "en": "How many cubes are in this figure?"
   }
  ]
 }

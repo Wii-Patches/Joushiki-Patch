@@ -8,42 +8,42 @@
   {
    "id": "qid13284/tqst/0",
    "ja": "3000円の商品が20％引きの場合、いくらになるか。",
-   "en": ""
+   "en": "How much is a 3000-yen item at 20% off?"
   },
   {
    "id": "qid13284/tans/0",
    "ja": "<x>2200円",
-   "en": ""
+   "en": "<x>2200 yen"
   },
   {
    "id": "qid13284/tans/1",
    "ja": "<o>2400円",
-   "en": ""
+   "en": "<o>2400 yen"
   },
   {
    "id": "qid13284/tans/2",
    "ja": "<x>2600円",
-   "en": ""
+   "en": "<x>2600 yen"
   },
   {
    "id": "qid13284/tans/3",
    "ja": "<x>2800円",
-   "en": ""
+   "en": "<x>2800 yen"
   },
   {
    "id": "qid13284/texp/0",
    "ja": "3000の20％は、\n3000×0.2＝600\nなので\n3000－600＝2400\nとなり、答えは2400円です。\nあるいは、20％引きということは商品の値段が本来の80％になるとも考えられるので、\n3000×0.8＝2400\nという式でも答えを導くことができます。",
-   "en": ""
+   "en": "20% of 3000 is\n3000 x 0.2 = 600\nso\n3000 - 600 = 2400\nand the answer is 2400 yen.\nOr, since 20% off means paying 80% of the price,\n3000 x 0.8 = 2400\ngives the answer too."
   },
   {
    "id": "qid13284/tex1/0",
    "ja": "3000円の20％は600円なので、3000－600＝2400となり、答えは2400円です。",
-   "en": ""
+   "en": "20% of 3000 yen is 600, so 3000 - 600 = 2400 yen."
   },
   {
    "id": "qid13284/tqs1/0",
    "ja": "3000円の商品が20％引きになるといくら？",
-   "en": ""
+   "en": "How much is 3000 yen at 20% off?"
   },
   {
    "id": "qid13292/data/2",
@@ -53,22 +53,22 @@
   {
    "id": "qid13292/tqst/0",
    "ja": "次の展開図のうち、組み立てたとき、正しいさいころが出来るのはどれか。",
-   "en": ""
+   "en": "Which of these nets folds into a proper die?"
   },
   {
    "id": "qid13292/texp/0",
    "ja": "さいころでは、向かい合う面の目の数を足すと７になります。\n<img 1L>よって、組み立てたときに「１」の裏に「６」が、「２」の裏に「５」が、「３」の裏に「４」がくる展開図が、正しいさいころになります。",
-   "en": ""
+   "en": "On a die, opposite faces always add up to 7.\n<img 1L>So the net that puts 6 opposite 1, 5 opposite 2, and 4 opposite 3 when folded makes a proper die."
   },
   {
    "id": "qid13292/tex1/0",
    "ja": "さいころは、向かい合う面の目の数を足すと７になります。",
-   "en": ""
+   "en": "On a die, opposite faces add up to 7."
   },
   {
    "id": "qid13292/tqs1/0",
    "ja": "正しいさいころが出来るのは？",
-   "en": ""
+   "en": "Which makes a proper die?"
   },
   {
    "id": "qid13298/data/2",
@@ -78,37 +78,37 @@
   {
    "id": "qid13298/tqst/0",
    "ja": "バスケットボールで、防御や攻撃のため、故意に相手選手に体を当てる反則を何というか。",
-   "en": ""
+   "en": "In basketball, what's the foul of deliberately running your body into an opponent, on defense or offense, called?"
   },
   {
    "id": "qid13298/tans/0",
    "ja": "チャージング",
-   "en": ""
+   "en": "Charging"
   },
   {
    "id": "qid13298/tans/1",
    "ja": "トラベリング",
-   "en": ""
+   "en": "Traveling"
   },
   {
    "id": "qid13298/tans/2",
    "ja": "ホールディング",
-   "en": ""
+   "en": "Holding"
   },
   {
    "id": "qid13298/texp/0",
    "ja": "チャージングは、体ごと相手方に突き当たるバスケットボールの反則です。\nトラベリングは制限された歩数以上ボールを持ち運ぶ、ホールディングは相手の体を押さえて動きを封じる反則です。",
-   "en": ""
+   "en": "Charging is the basketball foul of running bodily into an opponent.\nTraveling is carrying the ball more than the allowed steps, and holding is grabbing an opponent's body to stop them moving."
   },
   {
    "id": "qid13298/tex1/0",
    "ja": "チャージングは、体ごと相手方に突き当たるバスケットボールの反則です。",
-   "en": ""
+   "en": "Charging is the foul of running bodily into an opponent."
   },
   {
    "id": "qid13298/tqs1/0",
    "ja": "故意に相手選手に体を当てる、バスケットボールの反則は？",
-   "en": ""
+   "en": "What's the foul of running into an opponent?"
   },
   {
    "id": "qid13303/data/2",
@@ -118,7 +118,7 @@
   {
    "id": "qid13303/tqst/0",
    "ja": "世界で最も人口が多い国は中国だが、世界で２番目に人口が多い国は次のうちどこか。",
-   "en": ""
+   "en": "China has the world's largest population. Which country has the second largest?"
   },
   {
    "id": "qid13303/tans/0",
@@ -128,7 +128,7 @@
   {
    "id": "qid13303/tans/1",
    "ja": "ロシア",
-   "en": ""
+   "en": "Russia"
   },
   {
    "id": "qid13303/tans/2",
@@ -138,17 +138,17 @@
   {
    "id": "qid13303/texp/0",
    "ja": "世界で最も人口の多いのは中国で約13億人、２番目に多いのはインド(約11億人)です。\nアメリカは約３億人で３番目、ロシアは約１億4000万人で７番目です。\n日本は約１億2800万人で10番目です。",
-   "en": ""
+   "en": "China has the most people at about 1.3 billion, and India is second (about 1.1 billion).\nThe U.S. is third at about 300 million, and Russia 7th at about 140 million.\nJapan is 10th at about 128 million."
   },
   {
    "id": "qid13303/tex1/0",
    "ja": "世界で最も人口が多いのは中国で、２番目に多いのはインドです。",
-   "en": ""
+   "en": "China has the most people and India the second most."
   },
   {
    "id": "qid13303/tqs1/0",
    "ja": "世界で２番目に人口が多い国は？",
-   "en": ""
+   "en": "Which has the 2nd largest population?"
   },
   {
    "id": "qid13304/data/2",
@@ -158,37 +158,37 @@
   {
    "id": "qid13304/tqst/0",
    "ja": "13世紀はじめにモンゴル帝国を築いた人物は、次のうちだれか。",
-   "en": ""
+   "en": "Who founded the Mongol Empire in the early 13th century?"
   },
   {
    "id": "qid13304/tans/0",
    "ja": "チンギス=ハン",
-   "en": ""
+   "en": "Genghis Khan"
   },
   {
    "id": "qid13304/tans/1",
    "ja": "フビライ=ハン",
-   "en": ""
+   "en": "Kublai Khan"
   },
   {
    "id": "qid13304/tans/2",
    "ja": "始皇帝",
-   "en": ""
+   "en": "Qin Shi Huang"
   },
   {
    "id": "qid13304/texp/0",
    "ja": "モンゴル帝国はチンギス=ハンが築いた大帝国で、中国の東北部から南ロシアにわたる領域を支配しました。\nフビライ=ハンはモンゴル帝国の第５代皇帝で、その後、元の初代皇帝となりました。\n始皇帝は紀元前３世紀の秦の皇帝で、初めて中国全土を統一しました。",
-   "en": ""
+   "en": "The Mongol Empire was a huge empire founded by Genghis Khan, ruling from northeast China to southern Russia.\nKublai Khan was the 5th emperor of the Mongol Empire and then the first emperor of the Yuan.\nQin Shi Huang was the 3rd-century BC emperor of Qin who first unified all of China."
   },
   {
    "id": "qid13304/tex1/0",
    "ja": "チンギス=ハンは、中国の東北部から南ロシアにわたる領域を支配しました。",
-   "en": ""
+   "en": "Genghis Khan ruled from northeast China to southern Russia."
   },
   {
    "id": "qid13304/tqs1/0",
    "ja": "13世紀はじめにモンゴル帝国を築いたのは？",
-   "en": ""
+   "en": "Who founded the Mongol Empire?"
   },
   {
    "id": "qid13305/data/2",
@@ -198,12 +198,12 @@
   {
    "id": "qid13305/tqst/0",
    "ja": "16世紀はじめにヨーロッパで宗教改革を始めたのは、次のうちだれか。",
-   "en": ""
+   "en": "Who began the Reformation in Europe in the early 16th century?"
   },
   {
    "id": "qid13305/tans/0",
    "ja": "ルター",
-   "en": ""
+   "en": "Luther"
   },
   {
    "id": "qid13305/tans/1",
@@ -213,22 +213,22 @@
   {
    "id": "qid13305/tans/2",
    "ja": "デカルト",
-   "en": ""
+   "en": "Descartes"
   },
   {
    "id": "qid13305/texp/0",
    "ja": "宗教改革は、1517年ドイツのルターが、教皇レオ10世の贖宥状(免罪符)販売を非難したのをきっかけに、カトリック教会に反対して起こったキリスト教の改革運動です。\n近代ヨーロッパ社会が成立するきっかけともなりました。\nデカルトは17世紀の、ルソーは18世紀の思想家です。",
-   "en": ""
+   "en": "The Reformation was a Christian reform movement against the Catholic Church, sparked in 1517 when Luther in Germany condemned Pope Leo X's sale of indulgences.\nIt also helped give rise to modern European society.\nDescartes was a 17th-century thinker and Rousseau an 18th-century one."
   },
   {
    "id": "qid13305/tex1/0",
    "ja": "ルターの宗教改革は、近代ヨーロッパ社会が成立するきっかけともなりました。",
-   "en": ""
+   "en": "Luther's Reformation helped give rise to modern European society."
   },
   {
    "id": "qid13305/tqs1/0",
    "ja": "16世紀はじめ、ヨーロッパで宗教改革を始めたのは？",
-   "en": ""
+   "en": "Who began the Reformation?"
   },
   {
    "id": "qid13306/data/2",
@@ -238,17 +238,17 @@
   {
    "id": "qid13306/tqst/0",
    "ja": "1945年、国際平和と安全の維持などを目的として設立された機関は、次のうちどれか。",
-   "en": ""
+   "en": "Which body was founded in 1945 to keep international peace and security?"
   },
   {
    "id": "qid13306/tans/0",
    "ja": "国際連合",
-   "en": ""
+   "en": "United Nations"
   },
   {
    "id": "qid13306/tans/1",
    "ja": "国際連盟",
-   "en": ""
+   "en": "League of Nations"
   },
   {
    "id": "qid13306/tans/2",
@@ -258,17 +258,17 @@
   {
    "id": "qid13306/texp/0",
    "ja": "国際連合は、第二次大戦直後の1945年10月24日に発足した国際平和機構で、本部はニューヨークにあります。日本は1956年に加盟しました。\n国際連盟は、第一次大戦後の1920年に設立された国際機関です。\nPKOは国連平和維持活動のことです。国際紛争に対処するため、国連の統括の下に行われる活動をいいます。",
-   "en": ""
+   "en": "The United Nations is an international peace body founded on October 24, 1945, right after World War II, with headquarters in New York. Japan joined in 1956.\nThe League of Nations was an international body founded in 1920 after World War I.\nPKO means UN peacekeeping operations, carried out under the UN to deal with international conflicts."
   },
   {
    "id": "qid13306/tex1/0",
    "ja": "国際連合は、第二次大戦直後の1945年10月24日に発足しました。",
-   "en": ""
+   "en": "The United Nations was founded on October 24, 1945, right after World War II."
   },
   {
    "id": "qid13306/tqs1/0",
    "ja": "1945年に、国際平和と安全の維持などを目的として設立された機関は？",
-   "en": ""
+   "en": "What was founded in 1945 for world peace?"
   },
   {
    "id": "qid13307/data/2",

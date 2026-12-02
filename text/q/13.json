@@ -2648,52 +2648,52 @@
   {
    "id": "qid12609/tqst/0",
    "ja": "次の祭り・行事のうち、夏(６月～８月)におこなわれるものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> festivals held in summer (June-August)."
   },
   {
    "id": "qid12609/tans/0",
    "ja": "<o>博多祇園山笠",
-   "en": ""
+   "en": "<o>Hakata Gion<br>Yamakasa"
   },
   {
    "id": "qid12609/tans/1",
    "ja": "<o>山形花笠まつり",
-   "en": ""
+   "en": "<o>Yamagata<br>Hanagasa"
   },
   {
    "id": "qid12609/tans/2",
    "ja": "<o>相馬野馬追",
-   "en": ""
+   "en": "<o>Soma Nomaoi"
   },
   {
    "id": "qid12609/tans/3",
    "ja": "<x>岸和田だんじり祭",
-   "en": ""
+   "en": "<x>Kishiwada<br>Danjiri"
   },
   {
    "id": "qid12609/tans/4",
    "ja": "<x>高山祭",
-   "en": ""
+   "en": "<x>Takayama<br>Festival"
   },
   {
    "id": "qid12609/tans/5",
    "ja": "<x>長崎くんち",
-   "en": ""
+   "en": "<x>Nagasaki<br>Kunchi"
   },
   {
    "id": "qid12609/texp/0",
    "ja": "祭りには、古くからおこなわれていたものが、伝統的につづいているものが多くあります。\nまた日本では、季節や地形、産業などのちがいを反映した祭りが各地でおこなわれています。\nたとえば、城を中心とした地域では武者行列をとり入れた祭りがおこなわれるなど、それぞれ地域の特色や伝統が、祭りに反映されているのです。\n博多祇園山笠は、福岡県福岡市でおこなわれる、山笠とよばれる巨大な山車が見物の祭りです。博多人形をかざった「かざり山笠」と、かついで走りまわる「かき山笠」が祭りの中心となります。\n山形花笠まつりは、山形県山形市でおこなわれる祭りです。ベニバナのついた花笠を手にした人々が、『花笠音頭』をおどりながらパレードをくり広げます。\n相馬野馬追は、福島県南相馬市の太田神社、小高神社、相馬市の中村神社が合同でおこなう祭りです。鎧や兜に身をかためた数百騎の騎馬武者が、馬の上に打ち上げられた旗をうばい合います。",
-   "en": ""
+   "en": "Many festivals carry on traditions from long ago.\nIn Japan, festivals around the country reflect differences in season, landscape, and industry.\nFor example, castle towns hold festivals with warrior processions; each reflects local character and tradition.\nHakata Gion Yamakasa, in Fukuoka City, is famous for huge floats called yamakasa. At its heart are the \"decorated yamakasa,\" adorned with Hakata dolls, and the \"racing yamakasa,\" carried at a run.\nYamagata Hanagasa is held in Yamagata City. People holding flower hats decorated with safflowers parade dancing the \"Hanagasa Ondo.\"\nSoma Nomaoi is held jointly by Ota and Odaka Shrines in Minamisoma and Nakamura Shrine in Soma, Fukushima. Hundreds of mounted warriors in armor and helmets fight to grab flags shot into the sky."
   },
   {
    "id": "qid12609/tex1/0",
    "ja": "夏におこなわれるのは博多祇園山笠、山形花笠まつり、相馬野馬追です。",
-   "en": ""
+   "en": "The summer festivals are Hakata Gion Yamakasa, Yamagata Hanagasa, and Soma Nomaoi."
   },
   {
    "id": "qid12609/tqs1/0",
    "ja": "夏(６月～８月)におこなわれるのは？",
-   "en": ""
+   "en": "Which are held in summer (June-August)?"
   },
   {
    "id": "qid12610/data/2",
@@ -2703,52 +2703,52 @@
   {
    "id": "qid12610/tqst/0",
    "ja": "次にあげる管楽器の中から、「木管楽器」に属するものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> woodwind instruments."
   },
   {
    "id": "qid12610/tans/0",
    "ja": "<o>クラリネット",
-   "en": ""
+   "en": "<o>Clarinet"
   },
   {
    "id": "qid12610/tans/1",
    "ja": "<o>サクソフォーン",
-   "en": ""
+   "en": "<o>Saxophone"
   },
   {
    "id": "qid12610/tans/2",
    "ja": "<o>フルート",
-   "en": ""
+   "en": "<o>Flute"
   },
   {
    "id": "qid12610/tans/3",
    "ja": "<x>チューバ",
-   "en": ""
+   "en": "<x>Tuba"
   },
   {
    "id": "qid12610/tans/4",
    "ja": "<x>トランペット",
-   "en": ""
+   "en": "<x>Trumpet"
   },
   {
    "id": "qid12610/tans/5",
    "ja": "<x>トロンボーン",
-   "en": ""
+   "en": "<x>Trombone"
   },
   {
    "id": "qid12610/texp/0",
    "ja": "管楽器とは、息を吹きこむことで管の中の空気を振動させて音をだす楽器で、木管楽器と金管楽器に分かれます。\n木管楽器には、クラリネットやオーボエなど息で振動するリードをもつものと、フルートやリコーダーなどリードをもたないものがあります。\nトランペットやホルンなどの金管楽器では、奏者のくちびるのふるえがリードと同じはたらきをします。\n材質ではなく、音をだすしくみで分けたものなので、フルートやサクソフォーンなどは金属製ですが、木管楽器に分類されます。",
-   "en": ""
+   "en": "Wind instruments make sound by blowing to vibrate the air in a tube, and are divided into woodwinds and brass.\nWoodwinds include ones with a reed vibrated by breath, like the clarinet and oboe, and ones without a reed, like the flute and recorder.\nIn brass instruments like the trumpet and horn, the player's vibrating lips act like a reed.\nThe split is by how the sound is made, not by material, so the flute and saxophone, though made of metal, are woodwinds."
   },
   {
    "id": "qid12610/tex1/0",
    "ja": "フルートやサクソフォーン、クラリネットなどは金属製ですが、木管楽器に分類されます。",
-   "en": ""
+   "en": "The flute, saxophone, and clarinet are metal but count as woodwinds."
   },
   {
    "id": "qid12610/tqs1/0",
    "ja": "「木管楽器」はどれ？",
-   "en": ""
+   "en": "Which are \"woodwinds\"?"
   },
   {
    "id": "qid12611/data/2",
@@ -2758,27 +2758,27 @@
   {
    "id": "qid12611/tqst/0",
    "ja": "次の中から、「体鳴楽器」とよばれるものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> idiophones."
   },
   {
    "id": "qid12611/tans/0",
    "ja": "<o>マリンバ",
-   "en": ""
+   "en": "<o>Marimba"
   },
   {
    "id": "qid12611/tans/1",
    "ja": "<o>シンバル",
-   "en": ""
+   "en": "<o>Cymbals"
   },
   {
    "id": "qid12611/tans/2",
    "ja": "<o>カスタネット",
-   "en": ""
+   "en": "<o>Castanets"
   },
   {
    "id": "qid12611/tans/3",
    "ja": "<x>ピアノ",
-   "en": ""
+   "en": "<x>Piano"
   },
   {
    "id": "qid12611/tans/4",
@@ -2788,22 +2788,22 @@
   {
    "id": "qid12611/tans/5",
    "ja": "<x>トランペット",
-   "en": ""
+   "en": "<x>Trumpet"
   },
   {
    "id": "qid12611/texp/0",
    "ja": "体鳴楽器とは、楽器の本体部分が振動して音をだす楽器のことです。\nシンバルやカスタネットのようにたがいを打ち合わせて音をだすものや、マリンバのようにばちやスティックでたたいて音をだすものもあります。そのほかトライアングルやウッドブロックなども体鳴楽器です。",
-   "en": ""
+   "en": "An idiophone is an instrument whose body itself vibrates to make sound.\nSome, like cymbals and castanets, are struck against each other; others, like the marimba, are struck with mallets or sticks. The triangle and wood block are idiophones too."
   },
   {
    "id": "qid12611/tex1/0",
    "ja": "体鳴楽器とよばれる楽器には、マリンバ、シンバル、カスタネットなどがあります。",
-   "en": ""
+   "en": "Idiophones include the marimba, cymbals, and castanets."
   },
   {
    "id": "qid12611/tqs1/0",
    "ja": "「体鳴楽器」はどれ？",
-   "en": ""
+   "en": "Which are \"idiophones\"?"
   },
   {
    "id": "qid12612/data/2",
@@ -2813,22 +2813,22 @@
   {
    "id": "qid12612/tqst/0",
    "ja": "次の中から、イギリスにある建造物を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> buildings in the UK."
   },
   {
    "id": "qid12612/tans/0",
    "ja": "<o>バッキンガム宮殿",
-   "en": ""
+   "en": "<o>Buckingham<br>Palace"
   },
   {
    "id": "qid12612/tans/1",
    "ja": "<o>大英博物館",
-   "en": ""
+   "en": "<o>British<br>Museum"
   },
   {
    "id": "qid12612/tans/2",
    "ja": "<o>ビッグベン",
-   "en": ""
+   "en": "<o>Big Ben"
   },
   {
    "id": "qid12612/tans/3",
@@ -2838,27 +2838,27 @@
   {
    "id": "qid12612/tans/4",
    "ja": "<x>プラド美術館",
-   "en": ""
+   "en": "<x>Prado Museum"
   },
   {
    "id": "qid12612/tans/5",
    "ja": "<x>サンベネゼ橋",
-   "en": ""
+   "en": "<x>Pont Saint-<br>Benezet"
   },
   {
    "id": "qid12612/texp/0",
    "ja": "イギリスはヨーロッパ北西部にある島国で、グレートブリテン島のイングランド、ウェールズ、スコットランドと、アイルランド島北部の北アイルランドの４つの地域に分けられます。\nヨーロッパを代表する経済大国の１つで、ロンドンの旧市街であるシティは、世界金融の一大中心地です。\nバッキンガム宮殿、大英博物館、ビッグベンなど、歴史ある建造物が数多く存在することでも知られています。",
-   "en": ""
+   "en": "The UK is an island country in northwestern Europe made up of four parts: England, Wales, and Scotland on Great Britain, and Northern Ireland on the island of Ireland.\nIt's one of Europe's leading economies, and the City, London's old center, is a world financial hub.\nIt's also known for many historic buildings like Buckingham Palace, the British Museum, and Big Ben."
   },
   {
    "id": "qid12612/tex1/0",
    "ja": "この中ではバッキンガム宮殿や大英博物館、ビッグベンがイギリスにある建造物です。",
-   "en": ""
+   "en": "Of these, Buckingham Palace, the British Museum, and Big Ben are in the UK."
   },
   {
    "id": "qid12612/tqs1/0",
    "ja": "イギリスにある建造物はどれ？",
-   "en": ""
+   "en": "Which buildings are in the UK?"
   },
   {
    "id": "qid12613/data/2",
@@ -2868,17 +2868,17 @@
   {
    "id": "qid12613/tqst/0",
    "ja": "次の中から、フランスにある建造物を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> buildings in France."
   },
   {
    "id": "qid12613/tans/0",
    "ja": "<o>ルーブル美術館",
-   "en": ""
+   "en": "<o>Louvre"
   },
   {
    "id": "qid12613/tans/1",
    "ja": "<o>ベルサイユ宮殿",
-   "en": ""
+   "en": "<o>Palace of<br>Versailles"
   },
   {
    "id": "qid12613/tans/2",
@@ -2888,32 +2888,32 @@
   {
    "id": "qid12613/tans/3",
    "ja": "<x>タージマハル",
-   "en": ""
+   "en": "<x>Taj Mahal"
   },
   {
    "id": "qid12613/tans/4",
    "ja": "<x>トプカプ宮殿",
-   "en": ""
+   "en": "<x>Topkapi<br>Palace"
   },
   {
    "id": "qid12613/tans/5",
    "ja": "<x>トレビの泉",
-   "en": ""
+   "en": "<x>Trevi<br>Fountain"
   },
   {
    "id": "qid12613/texp/0",
    "ja": "選択肢のうち、フランスにあるのはルーブル美術館、ベルサイユ宮殿、エッフェル塔です。\nルーブル美術館は、レオナルド=ダ=ビンチの名画『モナリザ』など世界的に有名な芸術品が所蔵、展示されている、世界最大級の美術館です。\nベルサイユ宮殿は、太陽王といわれたルイ14世の宮廷として造営されたフランスの絶対王政を象徴する建造物です。\nエッフェル塔は、パリで開催された万国博覧会のときにつくられた鉄塔で、現在ではパリのシンボル的存在となっています。",
-   "en": ""
+   "en": "Of the choices, the ones in France are the Louvre, the Palace of Versailles, and the Eiffel Tower.\nThe Louvre is one of the world's largest art museums, holding world-famous works like Leonardo da Vinci's \"Mona Lisa.\"\nThe Palace of Versailles was built as the court of Louis XIV, the \"Sun King,\" and symbolizes France's absolute monarchy.\nThe Eiffel Tower is an iron tower built for a World's Fair in Paris and is now a symbol of the city."
   },
   {
    "id": "qid12613/tex1/0",
    "ja": "この中ではルーブル美術館やベルサイユ宮殿、エッフェル塔が、フランスの建造物です。",
-   "en": ""
+   "en": "Of these, the Louvre, Versailles, and the Eiffel Tower are in France."
   },
   {
    "id": "qid12613/tqs1/0",
    "ja": "フランスにある建造物はどれ？",
-   "en": ""
+   "en": "Which buildings are in France?"
   },
   {
    "id": "qid12614/data/2",
@@ -2923,52 +2923,52 @@
   {
    "id": "qid12614/tqst/0",
    "ja": "次の果物のうち、「柑橘類」であるものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> citrus fruits."
   },
   {
    "id": "qid12614/tans/0",
    "ja": "<o>オレンジ",
-   "en": ""
+   "en": "<o>Orange"
   },
   {
    "id": "qid12614/tans/1",
    "ja": "<o>グレープフルーツ",
-   "en": ""
+   "en": "<o>Grapefruit"
   },
   {
    "id": "qid12614/tans/2",
    "ja": "<o>レモン",
-   "en": ""
+   "en": "<o>Lemon"
   },
   {
    "id": "qid12614/tans/3",
    "ja": "<x>アンズ",
-   "en": ""
+   "en": "<x>Apricot"
   },
   {
    "id": "qid12614/tans/4",
    "ja": "<x>イチジク",
-   "en": ""
+   "en": "<x>Fig"
   },
   {
    "id": "qid12614/tans/5",
    "ja": "<x>ビワ",
-   "en": ""
+   "en": "<x>Loquat"
   },
   {
    "id": "qid12614/texp/0",
    "ja": "柑橘類とは、ミカン科のミカン属、キンカン属、カラタチ属の果樹の総称です。\n日本でもっとも利用される柑橘類はウンシュウミカンで、世界的にみると、オレンジやグレープフルーツ、レモンなども多く生産されています。\nほかに、ハッサクやナツミカン、キンカン、ポンカン、ネーブル、ライム、カボスやユズなども柑橘類に入ります。\nたくさんの種類がありますが、どの種類もさわやかな香りと味をもち、ビタミンＣを多くふくむことが特徴です。\nそのまま生で食べたり、飲み物や菓子、料理、シロップ漬けと、幅広く利用されています。",
-   "en": ""
+   "en": "Citrus is a general name for fruit trees of the Citrus, Fortunella, and Poncirus genera of the rue family.\nThe most-used citrus in Japan is the satsuma mandarin; worldwide, oranges, grapefruit, and lemons are also produced in large amounts.\nHassaku, natsumikan, kumquat, ponkan, navel orange, lime, kabosu, and yuzu are citrus too.\nThere are many kinds, but all share a fresh scent and taste and lots of vitamin C.\nThey're used widely: eaten raw, or in drinks, sweets, cooking, and syrup."
   },
   {
    "id": "qid12614/tex1/0",
    "ja": "柑橘類にはオレンジ、グレープフルーツ、レモンなどがあります。",
-   "en": ""
+   "en": "Citrus fruits include orange, grapefruit, and lemon."
   },
   {
    "id": "qid12614/tqs1/0",
    "ja": "「柑橘類」はどれ？",
-   "en": ""
+   "en": "Which are \"citrus\" fruits?"
   },
   {
    "id": "qid12615/data/2",
@@ -2978,32 +2978,32 @@
   {
    "id": "qid12615/tqst/0",
    "ja": "次の中から、スペインにある建造物を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> buildings in Spain."
   },
   {
    "id": "qid12615/tans/0",
    "ja": "<o>アルハンブラ宮殿",
-   "en": ""
+   "en": "<o>Alhambra"
   },
   {
    "id": "qid12615/tans/1",
    "ja": "<o>プラド美術館",
-   "en": ""
+   "en": "<o>Prado Museum"
   },
   {
    "id": "qid12615/tans/2",
    "ja": "<o>サグラダ・ファミリア教会",
-   "en": ""
+   "en": "<o>Sagrada<br>Familia"
   },
   {
    "id": "qid12615/tans/3",
    "ja": "<x>ボリショイ劇場",
-   "en": ""
+   "en": "<x>Bolshoi<br>Theatre"
   },
   {
    "id": "qid12615/tans/4",
    "ja": "<x>パナマ運河",
-   "en": ""
+   "en": "<x>Panama Canal"
   },
   {
    "id": "qid12615/tans/5",
@@ -3013,17 +3013,17 @@
   {
    "id": "qid12615/texp/0",
    "ja": "選択肢のうち、スペインにあるのはアルハンブラ宮殿、プラド美術館、サグラダ・ファミリア教会です。\nアルハンブラ宮殿は、グラナダにある中世イスラム建築の代表的遺構で、それぞれの部屋の天井や床、壁は色とりどりのタイルでつくられたアラベスク模様でかざられています。\nプラド美術館は、首都マドリードにある国立美術館で、スペイン三巨匠といわれる宮廷画家のゴヤ、ベラスケス、エル=グレコのコレクションが有名です。\nサグラダ・ファミリア教会は、バルセロナにある教会で、1882年に着工して以来、現在もなお建設がつづけられていることで知られています。",
-   "en": ""
+   "en": "Of the choices, the ones in Spain are the Alhambra, the Prado Museum, and the Sagrada Familia.\nThe Alhambra in Granada is a classic example of medieval Islamic architecture, its ceilings, floors, and walls decorated with arabesques of colorful tiles.\nThe Prado is the national art museum in Madrid, famous for its collections of court painters Goya, Velazquez, and El Greco.\nThe Sagrada Familia in Barcelona is a church known for still being under construction since it was begun in 1882."
   },
   {
    "id": "qid12615/tex1/0",
    "ja": "アルハンブラ宮殿、プラド美術館、サグラダ・ファミリア教会は、スペインの代表的な建造物です。",
-   "en": ""
+   "en": "The Alhambra, Prado, and Sagrada Familia are famous buildings of Spain."
   },
   {
    "id": "qid12615/tqs1/0",
    "ja": "スペインにある建造物はどれ？",
-   "en": ""
+   "en": "Which buildings are in Spain?"
   },
   {
    "id": "qid12616/data/2",
@@ -3033,52 +3033,52 @@
   {
    "id": "qid12616/tqst/0",
    "ja": "次にあげる管楽器の中から、「金管楽器」に属するものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> brass instruments."
   },
   {
    "id": "qid12616/tans/0",
    "ja": "<o>トランペット",
-   "en": ""
+   "en": "<o>Trumpet"
   },
   {
    "id": "qid12616/tans/1",
    "ja": "<o>チューバ",
-   "en": ""
+   "en": "<o>Tuba"
   },
   {
    "id": "qid12616/tans/2",
    "ja": "<o>トロンボーン",
-   "en": ""
+   "en": "<o>Trombone"
   },
   {
    "id": "qid12616/tans/3",
    "ja": "<x>クラリネット",
-   "en": ""
+   "en": "<x>Clarinet"
   },
   {
    "id": "qid12616/tans/4",
    "ja": "<x>サクソフォーン",
-   "en": ""
+   "en": "<x>Saxophone"
   },
   {
    "id": "qid12616/tans/5",
    "ja": "<x>フルート",
-   "en": ""
+   "en": "<x>Flute"
   },
   {
    "id": "qid12616/texp/0",
    "ja": "金管楽器とは、管楽器のうち、くちびるの振動でラッパ状の管を吹き鳴らす楽器で、選択肢の中ではトランペット、チューバ、トロンボーンがこれにあたります。\nフルートやサクソフォーンは金属製ですが、木管楽器に分類されます。",
-   "en": ""
+   "en": "Brass instruments are wind instruments played by buzzing the lips into a horn-shaped tube; of the choices, the trumpet, tuba, and trombone are brass.\nThe flute and saxophone are made of metal but are classed as woodwinds."
   },
   {
    "id": "qid12616/tex1/0",
    "ja": "この中ではトランペット、チューバ、トロンボーンが金管楽器にあたります。",
-   "en": ""
+   "en": "Of these, the trumpet, tuba, and trombone are brass instruments."
   },
   {
    "id": "qid12616/tqs1/0",
    "ja": "「金管楽器」はどれ？",
-   "en": ""
+   "en": "Which are \"brass\" instruments?"
   },
   {
    "id": "qid12617/data/2",
@@ -3088,52 +3088,52 @@
   {
    "id": "qid12617/tqst/0",
    "ja": "次の中から、イタリアにある建造物を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> buildings in Italy."
   },
   {
    "id": "qid12617/tans/0",
    "ja": "<o>トレビの泉",
-   "en": ""
+   "en": "<o>Trevi<br>Fountain"
   },
   {
    "id": "qid12617/tans/1",
    "ja": "<o>ピサの斜塔",
-   "en": ""
+   "en": "<o>Leaning Tower<br>of Pisa"
   },
   {
    "id": "qid12617/tans/2",
    "ja": "<o>コロセウム",
-   "en": ""
+   "en": "<o>Colosseum"
   },
   {
    "id": "qid12617/tans/3",
    "ja": "<x>エリゼー宮",
-   "en": ""
+   "en": "<x>Elysee<br>Palace"
   },
   {
    "id": "qid12617/tans/4",
    "ja": "<x>タージマハル",
-   "en": ""
+   "en": "<x>Taj Mahal"
   },
   {
    "id": "qid12617/tans/5",
    "ja": "<x>マチュピチュ遺跡",
-   "en": ""
+   "en": "<x>Machu Picchu"
   },
   {
    "id": "qid12617/texp/0",
    "ja": "選択肢のうち、イタリアにあるのはトレビの泉、ピサの斜塔、コロセウムです。\nトレビの泉は、首都ローマにあるバロック様式の噴水で、肩ごしにコインを投げ入れると、ローマにふたたびもどることができると伝えられている観光名所です。\nピサの斜塔は、地盤沈下によって建設中からかたむきはじめたため、設計を変更して、1350年ごろにかたむいたままで完成したエピソードで知られる建造物です。\nそしてコロセウムは、ローマ市内にある円形の闘技場の遺跡です。",
-   "en": ""
+   "en": "Of the choices, the ones in Italy are the Trevi Fountain, the Leaning Tower of Pisa, and the Colosseum.\nThe Trevi Fountain is a Baroque fountain in Rome, a tourist spot where it's said that tossing a coin over your shoulder means you'll return to Rome.\nThe Leaning Tower of Pisa began leaning during construction as the ground sank; the design was changed and it was finished, still leaning, around 1350.\nThe Colosseum is the ruin of a round arena in Rome."
   },
   {
    "id": "qid12617/tex1/0",
    "ja": "トレビの泉、ピサの斜塔、コロセウムは、イタリアの代表的な建造物です。",
-   "en": ""
+   "en": "The Trevi Fountain, Leaning Tower of Pisa, and Colosseum are famous in Italy."
   },
   {
    "id": "qid12617/tqs1/0",
    "ja": "イタリアにある建造物はどれ？",
-   "en": ""
+   "en": "Which buildings are in Italy?"
   },
   {
    "id": "qid12618/data/2",
@@ -3143,32 +3143,32 @@
   {
    "id": "qid12618/tqst/0",
    "ja": "次の中から、アメリカ合衆国にある建造物を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> buildings in the United States."
   },
   {
    "id": "qid12618/tans/0",
    "ja": "<o>ゴールデン・ゲートブリッジ",
-   "en": ""
+   "en": "<o>Golden Gate<br>Bridge"
   },
   {
    "id": "qid12618/tans/1",
    "ja": "<o>自由の女神像",
-   "en": ""
+   "en": "<o>Statue of<br>Liberty"
   },
   {
    "id": "qid12618/tans/2",
    "ja": "<o>ホワイトハウス",
-   "en": ""
+   "en": "<o>White House"
   },
   {
    "id": "qid12618/tans/3",
    "ja": "<x>オペラハウス",
-   "en": ""
+   "en": "<x>Opera House"
   },
   {
    "id": "qid12618/tans/4",
    "ja": "<x>スエズ運河",
-   "en": ""
+   "en": "<x>Suez Canal"
   },
   {
    "id": "qid12618/tans/5",
@@ -3178,17 +3178,17 @@
   {
    "id": "qid12618/texp/0",
    "ja": "選択肢のうち、アメリカ合衆国にあるのはゴールデン・ゲートブリッジ、自由の女神像、ホワイトハウスです。\nゴールデン・ゲートブリッジは、カリフォルニア州のサンフランシスコ湾の入り口にかかる、全長2737ｍのつり橋です。\n自由の女神像は、ニューヨーク港内のリバティ島に立つ像で、独立100年のお祝いとしてフランスから贈られたものです。高さは93ｍです。\nそしてホワイトハウスは、首都ワシントンのペンシルベニア通りにある、アメリカ合衆国の大統領官邸です。",
-   "en": ""
+   "en": "Of the choices, the ones in the U.S. are the Golden Gate Bridge, the Statue of Liberty, and the White House.\nThe Golden Gate Bridge is a 2737m suspension bridge across the mouth of San Francisco Bay, California.\nThe Statue of Liberty stands on Liberty Island in New York Harbor, a gift from France for the 100th anniversary of independence. It's 93m tall.\nThe White House is the U.S. president's residence on Pennsylvania Avenue in Washington, D.C."
   },
   {
    "id": "qid12618/tex1/0",
    "ja": "ゴールデン・ゲートブリッジ、自由の女神像、ホワイトハウスは、アメリカの代表的な建造物です。",
-   "en": ""
+   "en": "The Golden Gate Bridge, Statue of Liberty, and White House are famous in the U.S."
   },
   {
    "id": "qid12618/tqs1/0",
    "ja": "アメリカにある建造物はどれ？",
-   "en": ""
+   "en": "Which buildings are in the U.S.?"
   },
   {
    "id": "qid12619/data/2",
@@ -3198,22 +3198,22 @@
   {
    "id": "qid12619/tqst/0",
    "ja": "次の野菜の中から「葉菜類」にふくまれるものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> leaf vegetables."
   },
   {
    "id": "qid12619/tans/0",
    "ja": "<o>キャベツ",
-   "en": ""
+   "en": "<o>Cabbage"
   },
   {
    "id": "qid12619/tans/1",
    "ja": "<o>レタス",
-   "en": ""
+   "en": "<o>Lettuce"
   },
   {
    "id": "qid12619/tans/2",
    "ja": "<o>ホウレンソウ",
-   "en": ""
+   "en": "<o>Spinach"
   },
   {
    "id": "qid12619/tans/3",
@@ -3233,17 +3233,17 @@
   {
    "id": "qid12619/texp/0",
    "ja": "野菜の中で、葉を食べるものを葉菜類といいます。\n葉菜類には、キャベツ、レタス、ホウレンソウなどがあります。",
-   "en": ""
+   "en": "Vegetables whose leaves you eat are called leaf vegetables.\nLeaf vegetables include cabbage, lettuce, and spinach."
   },
   {
    "id": "qid12619/tex1/0",
    "ja": "キャベツ、レタス、ホウレンソウは葉菜類とよばれます。",
-   "en": ""
+   "en": "Cabbage, lettuce, and spinach are called leaf vegetables."
   },
   {
    "id": "qid12619/tqs1/0",
    "ja": "「葉菜類」はどれ？",
-   "en": ""
+   "en": "Which are \"leaf vegetables\"?"
   },
   {
    "id": "qid12620/data/2",
@@ -3253,52 +3253,52 @@
   {
    "id": "qid12620/tqst/0",
    "ja": "次のうち、釣りの一種「トローリング」の対象となる、代表的な魚を<red>３種</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> fish typically caught by \"trolling.\""
   },
   {
    "id": "qid12620/tans/0",
    "ja": "<o>カツオ",
-   "en": ""
+   "en": "<o>Bonito"
   },
   {
    "id": "qid12620/tans/1",
    "ja": "<o>カジキ",
-   "en": ""
+   "en": "<o>Marlin"
   },
   {
    "id": "qid12620/tans/2",
    "ja": "<o>マグロ",
-   "en": ""
+   "en": "<o>Tuna"
   },
   {
    "id": "qid12620/tans/3",
    "ja": "<x>ニジマス",
-   "en": ""
+   "en": "<x>Rainbow trout"
   },
   {
    "id": "qid12620/tans/4",
    "ja": "<x>エンゼルフィッシュ",
-   "en": ""
+   "en": "<x>Angelfish"
   },
   {
    "id": "qid12620/tans/5",
    "ja": "<x>アユ",
-   "en": ""
+   "en": "<x>Ayu"
   },
   {
    "id": "qid12620/texp/0",
    "ja": "トローリングとは、船を走らせながら、えさやルアー(擬似餌)をつけた釣り糸を水中に流しておこなう釣りのことをさします。\n対象となる魚はカツオ、カジキ、マグロなど、海面近くを回遊する中・大型魚です。",
-   "en": ""
+   "en": "Trolling is fishing by running a boat while trailing a line with bait or a lure in the water.\nThe targets are mid-to-large fish that roam near the surface, like bonito, marlin, and tuna."
   },
   {
    "id": "qid12620/tex1/0",
    "ja": "トローリングとは、船を走らせながらおこなう釣りのことで、カツオ、カジキ、マグロなどが対象となります。",
-   "en": ""
+   "en": "Trolling is fishing from a moving boat, for bonito, marlin, tuna, and so on."
   },
   {
    "id": "qid12620/tqs1/0",
    "ja": "「トローリング」の対象となる魚は？",
-   "en": ""
+   "en": "What fish are caught by \"trolling\"?"
   },
   {
    "id": "qid12621/data/2",
@@ -3308,12 +3308,12 @@
   {
    "id": "qid12621/tqst/0",
    "ja": "次の野菜の中から「果菜類」にふくまれるものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> fruit vegetables."
   },
   {
    "id": "qid12621/tans/0",
    "ja": "<o>トウモロコシ",
-   "en": ""
+   "en": "<o>Corn"
   },
   {
    "id": "qid12621/tans/1",
@@ -3323,7 +3323,7 @@
   {
    "id": "qid12621/tans/2",
    "ja": "<o>ピーマン",
-   "en": ""
+   "en": "<o>Green pepper"
   },
   {
    "id": "qid12621/tans/3",
@@ -3333,27 +3333,27 @@
   {
    "id": "qid12621/tans/4",
    "ja": "<x>アスパラガス",
-   "en": ""
+   "en": "<x>Asparagus"
   },
   {
    "id": "qid12621/tans/5",
    "ja": "<x>ブロッコリー",
-   "en": ""
+   "en": "<x>Broccoli"
   },
   {
    "id": "qid12621/texp/0",
    "ja": "野菜の中で、実や種子を食べるものを果菜類といいます。\n果菜類には、トウモロコシ、カボチャ、ピーマンなどがあります。",
-   "en": ""
+   "en": "Vegetables whose fruit or seeds you eat are called fruit vegetables.\nFruit vegetables include corn, pumpkin, and green peppers."
   },
   {
    "id": "qid12621/tex1/0",
    "ja": "トウモロコシ、カボチャ、ピーマンは果菜類とよばれます。",
-   "en": ""
+   "en": "Corn, pumpkin, and green peppers are called fruit vegetables."
   },
   {
    "id": "qid12621/tqs1/0",
    "ja": "「果菜類」はどれ？",
-   "en": ""
+   "en": "Which are \"fruit vegetables\"?"
   },
   {
    "id": "qid12622/data/2",
@@ -3363,7 +3363,7 @@
   {
    "id": "qid12622/tqst/0",
    "ja": "次の野菜の中から「果菜類」にふくまれるものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> fruit vegetables."
   },
   {
    "id": "qid12622/tans/0",
@@ -3373,12 +3373,12 @@
   {
    "id": "qid12622/tans/1",
    "ja": "<o>ナス",
-   "en": ""
+   "en": "<o>Eggplant"
   },
   {
    "id": "qid12622/tans/2",
    "ja": "<o>トマト",
-   "en": ""
+   "en": "<o>Tomato"
   },
   {
    "id": "qid12622/tans/3",
@@ -3393,22 +3393,22 @@
   {
    "id": "qid12622/tans/5",
    "ja": "<x>レンコン",
-   "en": ""
+   "en": "<x>Lotus root"
   },
   {
    "id": "qid12622/texp/0",
    "ja": "野菜の種類には、実や種子を食べる果菜類(キュウリ、ナス、トマトなど)、葉を食べる葉菜類(キャベツ、ホウレンソウなど)、根や地下茎を食べる根菜類(ダイコン、ゴボウ、レンコンなど)などがあります。\nまた、つぼみや花を食べる花菜類(ブロッコリー、カリフラワー、食用菊など)と、茎を食べる茎菜類(ウド、アスパラガスなど)を別にあつかったり、それらを葉菜類にふくめて葉茎菜類とすることもあります。",
-   "en": ""
+   "en": "Kinds of vegetables include fruit vegetables, whose fruit or seeds you eat (cucumber, eggplant, tomato); leaf vegetables, whose leaves you eat (cabbage, spinach); and root vegetables, whose roots or underground stems you eat (daikon, burdock, lotus root).\nFlower vegetables, whose buds or flowers you eat (broccoli, cauliflower, edible chrysanthemum), and stem vegetables, whose stems you eat (udo, asparagus), are sometimes treated separately, or counted with leaf vegetables as leaf-and-stem vegetables."
   },
   {
    "id": "qid12622/tex1/0",
    "ja": "キュウリ、ナス、トマトなどは果菜類とよばれます。",
-   "en": ""
+   "en": "Cucumber, eggplant, tomato, and so on are called fruit vegetables."
   },
   {
    "id": "qid12622/tqs1/0",
    "ja": "「果菜類」の野菜はどれ？",
-   "en": ""
+   "en": "Which are \"fruit vegetables\"?"
   },
   {
    "id": "qid12623/data/2",
@@ -3418,52 +3418,52 @@
   {
    "id": "qid12623/tqst/0",
    "ja": "次の中から、「警戒標識」を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> warning signs."
   },
   {
    "id": "qid12623/tans/0",
    "ja": "<o>踏切あり",
-   "en": ""
+   "en": "<o>Railroad<br>crossing"
   },
   {
    "id": "qid12623/tans/1",
    "ja": "<o>すべりやすい",
-   "en": ""
+   "en": "<o>Slippery<br>road"
   },
   {
    "id": "qid12623/tans/2",
    "ja": "<o>道路工事中",
-   "en": ""
+   "en": "<o>Roadwork"
   },
   {
    "id": "qid12623/tans/3",
    "ja": "<x>通行止め",
-   "en": ""
+   "en": "<x>Road closed"
   },
   {
    "id": "qid12623/tans/4",
    "ja": "<x>駐車禁止",
-   "en": ""
+   "en": "<x>No parking"
   },
   {
    "id": "qid12623/tans/5",
    "ja": "<x>歩行者横断禁止",
-   "en": ""
+   "en": "<x>No pedestrian<br>crossing"
   },
   {
    "id": "qid12623/texp/0",
    "ja": "選択肢にある６つの標識の中で、警戒標識とよばれるのは、踏切あり、すべりやすい、道路工事中の３つです。\n警戒標識は運転者の注意をよびおこすことを目的として設置されます。\n交差点や踏切などの危険な箇所、道路の幅の変化、カーブなどを予告し、警告します。",
-   "en": ""
+   "en": "Of the six signs given, the warning signs are railroad crossing, slippery road, and roadwork.\nWarning signs are set up to make drivers pay attention.\nThey warn in advance of dangerous spots like intersections and crossings, changes in road width, curves, and so on."
   },
   {
    "id": "qid12623/tex1/0",
    "ja": "「踏切あり」「すべりやすい」「道路工事中」など、警戒標識は運転者の注意をよびおこすために設置されます。",
-   "en": ""
+   "en": "Warning signs like \"railroad crossing\" and \"roadwork\" are set up to alert drivers."
   },
   {
    "id": "qid12623/tqs1/0",
    "ja": "「警戒標識」はどれ？",
-   "en": ""
+   "en": "Which are \"warning signs\"?"
   },
   {
    "id": "qid12624/data/2",
@@ -3473,52 +3473,52 @@
   {
    "id": "qid12624/tqst/0",
    "ja": "次にあげる日本の城のうち、その天守閣が国宝に指定されているものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> Japanese castles whose main keeps are National Treasures."
   },
   {
    "id": "qid12624/tans/0",
    "ja": "<o>松本城",
-   "en": ""
+   "en": "<o>Matsumoto"
   },
   {
    "id": "qid12624/tans/1",
    "ja": "<o>彦根城",
-   "en": ""
+   "en": "<o>Hikone"
   },
   {
    "id": "qid12624/tans/2",
    "ja": "<o>姫路城",
-   "en": ""
+   "en": "<o>Himeji"
   },
   {
    "id": "qid12624/tans/3",
    "ja": "<x>名古屋城",
-   "en": ""
+   "en": "<x>Nagoya"
   },
   {
    "id": "qid12624/tans/4",
    "ja": "<x>熊本城",
-   "en": ""
+   "en": "<x>Kumamoto"
   },
   {
    "id": "qid12624/tans/5",
    "ja": "<x>小田原城",
-   "en": ""
+   "en": "<x>Odawara"
   },
   {
    "id": "qid12624/texp/0",
    "ja": "天守閣とは、日本の城の中心にある本丸のやぐら、または重要な場所につくられたもっとも大きなやぐらのことです。\n城の中でいちばん高い建造物であり、内部は何階かに分かれています。\n戦国時代には、展望台や戦いのときの司令塔として用いられましたが、安土桃山時代に日本が統一されていく中で、城主の権威を象徴するものとなりました。\n選択肢のうち、天守閣が国宝に指定されているのは長野県にある松本城、滋賀県にある彦根城、兵庫県にある姫路城です。\nこれに加え、愛知県の犬山城も、その天守閣が国宝に指定されています。\n現存する天守閣は全国で12ありますが、もっとも大きいのは姫路城の大天守です。",
-   "en": ""
+   "en": "The tenshukaku (main keep) is the tower of the inner citadel at the heart of a Japanese castle, or the biggest tower built at a key spot.\nIt's the castle's tallest building, divided inside into several floors.\nIn the Warring States period it served as a lookout and command post in battle, but as Japan was unified in the Azuchi-Momoyama period it became a symbol of the lord's authority.\nOf the choices, the castles with National Treasure keeps are Matsumoto in Nagano, Hikone in Shiga, and Himeji in Hyogo.\nInuyama Castle in Aichi also has a National Treasure keep.\nThere are 12 original keeps left in Japan; the largest is Himeji's main keep."
   },
   {
    "id": "qid12624/tex1/0",
    "ja": "選択肢のうち、天守閣が国宝に指定されているのは松本城、彦根城、姫路城です。",
-   "en": ""
+   "en": "Of the choices, Matsumoto, Hikone, and Himeji have National Treasure keeps."
   },
   {
    "id": "qid12624/tqs1/0",
    "ja": "天守閣が国宝に指定されている城は？",
-   "en": ""
+   "en": "Which castles have National Treasure keeps?"
   },
   {
    "id": "qid12625/data/2",
@@ -3528,52 +3528,52 @@
   {
    "id": "qid12625/tqst/0",
    "ja": "次にあげる楽器の中から、「打楽器」に属するものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> percussion instruments."
   },
   {
    "id": "qid12625/tans/0",
    "ja": "<o>トライアングル",
-   "en": ""
+   "en": "<o>Triangle"
   },
   {
    "id": "qid12625/tans/1",
    "ja": "<o>木琴",
-   "en": ""
+   "en": "<o>Xylophone"
   },
   {
    "id": "qid12625/tans/2",
    "ja": "<o>ティンパニ",
-   "en": ""
+   "en": "<o>Timpani"
   },
   {
    "id": "qid12625/tans/3",
    "ja": "<x>シタール",
-   "en": ""
+   "en": "<x>Sitar"
   },
   {
    "id": "qid12625/tans/4",
    "ja": "<x>ハープ",
-   "en": ""
+   "en": "<x>Harp"
   },
   {
    "id": "qid12625/tans/5",
    "ja": "<x>チューバ",
-   "en": ""
+   "en": "<x>Tuba"
   },
   {
    "id": "qid12625/texp/0",
    "ja": "打楽器とは、手やばちなどで打ったり、ふったりして音をだす楽器の総称です。\nトライアングル、木琴、ティンパニなどが知られています。\n打楽器には音程がはっきりしないものが多いのですが、木琴やティンパニのように明確な音程をもつものもあります。",
-   "en": ""
+   "en": "Percussion is a general name for instruments played by striking with hands or sticks, or by shaking.\nWell-known ones include the triangle, xylophone, and timpani.\nMany percussion instruments have no clear pitch, but some, like the xylophone and timpani, do."
   },
   {
    "id": "qid12625/tex1/0",
    "ja": "主な打楽器に、トライアングル、木琴、ティンパニなどがあります。",
-   "en": ""
+   "en": "Main percussion instruments include the triangle, xylophone, and timpani."
   },
   {
    "id": "qid12625/tqs1/0",
    "ja": "「打楽器」に属するのはどれ？",
-   "en": ""
+   "en": "Which are \"percussion\" instruments?"
   },
   {
    "id": "qid12626/data/2",
@@ -3583,52 +3583,52 @@
   {
    "id": "qid12626/tqst/0",
    "ja": "次のうち、湖水に塩分がふくまれている「汽水湖」を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> \"brackish lakes,\" whose water contains salt."
   },
   {
    "id": "qid12626/tans/0",
    "ja": "<o>北海道・サロマ湖",
-   "en": ""
+   "en": "<o>Lake Saroma,<br>Hokkaido"
   },
   {
    "id": "qid12626/tans/1",
    "ja": "<o>静岡県・浜名湖",
-   "en": ""
+   "en": "<o>Lake Hamana,<br>Shizuoka"
   },
   {
    "id": "qid12626/tans/2",
    "ja": "<o>島根県・宍道湖",
-   "en": ""
+   "en": "<o>Lake Shinji,<br>Shimane"
   },
   {
    "id": "qid12626/tans/3",
    "ja": "<x>神奈川県・芦ノ湖",
-   "en": ""
+   "en": "<x>Lake Ashi,<br>Kanagawa"
   },
   {
    "id": "qid12626/tans/4",
    "ja": "<x>滋賀県・琵琶湖",
-   "en": ""
+   "en": "<x>Lake Biwa,<br>Shiga"
   },
   {
    "id": "qid12626/tans/5",
    "ja": "<x>北海道・支笏湖",
-   "en": ""
+   "en": "<x>Lake Shikotsu,<br>Hokkaido"
   },
   {
    "id": "qid12626/texp/0",
    "ja": "汽水湖は、海水が流入することで、湖水に塩分をふくんでいる湖です。\n湖水全体がまんべんなく塩分をふくんでいるのではなく、水面近くは淡水、底のほうが塩水であることが多いとされています。\n<img 1L>日本では、北海道のサロマ湖、静岡県の浜名湖、島根県の宍道湖などが汽水湖にあたります。",
-   "en": ""
+   "en": "A brackish lake contains salt because seawater flows into it.\nThe salt isn't spread evenly; usually the water near the surface is fresh and the bottom is salty.\n<img 1L>In Japan, Lake Saroma in Hokkaido, Lake Hamana in Shizuoka, and Lake Shinji in Shimane are brackish lakes."
   },
   {
    "id": "qid12626/tex1/0",
    "ja": "日本では、サロマ湖、浜名湖、宍道湖などが汽水湖にあたります。",
-   "en": ""
+   "en": "In Japan, Lakes Saroma, Hamana, and Shinji are brackish lakes."
   },
   {
    "id": "qid12626/tqs1/0",
    "ja": "「汽水湖」はどれ？",
-   "en": ""
+   "en": "Which are \"brackish lakes\"?"
   },
   {
    "id": "qid12627/data/2",
@@ -3693,12 +3693,12 @@
   {
    "id": "qid12628/tqst/0",
    "ja": "次のうち、日本料理において「水菓子」と呼ばれるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> things called \"mizugashi\" (water sweets) in Japanese cuisine."
   },
   {
    "id": "qid12628/tans/0",
    "ja": "<o>メロン",
-   "en": ""
+   "en": "<o>Melon"
   },
   {
    "id": "qid12628/tans/1",
@@ -3708,37 +3708,37 @@
   {
    "id": "qid12628/tans/2",
    "ja": "<o>ナシ",
-   "en": ""
+   "en": "<o>Pear"
   },
   {
    "id": "qid12628/tans/3",
    "ja": "<x>かき氷",
-   "en": ""
+   "en": "<x>Shaved ice"
   },
   {
    "id": "qid12628/tans/4",
    "ja": "<x>シャーベット",
-   "en": ""
+   "en": "<x>Sherbet"
   },
   {
    "id": "qid12628/tans/5",
    "ja": "<x>アイスクリーム",
-   "en": ""
+   "en": "<x>Ice cream"
   },
   {
    "id": "qid12628/texp/0",
    "ja": "日本料理では、果物のことを水菓子ともいい、食事のあとでデザートとして出されます。\n元々「菓子」とは、現在でいう「果物」を意味することばでした。\nそれがやがて、「食事以外の間食」という意味で使われはじめたので、果物を「水菓子」と呼ぶことで、双方を区別した、といわれています。",
-   "en": ""
+   "en": "In Japanese cuisine, fruit is also called \"mizugashi\" and served as dessert after a meal.\nThe word \"kashi\" originally meant what we now call fruit.\nWhen it came to mean \"snacks between meals,\" fruit was called \"mizugashi\" to tell the two apart, it's said."
   },
   {
    "id": "qid12628/tex1/0",
    "ja": "日本料理では、果物のことを水菓子といいます。",
-   "en": ""
+   "en": "In Japanese cuisine, fruit is called mizugashi."
   },
   {
    "id": "qid12628/tqs1/0",
    "ja": "日本料理で「水菓子」と呼ばれるのは？",
-   "en": ""
+   "en": "What's called \"mizugashi\" in Japanese cuisine?"
   },
   {
    "id": "qid12629/data/2",
@@ -3748,12 +3748,12 @@
   {
    "id": "qid12629/tqst/0",
    "ja": "次の中から、北アメリカ大陸にあるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> things in North America."
   },
   {
    "id": "qid12629/tans/0",
    "ja": "<o>マッキンリー山",
-   "en": ""
+   "en": "<o>Mt. McKinley"
   },
   {
    "id": "qid12629/tans/1",
@@ -3763,7 +3763,7 @@
   {
    "id": "qid12629/tans/2",
    "ja": "<o>ナイアガラの滝",
-   "en": ""
+   "en": "<o>Niagara Falls"
   },
   {
    "id": "qid12629/tans/3",
@@ -3773,27 +3773,27 @@
   {
    "id": "qid12629/tans/4",
    "ja": "<x>ベスビオ火山",
-   "en": ""
+   "en": "<x>Mt. Vesuvius"
   },
   {
    "id": "qid12629/tans/5",
    "ja": "<x>コモリン岬",
-   "en": ""
+   "en": "<x>Cape Comorin"
   },
   {
    "id": "qid12629/texp/0",
    "ja": "マッキンリー山、ミシガン湖、ナイアガラの滝は、いずれも北アメリカ大陸にあります。\n<img 1L>マッキンリー山は北アメリカの最高峰で、付近一帯は国立公園となっています。\n<img 1L>ミシガン湖は五大湖の一つで、湖岸にはシカゴやミルウォーキーなどの工業都市が発達しています。\n<img 1L>ナイアガラの滝はアメリカ合衆国とカナダとの国境、エリー湖とオンタリオ湖とのあいだを流れるナイアガラ川にかかる大瀑布で、世界的な観光地として知られています。",
-   "en": ""
+   "en": "Mt. McKinley, Lake Michigan, and Niagara Falls are all in North America.\n<img 1L>Mt. McKinley is North America's highest peak, and the area around it is a national park.\n<img 1L>Lake Michigan is one of the Great Lakes, with industrial cities like Chicago and Milwaukee on its shores.\n<img 1L>Niagara Falls is a great waterfall on the Niagara River between Lakes Erie and Ontario, on the U.S.-Canada border, and a world-famous tourist spot."
   },
   {
    "id": "qid12629/tex1/0",
    "ja": "マッキンリー山、ミシガン湖、ナイアガラの滝は北アメリカ大陸にあります。",
-   "en": ""
+   "en": "Mt. McKinley, Lake Michigan, and Niagara Falls are in North America."
   },
   {
    "id": "qid12629/tqs1/0",
    "ja": "北アメリカ大陸にあるものは？",
-   "en": ""
+   "en": "Which are in North America?"
   },
   {
    "id": "qid12630/data/2",
@@ -3803,52 +3803,52 @@
   {
    "id": "qid12630/tqst/0",
    "ja": "次の中から、イギリスを原産国とする犬を<red>３種</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> dog breeds from the UK."
   },
   {
    "id": "qid12630/tans/0",
    "ja": "<o>ウェルシュコーギー",
-   "en": ""
+   "en": "<o>Welsh Corgi"
   },
   {
    "id": "qid12630/tans/1",
    "ja": "<o>ゴールデンレトリーバー",
-   "en": ""
+   "en": "<o>Golden<br>Retriever"
   },
   {
    "id": "qid12630/tans/2",
    "ja": "<o>ビーグル",
-   "en": ""
+   "en": "<o>Beagle"
   },
   {
    "id": "qid12630/tans/3",
    "ja": "<x>チャウチャウ",
-   "en": ""
+   "en": "<x>Chow Chow"
   },
   {
    "id": "qid12630/tans/4",
    "ja": "<x>チワワ",
-   "en": ""
+   "en": "<x>Chihuahua"
   },
   {
    "id": "qid12630/tans/5",
    "ja": "<x>プードル",
-   "en": ""
+   "en": "<x>Poodle"
   },
   {
    "id": "qid12630/texp/0",
    "ja": "イギリス原産の犬としては、長い胴と立った耳が特徴のウェルシュコーギー、黄金色の毛に覆われるゴールデンレトリーバー、長く垂れた耳をもつビーグルなどが有名です。",
-   "en": ""
+   "en": "Famous British breeds include the Welsh Corgi, with its long body and pricked ears; the Golden Retriever, covered in golden fur; and the Beagle, with long floppy ears."
   },
   {
    "id": "qid12630/tex1/0",
    "ja": "ウェルシュコーギー、ゴールデンレトリーバー、ビーグルがイギリス原産の犬です。",
-   "en": ""
+   "en": "The Welsh Corgi, Golden Retriever, and Beagle are British breeds."
   },
   {
    "id": "qid12630/tqs1/0",
    "ja": "イギリスを原産国とする犬は？",
-   "en": ""
+   "en": "Which dogs are from the UK?"
   },
   {
    "id": "qid12631/data/2",
@@ -3858,52 +3858,52 @@
   {
    "id": "qid12631/tqst/0",
    "ja": "次の中から、ドイツを原産国とする犬を<red>３種</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> dog breeds from Germany."
   },
   {
    "id": "qid12631/tans/0",
    "ja": "<o>ダックスフント",
-   "en": ""
+   "en": "<o>Dachshund"
   },
   {
    "id": "qid12631/tans/1",
    "ja": "<o>ドーベルマン",
-   "en": ""
+   "en": "<o>Doberman"
   },
   {
    "id": "qid12631/tans/2",
    "ja": "<o>グレートデーン",
-   "en": ""
+   "en": "<o>Great Dane"
   },
   {
    "id": "qid12631/tans/3",
    "ja": "<x>マルチーズ",
-   "en": ""
+   "en": "<x>Maltese"
   },
   {
    "id": "qid12631/tans/4",
    "ja": "<x>ダルメシアン",
-   "en": ""
+   "en": "<x>Dalmatian"
   },
   {
    "id": "qid12631/tans/5",
    "ja": "<x>コリー",
-   "en": ""
+   "en": "<x>Collie"
   },
   {
    "id": "qid12631/texp/0",
    "ja": "ダックスフント、ドーベルマン、グレートデーンは、ドイツ原産の犬の品種です。\nダックスフントは、胴が長くて脚が短いことで知られる品種です。\nドーベルマンは、警察犬や軍用犬に用いられる品種です。\nグレートデーンは、光沢のある被毛が特徴の品種です。",
-   "en": ""
+   "en": "The Dachshund, Doberman, and Great Dane are German breeds.\nThe Dachshund is known for its long body and short legs.\nThe Doberman is used as a police and military dog.\nThe Great Dane is known for its glossy coat."
   },
   {
    "id": "qid12631/tex1/0",
    "ja": "ダックスフント、ドーベルマン、グレートデーンがドイツ原産の犬です。",
-   "en": ""
+   "en": "The Dachshund, Doberman, and Great Dane are German breeds."
   },
   {
    "id": "qid12631/tqs1/0",
    "ja": "ドイツを原産国とする犬は？",
-   "en": ""
+   "en": "Which dogs are from Germany?"
   },
   {
    "id": "qid12632/data/2",
@@ -3913,52 +3913,52 @@
   {
    "id": "qid12632/tqst/0",
    "ja": "次の中から「スズメ目」の鳥を<red>３種</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> birds in the order Passeriformes (perching birds)."
   },
   {
    "id": "qid12632/tans/0",
    "ja": "<o>ウグイス",
-   "en": ""
+   "en": "<o>Bush warbler"
   },
   {
    "id": "qid12632/tans/1",
    "ja": "<o>カササギ",
-   "en": ""
+   "en": "<o>Magpie"
   },
   {
    "id": "qid12632/tans/2",
    "ja": "<o>モズ",
-   "en": ""
+   "en": "<o>Shrike"
   },
   {
    "id": "qid12632/tans/3",
    "ja": "<x>フクロウ",
-   "en": ""
+   "en": "<x>Owl"
   },
   {
    "id": "qid12632/tans/4",
    "ja": "<x>タンチョウ",
-   "en": ""
+   "en": "<x>Red-crowned<br>crane"
   },
   {
    "id": "qid12632/tans/5",
    "ja": "<x>トキ",
-   "en": ""
+   "en": "<x>Crested ibis"
   },
   {
    "id": "qid12632/texp/0",
    "ja": "ウグイス、カササギ、モズがスズメ目に属します。\nまた、カナリア、カラス、メジロなどもスズメ目の鳥です。",
-   "en": ""
+   "en": "The bush warbler, magpie, and shrike are perching birds.\nCanaries, crows, and white-eyes are perching birds too."
   },
   {
    "id": "qid12632/tex1/0",
    "ja": "ウグイス、カササギ、モズがスズメ目です。",
-   "en": ""
+   "en": "The bush warbler, magpie, and shrike are perching birds."
   },
   {
    "id": "qid12632/tqs1/0",
    "ja": "「スズメ目」の鳥は？",
-   "en": ""
+   "en": "Which are \"perching birds\"?"
   },
   {
    "id": "qid12633/data/2",
@@ -3968,52 +3968,52 @@
   {
    "id": "qid12633/tqst/0",
    "ja": "次の中から、中国を原産国とする犬を<red>３種</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> dog breeds from China."
   },
   {
    "id": "qid12633/tans/0",
    "ja": "<o>シーズー",
-   "en": ""
+   "en": "<o>Shih Tzu"
   },
   {
    "id": "qid12633/tans/1",
    "ja": "<o>チャウチャウ",
-   "en": ""
+   "en": "<o>Chow Chow"
   },
   {
    "id": "qid12633/tans/2",
    "ja": "<o>パグ",
-   "en": ""
+   "en": "<o>Pug"
   },
   {
    "id": "qid12633/tans/3",
    "ja": "<x>ポメラニアン",
-   "en": ""
+   "en": "<x>Pomeranian"
   },
   {
    "id": "qid12633/tans/4",
    "ja": "<x>マルチーズ",
-   "en": ""
+   "en": "<x>Maltese"
   },
   {
    "id": "qid12633/tans/5",
    "ja": "<x>ダルメシアン",
-   "en": ""
+   "en": "<x>Dalmatian"
   },
   {
    "id": "qid12633/texp/0",
    "ja": "中国原産の犬には、シーズー、チャウチャウ、パグなどの種類があります。<bc>\n<img 1L>シーズーは、ペキニーズとラサアプソの混血により誕生したといわれています。<bc>\n<img 1R>チャウチャウはスピッツ系で、毛が豊富なことと、舌が青黒いことで知られます。<bc>\n<img 1L>パグは、鼻ぺちゃで目が大きく、額にしわがあるのが特徴です。",
-   "en": ""
+   "en": "Chinese breeds include the Shih Tzu, Chow Chow, and Pug.<bc>\n<img 1L>The Shih Tzu is said to come from crossing the Pekingese and Lhasa Apso.<bc>\n<img 1R>The Chow Chow is a spitz type known for its thick fur and blue-black tongue.<bc>\n<img 1L>The Pug has a flat nose, big eyes, and a wrinkled forehead."
   },
   {
    "id": "qid12633/tex1/0",
    "ja": "シーズー、チャウチャウ、パグが、中国原産の犬です。",
-   "en": ""
+   "en": "The Shih Tzu, Chow Chow, and Pug are Chinese breeds."
   },
   {
    "id": "qid12633/tqs1/0",
    "ja": "中国が原産国の犬は？",
-   "en": ""
+   "en": "Which dogs are from China?"
   },
   {
    "id": "qid12634/data/2",
@@ -4023,52 +4023,52 @@
   {
    "id": "qid12634/tqst/0",
    "ja": "次の中から、南アメリカ大陸にあるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> things in South America."
   },
   {
    "id": "qid12634/tans/0",
    "ja": "<o>アコンカグア山",
-   "en": ""
+   "en": "<o>Aconcagua"
   },
   {
    "id": "qid12634/tans/1",
    "ja": "<o>チチカカ湖",
-   "en": ""
+   "en": "<o>Lake Titicaca"
   },
   {
    "id": "qid12634/tans/2",
    "ja": "<o>イグアスの滝",
-   "en": ""
+   "en": "<o>Iguazu Falls"
   },
   {
    "id": "qid12634/tans/3",
    "ja": "<x>アララト山",
-   "en": ""
+   "en": "<x>Mt. Ararat"
   },
   {
    "id": "qid12634/tans/4",
    "ja": "<x>ミシガン湖",
-   "en": ""
+   "en": "<x>Lake Michigan"
   },
   {
    "id": "qid12634/tans/5",
    "ja": "<x>ビクトリア滝",
-   "en": ""
+   "en": "<x>Victoria Falls"
   },
   {
    "id": "qid12634/texp/0",
    "ja": "アコンカグア山、チチカカ湖、イグアスの滝は、いずれも南アメリカ大陸にあります。\n<img 1L>アコンカグア山はアルゼンチンの中西部に位置する、アンデス山脈の最高峰です。\n<img 1L>チチカカ湖は、ペルーとボリビアの国境にまたがる淡水湖で、大きな湖としては、世界で最も高いところに位置する湖です。\n<img 1L>イグアスの滝は、アルゼンチンとブラジルとの国境を流れるイグアス川にある、落差70ｍ、幅４kmという、世界一大規模な滝です。",
-   "en": ""
+   "en": "Aconcagua, Lake Titicaca, and Iguazu Falls are all in South America.\n<img 1L>Aconcagua, in west-central Argentina, is the highest peak of the Andes.\n<img 1L>Lake Titicaca is a freshwater lake on the Peru-Bolivia border, the highest large lake in the world.\n<img 1L>Iguazu Falls, on the Iguazu River on the Argentina-Brazil border, drops 70m over a width of 4km, the largest waterfall system in the world."
   },
   {
    "id": "qid12634/tex1/0",
    "ja": "アコンカグア山、チチカカ湖、イグアスの滝は南アメリカ大陸にあります。",
-   "en": ""
+   "en": "Aconcagua, Lake Titicaca, and Iguazu Falls are in South America."
   },
   {
    "id": "qid12634/tqs1/0",
    "ja": "南アメリカ大陸にあるものはどれ？",
-   "en": ""
+   "en": "Which are in South America?"
   },
   {
    "id": "qid12635/data/2",
@@ -4078,52 +4078,52 @@
   {
    "id": "qid12635/tqst/0",
    "ja": "次の中から、「淡水魚」に含まれるものを<red>３種</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> freshwater fish."
   },
   {
    "id": "qid12635/tans/0",
    "ja": "<o>ナマズ",
-   "en": ""
+   "en": "<o>Catfish"
   },
   {
    "id": "qid12635/tans/1",
    "ja": "<o>コイ",
-   "en": ""
+   "en": "<o>Carp"
   },
   {
    "id": "qid12635/tans/2",
    "ja": "<o>エンゼルフィッシュ",
-   "en": ""
+   "en": "<o>Angelfish"
   },
   {
    "id": "qid12635/tans/3",
    "ja": "<x>ウツボ",
-   "en": ""
+   "en": "<x>Moray eel"
   },
   {
    "id": "qid12635/tans/4",
    "ja": "<x>ヒラメ",
-   "en": ""
+   "en": "<x>Flounder"
   },
   {
    "id": "qid12635/tans/5",
    "ja": "<x>ニシン",
-   "en": ""
+   "en": "<x>Herring"
   },
   {
    "id": "qid12635/texp/0",
    "ja": "淡水魚とは、一生、あるいは一生の大半を淡水域(塩分を含まない、河川や湖などの水域)にすむ魚のことです。\nナマズ、コイ、エンゼルフィッシュなどがこれにあたります。",
-   "en": ""
+   "en": "Freshwater fish are fish that live all or most of their lives in fresh water (rivers, lakes, and other waters without salt).\nCatfish, carp, and angelfish are freshwater fish."
   },
   {
    "id": "qid12635/tex1/0",
    "ja": "ナマズ、コイ、エンゼルフィッシュが淡水魚です。",
-   "en": ""
+   "en": "Catfish, carp, and angelfish are freshwater fish."
   },
   {
    "id": "qid12635/tqs1/0",
    "ja": "「淡水魚」はどれ？",
-   "en": ""
+   "en": "Which are \"freshwater fish\"?"
   },
   {
    "id": "qid12636/data/2",
@@ -4133,52 +4133,52 @@
   {
    "id": "qid12636/tqst/0",
    "ja": "次の中から、「水鳥」に含まれるものを<red>３種</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> waterbirds."
   },
   {
    "id": "qid12636/tans/0",
    "ja": "<o>カルガモ",
-   "en": ""
+   "en": "<o>Spot-billed<br>duck"
   },
   {
    "id": "qid12636/tans/1",
    "ja": "<o>ウミネコ",
-   "en": ""
+   "en": "<o>Black-tailed<br>gull"
   },
   {
    "id": "qid12636/tans/2",
    "ja": "<o>カモメ",
-   "en": ""
+   "en": "<o>Common gull"
   },
   {
    "id": "qid12636/tans/3",
    "ja": "<x>ライチョウ",
-   "en": ""
+   "en": "<x>Ptarmigan"
   },
   {
    "id": "qid12636/tans/4",
    "ja": "<x>キクイタダキ",
-   "en": ""
+   "en": "<x>Goldcrest"
   },
   {
    "id": "qid12636/tans/5",
    "ja": "<x>ヤンバルクイナ",
-   "en": ""
+   "en": "<x>Okinawa rail"
   },
   {
    "id": "qid12636/texp/0",
    "ja": "水鳥とは、水辺にすみ、水面を泳いだり、水中に潜って魚を捕ったりする鳥の総称です。\nカルガモ、ウミネコ、カモメなどが水鳥に分類されます。",
-   "en": ""
+   "en": "Waterbirds is a general name for birds that live by the water and swim on it or dive to catch fish.\nThe spot-billed duck, black-tailed gull, and common gull are waterbirds."
   },
   {
    "id": "qid12636/tex1/0",
    "ja": "カルガモ、ウミネコ、カモメなどが水鳥に分類されます。",
-   "en": ""
+   "en": "The spot-billed duck, black-tailed gull, and common gull are waterbirds."
   },
   {
    "id": "qid12636/tqs1/0",
    "ja": "「水鳥」はどれ？",
-   "en": ""
+   "en": "Which are \"waterbirds\"?"
   },
   {
    "id": "qid12637/data/2",
@@ -4188,52 +4188,52 @@
   {
    "id": "qid12637/tqst/0",
    "ja": "次の中から、「キク科」の花を<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> flowers in the aster family."
   },
   {
    "id": "qid12637/tans/0",
    "ja": "<o>ガーベラ",
-   "en": ""
+   "en": "<o>Gerbera"
   },
   {
    "id": "qid12637/tans/1",
    "ja": "<o>マーガレット",
-   "en": ""
+   "en": "<o>Marguerite"
   },
   {
    "id": "qid12637/tans/2",
    "ja": "<o>ヒマワリ",
-   "en": ""
+   "en": "<o>Sunflower"
   },
   {
    "id": "qid12637/tans/3",
    "ja": "<x>シクラメン",
-   "en": ""
+   "en": "<x>Cyclamen"
   },
   {
    "id": "qid12637/tans/4",
    "ja": "<x>ラベンダー",
-   "en": ""
+   "en": "<x>Lavender"
   },
   {
    "id": "qid12637/tans/5",
    "ja": "<x>パンジー",
-   "en": ""
+   "en": "<x>Pansy"
   },
   {
    "id": "qid12637/texp/0",
    "ja": "キク科の植物には、ガーベラ、マーガレット、ヒマワリなどがあります。\nそのほかのキク科のものとしては、コスモス、ダリア、マリーゴールドなどがあります。",
-   "en": ""
+   "en": "Aster-family plants include the gerbera, marguerite, and sunflower.\nOthers include cosmos, dahlia, and marigold."
   },
   {
    "id": "qid12637/tex1/0",
    "ja": "キク科の植物は、ガーベラ、マーガレット、ヒマワリです。",
-   "en": ""
+   "en": "The gerbera, marguerite, and sunflower are in the aster family."
   },
   {
    "id": "qid12637/tqs1/0",
    "ja": "「キク科」の花はどれ？",
-   "en": ""
+   "en": "Which are \"aster family\" flowers?"
   },
   {
    "id": "qid12638/data/2",
@@ -4243,32 +4243,32 @@
   {
    "id": "qid12638/tqst/0",
    "ja": "次の中から、アフリカ大陸にあるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> things in Africa."
   },
   {
    "id": "qid12638/tans/0",
    "ja": "<o>キリマンジャロ山",
-   "en": ""
+   "en": "<o>Kilimanjaro"
   },
   {
    "id": "qid12638/tans/1",
    "ja": "<o>ビクトリア滝",
-   "en": ""
+   "en": "<o>Victoria Falls"
   },
   {
    "id": "qid12638/tans/2",
    "ja": "<o>喜望峰",
-   "en": ""
+   "en": "<o>Cape of<br>Good Hope"
   },
   {
    "id": "qid12638/tans/3",
    "ja": "<x>グレートソルト湖",
-   "en": ""
+   "en": "<x>Great Salt<br>Lake"
   },
   {
    "id": "qid12638/tans/4",
    "ja": "<x>ナイアガラの滝",
-   "en": ""
+   "en": "<x>Niagara Falls"
   },
   {
    "id": "qid12638/tans/5",
@@ -4278,17 +4278,17 @@
   {
    "id": "qid12638/texp/0",
    "ja": "選択肢のうち、アフリカ大陸にあるのはキリマンジャロ山、ビクトリア滝、喜望峰です。\n<img 1L>キリマンジャロ山は、タンザニア北東部にあるアフリカ大陸の最高峰で、山麓ではコーヒーの栽培が盛んです。\n<img 1L>ビクトリア滝は、アフリカ南部のジンバブエとザンビアとの国境にあるザンベジ川にかかる、高さ100ｍ以上、幅1700ｍという大規模な滝です。\n<img 1L>そして喜望峰は、ケープタウンの南48kmに位置する、南アフリカ共和国南西端の岬です。",
-   "en": ""
+   "en": "Of the choices, the ones in Africa are Kilimanjaro, Victoria Falls, and the Cape of Good Hope.\n<img 1L>Kilimanjaro, in northeastern Tanzania, is Africa's highest peak, with coffee grown widely on its slopes.\n<img 1L>Victoria Falls, on the Zambezi River on the Zimbabwe-Zambia border in southern Africa, is a huge waterfall over 100m high and 1700m wide.\n<img 1L>The Cape of Good Hope is a cape at the southwestern tip of South Africa, 48km south of Cape Town."
   },
   {
    "id": "qid12638/tex1/0",
    "ja": "キリマンジャロ山、ビクトリア滝、喜望峰はアフリカ大陸にあります。",
-   "en": ""
+   "en": "Kilimanjaro, Victoria Falls, and the Cape of Good Hope are in Africa."
   },
   {
    "id": "qid12638/tqs1/0",
    "ja": "アフリカ大陸にあるものはどれ？",
-   "en": ""
+   "en": "Which are in Africa?"
   },
   {
    "id": "qid12639/data/2",
@@ -4298,52 +4298,52 @@
   {
    "id": "qid12639/tqst/0",
    "ja": "次の中から、「夏の季語」となる花を<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> flowers that are summer season words (kigo) in haiku."
   },
   {
    "id": "qid12639/tans/0",
    "ja": "<o>紫陽花",
-   "en": ""
+   "en": "<o>Hydrangea"
   },
   {
    "id": "qid12639/tans/1",
    "ja": "<o>アマリリス",
-   "en": ""
+   "en": "<o>Amaryllis"
   },
   {
    "id": "qid12639/tans/2",
    "ja": "<o>菖蒲",
-   "en": ""
+   "en": "<o>Iris"
   },
   {
    "id": "qid12639/tans/3",
    "ja": "<x>クロッカス",
-   "en": ""
+   "en": "<x>Crocus"
   },
   {
    "id": "qid12639/tans/4",
    "ja": "<x>スイートピー",
-   "en": ""
+   "en": "<x>Sweet pea"
   },
   {
    "id": "qid12639/tans/5",
    "ja": "<x>菊",
-   "en": ""
+   "en": "<x>Chrysanthemum"
   },
   {
    "id": "qid12639/texp/0",
    "ja": "夏の季語になる花には、紫陽花、アマリリス、菖蒲などがあります。\nクロッカス、スイートピーは春の季語、菊は秋の季語です。",
-   "en": ""
+   "en": "Flowers that are summer season words include hydrangea, amaryllis, and iris.\nCrocus and sweet pea are spring season words, and chrysanthemum is an autumn one."
   },
   {
    "id": "qid12639/tex1/0",
    "ja": "夏の季語になる花は紫陽花、アマリリス、菖蒲です。",
-   "en": ""
+   "en": "Hydrangea, amaryllis, and iris are summer season words."
   },
   {
    "id": "qid12639/tqs1/0",
    "ja": "「夏の季語」となる花は？",
-   "en": ""
+   "en": "Which flowers are \"summer season words\"?"
   },
   {
    "id": "qid12640/data/2",
@@ -4353,52 +4353,52 @@
   {
    "id": "qid12640/tqst/0",
    "ja": "次の中から、九州にあるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> places in Kyushu."
   },
   {
    "id": "qid12640/tans/0",
    "ja": "<o>桜島",
-   "en": ""
+   "en": "<o>Sakurajima"
   },
   {
    "id": "qid12640/tans/1",
    "ja": "<o>阿蘇山",
-   "en": ""
+   "en": "<o>Mt. Aso"
   },
   {
    "id": "qid12640/tans/2",
    "ja": "<o>池田湖",
-   "en": ""
+   "en": "<o>Lake Ikeda"
   },
   {
    "id": "qid12640/tans/3",
    "ja": "<x>八甲田山",
-   "en": ""
+   "en": "<x>Mt. Hakkoda"
   },
   {
    "id": "qid12640/tans/4",
    "ja": "<x>潮岬",
-   "en": ""
+   "en": "<x>Cape Shiono"
   },
   {
    "id": "qid12640/tans/5",
    "ja": "<x>白糸の滝",
-   "en": ""
+   "en": "<x>Shiraito Falls"
   },
   {
    "id": "qid12640/texp/0",
    "ja": "九州にあるのは、桜島、阿蘇山、池田湖です。\n<img 1L>桜島は鹿児島市街の沖合３km、鹿児島湾にある火山島で、南岳は現在も噴火を繰り返しています。\n<img 1L>阿蘇山は九州中央部にある活火山で、世界最大級のカルデラをもっています。カルデラとは、火口周辺の陥没によってできた窪地のことです。\n<img 1L>池田湖は鹿児島県薩摩半島の南端近くにある、カルデラに水がたまってできたカルデラ湖です。",
-   "en": ""
+   "en": "The places in Kyushu are Sakurajima, Mt. Aso, and Lake Ikeda.\n<img 1L>Sakurajima is a volcanic island in Kagoshima Bay, 3km off downtown Kagoshima; its southern peak still erupts again and again.\n<img 1L>Mt. Aso is an active volcano in central Kyushu with one of the world's largest calderas. A caldera is a hollow formed when the ground around a crater collapses.\n<img 1L>Lake Ikeda is a caldera lake, a caldera filled with water, near the southern tip of the Satsuma Peninsula in Kagoshima."
   },
   {
    "id": "qid12640/tex1/0",
    "ja": "九州にあるのは、桜島、阿蘇山、池田湖です。",
-   "en": ""
+   "en": "Sakurajima, Mt. Aso, and Lake Ikeda are in Kyushu."
   },
   {
    "id": "qid12640/tqs1/0",
    "ja": "九州にあるのは？",
-   "en": ""
+   "en": "Which are in Kyushu?"
   },
   {
    "id": "qid12641/data/2",
@@ -4408,52 +4408,52 @@
   {
    "id": "qid12641/tqst/0",
    "ja": "次の車両の中から、「緊急自動車」になるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> vehicles that count as \"emergency vehicles.\""
   },
   {
    "id": "qid12641/tans/0",
    "ja": "<o>パトロールカー",
-   "en": ""
+   "en": "<o>Police car"
   },
   {
    "id": "qid12641/tans/1",
    "ja": "<o>消防車",
-   "en": ""
+   "en": "<o>Fire engine"
   },
   {
    "id": "qid12641/tans/2",
    "ja": "<o>救急車",
-   "en": ""
+   "en": "<o>Ambulance"
   },
   {
    "id": "qid12641/tans/3",
    "ja": "<x>タンクローリー",
-   "en": ""
+   "en": "<x>Tanker truck"
   },
   {
    "id": "qid12641/tans/4",
    "ja": "<x>タクシー",
-   "en": ""
+   "en": "<x>Taxi"
   },
   {
    "id": "qid12641/tans/5",
    "ja": "<x>パワーショベル",
-   "en": ""
+   "en": "<x>Power shovel"
   },
   {
    "id": "qid12641/texp/0",
    "ja": "緊急自動車とは、道路交通法により定められた、消防自動車、救急自動車、その他公安委員会の指定する警察用、自衛隊用など、緊急用務のため運転中の車両の総称です。\n最高速度の制限、通行順位、通行区分、通行方法に関して特例が与えられ、また有料国道などの無料通行が認められています。",
-   "en": ""
+   "en": "Emergency vehicles, as set by Japan's Road Traffic Act, is a general term for fire engines, ambulances, and police, Self-Defense Force, and other vehicles named by the Public Safety Commission, while on emergency duty.\nThey get exceptions on speed limits, right of way, lanes, and driving rules, and may use toll roads for free."
   },
   {
    "id": "qid12641/tex1/0",
    "ja": "緊急自動車とは、パトロールカー、消防自動車、救急自動車など、緊急用務のため運転中の車両の総称です。",
-   "en": ""
+   "en": "Emergency vehicles means police cars, fire engines, ambulances, and so on, on emergency duty."
   },
   {
    "id": "qid12641/tqs1/0",
    "ja": "「緊急自動車」になるものはどれ？",
-   "en": ""
+   "en": "Which are \"emergency vehicles\"?"
   },
   {
    "id": "qid12642/data/2",
@@ -4463,52 +4463,52 @@
   {
    "id": "qid12642/tqst/0",
    "ja": "次の中から、「ユリ科」の花を<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> flowers in the lily family."
   },
   {
    "id": "qid12642/tans/0",
    "ja": "<o>スズラン",
-   "en": ""
+   "en": "<o>Lily of<br>the valley"
   },
   {
    "id": "qid12642/tans/1",
    "ja": "<o>ヒヤシンス",
-   "en": ""
+   "en": "<o>Hyacinth"
   },
   {
    "id": "qid12642/tans/2",
    "ja": "<o>テッポウユリ",
-   "en": ""
+   "en": "<o>Easter lily"
   },
   {
    "id": "qid12642/tans/3",
    "ja": "<x>フリージア",
-   "en": ""
+   "en": "<x>Freesia"
   },
   {
    "id": "qid12642/tans/4",
    "ja": "<x>クロッカス",
-   "en": ""
+   "en": "<x>Crocus"
   },
   {
    "id": "qid12642/tans/5",
    "ja": "<x>アネモネ",
-   "en": ""
+   "en": "<x>Anemone"
   },
   {
    "id": "qid12642/texp/0",
    "ja": "ユリ科の植物には世界に約250属3700種があります。\n観賞用の花としては、スズラン、テッポウユリ、ヒヤシンスなどがあります。",
-   "en": ""
+   "en": "The lily family has about 3700 species in 250 genera worldwide.\nOrnamental flowers in it include lily of the valley, Easter lily, and hyacinth."
   },
   {
    "id": "qid12642/tex1/0",
    "ja": "スズラン、ヒヤシンス、テッポウユリなどが、ユリ科の花です。",
-   "en": ""
+   "en": "Lily of the valley, hyacinth, and Easter lily are in the lily family."
   },
   {
    "id": "qid12642/tqs1/0",
    "ja": "「ユリ科」の花はどれ？",
-   "en": ""
+   "en": "Which are \"lily family\" flowers?"
   },
   {
    "id": "qid12643/data/2",
@@ -4518,52 +4518,52 @@
   {
    "id": "qid12643/tqst/0",
    "ja": "次の中から、「海魚」に含まれるものを<red>３種</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> saltwater fish."
   },
   {
    "id": "qid12643/tans/0",
    "ja": "<o>メバル",
-   "en": ""
+   "en": "<o>Rockfish"
   },
   {
    "id": "qid12643/tans/1",
    "ja": "<o>スズキ",
-   "en": ""
+   "en": "<o>Sea bass"
   },
   {
    "id": "qid12643/tans/2",
    "ja": "<o>カワハギ",
-   "en": ""
+   "en": "<o>Filefish"
   },
   {
    "id": "qid12643/tans/3",
    "ja": "<x>ナマズ",
-   "en": ""
+   "en": "<x>Catfish"
   },
   {
    "id": "qid12643/tans/4",
    "ja": "<x>コイ",
-   "en": ""
+   "en": "<x>Carp"
   },
   {
    "id": "qid12643/tans/5",
    "ja": "<x>オイカワ",
-   "en": ""
+   "en": "<x>Pale chub"
   },
   {
    "id": "qid12643/texp/0",
    "ja": "海魚とは海に生息する魚のことで、近海魚、遠海魚、深海魚などに分けられます。\nメバル、スズキ、カワハギなどがこれにあたります。",
-   "en": ""
+   "en": "Saltwater fish are fish that live in the sea, divided into coastal, offshore, deep-sea fish, and so on.\nRockfish, sea bass, and filefish are saltwater fish."
   },
   {
    "id": "qid12643/tex1/0",
    "ja": "海魚とは海に生息する魚のことで、メバル、スズキ、カワハギなどがいます。",
-   "en": ""
+   "en": "Saltwater fish live in the sea, like rockfish, sea bass, and filefish."
   },
   {
    "id": "qid12643/tqs1/0",
    "ja": "「海魚」はどれ？",
-   "en": ""
+   "en": "Which are \"saltwater fish\"?"
   },
   {
    "id": "qid12644/data/2",
@@ -4573,52 +4573,52 @@
   {
    "id": "qid12644/tqst/0",
    "ja": "次の中から、北海道にあるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> places in Hokkaido."
   },
   {
    "id": "qid12644/tans/0",
    "ja": "<o>洞爺湖",
-   "en": ""
+   "en": "<o>Lake Toya"
   },
   {
    "id": "qid12644/tans/1",
    "ja": "<o>利尻島",
-   "en": ""
+   "en": "<o>Rishiri Island"
   },
   {
    "id": "qid12644/tans/2",
    "ja": "<o>宗谷岬",
-   "en": ""
+   "en": "<o>Cape Soya"
   },
   {
    "id": "qid12644/tans/3",
    "ja": "<x>竜飛崎",
-   "en": ""
+   "en": "<x>Cape Tappi"
   },
   {
    "id": "qid12644/tans/4",
    "ja": "<x>野尻湖",
-   "en": ""
+   "en": "<x>Lake Nojiri"
   },
   {
    "id": "qid12644/tans/5",
    "ja": "<x>養老の滝",
-   "en": ""
+   "en": "<x>Yoro Falls"
   },
   {
    "id": "qid12644/texp/0",
    "ja": "選択肢のうち北海道にあるのは、洞爺湖、利尻島、宗谷岬です。\n<img 1L>洞爺湖は道南西部にあるカルデラ湖で、南に有珠山や昭和新山があります。 \n<img 1L>利尻島は道北部の日本海にある島で、島全体が成層火山利尻山をなしています。\n<img 1L>そして宗谷岬は、道最北端の岬で、宗谷海峡に突出しています。",
-   "en": ""
+   "en": "Of the choices, the ones in Hokkaido are Lake Toya, Rishiri Island, and Cape Soya.\n<img 1L>Lake Toya is a caldera lake in southwestern Hokkaido, with Mt. Usu and Showa-shinzan to the south.\n<img 1L>Rishiri Island is in the Sea of Japan off northern Hokkaido; the whole island forms the stratovolcano Mt. Rishiri.\n<img 1L>Cape Soya is Hokkaido's northernmost cape, jutting into the Soya Strait."
   },
   {
    "id": "qid12644/tex1/0",
    "ja": "北海道にあるのは、洞爺湖、利尻島、宗谷岬です。",
-   "en": ""
+   "en": "Lake Toya, Rishiri Island, and Cape Soya are in Hokkaido."
   },
   {
    "id": "qid12644/tqs1/0",
    "ja": "北海道にあるのは？",
-   "en": ""
+   "en": "Which are in Hokkaido?"
   },
   {
    "id": "qid12645/data/2",
@@ -4628,52 +4628,52 @@
   {
    "id": "qid12645/tqst/0",
    "ja": "次の中から、「アヤメ科」の花を<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> flowers in the iris family."
   },
   {
    "id": "qid12645/tans/0",
    "ja": "<o>カキツバタ",
-   "en": ""
+   "en": "<o>Rabbit-ear<br>iris"
   },
   {
    "id": "qid12645/tans/1",
    "ja": "<o>フリージア",
-   "en": ""
+   "en": "<o>Freesia"
   },
   {
    "id": "qid12645/tans/2",
    "ja": "<o>グラジオラス",
-   "en": ""
+   "en": "<o>Gladiolus"
   },
   {
    "id": "qid12645/tans/3",
    "ja": "<x>アマリリス",
-   "en": ""
+   "en": "<x>Amaryllis"
   },
   {
    "id": "qid12645/tans/4",
    "ja": "<x>ポインセチア",
-   "en": ""
+   "en": "<x>Poinsettia"
   },
   {
    "id": "qid12645/tans/5",
    "ja": "<x>パンジー",
-   "en": ""
+   "en": "<x>Pansy"
   },
   {
    "id": "qid12645/texp/0",
    "ja": "カキツバタ、フリージア、グラジオラスは、いずれもアヤメ科の植物です。\nそのほかのアヤメ科のものとしては、アイリス、サフラン、バビアナなどがあります。",
-   "en": ""
+   "en": "Rabbit-ear iris, freesia, and gladiolus are all in the iris family.\nOthers include the iris, saffron crocus, and babiana."
   },
   {
    "id": "qid12645/tex1/0",
    "ja": "アヤメ科の植物には、カキツバタ、フリージア、グラジオラスなどがあります。",
-   "en": ""
+   "en": "Iris-family plants include rabbit-ear iris, freesia, and gladiolus."
   },
   {
    "id": "qid12645/tqs1/0",
    "ja": "「アヤメ科」の花はどれ？",
-   "en": ""
+   "en": "Which are \"iris family\" flowers?"
   },
   {
    "id": "qid12646/data/2",
@@ -4683,52 +4683,52 @@
   {
    "id": "qid12646/tqst/0",
    "ja": "次の中から、「バラ科」の花を<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> flowers in the rose family."
   },
   {
    "id": "qid12646/tans/0",
    "ja": "<o>ヘビイチゴ",
-   "en": ""
+   "en": "<o>Mock<br>strawberry"
   },
   {
    "id": "qid12646/tans/1",
    "ja": "<o>ハマナス",
-   "en": ""
+   "en": "<o>Beach rose"
   },
   {
    "id": "qid12646/tans/2",
    "ja": "<o>ウメ",
-   "en": ""
+   "en": "<o>Japanese<br>apricot"
   },
   {
    "id": "qid12646/tans/3",
    "ja": "<x>アヤメ",
-   "en": ""
+   "en": "<x>Iris"
   },
   {
    "id": "qid12646/tans/4",
    "ja": "<x>スイレン",
-   "en": ""
+   "en": "<x>Water lily"
   },
   {
    "id": "qid12646/tans/5",
    "ja": "<x>ベニバナ",
-   "en": ""
+   "en": "<x>Safflower"
   },
   {
    "id": "qid12646/texp/0",
    "ja": "ヘビイチゴ、ハマナス、ウメは、いずれもバラ科の植物です。\nそのほかのバラ科のものとしては、アンズ、マルメロ、カリンなどがあります。",
-   "en": ""
+   "en": "Mock strawberry, beach rose, and Japanese apricot (ume) are all in the rose family.\nOthers include apricot, quince, and Chinese quince."
   },
   {
    "id": "qid12646/tex1/0",
    "ja": "バラ科の植物には、ヘビイチゴ、ハマナス、ウメなどがあります。",
-   "en": ""
+   "en": "Rose-family plants include mock strawberry, beach rose, and ume."
   },
   {
    "id": "qid12646/tqs1/0",
    "ja": "「バラ科」の花はどれ？",
-   "en": ""
+   "en": "Which are \"rose family\" flowers?"
   },
   {
    "id": "qid13000/data/2",
@@ -4738,37 +4738,37 @@
   {
    "id": "qid13000/tqst/0",
    "ja": "次の「略語」と「その意味を表す日本語」の組み合わせが<red>正しくない</red>ものはどれか。",
-   "en": ""
+   "en": "Which pairing of abbreviation and meaning is <red>NOT</red> correct?"
   },
   {
    "id": "qid13000/tans/0",
    "ja": "<left>CFO</left><right>最高経営責任者</right>",
-   "en": ""
+   "en": "<left>CFO</left><right>Chief Executive Officer</right>"
   },
   {
    "id": "qid13000/tans/1",
    "ja": "<left>MC</left><right>司会者</right>",
-   "en": ""
+   "en": "<left>MC</left><right>Master of ceremonies</right>"
   },
   {
    "id": "qid13000/tans/2",
    "ja": "<left>ALT</left><right>外国語指導助手</right>",
-   "en": ""
+   "en": "<left>ALT</left><right>Assistant language teacher</right>"
   },
   {
    "id": "qid13000/texp/0",
    "ja": "CFOはchief financial officerの略で、最高財務責任者のことです。最高経営責任者はCEO(chief executive officer)です。\nMC(master of ceremonies)は、司会者、またはコンサートなどで曲と曲とのあいだに入れるトークのことです。\nALT(assistant language teacher)は日本人の教員を補佐し、主に会話の指導にあたる外国人補助教員で、外国語指導助手ともいわれます。",
-   "en": ""
+   "en": "CFO stands for chief financial officer. The chief executive officer is the CEO.\nMC (master of ceremonies) is a host, or the talk between songs at a concert.\nALT (assistant language teacher) is a foreign assistant teacher in Japan who supports Japanese teachers, mainly teaching conversation."
   },
   {
    "id": "qid13000/tex1/0",
    "ja": "CFOはchief financial officerの略で、最高財務責任者のことです。",
-   "en": ""
+   "en": "CFO stands for chief financial officer."
   },
   {
    "id": "qid13000/tqs1/0",
    "ja": "「略語」と「意味を表す日本語」の組み合わせが<red>正しくない</red>のは？",
-   "en": ""
+   "en": "Which abbreviation pairing is <red>NOT</red> correct?"
   },
   {
    "id": "qid13002/data/2",
@@ -4778,37 +4778,37 @@
   {
    "id": "qid13002/tqst/0",
    "ja": "次の「組織名の略称」と「その日本語の名称」の組み合わせが<red>正しくない</red>ものはどれか。",
-   "en": ""
+   "en": "Which pairing of organization abbreviation and full name is <red>NOT</red> correct?"
   },
   {
    "id": "qid13002/tans/0",
    "ja": "<left>NATO</left><right>北米条約機構</right>",
-   "en": ""
+   "en": "<left>NATO</left><right>North American Treaty Organization</right>"
   },
   {
    "id": "qid13002/tans/1",
    "ja": "<left>IAEA</left><right>国際原子力機関</right>",
-   "en": ""
+   "en": "<left>IAEA</left><right>International Atomic Energy Agency</right>"
   },
   {
    "id": "qid13002/tans/2",
    "ja": "<left>ASEAN</left><right>東南アジア諸国連合</right>",
-   "en": ""
+   "en": "<left>ASEAN</left><right>Association of Southeast Asian Nations</right>"
   },
   {
    "id": "qid13002/texp/0",
    "ja": "NATOは、North Atlantic Treaty Organizationの略称です。\n日本語では「北大西洋条約機構」といい、アメリカ・カナダおよび西ヨーロッパ諸国が結成した集団安全保障機構のことです。\nIAEA(International Atomic Energy Agency)は「国際原子力機関」、ASEAN(Association of Southeast Asian Nations)は「東南アジア諸国連合」です。",
-   "en": ""
+   "en": "NATO stands for North Atlantic Treaty Organization.\nIt's a collective security organization formed by the U.S., Canada, and Western European countries.\nIAEA is the International Atomic Energy Agency, and ASEAN the Association of Southeast Asian Nations."
   },
   {
    "id": "qid13002/tex1/0",
    "ja": "NATOは日本語では「北大西洋条約機構」といいます。",
-   "en": ""
+   "en": "NATO stands for \"North Atlantic Treaty Organization.\""
   },
   {
    "id": "qid13002/tqs1/0",
    "ja": "「組織名の略称」と「日本語の名称」の組み合わせが<red>正しくない</red>のは？",
-   "en": ""
+   "en": "Which organization pairing is <red>NOT</red> correct?"
   },
   {
    "id": "qid13003/data/2",
@@ -4818,37 +4818,37 @@
   {
    "id": "qid13003/tqst/0",
    "ja": "次のうち、「WHO」と呼ばれる国際連合の専門機関はどれか。",
-   "en": ""
+   "en": "Which UN agency is called \"WHO\"?"
   },
   {
    "id": "qid13003/tans/0",
    "ja": "世界保健機関",
-   "en": ""
+   "en": "World Health Organization"
   },
   {
    "id": "qid13003/tans/1",
    "ja": "世界気象機関",
-   "en": ""
+   "en": "World Meteorological Organization"
   },
   {
    "id": "qid13003/tans/2",
    "ja": "世界貿易機関",
-   "en": ""
+   "en": "World Trade Organization"
   },
   {
    "id": "qid13003/texp/0",
    "ja": "WHOはWorld Health Organizationの略で、日本語では世界保健機関といいます。\n保健衛生問題のための国際協力を目的とする国際連合の専門機関で、婦人や児童の厚生、医学教育などをも扱います。\n世界気象機関の略称はWMO(World Meteorological Organization)、世界貿易機関の略称はWTO(World Trade Organization)です。",
-   "en": ""
+   "en": "WHO stands for World Health Organization.\nIt's a UN agency for international cooperation on health, also dealing with the welfare of women and children, medical education, and more.\nThe World Meteorological Organization is the WMO, and the World Trade Organization the WTO."
   },
   {
    "id": "qid13003/tex1/0",
    "ja": "WHOはWorld Health Organizationの略で、世界保健機関のことです。",
-   "en": ""
+   "en": "WHO stands for World Health Organization."
   },
   {
    "id": "qid13003/tqs1/0",
    "ja": "「WHO」はどれ？",
-   "en": ""
+   "en": "Which is the \"WHO\"?"
   },
   {
    "id": "qid13004/data/2",
@@ -4858,37 +4858,37 @@
   {
    "id": "qid13004/tqst/0",
    "ja": "次の「組織名の略称」と「その日本語の名称」の組み合わせが<red>正しくない</red>ものはどれか。",
-   "en": ""
+   "en": "Which pairing of organization abbreviation and full name is <red>NOT</red> correct?"
   },
   {
    "id": "qid13004/tans/0",
    "ja": "<left>JAS</left><right>農業協同組合</right>",
-   "en": ""
+   "en": "<left>JAS</left><right>Japan Agricultural Cooperatives</right>"
   },
   {
    "id": "qid13004/tans/1",
    "ja": "<left>JIS</left><right>日本工業規格</right>",
-   "en": ""
+   "en": "<left>JIS</left><right>Japanese Industrial Standards</right>"
   },
   {
    "id": "qid13004/tans/2",
    "ja": "<left>JRA</left><right>日本中央競馬会</right>",
-   "en": ""
+   "en": "<left>JRA</left><right>Japan Racing Association</right>"
   },
   {
    "id": "qid13004/texp/0",
    "ja": "農業協同組合の略称はJA(Japan Agricultural cooperatives)です。\n農業従事者を正組合員とする協同組合で、資金の貸し付け・貯金の受け入れ・物資の購入・農産物の販売・技術指導など、農業だけでなく日常生活にわたるさまざまな事業を行なっています。\nJAS(Japanese Agricultural Standard－日本農林規格)は、農林水産物およびその加工品の品質について定める規格です。\nJIS(Japanese Industrial Standard－日本工業規格)は、鉱工業品の種類・形状・寸法・構造などに関する規格です。\nJRA(Japan Racing Association－日本中央競馬会)は、中央競馬の開催、競走馬の育成、騎手の養成などを行う特殊法人です。",
-   "en": ""
+   "en": "The abbreviation for Japan Agricultural Cooperatives is JA.\nIt's a cooperative of farmers that runs all kinds of services covering not just farming but daily life: loans, savings, buying supplies, selling produce, technical guidance, and more.\nJAS (Japanese Agricultural Standard) sets quality standards for farm, forest, and fishery products and processed foods.\nJIS (Japanese Industrial Standards) are standards for the types, shapes, sizes, and structure of industrial products.\nJRA (Japan Racing Association) is a special corporation that runs central horse racing and trains racehorses and jockeys."
   },
   {
    "id": "qid13004/tex1/0",
    "ja": "農業協同組合の略称はJAです。",
-   "en": ""
+   "en": "The abbreviation for Japan Agricultural Cooperatives is JA."
   },
   {
    "id": "qid13004/tqs1/0",
    "ja": "「組織名の略称」と「日本語の名称」の組み合わせが<red>正しくない</red>のは？",
-   "en": ""
+   "en": "Which organization pairing is <red>NOT</red> correct?"
   },
   {
    "id": "qid13005/data/2",
@@ -4898,37 +4898,37 @@
   {
    "id": "qid13005/tqst/0",
    "ja": "「エスプリのきいた小話」のように用いられることば「エスプリ」と、ほぼ同じ意味のことばはどれか。",
-   "en": ""
+   "en": "Which word means almost the same as \"esprit,\" as in \"a story full of esprit\"?"
   },
   {
    "id": "qid13005/tans/0",
    "ja": "ウイット",
-   "en": ""
+   "en": "Wit"
   },
   {
    "id": "qid13005/tans/1",
    "ja": "ユーモア",
-   "en": ""
+   "en": "Humor"
   },
   {
    "id": "qid13005/tans/2",
    "ja": "ジョーク",
-   "en": ""
+   "en": "Joke"
   },
   {
    "id": "qid13005/texp/0",
    "ja": "「エスプリ」はフランス語、「ウイット」は英語で、それぞれ「気が利いている」という意味のことばです。\n「エスプリのきいた～」「ウイットに富んだ～」などのように使います。\n「ユーモア」は「思わず微笑させるような、上品で機知に富んだしゃれ」という意味です。「ジョーク」は単に「冗談、しゃれ」という意味です。",
-   "en": ""
+   "en": "\"Esprit\" is French and \"wit\" is English; both mean clever, quick intelligence.\nThey're used like \"full of esprit\" or \"rich in wit.\"\n\"Humor\" means refined, clever fun that makes you smile. \"Joke\" simply means a jest or gag."
   },
   {
    "id": "qid13005/tex1/0",
    "ja": "「エスプリ」「ウイット」は、それぞれ「気が利いている」という意味のことばです。",
-   "en": ""
+   "en": "\"Esprit\" and \"wit\" both mean clever, quick intelligence."
   },
   {
    "id": "qid13005/tqs1/0",
    "ja": "「エスプリ」とほぼ同じ意味なのは？",
-   "en": ""
+   "en": "What means almost the same as \"esprit\"?"
   },
   {
    "id": "qid13006/data/2",
@@ -4938,42 +4938,42 @@
   {
    "id": "qid13006/tqst/0",
    "ja": "「特定の分野における第一人者、権威である人」といいたいときに使われることばはどれか。",
-   "en": ""
+   "en": "Which word is used to mean \"a leading figure or expert in a particular field\"?"
   },
   {
    "id": "qid13006/tans/0",
    "ja": "オーソリティー",
-   "en": ""
+   "en": "Authority"
   },
   {
    "id": "qid13006/tans/1",
    "ja": "パーソナリティー",
-   "en": ""
+   "en": "Personality"
   },
   {
    "id": "qid13006/tans/2",
    "ja": "オブザーバー",
-   "en": ""
+   "en": "Observer"
   },
   {
    "id": "qid13006/tans/3",
    "ja": "アドバイザー",
-   "en": ""
+   "en": "Adviser"
   },
   {
    "id": "qid13006/texp/0",
    "ja": "「オーソリティー」はある分野での第一人者、権威者を表す英語です。\n特定の分野でぬきんでてすぐれているということをいいたいときに、「彼は江戸文学のオーソリティーだ」というような形で使われます。\n「パーソナリティー」は個性、人格の意味ですが、アメリカで、担当者の個性的魅力を利用した番組を称したことから、特定番組を担当するタレントのこともいいます。\n「オブザーバー」は観察者の意味で、会議などで、特別に出席することを許された人のことです。\n「アドバイザー」は助言者や顧問などのことです。",
-   "en": ""
+   "en": "\"Authority\" means a leading figure or expert in a field.\nIt's used to say someone stands out in a field, as in \"He's an authority on Edo literature.\"\n\"Personality\" means individuality or character; since American shows built on a host's personal charm were called that, it also means the host of a particular show.\n\"Observer\" means someone who watches, such as a person specially allowed to attend a meeting.\n\"Adviser\" means someone who gives advice, or a consultant."
   },
   {
    "id": "qid13006/tex1/0",
    "ja": "「オーソリティー」は、ある分野での第一人者、権威者を表すことばです。",
-   "en": ""
+   "en": "\"Authority\" means a leading figure or expert in a field."
   },
   {
    "id": "qid13006/tqs1/0",
    "ja": "第一人者、権威を示すことばは？",
-   "en": ""
+   "en": "Which word means a leading expert?"
   },
   {
    "id": "qid13007/data/2",
@@ -4983,37 +4983,37 @@
   {
    "id": "qid13007/tqst/0",
    "ja": "華やかなイメージのあることば「セレブ」とは、どのことばを略したものか。",
-   "en": ""
+   "en": "\"Celeb,\" a word with a glamorous image, is short for which word?"
   },
   {
    "id": "qid13007/tans/0",
    "ja": "セレブリティ",
-   "en": ""
+   "en": "Celebrity"
   },
   {
    "id": "qid13007/tans/1",
    "ja": "セレブレーション",
-   "en": ""
+   "en": "Celebration"
   },
   {
    "id": "qid13007/tans/2",
    "ja": "セレクティッドブランド",
-   "en": ""
+   "en": "Celebrated<br>brand"
   },
   {
    "id": "qid13007/texp/0",
    "ja": "セレブとはセレブリティ(celebrity)という英語の略で、名声を得ている有名人・名士のことです。多くの場合、マスコミで華やかな話題を提供する有名俳優・モデル・スポーツ選手・実業家などをさします。\nセレブという略語は、1990年代末ごろから、海外の有名モデル・有名女優などをさして用いられるようになりました。",
-   "en": ""
+   "en": "\"Celeb\" is short for \"celebrity,\" a famous person who has gained renown. It usually means famous actors, models, athletes, businesspeople, and the like who supply glamorous stories to the media.\nIn Japan the short form \"celeb\" came into use around the late 1990s for famous foreign models and actresses."
   },
   {
    "id": "qid13007/tex1/0",
    "ja": "セレブとはセレブリティの略で、名声を得ている有名人・名士のことです。",
-   "en": ""
+   "en": "\"Celeb\" is short for \"celebrity,\" a famous person who has gained renown."
   },
   {
    "id": "qid13007/tqs1/0",
    "ja": "「セレブ」とは、何の略？",
-   "en": ""
+   "en": "What is \"celeb\" short for?"
   },
   {
    "id": "qid13008/data/2",
@@ -5023,42 +5023,42 @@
   {
    "id": "qid13008/tqst/0",
    "ja": "物事のはじまりの部分を意味する「プロローグ」ということばの、反対の意味を表すことばはどれか。",
-   "en": ""
+   "en": "Which word means the opposite of \"prologue,\" the opening part of something?"
   },
   {
    "id": "qid13008/tans/0",
    "ja": "エピローグ",
-   "en": ""
+   "en": "Epilogue"
   },
   {
    "id": "qid13008/tans/1",
    "ja": "モノローグ",
-   "en": ""
+   "en": "Monologue"
   },
   {
    "id": "qid13008/tans/2",
    "ja": "イデオローグ",
-   "en": ""
+   "en": "Ideologue"
   },
   {
    "id": "qid13008/tans/3",
    "ja": "ダイアローグ",
-   "en": ""
+   "en": "Dialogue"
   },
   {
    "id": "qid13008/texp/0",
    "ja": "プロローグは、演劇や音楽などで、その主題や進行を暗示する内容をもった前置きの短い部分です。また、エピローグは、全体をしめくくることばや終わりの部分です。\nこのことから、それぞれ物事のはじめと終わりの意味で使われるようになりました。",
-   "en": ""
+   "en": "A prologue is a short introduction in a play, music, and so on that hints at the theme or what's to come. An epilogue is the closing words or final part.\nSo they came to mean the beginning and end of things."
   },
   {
    "id": "qid13008/tex1/0",
    "ja": "「プロローグ」は物事のはじめ、「エピローグ」は物事の終わりの意味で使われます。",
-   "en": ""
+   "en": "\"Prologue\" means the beginning of something, and \"epilogue\" the end."
   },
   {
    "id": "qid13008/tqs1/0",
    "ja": "「プロローグ」の反対のことばは？",
-   "en": ""
+   "en": "What's the opposite of \"prologue\"?"
   },
   {
    "id": "qid13009/data/2",
@@ -5068,42 +5068,42 @@
   {
    "id": "qid13009/tqst/0",
    "ja": "コンピューターに関する知識やそれを活用する能力のことを何というか。",
-   "en": ""
+   "en": "What's knowledge about computers and the ability to use them called?"
   },
   {
    "id": "qid13009/tans/0",
    "ja": "コンピューターリテラシー",
-   "en": ""
+   "en": "Computer literacy"
   },
   {
    "id": "qid13009/tans/1",
    "ja": "コンピューターメディア",
-   "en": ""
+   "en": "Computer media"
   },
   {
    "id": "qid13009/tans/2",
    "ja": "コンピュータークライシス",
-   "en": ""
+   "en": "Computer crisis"
   },
   {
    "id": "qid13009/tans/3",
    "ja": "コンピューターナレッジ",
-   "en": ""
+   "en": "Computer knowledge"
   },
   {
    "id": "qid13009/texp/0",
    "ja": "リテラシー(literacy)とは、本来、読み書き能力のことをさす英語です。\n近年は、「メディアリテラシー(メディアが発する情報を評価し選別する能力)」など、ある分野のことをよく理解し活用する能力のことをいう場合があります。",
-   "en": ""
+   "en": "\"Literacy\" originally means the ability to read and write.\nLately it can also mean the ability to understand and use something in a particular field well, as in \"media literacy\" (the ability to judge and sort information from the media)."
   },
   {
    "id": "qid13009/tex1/0",
    "ja": "リテラシーとは、本来、読み書き能力のことをさします。",
-   "en": ""
+   "en": "\"Literacy\" originally means the ability to read and write."
   },
   {
    "id": "qid13009/tqs1/0",
    "ja": "コンピューターの知識や、活用する能力を何という？",
-   "en": ""
+   "en": "What's computer know-how called?"
   }
  ]
 }
