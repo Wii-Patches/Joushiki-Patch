@@ -188,7 +188,7 @@
   {
    "id": "26",
    "ja": "\\z{afe,64e323933}おつかれさまでした。\\n結果は<red>全問正解</red>でした。\\nパーフェクトです。この結果を継続していきたいですね！",
-   "en": "\\z{afe,64e323933}Good work. You got <red>all of them right</red>! Perfect. Let's keep it up!"
+   "en": "\\z{11fe,64e353337,414e4f5448455200}Do people often come to you for advice?"
   },
   {
    "id": "27",
@@ -238,7 +238,7 @@
   {
    "id": "30",
    "ja": "\\z{afe,64e323435}おつかれさまでした。\\n結果は<red>１問正解</red>でした。\\nこれからのトレーニングで常識力を鍛えていきましょう。",
-   "en": "\\z{afe,64e323435}Good work. You got <red>1 right</red>. Let's build up your common sense with training."
+   "en": "\\z{afe,64e353332}You can also see the questions from the explanations. Use them for review."
   },
   {
    "id": "31",

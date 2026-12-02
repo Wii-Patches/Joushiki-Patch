@@ -3,67 +3,67 @@
   {
    "id": "0",
    "ja": "\\z{afe,64e303139}どうも、ありがとうございます。",
-   "en": ""
+   "en": "\\z{afe,64e303139}Thank you very much."
   },
   {
    "id": "1",
    "ja": "\\z{afe,64e363839}\\z{cfe,17001e4e363930}今日の常識力テレビを始めます。皆さんで力を合わせて がんばってください。",
-   "en": ""
+   "en": "\\z{afe,64e363839}\\z{cfe,17001e4e363930}Let's begin today's Common Sense TV. Work together and do your best."
   },
   {
    "id": "2",
    "ja": "\\z{afe,64e303230}これから常識問題を10問出題します。",
-   "en": ""
+   "en": "\\z{afe,64e303230}I'll now ask you 10 common sense questions."
   },
   {
    "id": "3",
    "ja": "\\z{afe,64e303231}まずは、皆さんで相談して<red>家族の答え</red>を決めてください。",
-   "en": ""
+   "en": "\\z{afe,64e303231}First, talk it over and decide on <red>your family's answer</red>."
   },
   {
    "id": "4",
    "ja": "\\z{afe,64e303232}Wiiリモコンは１つだけ使います。代表の方がお持ちください。",
-   "en": ""
+   "en": "\\z{afe,64e303232}You'll use just one Wii Remote. Please choose someone to hold it."
   },
   {
    "id": "5",
    "ja": "\\z{afe,64e303233}代表の方は、家族の答えをテレビ画面から選びます。",
-   "en": ""
+   "en": "\\z{afe,64e303233}That person chooses the family's answer on the TV screen."
   },
   {
    "id": "6",
    "ja": "\\z{afe,64e303234}意見が分かれたときは、皆さんで相談して\\n答えを１つにして\\nくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e303234}If your opinions differ, talk it over and settle on one answer."
   },
   {
    "id": "7",
    "ja": "家の常識力トレーニング",
-   "en": ""
+   "en": " Family Common Sense Training"
   },
   {
    "id": "8",
    "ja": "\\z{afe,64e303736}前回より、常識力指数が<red><%s>アップ</red>しました。",
-   "en": ""
+   "en": "\\z{afe,64e303736}Your Common Sense Score is <red>up <%s></red> from last time."
   },
   {
    "id": "9",
    "ja": "\\z{afe,64e323430}前回と同じ常識力指数でした。成績をきちんとキープできているようですね。",
-   "en": ""
+   "en": "\\z{afe,64e323430}Your Common Sense Score is the same as last time. You're keeping your results steady."
   },
   {
    "id": "a",
    "ja": "\\z{afe,64e303737}前回より、常識力指数が<red><%s>ダウン</red>してしまいました。",
-   "en": ""
+   "en": "\\z{afe,64e303737}Your Common Sense Score is <red>down <%s></red> from last time."
   },
   {
    "id": "b",
    "ja": "\\z{afe,64e303738}常識の傾向についても分析結果が届いています。",
-   "en": ""
+   "en": "\\z{afe,64e303738}The analysis of your common sense tendencies has come in, too."
   },
   {
    "id": "c",
    "ja": "\\z{afe,64e303337}皆さんの家庭は<red>あそび度が高い</red>傾向がみられます。",
-   "en": ""
+   "en": "\\z{afe,64e303337}Your family tends to be <red>high on Playful</red>."
   },
   {
    "id": "d",
@@ -73,12 +73,12 @@
   {
    "id": "e",
    "ja": "\\z{afe,64e353237}今回は皆さんの<red>まじめ度</red>が\\n上がりましたね。",
-   "en": ""
+   "en": "\\z{afe,64e353237}Your family's <red>Serious</red> level went up this time."
   },
   {
    "id": "f",
    "ja": "\\z{afe,64e303831}<red>あそび度</red>が、また高くなりましたね。",
-   "en": ""
+   "en": "\\z{afe,64e303831}Your <red>Playful</red> level went up again."
   },
   {
    "id": "10",
@@ -93,167 +93,167 @@
   {
    "id": "12",
    "ja": "\\z{afe,64e303335}皆さんの家庭は<red>まじめ度が高い</red>傾向がみられます。",
-   "en": ""
+   "en": "\\z{afe,64e303335}Your family tends to be <red>high on Serious</red>."
   },
   {
    "id": "13",
    "ja": "\\z{11fe,64e353337,414e4f5448455200}よく相談を持ちかけられたりしていませんか？",
-   "en": ""
+   "en": "\\z{11fe,64e353337,414e4f5448455200}Do people often come to you for advice?"
   },
   {
    "id": "14",
    "ja": "\\z{afe,64e353236}今回は、皆さんの<red>あそび度</red>が\\n上昇しましたね。",
-   "en": ""
+   "en": "\\z{afe,64e353236}Your family's <red>Playful</red> level rose this time."
   },
   {
    "id": "15",
    "ja": "\\z{afe,64e303739}<red>まじめ度</red>が更に上昇する結果になったようですね。",
-   "en": ""
+   "en": "\\z{afe,64e303739}Your <red>Serious</red> level rose even further."
   },
   {
    "id": "16",
    "ja": "とても低い常識力の家族です。\\nトレーニングを続けましょう！",
-   "en": ""
+   "en": "A family with very low common sense.\\nKeep up the training!"
   },
   {
    "id": "17",
    "ja": "低い常識力の家族です。お騒がせ\\n家族と呼ばれてしまうかも…",
-   "en": ""
+   "en": "A family with low common sense. People\\nmay call you a troublesome family..."
   },
   {
    "id": "18",
    "ja": "やや低い常識力の家族。迷惑をかけていることに気づいてないかも…",
-   "en": ""
+   "en": "A family with somewhat low common sense. You may be bothering people without realizing..."
   },
   {
    "id": "19",
    "ja": "日常生活で戸惑うこともある\\nやや低い常識力の家族です。",
-   "en": ""
+   "en": "A family with somewhat low common\\nsense that sometimes trips up day to day."
   },
   {
    "id": "1a",
    "ja": "目上の方との会話で緊張してしまう\\nほぼ平均的な常識力家族です。",
-   "en": ""
+   "en": "A nearly average family that gets\\nnervous talking to superiors."
   },
   {
    "id": "1b",
    "ja": "突然の慶弔時にはあわててしまう\\n一般的な常識力の家族です。",
-   "en": ""
+   "en": "A typical family that panics at\\nsudden weddings and funerals."
   },
   {
    "id": "1c",
    "ja": "日常生活ではあまり困らない\\n平均以上の常識力家族です。",
-   "en": ""
+   "en": "An above-average family that\\nrarely gets stuck day to day."
   },
   {
    "id": "1d",
    "ja": "目上の方の前でも動じない\\n高い常識力を持った家族です。",
-   "en": ""
+   "en": "A family with high common sense\\nthat stays calm before superiors."
   },
   {
    "id": "1e",
    "ja": "無意識のうちににじみ出る\\n立派な常識力を持つ家族です。",
-   "en": ""
+   "en": "A family with fine common sense\\nthat shows without trying."
   },
   {
    "id": "1f",
    "ja": "親戚から頼られる優れた\\n常識力を持った家族です。",
-   "en": ""
+   "en": "A family with excellent common\\nsense that relatives rely on."
   },
   {
    "id": "20",
    "ja": "地域の規範となる、極めて高い\\n常識力を持った家族です。",
-   "en": ""
+   "en": "A family with exceptional common sense\\nthat sets the standard for the community."
   },
   {
    "id": "21",
    "ja": "多くの人が教えを請う\\n驚異的な常識力家族です。",
-   "en": ""
+   "en": "An astounding common sense family\\nwhom many seek out."
   },
   {
    "id": "22",
    "ja": "\\z{afe,64e323235}詳しくで、皆さんの情報をより詳細に知ることもできます。\\n家族の常識力を把握するためにも確認しておきましょう。",
-   "en": ""
+   "en": "\\z{afe,64e323235}Choose Details to learn more about your family. It's worth checking to understand your family's common sense."
   },
   {
    "id": "23",
    "ja": "\\z{afe,64e353036}解説から問題を見ることも\\nできます。\\n皆さんの復習に役立てて\\nください。",
-   "en": ""
+   "en": "\\z{afe,64e353036}You can also see the questions from the explanations. Use them for your review."
   },
   {
    "id": "24",
    "ja": "\\z{afe,64e353035}解説では、より深い知識を得ることができます。",
-   "en": ""
+   "en": "\\z{afe,64e353035}The explanations will deepen your knowledge."
   },
   {
    "id": "25",
    "ja": "\\z{afe,64e323431}詳しくで、皆さんの情報をより詳細に知ることもできます。\\nしっかりと確認しておきましょう。",
-   "en": ""
+   "en": "\\z{afe,64e323431}Choose Details to learn more about your family. Be sure to check it."
   },
   {
    "id": "26",
    "ja": ")",
-   "en": ""
+   "en": ")"
   },
   {
    "id": "27",
    "ja": "(",
-   "en": ""
+   "en": "("
   },
   {
    "id": "28",
    "ja": "(±０)",
-   "en": ""
+   "en": "(±0)"
   },
   {
    "id": "2a",
    "ja": "(＋",
-   "en": ""
+   "en": "(+"
   },
   {
    "id": "2b",
    "ja": "\\z{afe,64e333636}<red>お手軽常識力</red>へ、ようこそ！",
-   "en": ""
+   "en": "\\z{afe,64e333636}Welcome to <red>Quick Common Sense</red>!"
   },
   {
    "id": "2c",
    "ja": "\\z{afe,64e333636}<red>お手軽常識力</red>へ、ようこそ！",
-   "en": ""
+   "en": "\\z{afe,64e333636}Welcome to <red>Quick Common Sense</red>!"
   },
   {
    "id": "2d",
    "ja": "\\z{afe,64e333730}では、さっそく始めましょう！",
-   "en": ""
+   "en": "\\z{afe,64e333730}Let's get started right away!"
   },
   {
    "id": "2e",
    "ja": "\\z{afe,64e333637}これから常識問題を、10問出題します。",
-   "en": ""
+   "en": "\\z{afe,64e333637}I'll now ask you 10 common sense questions."
   },
   {
    "id": "2f",
    "ja": "\\z{afe,64e333638}正しいと思う答えをWiiリモコンで選んでください。",
-   "en": ""
+   "en": "\\z{afe,64e333638}Choose the answer you think is correct with the Wii Remote."
   },
   {
    "id": "30",
    "ja": "\\z{afe,64e333639}最後には、あなたの<red>常識力</red>が\\n診断されます。",
-   "en": ""
+   "en": "\\z{afe,64e333639}At the end, I'll check your <red>common sense</red>."
   },
   {
    "id": "31",
    "ja": "<center>お手軽常識力トレーニング",
-   "en": ""
+   "en": "<center>Quick Common Sense Training"
   },
   {
    "id": "32",
    "ja": "\\z{afe,64e303236}トレーニングの結果は、<red>常識力指数</red>という数値で示されます。",
-   "en": ""
+   "en": "\\z{afe,64e303236}Your training results are shown as a number called the <red>Common Sense Score</red>."
   },
   {
    "id": "33",
    "ja": "\\z{afe,64e303334}それでは、常識力指数が計測できましたので、その結果をお知らせします。",
-   "en": ""
+   "en": "\\z{afe,64e303334}Your Common Sense Score has been measured, so here are the results."
   },
   {
    "id": "34",
@@ -263,142 +263,142 @@
   {
    "id": "35",
    "ja": "\\z{afe,64e303330}ここで計測された指数は、皆さん\\n<red>家族全体の常識力</red>となります。",
-   "en": ""
+   "en": "\\z{afe,64e303330}The score measured here is the common sense of <red>your whole family</red>."
   },
   {
    "id": "36",
    "ja": "\\z{afe,64e353037}常識力指数<red>50</red>が、平均的な数値に\\nなっています。",
-   "en": ""
+   "en": "\\z{afe,64e353037}A Common Sense Score of <red>50</red> is average."
   },
   {
    "id": "37",
    "ja": "\\z{afe,64e353038}指数が<red>70</red>以上なら全国でもトップクラスの常識力をお持ちの家族です。",
-   "en": ""
+   "en": "\\z{afe,64e353038}A score of <red>70</red> or more puts your family among the top in the country."
   },
   {
    "id": "38",
    "ja": "\\z{afe,64e353039}<red>30</red>以下なら非常識な家族、と呼ばれて\\nしまうかもしれません。",
-   "en": ""
+   "en": "\\z{afe,64e353039}At <red>30</red> or below, people might call you a family lacking in common sense."
   },
   {
    "id": "39",
    "ja": "\\z{afe,64e303333}また、常識力は<red>まじめ</red>と<red>あそび</red>という２つの傾向に分類されます。\\n皆さんの傾向を ここで知ることもできます。",
-   "en": ""
+   "en": "\\z{afe,64e303333}Common sense also falls into two tendencies: <red>Serious</red> and <red>Playful</red>.\\nYou can find out your family's here, too."
   },
   {
    "id": "3a",
    "ja": "\\z{afe,64e323238}おつかれさまでした。\\n今回は<red>全問不正解</red>でした。\\n次回、がんばってください。",
-   "en": ""
+   "en": "\\z{afe,64e323238}Good work. This time you got <red>none right</red>. Do your best next time."
   },
   {
    "id": "3b",
    "ja": "\\z{afe,64e323239}おつかれさまでした。\\n結果は<red>１問正解</red>でした。\\nもしかして意見が、わかれて\\nしまいました？",
-   "en": ""
+   "en": "\\z{afe,64e323239}Good work. You got <red>1 right</red>. Were your opinions split?"
   },
   {
    "id": "3c",
    "ja": "\\z{afe,64e323338}おつかれさまでした。\\n結果は<red>全問正解</red>でした。\\n驚きました。皆さんの総合力の勝利です。",
-   "en": ""
+   "en": "\\z{afe,64e323338}Good work. You got <red>all of them right</red>! I'm amazed. A win for your combined strength."
   },
   {
    "id": "3d",
    "ja": "\\z{afe,64e323330}おつかれさまでした。\\n結果は<red>２問正解</red>でした。\\n答えは自信がある人のものを採用してくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e323330}Good work. You got <red>2 right</red>. Go with the answer of whoever is most confident."
   },
   {
    "id": "3e",
    "ja": "\\z{afe,64e323331}おつかれさまでした。\\n結果は<red>３問正解</red>でした。\\n間違ってしまった問題は、みんなで復習しておいてくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e323331}Good work. You got <red>3 right</red>. Review the ones you missed together."
   },
   {
    "id": "3f",
    "ja": "\\z{afe,64e323332}おつかれさまでした。\\n結果は<red>４問正解</red>でした。\\n皆さんの調子が、あまり良く\\nなかったみたいですね。",
-   "en": ""
+   "en": "\\z{afe,64e323332}Good work. You got <red>4 right</red>. Everyone seemed a little off today."
   },
   {
    "id": "40",
    "ja": "\\z{afe,64e323838}おつかれさまでした。\\n結果は<red>５問正解</red>でした。\\nなかなかの正解率です。",
-   "en": ""
+   "en": "\\z{afe,64e323838}Good work. You got <red>5 right</red>. Quite a good rate."
   },
   {
    "id": "41",
    "ja": "\\z{afe,64e323334}おつかれさまでした。\\n結果は<red>６問正解</red>でした。\\n半分以上の正解率です。\\n皆さん、もう一息ですよ。",
-   "en": ""
+   "en": "\\z{afe,64e323334}Good work. You got <red>6 right</red>. More than half right. Almost there, everyone."
   },
   {
    "id": "42",
    "ja": "\\z{afe,64e323335}おつかれさまでした。\\n結果は<red>７問正解</red>でした。\\n今回MVPだった方、これからも、がんばってくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e323335}Good work. You got <red>7 right</red>. To today's MVP: keep it up."
   },
   {
    "id": "43",
    "ja": "\\z{afe,64e323336}おつかれさまでした。\\n結果は<red>８問正解</red>でした。\\n苦手な問題を お互いに補完して、がんばってくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e323336}Good work. You got <red>8 right</red>. Cover for each other's weak spots and keep going."
   },
   {
    "id": "44",
    "ja": "\\z{afe,64e323337}おつかれさまでした。\\n結果は<red>９問正解</red>でした。\\nすばらしい成績です。皆さんの力が結集した成果ですね。",
-   "en": ""
+   "en": "\\z{afe,64e323337}Good work. You got <red>9 right</red>. A wonderful result, thanks to all your strengths combined."
   },
   {
    "id": "45",
    "ja": "\\z{afe,64e323130}おつかれさまでした。\\n今回は<red>全問不正解</red>でした。\\nでも、そんな皆さんのための\\nトレーニングです。\\nがんばりましょう。",
-   "en": ""
+   "en": "\\z{afe,64e323130}Good work. This time you got <red>none right</red>. But that's exactly who this training is for. Let's do our best."
   },
   {
    "id": "46",
    "ja": "\\z{afe,64e323435}おつかれさまでした。\\n結果は<red>１問正解</red>でした。\\nこれからのトレーニングで常識力を鍛えていきましょう。",
-   "en": ""
+   "en": "\\z{afe,64e323435}Good work. You got <red>1 right</red>. Let's build up your common sense with training."
   },
   {
    "id": "47",
    "ja": "\\z{afe,64e323230}おつかれさまでした。\\n結果は<red>全問正解</red>でした。\\n正直なところ、とても驚きました。\\n初診断でこの成績はすごいです。",
-   "en": ""
+   "en": "\\z{afe,64e323230}Good work. You got <red>all of them right</red>! Honestly, I'm very surprised. That's amazing for a first check."
   },
   {
    "id": "48",
    "ja": "\\z{afe,64e323132}おつかれさまでした。\\n結果は<red>２問正解</red>でした。\\nまだまだこれからです。そんなに気にしないでいいですよ。",
-   "en": ""
+   "en": "\\z{afe,64e323132}Good work. You got <red>2 right</red>. It's only the beginning. Don't worry too much."
   },
   {
    "id": "49",
    "ja": "\\z{afe,64e323133}おつかれさまでした。\\n結果は<red>３問正解</red>でした。\\n初めての診断です。そんなに気にしないでいいですよ。",
-   "en": ""
+   "en": "\\z{afe,64e323133}Good work. You got <red>3 right</red>. It's your first check. Don't worry too much."
   },
   {
    "id": "4a",
    "ja": "\\z{afe,64e323438}おつかれさまでした。\\n結果は<red>４問正解</red>でした。\\n初めてで、この結果は、\\nすばらしいと思います。",
-   "en": ""
+   "en": "\\z{afe,64e323438}Good work. You got <red>4 right</red>. I think that's a great result for a first try."
   },
   {
    "id": "4b",
    "ja": "\\z{afe,64e323135}おつかれさまでした。\\n結果は<red>５問正解</red>でした。\\n最初の診断で、この結果は\\n驚きです。",
-   "en": ""
+   "en": "\\z{afe,64e323135}Good work. You got <red>5 right</red>. That's a surprising result for a first check."
   },
   {
    "id": "4c",
    "ja": "\\z{afe,64e323136}おつかれさまでした。\\n結果は<red>６問正解</red>でした。\\n今後も継続していけば、きっと大きな結果を残せますよ。",
-   "en": ""
+   "en": "\\z{afe,64e323136}Good work. You got <red>6 right</red>. Keep at it and you're sure to achieve great things."
   },
   {
    "id": "4d",
    "ja": "\\z{afe,64e323137}おつかれさまでした。\\n結果は<red>７問正解</red>でした。\\n初めてで、この結果。\\n今後が楽しみです。",
-   "en": ""
+   "en": "\\z{afe,64e323137}Good work. You got <red>7 right</red>. That on your first try. I'm looking forward to what's next."
   },
   {
    "id": "4e",
    "ja": "\\z{afe,64e323138}おつかれさまでした。\\n結果は<red>８問正解</red>でした。\\n皆さんは、すでに立派な常識力をお持ちのようです。",
-   "en": ""
+   "en": "\\z{afe,64e323138}Good work. You got <red>8 right</red>. Your family already seems to have fine common sense."
   },
   {
    "id": "4f",
    "ja": "\\z{afe,64e323139}おつかれさまでした。\\n結果は<red>９問正解</red>でした。\\nトレーニングで常識力に磨きを\\nかけましょう。",
-   "en": ""
+   "en": "\\z{afe,64e323139}Good work. You got <red>9 right</red>. Let's polish your common sense with training."
   },
   {
    "id": "50",
    "ja": "今いる方のMiiを全て教えてください",
-   "en": ""
+   "en": "Please choose the Miis of everyone here now"
   },
   {
    "id": "51",
