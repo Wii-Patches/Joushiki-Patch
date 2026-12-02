@@ -2103,82 +2103,82 @@
   {
    "id": "qid11653/tqst/0",
    "ja": "次の中から、生命保険と損害保険にまたがる「第三分野保険」にあたるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> \"third-sector insurance\" products, which straddle life and non-life insurance."
   },
   {
    "id": "qid11653/tans/0",
    "ja": "<o>がん保険",
-   "en": ""
+   "en": "<o>Cancer insurance"
   },
   {
    "id": "qid11653/tans/1",
    "ja": "<o>医療保険",
-   "en": ""
+   "en": "<o>Medical insurance"
   },
   {
    "id": "qid11653/tans/2",
    "ja": "<o>介護保険",
-   "en": ""
+   "en": "<o>Nursing care<br>insurance"
   },
   {
    "id": "qid11653/tans/3",
    "ja": "<x>不動産保険",
-   "en": ""
+   "en": "<x>Real estate<br>insurance"
   },
   {
    "id": "qid11653/tans/4",
    "ja": "<x>積荷保険",
-   "en": ""
+   "en": "<x>Cargo insurance"
   },
   {
    "id": "qid11653/tans/5",
    "ja": "<x>個人年金<br>保険",
-   "en": ""
+   "en": "<x>Private pension<br>insurance"
   },
   {
    "id": "qid11653/tans/6",
    "ja": "<x>定期保険",
-   "en": ""
+   "en": "<x>Term insurance"
   },
   {
    "id": "qid11653/tans/7",
    "ja": "<x>終身保険",
-   "en": ""
+   "en": "<x>Whole life<br>insurance"
   },
   {
    "id": "qid11653/tans/8",
    "ja": "<x>地震保険",
-   "en": ""
+   "en": "<x>Earthquake<br>insurance"
   },
   {
    "id": "qid11653/tans/9",
    "ja": "<x>海上保険",
-   "en": ""
+   "en": "<x>Marine insurance"
   },
   {
    "id": "qid11653/tans/10",
    "ja": "<x>自動車保険",
-   "en": ""
+   "en": "<x>Car insurance"
   },
   {
    "id": "qid11653/tans/11",
    "ja": "<x>賠償責任<br>保険",
-   "en": ""
+   "en": "<x>Liability<br>insurance"
   },
   {
    "id": "qid11653/texp/0",
    "ja": "第三分野保険とは、生命保険(第一分野)と損害保険(第二分野)の両方にまたがる保険商品のことです。\nがん保険、医療保険、介護保険などがこれにあたります。",
-   "en": ""
+   "en": "Third-sector insurance means products that straddle life insurance (the first sector) and non-life insurance (the second sector).\nCancer, medical, and nursing care insurance are examples."
   },
   {
    "id": "qid11653/tex1/0",
    "ja": "第三分野保険とは、生命保険と損害保険にまたがる保険商品です。",
-   "en": ""
+   "en": "Third-sector insurance straddles life and non-life insurance."
   },
   {
    "id": "qid11653/tqs1/0",
    "ja": "「第三分野保険」にあたるものはどれ？",
-   "en": ""
+   "en": "Which are \"third-sector insurance\"?"
   },
   {
    "id": "qid11654/data/2",
@@ -2188,7 +2188,7 @@
   {
    "id": "qid11654/tqst/0",
    "ja": "「生産年齢人口」と呼ばれるのは、20歳～64歳の人口のことである。",
-   "en": ""
+   "en": "The \"working-age population\" means people aged 20 to 64."
   },
   {
    "id": "qid11654/tans/0",
@@ -2198,17 +2198,17 @@
   {
    "id": "qid11654/texp/0",
    "ja": "生産年齢人口とは、生産活動に従事できるとされる年齢の人口をいいます。\n生産年齢とは、通常、満15歳以上、65歳未満をさします。",
-   "en": ""
+   "en": "The working-age population is the population of the ages considered able to work.\nWorking age usually means 15 and over but under 65."
   },
   {
    "id": "qid11654/tex1/0",
    "ja": "生産年齢とは、満15歳以上、65歳未満をさす統計用語です。",
-   "en": ""
+   "en": "Working age is a statistical term for ages 15 to 64."
   },
   {
    "id": "qid11654/tqs1/0",
    "ja": "「生産年齢人口」と呼ばれるのは、20歳～64歳の人口のことである。",
-   "en": ""
+   "en": "The \"working-age population\" means people aged 20 to 64."
   },
   {
    "id": "qid11655/data/2",
@@ -2218,42 +2218,42 @@
   {
    "id": "qid11655/tqst/0",
    "ja": "地方出身の都市部居住者が、出身地ではなく出身地に近い都市で定職に就くことを何というか。",
-   "en": ""
+   "en": "What's it called when city dwellers from the countryside take a steady job in a city near, but not in, their hometown?"
   },
   {
    "id": "qid11655/tans/0",
    "ja": "Ｊターン",
-   "en": ""
+   "en": "J-turn"
   },
   {
    "id": "qid11655/tans/1",
    "ja": "Ｉターン",
-   "en": ""
+   "en": "I-turn"
   },
   {
    "id": "qid11655/tans/2",
    "ja": "Ｕターン",
-   "en": ""
+   "en": "U-turn"
   },
   {
    "id": "qid11655/tans/3",
    "ja": "Ｏターン",
-   "en": ""
+   "en": "O-turn"
   },
   {
    "id": "qid11655/texp/0",
    "ja": "地方出身の都市部の居住者が、出身地に近い中核都市に移住して定職に就くことを、Ｊターンといいます。\n例えば、宮城県北部の出身で東京に居住していた人が、仙台市に移住して定職に就く場合などをさします。\nその行動パターンが、アルファベットの「Ｊ」を描いていることから、出身地に戻るＵターンになぞらえて、こう呼ばれています。",
-   "en": ""
+   "en": "When city dwellers from the countryside move to a regional city near their hometown and take a steady job, it's called a J-turn.\nFor example, someone from northern Miyagi living in Tokyo who moves to Sendai and finds a steady job.\nThe path traces the letter \"J,\" so it's named after the U-turn back to one's hometown."
   },
   {
    "id": "qid11655/tex1/0",
    "ja": "行動パターンが、アルファベットの「Ｊ」を描いていることから、こう呼ばれます。",
-   "en": ""
+   "en": "It's named for the path tracing the letter \"J.\""
   },
   {
    "id": "qid11655/tqs1/0",
    "ja": "都市部に住む地方出身者が、出身地に近い都市で就職することを何という？",
-   "en": ""
+   "en": "What's moving to a city near your hometown for work?"
   },
   {
    "id": "qid11656/data/2",
@@ -2263,42 +2263,42 @@
   {
    "id": "qid11656/tqst/0",
    "ja": "交通ネットワークを整備した結果、大都市だけが繁栄し、周辺の中小都市が衰退してしまう現象を何というか。",
-   "en": ""
+   "en": "What's it called when new transport links make only big cities prosper while nearby smaller cities decline?"
   },
   {
    "id": "qid11656/tans/0",
    "ja": "ストロー現象",
-   "en": ""
+   "en": "Straw effect"
   },
   {
    "id": "qid11656/tans/1",
    "ja": "ヨーヨー現象",
-   "en": ""
+   "en": "Yo-yo effect"
   },
   {
    "id": "qid11656/tans/2",
    "ja": "トラッキング現象",
-   "en": ""
+   "en": "Tracking effect"
   },
   {
    "id": "qid11656/tans/3",
    "ja": "クリープ現象",
-   "en": ""
+   "en": "Creep effect"
   },
   {
    "id": "qid11656/texp/0",
    "ja": "交通ネットワークを整備した結果、経路上の大都市が繁栄し、小都市が衰退してしまうことを、ストロー現象といいます。\n具体的には、小都市の住人が大都市に買い物に出かけたり、小都市にある企業の支店が閉鎖されるなどの現象をさします。\nこの呼び方は、人間や物資、資金が、ストローを使ったように吸い寄せられてしまうことからつけられたものです。",
-   "en": ""
+   "en": "When building transport links makes big cities along the route prosper and small cities decline, it's called the straw effect.\nFor example, people in small cities go shopping in the big city, and companies close their branches in small cities.\nThe name comes from people, goods, and money being sucked in as if through a straw."
   },
   {
    "id": "qid11656/tex1/0",
    "ja": "ストロー現象は、交通ネットワークを整備した結果生ずる、とされています。",
-   "en": ""
+   "en": "The straw effect is said to result from building transport links."
   },
   {
    "id": "qid11656/tqs1/0",
    "ja": "大都市だけが繁栄し、周辺の中小都市が衰退する現象を何という？",
-   "en": ""
+   "en": "What's it called when only big cities prosper?"
   },
   {
    "id": "qid11657/data/2",
@@ -2308,7 +2308,7 @@
   {
    "id": "qid11657/tqst/0",
    "ja": "地方自治法に従い、自治体に関する疑惑や不正が発生した場合に設置される委員会を、「百条委員会」という。",
-   "en": ""
+   "en": "A committee set up under the Local Autonomy Act when suspicion or wrongdoing arises in a local government is called a \"Hyakujo (Article 100) Committee.\""
   },
   {
    "id": "qid11657/tans/0",
@@ -2318,17 +2318,17 @@
   {
    "id": "qid11657/texp/0",
    "ja": "地方自治法第100条に基づいて、地方議会が設ける調査委員会を、百条委員会といいます。 \n自治体に関する疑惑や、不正事件が発生した場合に設置されます。",
-   "en": ""
+   "en": "An investigative committee set up by a local assembly under Article 100 of the Local Autonomy Act is called a Hyakujo Committee.\nIt's set up when suspicions or scandals arise involving the local government."
   },
   {
    "id": "qid11657/tex1/0",
    "ja": "百条委員会は、地方自治法第100条に基づくところから、そう呼ばれます。",
-   "en": ""
+   "en": "It's called a Hyakujo Committee because it's based on Article 100 of the Local Autonomy Act."
   },
   {
    "id": "qid11657/tqs1/0",
    "ja": "地方自治法に従い、自治体に関する疑惑や不正が発生した場合に設置される委員会を、「百条委員会」という。",
-   "en": ""
+   "en": "A committee set up over local government wrongdoing is an \"Article 100 Committee.\""
   },
   {
    "id": "qid11660/data/2",
@@ -2338,82 +2338,82 @@
   {
    "id": "qid11660/tqst/0",
    "ja": "次の都市の中から、「政令指定都市」を<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> \"designated cities.\""
   },
   {
    "id": "qid11660/tans/0",
    "ja": "<o><size 160%>札幌</size>",
-   "en": ""
+   "en": "<o><size 160%>Sapporo</size>"
   },
   {
    "id": "qid11660/tans/1",
    "ja": "<o><size 160%>横浜</size>",
-   "en": ""
+   "en": "<o><size 160%>Yokohama</size>"
   },
   {
    "id": "qid11660/tans/2",
    "ja": "<o><size 160%>福岡</size>",
-   "en": ""
+   "en": "<o><size 160%>Fukuoka</size>"
   },
   {
    "id": "qid11660/tans/3",
    "ja": "<x><size 160%>秋田</size>",
-   "en": ""
+   "en": "<x><size 160%>Akita</size>"
   },
   {
    "id": "qid11660/tans/4",
    "ja": "<x><size 160%>和歌山</size>",
-   "en": ""
+   "en": "<x><size 140%>Wakayama</size>"
   },
   {
    "id": "qid11660/tans/5",
    "ja": "<x><size 160%>那覇</size>",
-   "en": ""
+   "en": "<x><size 160%>Naha</size>"
   },
   {
    "id": "qid11660/tans/6",
    "ja": "<x><size 160%>松山</size>",
-   "en": ""
+   "en": "<x><size 160%>Matsuyama</size>"
   },
   {
    "id": "qid11660/tans/7",
    "ja": "<x><size 160%>青森</size>",
-   "en": ""
+   "en": "<x><size 160%>Aomori</size>"
   },
   {
    "id": "qid11660/tans/8",
    "ja": "<x><size 160%>宇都宮</size>",
-   "en": ""
+   "en": "<x><size 140%>Utsunomiya</size>"
   },
   {
    "id": "qid11660/tans/9",
    "ja": "<x><size 160%>金沢</size>",
-   "en": ""
+   "en": "<x><size 160%>Kanazawa</size>"
   },
   {
    "id": "qid11660/tans/10",
    "ja": "<x><size 160%>甲府</size>",
-   "en": ""
+   "en": "<x><size 160%>Kofu</size>"
   },
   {
    "id": "qid11660/tans/11",
    "ja": "<x><size 160%>高知</size>",
-   "en": ""
+   "en": "<x><size 160%>Kochi</size>"
   },
   {
    "id": "qid11660/texp/0",
    "ja": "政令指定都市とは、人口50万以上の市で、政令によって指定された都市です。\n市民生活と直結した事務や権限が都道府県から委譲され、また、行政区を設けられるなど、普通の都市とは異なった取り扱いが認められます。\n大阪・名古屋・京都・横浜・神戸・北九州・札幌・川崎・福岡・広島・仙台・千葉・さいたま・静岡・堺の15都市に、2007年４月から新潟市と浜松市が加わりました。",
-   "en": ""
+   "en": "Designated cities are cities of 500,000 or more people designated by cabinet order.\nThey receive duties and powers directly tied to residents' lives from the prefecture, and can set up wards, getting different treatment from ordinary cities.\nTo the 15 cities of Osaka, Nagoya, Kyoto, Yokohama, Kobe, Kitakyushu, Sapporo, Kawasaki, Fukuoka, Hiroshima, Sendai, Chiba, Saitama, Shizuoka, and Sakai, Niigata and Hamamatsu were added in April 2007."
   },
   {
    "id": "qid11660/tex1/0",
    "ja": "札幌・仙台・横浜・名古屋・神戸・福岡などが、政令指定都市にあたります。",
-   "en": ""
+   "en": "Sapporo, Sendai, Yokohama, Nagoya, Kobe, Fukuoka, and others are designated cities."
   },
   {
    "id": "qid11660/tqs1/0",
    "ja": "「政令指定都市」は？",
-   "en": ""
+   "en": "Which are \"designated cities\"?"
   },
   {
    "id": "qid11661/data/2",
@@ -2423,7 +2423,7 @@
   {
    "id": "qid11661/tqst/0",
    "ja": "放送に関連する機関「BPO」とは、「日本広告審査機構」のことである。",
-   "en": ""
+   "en": "The broadcasting body \"BPO\" is the \"Japan Advertising Review Organization.\""
   },
   {
    "id": "qid11661/tans/0",
@@ -2433,17 +2433,17 @@
   {
    "id": "qid11661/texp/0",
    "ja": "BPO(Broadcasting Ethics ＆ Program Improvement Organization)は「放送倫理番組向上機構」の略称です。\n日本放送協会と日本民間放送連盟が、自主的に設置する第三者機関で、放送倫理の向上と、視聴者との信頼関係の強化を目的としています。\n「日本広告審査機構」は、JAROという略称で呼ばれ、広告に対する消費者からの苦情の処理、およびPRを行う組織です。",
-   "en": ""
+   "en": "BPO is short for the Broadcasting Ethics & Program Improvement Organization.\nIt's an independent body set up voluntarily by NHK and the Japan Commercial Broadcasters Association, aiming to raise broadcasting ethics and strengthen trust with viewers.\nThe Japan Advertising Review Organization, called JARO, handles consumer complaints about advertising and does PR."
   },
   {
    "id": "qid11661/tex1/0",
    "ja": "BPOは「放送倫理番組向上機構」の略称です。",
-   "en": ""
+   "en": "BPO is short for the Broadcasting Ethics & Program Improvement Organization."
   },
   {
    "id": "qid11661/tqs1/0",
    "ja": "放送に関連する機関「BPO」とは、「日本広告審査機構」のことである。",
-   "en": ""
+   "en": "The broadcasting body \"BPO\" is the \"Japan Advertising Review Organization.\""
   },
   {
    "id": "qid11662/data/2",
@@ -2453,42 +2453,42 @@
   {
    "id": "qid11662/tqst/0",
    "ja": "テレビ番組の視聴率測定において、午後７時から午後10時までをさすことばはどれか。",
-   "en": ""
+   "en": "In TV ratings, what term refers to 7 PM to 10 PM?"
   },
   {
    "id": "qid11662/tans/0",
    "ja": "ゴールデンタイム",
-   "en": ""
+   "en": "Golden time"
   },
   {
    "id": "qid11662/tans/1",
    "ja": "アイドルタイム",
-   "en": ""
+   "en": "Idle time"
   },
   {
    "id": "qid11662/tans/2",
    "ja": "スプリットタイム",
-   "en": ""
+   "en": "Split time"
   },
   {
    "id": "qid11662/tans/3",
    "ja": "ローカルタイム",
-   "en": ""
+   "en": "Local time"
   },
   {
    "id": "qid11662/texp/0",
    "ja": "テレビ番組の視聴率測定において用いられる時間区分のうち、午後７時から午後10時までのことを、ゴールデンタイムといいます。\nよく似たことばで「プライムタイム」がありますが、こちらは午後７時から午後11時までをさします。\nアイドルタイムとは、生産施設が稼働せずに労働力が空費されている時間のことです。\nスプリットタイムとは、マラソンなどの長距離走で、一定の距離ごとに要した時間のことです。\nローカルタイムとは、現地時間のことです。",
-   "en": ""
+   "en": "Of the time slots used in measuring TV ratings in Japan, 7 PM to 10 PM is called golden time.\nA similar term, \"prime time,\" means 7 PM to 11 PM.\nIdle time is time when production facilities aren't running and labor is wasted.\nSplit time is the time taken for each set distance in long-distance races like the marathon.\nLocal time is the time where you are."
   },
   {
    "id": "qid11662/tex1/0",
    "ja": "ゴールデンタイムは午後７時から午後10時をさすことばです。",
-   "en": ""
+   "en": "Golden time means 7 PM to 10 PM."
   },
   {
    "id": "qid11662/tqs1/0",
    "ja": "午後７時～午後10時をさすのは？",
-   "en": ""
+   "en": "What's 7 PM to 10 PM called?"
   },
   {
    "id": "qid11663/data/2",
@@ -2498,37 +2498,37 @@
   {
    "id": "qid11663/tqst/0",
    "ja": "テレビ番組で用いられる「テレゴング」とは、どういったシステムのことをいうか。",
-   "en": ""
+   "en": "What kind of system is \"Telegong,\" used on TV shows?"
   },
   {
    "id": "qid11663/tans/0",
    "ja": "質問に対する選択肢に電話番号を設定し、意見を集計するシステム",
-   "en": ""
+   "en": "Tallying opinions by phone number per answer"
   },
   {
    "id": "qid11663/tans/1",
    "ja": "災害時などに、同じ内容の放送をテレビとラジオで同時に行うシステム",
-   "en": ""
+   "en": "Airing the same broadcast on TV and radio in disasters"
   },
   {
    "id": "qid11663/tans/2",
    "ja": "スポーツ中継が雨天中止になった際、代わりに別の番組を放映するシステム",
-   "en": ""
+   "en": "Airing another show when a game is rained out"
   },
   {
    "id": "qid11663/texp/0",
    "ja": "テレゴングとは、NTTによる、電話を利用した大規模投票システムです。\n放送中に視聴者に質問を出し、あらかじめ選択肢ごとに設定しておいた電話番号にかかったコール数で、視聴者の意見を知ろうとするもので、報道番組やバラエティー番組など、さまざまな番組で利用されています。",
-   "en": ""
+   "en": "Telegong is NTT's large-scale phone voting system.\nViewers are asked a question during a broadcast, and their opinions are gauged by the number of calls to phone numbers set up for each choice. It's used on many shows, from news to variety."
   },
   {
    "id": "qid11663/tex1/0",
    "ja": "テレゴングとは、NTTによる、電話を利用した大規模投票システムです。",
-   "en": ""
+   "en": "Telegong is NTT's large-scale phone voting system."
   },
   {
    "id": "qid11663/tqs1/0",
    "ja": "「テレゴング」は、どんなシステム？",
-   "en": ""
+   "en": "What kind of system is \"Telegong\"?"
   },
   {
    "id": "qid11664/data/2",
@@ -2538,7 +2538,7 @@
   {
    "id": "qid11664/tqst/0",
    "ja": "通常の新聞紙１ページの半分の大きさの新聞を何というか。",
-   "en": ""
+   "en": "What's a newspaper half the size of a normal newspaper page called?"
   },
   {
    "id": "qid11664/tans/0",
@@ -2553,17 +2553,17 @@
   {
    "id": "qid11664/texp/0",
    "ja": "普通の新聞１ページの半分の大きさの新聞を、タブロイド判といいます。\n日本では、夕刊紙やフリーペーパーなどに用いられています。\nこれに対し、普通の大きさの新聞はブランケット判と呼ばれます。",
-   "en": ""
+   "en": "A newspaper half the size of a normal newspaper page is called a tabloid.\nIn Japan the format is used for evening papers, free papers, and so on.\nNormal-size newspapers are called broadsheets."
   },
   {
    "id": "qid11664/tex1/0",
    "ja": "普通の新聞１ページの半分の大きさの新聞を、タブロイド判といいます。",
-   "en": ""
+   "en": "A newspaper half the size of a normal page is called a tabloid."
   },
   {
    "id": "qid11664/tqs1/0",
    "ja": "通常の新聞紙の半分の大きさの新聞は？",
-   "en": ""
+   "en": "What's a half-size newspaper called?"
   },
   {
    "id": "qid11665/data/2",
@@ -2573,42 +2573,42 @@
   {
    "id": "qid11665/tqst/0",
    "ja": "各学校単位に組織される、自主的な教育団体「PTA」とは何の略か。",
-   "en": ""
+   "en": "What does \"PTA,\" the voluntary education group organized at each school, stand for?"
   },
   {
    "id": "qid11665/tans/0",
    "ja": "父母と教師の会",
-   "en": ""
+   "en": "Parent-Teacher Association"
   },
   {
    "id": "qid11665/tans/1",
    "ja": "学校と子どもの会",
-   "en": ""
+   "en": "Pupil-Teacher Assembly"
   },
   {
    "id": "qid11665/tans/2",
    "ja": "地域と学校の会",
-   "en": ""
+   "en": "Public Town Alliance"
   },
   {
    "id": "qid11665/tans/3",
    "ja": "成長と幸福の会",
-   "en": ""
+   "en": "Progress and Thriving Assoc."
   },
   {
    "id": "qid11665/texp/0",
    "ja": "各学校単位に組織され、自主的に運営される教育団体をPTA(Parent-Teacher Association)といいます。\n保護者と教師が協力し、地域や学校での児童、生徒の成長と幸福のための諸活動を行うことを目的としています。",
-   "en": ""
+   "en": "The voluntary education group organized and run at each school is called the PTA (Parent-Teacher Association).\nIts aim is for parents and teachers to work together on activities for the growth and well-being of children in the community and at school."
   },
   {
    "id": "qid11665/tex1/0",
    "ja": "PTAは、保護者と教師が協力し、自主的に運営される教育団体です。",
-   "en": ""
+   "en": "The PTA is a voluntary education group of parents and teachers working together."
   },
   {
    "id": "qid11665/tqs1/0",
    "ja": "教育団体「PTA」は、どんな会？",
-   "en": ""
+   "en": "What does \"PTA\" stand for?"
   },
   {
    "id": "qid11666/data/2",
@@ -2618,42 +2618,42 @@
   {
    "id": "qid11666/tqst/0",
    "ja": "毎年10月～12月におこなわれる、社会福祉のための募金運動である「共同募金」のシンボルになっているものは、何か。",
-   "en": ""
+   "en": "What's the symbol of the \"Community Chest,\" a charity fundraising drive held October to December each year?"
   },
   {
    "id": "qid11666/tans/0",
    "ja": "赤い羽根",
-   "en": ""
+   "en": "A red feather"
   },
   {
    "id": "qid11666/tans/1",
    "ja": "青い鳥",
-   "en": ""
+   "en": "A blue bird"
   },
   {
    "id": "qid11666/tans/2",
    "ja": "黄色い声",
-   "en": ""
+   "en": "A yellow voice"
   },
   {
    "id": "qid11666/tans/3",
    "ja": "緑のおばさん",
-   "en": ""
+   "en": "A green auntie"
   },
   {
    "id": "qid11666/texp/0",
    "ja": "共同募金は、毎年10月１日～12月31日におこなわれる、社会福祉のための募金運動です。\n集まった募金は、民間の社会福祉事業の資金としてつかわれます。\n運動のシンボルである赤い羽根は、アメリカでつかわれていたものにならい、日本では1948年につかわれはじめました。",
-   "en": ""
+   "en": "The Community Chest is a fundraising drive for social welfare held from October 1 to December 31 every year.\nThe money raised funds private social welfare work.\nIts symbol, the red feather, was copied from one used in the United States and first used in Japan in 1948."
   },
   {
    "id": "qid11666/tex1/0",
    "ja": "共同募金でつかわれている赤い羽根は、日本では1948年につかわれはじめました。",
-   "en": ""
+   "en": "The Community Chest's red feather was first used in Japan in 1948."
   },
   {
    "id": "qid11666/tqs1/0",
    "ja": "「共同募金」のシンボルは？",
-   "en": ""
+   "en": "What's the symbol of the \"Community Chest\"?"
   },
   {
    "id": "qid11667/data/2",
@@ -2663,7 +2663,7 @@
   {
    "id": "qid11667/tqst/0",
    "ja": "国際協力機構(JICA)が派遣する、開発途上国への青年ボランティア隊を何というか。",
-   "en": ""
+   "en": "What are the youth volunteers sent to developing countries by JICA called?"
   },
   {
    "id": "qid11667/tans/0",
@@ -2678,17 +2678,17 @@
   {
    "id": "qid11667/texp/0",
    "ja": "青年海外協力隊とは、農業や工業などの技術・技能をもった青年を開発途上国に派遣し、その国の国づくりに協力するという国際協力機構(JICA)の事業です。\n写真は、アフリカのガーナで機械技術を指導する青年海外協力隊の隊員の姿です。",
-   "en": ""
+   "en": "The Japan Overseas Cooperation Volunteers is a JICA program that sends young people with skills in fields like farming and industry to developing countries to help build those nations.\nThe photo shows a volunteer teaching mechanical skills in Ghana, Africa."
   },
   {
    "id": "qid11667/tex1/0",
    "ja": "青年海外協力隊は、国際協力機構の事業の１つです。",
-   "en": ""
+   "en": "The Japan Overseas Cooperation Volunteers is one of JICA's programs."
   },
   {
    "id": "qid11667/tqs1/0",
    "ja": "開発途上国への青年ボランティア隊を一般に何という？",
-   "en": ""
+   "en": "What are the youth volunteers sent abroad called?"
   },
   {
    "id": "qid11669/data/2",
@@ -2698,7 +2698,7 @@
   {
    "id": "qid11669/tqst/0",
    "ja": "この「グリーンマーク」は、古紙を再生してつくった製品につけられるマークである。",
-   "en": ""
+   "en": "This \"Green Mark\" is put on products made from recycled paper."
   },
   {
    "id": "qid11669/tans/0",
@@ -2708,17 +2708,17 @@
   {
    "id": "qid11669/texp/0",
    "ja": "グリーンマークは、古紙を再生してつくった製品につけられるマークです。\n紙のリサイクルを進め、古紙利用製品の利用拡大をはかるために、古紙再生促進センターが1981年(昭和56年)に制定しました。",
-   "en": ""
+   "en": "The Green Mark is put on products made from recycled paper.\nIt was created in 1981 by the Paper Recycling Promotion Center to advance paper recycling and expand use of recycled paper products."
   },
   {
    "id": "qid11669/tex1/0",
    "ja": "グリーンマークは、古紙の回収、利用を促進するために制定されました。",
-   "en": ""
+   "en": "The Green Mark was created to promote collecting and using waste paper."
   },
   {
    "id": "qid11669/tqs1/0",
    "ja": "この「グリーンマーク」は、古紙を再生してつくった製品につけられるマークである。",
-   "en": ""
+   "en": "This \"Green Mark\" is put on products made from recycled paper."
   },
   {
    "id": "qid11670/data/2",
@@ -2728,7 +2728,7 @@
   {
    "id": "qid11670/tqst/0",
    "ja": "牛乳びん、ビールびん、酒の一升びんは「ワンウェイびん」である。",
-   "en": ""
+   "en": "Milk bottles, beer bottles, and 1.8-liter sake bottles are \"one-way bottles.\""
   },
   {
    "id": "qid11670/tans/0",
@@ -2738,17 +2738,17 @@
   {
    "id": "qid11670/texp/0",
    "ja": "ワンウェイびんとは、１度つかっただけで破砕して、ガラス製品をつくる素材にもどすびんのことです。\nこれに対して、使用後に回収して、再使用するガラスびんを、リターナブルびんといいます。\n再利用率が高く、リターナブルびんとして知られるものに、牛乳びんやビールびん、酒の一升びんがあります。",
-   "en": ""
+   "en": "One-way bottles are bottles crushed after a single use and turned back into material for glass products.\nGlass bottles collected after use and reused are called returnable bottles.\nMilk bottles, beer bottles, and 1.8-liter sake bottles are known as returnable bottles with high reuse rates."
   },
   {
    "id": "qid11670/tex1/0",
    "ja": "ワンウェイびんは、１度つかっただけで破砕しガラス製品の素材にするびんです。",
-   "en": ""
+   "en": "One-way bottles are crushed after one use and made into glass material."
   },
   {
    "id": "qid11670/tqs1/0",
    "ja": "牛乳びん、ビールびん、酒の一升びんは「ワンウェイびん」である。",
-   "en": ""
+   "en": "Milk, beer, and big sake bottles are \"one-way bottles.\""
   },
   {
    "id": "qid11672/data/2",
@@ -2758,82 +2758,82 @@
   {
    "id": "qid11672/tqst/0",
    "ja": "資源循環型社会をめざす考え方である「３Ｒ」にふくまれるものを、次の中から<red>３つ</red>すべてえらべ。",
-   "en": ""
+   "en": "Choose all <red>3</red> parts of the \"3 Rs,\" an idea aiming for a recycling-based society."
   },
   {
    "id": "qid11672/tans/0",
    "ja": "<o>Reduce<br>(減量)",
-   "en": ""
+   "en": "<o>Reduce"
   },
   {
    "id": "qid11672/tans/1",
    "ja": "<o>Reuse<br>(再利用)",
-   "en": ""
+   "en": "<o>Reuse"
   },
   {
    "id": "qid11672/tans/2",
    "ja": "<o>Recycle<br>(再生利用)",
-   "en": ""
+   "en": "<o>Recycle"
   },
   {
    "id": "qid11672/tans/3",
    "ja": "<x>Reaction<br>(反応)",
-   "en": ""
+   "en": "<x>Reaction"
   },
   {
    "id": "qid11672/tans/4",
    "ja": "<x>Recharge<br>(再充電)",
-   "en": ""
+   "en": "<x>Recharge"
   },
   {
    "id": "qid11672/tans/5",
    "ja": "<x>Record<br>(記録)",
-   "en": ""
+   "en": "<x>Record"
   },
   {
    "id": "qid11672/tans/6",
    "ja": "<x>Rebate<br>(割引き)",
-   "en": ""
+   "en": "<x>Rebate"
   },
   {
    "id": "qid11672/tans/7",
    "ja": "<x>Regulation<br>(規則)",
-   "en": ""
+   "en": "<x>Regulation"
   },
   {
    "id": "qid11672/tans/8",
    "ja": "<x>Relax<br>(くつろぎ)",
-   "en": ""
+   "en": "<x>Relax"
   },
   {
    "id": "qid11672/tans/9",
    "ja": "<x>Release<br>(解放)",
-   "en": ""
+   "en": "<x>Release"
   },
   {
    "id": "qid11672/tans/10",
    "ja": "<x>Renewal<br>(更新)",
-   "en": ""
+   "en": "<x>Renewal"
   },
   {
    "id": "qid11672/tans/11",
    "ja": "<x>Revolution<br>(革命)",
-   "en": ""
+   "en": "<x>Revolution"
   },
   {
    "id": "qid11672/texp/0",
    "ja": "ここでいう「３Ｒ」とは、Reduce(廃棄物の減量)、Reuse(再利用)、Recycle(再生利用)をさします。\n現在、日本では、この３つの柱「３Ｒ」の考え方を基礎に、自動車リサイクル法、家電リサイクル法の制定など、さまざまな取り組みが積極的に進められています。",
-   "en": ""
+   "en": "The \"3 Rs\" here mean Reduce (cutting waste), Reuse, and Recycle.\nJapan is now actively pursuing many efforts based on these three pillars, such as passing the Automobile Recycling Act and the Home Appliance Recycling Act."
   },
   {
    "id": "qid11672/tex1/0",
    "ja": "３Ｒとは、Reduce、Reuse、Recycleをさします。",
-   "en": ""
+   "en": "The 3 Rs are Reduce, Reuse, and Recycle."
   },
   {
    "id": "qid11672/tqs1/0",
    "ja": "資源循環型社会をめざす「３Ｒ」とは？",
-   "en": ""
+   "en": "What are the \"3 Rs\"?"
   },
   {
    "id": "qid11673/data/2",
@@ -2843,42 +2843,42 @@
   {
    "id": "qid11673/tqst/0",
    "ja": "この車体後部のタンクを回転させながら走る車は何をはこぶ車か。",
-   "en": ""
+   "en": "What does this truck, which drives while spinning the tank on its back, carry?"
   },
   {
    "id": "qid11673/tans/0",
    "ja": "コンクリート",
-   "en": ""
+   "en": "Concrete"
   },
   {
    "id": "qid11673/tans/1",
    "ja": "液化天然ガス",
-   "en": ""
+   "en": "Liquefied natural gas"
   },
   {
    "id": "qid11673/tans/2",
    "ja": "飲料水",
-   "en": ""
+   "en": "Drinking water"
   },
   {
    "id": "qid11673/tans/3",
    "ja": "鮮魚",
-   "en": ""
+   "en": "Fresh fish"
   },
   {
    "id": "qid11673/texp/0",
    "ja": "写真の車はコンクリートミキサー車です。\nコンクリートは常にかきまぜていないとかたまってしまう性質があります。\nそのため、コンクリートミキサー車はタンクを回転させて、タンクの内側についているらせん状の羽根でコンクリートをかきまぜながら建設現場にはこびます。",
-   "en": ""
+   "en": "The truck in the photo is a concrete mixer truck.\nConcrete hardens unless it's kept stirred.\nSo a concrete mixer truck spins its tank, mixing the concrete with spiral blades inside the tank as it carries it to the building site."
   },
   {
    "id": "qid11673/tex1/0",
    "ja": "この車はコンクリートミキサー車といい、コンクリートをかきまぜながら走行できます。",
-   "en": ""
+   "en": "This is a concrete mixer truck, which can stir concrete as it drives."
   },
   {
    "id": "qid11673/tqs1/0",
    "ja": "この後部タンクを回しながら走る車がはこぶものは？",
-   "en": ""
+   "en": "What does this spinning-tank truck carry?"
   },
   {
    "id": "qid11676/data/2",
@@ -2888,7 +2888,7 @@
   {
    "id": "qid11676/tqst/0",
    "ja": "航空機の操縦室を何というか。",
-   "en": ""
+   "en": "What's an aircraft's control room called?"
   },
   {
    "id": "qid11676/tans/0",
@@ -2908,17 +2908,17 @@
   {
    "id": "qid11676/texp/0",
    "ja": "航空機の操縦席または操縦室を、コックピットといいます。\n操縦に必要な装置や計器類が多く、コックピット内の会話を録音しておくボイスレコーダーなどがそなえつけられています。\nちなみに、コックピットには、英語で「ニワトリを入れるかご」「鳥小屋」「闘鶏場」などの意味があります。これは、昔の飛行機の操縦席の外観がそれを思いおこさせることに由来します。",
-   "en": ""
+   "en": "An aircraft's pilot seat or control room is called the cockpit.\nIt has many controls and instruments, plus a voice recorder that records conversations in the cockpit.\nBy the way, \"cockpit\" in English also means a pen for cockfights. The name comes from early airplane pilot seats looking like one."
   },
   {
    "id": "qid11676/tex1/0",
    "ja": "コックピットには、「ニワトリを入れるかご」「鳥小屋」「闘鶏場」などの意味があります。",
-   "en": ""
+   "en": "\"Cockpit\" also means a pit for cockfights."
   },
   {
    "id": "qid11676/tqs1/0",
    "ja": "航空機の操縦室を何という？",
-   "en": ""
+   "en": "What's an aircraft's control room called?"
   },
   {
    "id": "qid11677/data/2",
@@ -2928,7 +2928,7 @@
   {
    "id": "qid11677/tqst/0",
    "ja": "飛行機に乗るたびに搭乗距離が累積され、その距離に応じてさまざまな特典を受けられるサービスを何というか。",
-   "en": ""
+   "en": "What's the service where flight distance adds up each time you fly, earning you various rewards?"
   },
   {
    "id": "qid11677/tans/0",
@@ -2943,17 +2943,17 @@
   {
    "id": "qid11677/texp/0",
    "ja": "飛行機に乗るたびに搭乗距離が累積され、一定搭乗距離に達すると、無料航空券をもらえたり上級座席へ切り替えてもらえたりする、航空会社の多利用搭乗客向けプログラムを、マイレージサービスといいます。",
-   "en": ""
+   "en": "Airline programs for frequent flyers, where your flight distance adds up each time you fly and you get free tickets or upgrades once you reach set distances, are called mileage programs."
   },
   {
    "id": "qid11677/tex1/0",
    "ja": "マイレージサービスには、航空券が無料になるなどのサービスがあります。",
-   "en": ""
+   "en": "Mileage programs offer perks like free tickets."
   },
   {
    "id": "qid11677/tqs1/0",
    "ja": "旅客機への搭乗距離によって特典がもらえるサービスは？",
-   "en": ""
+   "en": "What service gives rewards for distance flown?"
   },
   {
    "id": "qid11679/data/2",
@@ -2963,42 +2963,42 @@
   {
    "id": "qid11679/tqst/0",
    "ja": "写真のように、一般道路と高速道路が接続する立体交差部分のことを何というか。",
-   "en": ""
+   "en": "What's the grade-separated junction where ordinary roads connect with expressways, as in the photo, called?"
   },
   {
    "id": "qid11679/tans/0",
    "ja": "インターチェンジ",
-   "en": ""
+   "en": "Interchange"
   },
   {
    "id": "qid11679/tans/1",
    "ja": "サービスエリア",
-   "en": ""
+   "en": "Service area"
   },
   {
    "id": "qid11679/tans/2",
    "ja": "ターミナル",
-   "en": ""
+   "en": "Terminal"
   },
   {
    "id": "qid11679/tans/3",
    "ja": "バイパス",
-   "en": ""
+   "en": "Bypass"
   },
   {
    "id": "qid11679/texp/0",
    "ja": "複数の道路を連結路で接続する立体交差部分の施設を、インターチェンジといいます。\n日本では、とくに一般道路と高速道路をつなぐ出入り口をさし、同じ機能をもつ施設でも、形態によっては別の名前がつけられています。\n高速道路どうしの出入り口はジャンクション、首都高速道路のように、１方向の入り口、出口がそれぞれ単独であるものはランプとよばれます。",
-   "en": ""
+   "en": "A grade-separated junction linking several roads with connecting ramps is called an interchange.\nIn Japan it especially means the entrance/exit between ordinary roads and expressways, and facilities with the same function get different names depending on their form.\nOnes between expressways are junctions, and single one-way entrances or exits, like on the Shuto Expressway, are called ramps."
   },
   {
    "id": "qid11679/tex1/0",
    "ja": "インターチェンジは、形態によってはジャンクション、ランプなどとよばれます。",
-   "en": ""
+   "en": "Depending on form, interchanges are also called junctions or ramps."
   },
   {
    "id": "qid11679/tqs1/0",
    "ja": "一般道路と高速道路の立体交差部分は？",
-   "en": ""
+   "en": "What's the junction of ordinary roads and expressways?"
   },
   {
    "id": "qid11682/data/2",
@@ -3008,7 +3008,7 @@
   {
    "id": "qid11682/tqst/0",
    "ja": "コミックを原案とするゲームなど、元の著作物をベースに新たな創作を加えて創られる著作物を、「二次的著作物」という。",
-   "en": ""
+   "en": "Works created by adding something new to an original work, like a game based on a comic, are called \"derivative works.\""
   },
   {
    "id": "qid11682/tans/0",
@@ -3018,17 +3018,17 @@
   {
    "id": "qid11682/texp/0",
    "ja": "元の著作物を翻訳、翻案することによって、新たに創作される著作物のことを、二次的著作物といいます。\nもちろん、創作するにあたっては、権利者(主に原作者)の許可が必要です。",
-   "en": ""
+   "en": "Works newly created by translating or adapting an original work are called derivative works.\nOf course, making one needs permission from the rights holder, mainly the original author."
   },
   {
    "id": "qid11682/tex1/0",
    "ja": "元の著作物に新たな創作を加えて創られるもののことを、二次的著作物といいます。",
-   "en": ""
+   "en": "Works created by adding something new to an original work are called derivative works."
   },
   {
    "id": "qid11682/tqs1/0",
    "ja": "コミックを原案とするゲームなど、元の著作物をベースに新たな創作を加えて創られる著作物を、「二次的著作物」という。",
-   "en": ""
+   "en": "Works built on an original, like a game from a comic, are \"derivative works.\""
   },
   {
    "id": "qid11683/data/2",
@@ -3038,7 +3038,7 @@
   {
    "id": "qid11683/tqst/0",
    "ja": "特許や意匠登録に関する手続きの、代理や鑑定を行う専門家を何というか。",
-   "en": ""
+   "en": "What's the expert who handles and advises on patent and design registration procedures called?"
   },
   {
    "id": "qid11683/tans/0",
@@ -3048,7 +3048,7 @@
   {
    "id": "qid11683/tans/1",
    "ja": "計量士",
-   "en": ""
+   "en": "Metrologist"
   },
   {
    "id": "qid11683/tans/2",
@@ -3058,22 +3058,22 @@
   {
    "id": "qid11683/tans/3",
    "ja": "代議士",
-   "en": ""
+   "en": "Diet member"
   },
   {
    "id": "qid11683/texp/0",
    "ja": "弁理士法に基づき、特許や意匠、商標などに関する手続きの代理や鑑定を行う専門家を、弁理士といいます。\n計量士は、計量器の検査や、その他の計量管理を行う資格をもつ専門家です。\n会計士(公認会計士)は、財産目録や貸借対照表、損益計算書などの財務書類の監査・証明を行います。\n代議士は、国会議員をいったことばで、現在では一般的に衆議院議員をさします。",
-   "en": ""
+   "en": "An expert who, under the Patent Attorney Act, acts on behalf of clients and gives opinions on procedures for patents, designs, trademarks, and so on is called a patent attorney.\nA metrologist is a qualified expert who inspects measuring instruments and manages measurement.\nAn accountant (CPA) audits and certifies financial documents like inventories of assets, balance sheets, and income statements.\nDaigishi means a member of the Diet, today generally a member of the House of Representatives."
   },
   {
    "id": "qid11683/tex1/0",
    "ja": "弁理士は、特許・意匠・商標などに関する専門家です。",
-   "en": ""
+   "en": "Patent attorneys are experts on patents, designs, and trademarks."
   },
   {
    "id": "qid11683/tqs1/0",
    "ja": "特許や意匠登録に関する専門家は？",
-   "en": ""
+   "en": "Who's the expert on patents and designs?"
   },
   {
    "id": "qid11684/data/2",
@@ -3083,37 +3083,37 @@
   {
    "id": "qid11684/tqst/0",
    "ja": "「意匠権」についての説明として、正しいのはどれか。",
-   "en": ""
+   "en": "Which is true of \"design rights\"?"
   },
   {
    "id": "qid11684/tans/0",
    "ja": "工芸品や工業製品などのデザインやカラーリングの手法を独占できる権利",
-   "en": ""
+   "en": "The exclusive right to designs and color schemes of crafts and products"
   },
   {
    "id": "qid11684/tans/1",
    "ja": "自分の顔や姿を、無断で写真や絵画などに写しとられるのを拒否する権利",
-   "en": ""
+   "en": "The right to refuse having your face photographed or drawn without leave"
   },
   {
    "id": "qid11684/tans/2",
    "ja": "正式に登録した商標を独占的、かつ排他的に使用できる権利",
-   "en": ""
+   "en": "The right to exclusively use a registered trademark"
   },
   {
    "id": "qid11684/texp/0",
    "ja": "意匠権とは、工業上利用できる新規の意匠を排他独占的に利用できる権利のことです。\n意匠登録により発生し、20年間存続する、工業所有権の一つです。\nなお、「自分の顔や姿を、無断で写真や絵画などに写しとられるのを拒否する権利」は肖像権のこと、「正式に登録した商標を独占的、かつ排他的に使用できる権利」は商標権のことです。",
-   "en": ""
+   "en": "A design right is the exclusive right to use a new design that can be applied industrially.\nOne of the industrial property rights, it arises from design registration and lasts 20 years.\n\"The right to refuse having your face photographed or drawn without permission\" is the right of publicity, and \"the right to exclusively use a registered trademark\" is a trademark right."
   },
   {
    "id": "qid11684/tex1/0",
    "ja": "意匠権は、工業上利用できる新規の意匠を独占的に利用できる権利です。",
-   "en": ""
+   "en": "A design right is the exclusive right to use a new industrial design."
   },
   {
    "id": "qid11684/tqs1/0",
    "ja": "「意匠権」について正しいのは？",
-   "en": ""
+   "en": "Which is true of \"design rights\"?"
   },
   {
    "id": "qid11685/data/2",
@@ -3123,42 +3123,42 @@
   {
    "id": "qid11685/tqst/0",
    "ja": "キャラクターグッズの製作・販売などに見られる、ほかの企業がもつ商標の使用許可のことを何というか。",
-   "en": ""
+   "en": "What's permission to use another company's trademark, as in making and selling character goods, called?"
   },
   {
    "id": "qid11685/tans/0",
    "ja": "ライセンス",
-   "en": ""
+   "en": "License"
   },
   {
    "id": "qid11685/tans/1",
    "ja": "コピーライト",
-   "en": ""
+   "en": "Copyright"
   },
   {
    "id": "qid11685/tans/2",
    "ja": "レジストレーション",
-   "en": ""
+   "en": "Registration"
   },
   {
    "id": "qid11685/tans/3",
    "ja": "トレードマーク",
-   "en": ""
+   "en": "Trademark"
   },
   {
    "id": "qid11685/texp/0",
    "ja": "他企業のもつ商標や、製造技術の特許権の使用許可のことを、ライセンスと呼びます。\nこのライセンスを持っている企業をライセンサー、ライセンスの使用許可を受けた側をライセンシーといいます。",
-   "en": ""
+   "en": "Permission to use another company's trademark or patented manufacturing technology is called a license.\nThe company that holds the license is the licensor, and the one given permission to use it is the licensee."
   },
   {
    "id": "qid11685/tex1/0",
    "ja": "ライセンスを持っている企業をライセンサーといいます。",
-   "en": ""
+   "en": "The company holding a license is called the licensor."
   },
   {
    "id": "qid11685/tqs1/0",
    "ja": "他企業の商標に対しての使用許可を何という？",
-   "en": ""
+   "en": "What's permission to use another's trademark called?"
   },
   {
    "id": "qid11686/data/2",
@@ -3168,82 +3168,82 @@
   {
    "id": "qid11686/tqst/0",
    "ja": "次の中から、「産業財産権」と呼ばれるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> \"industrial property rights.\""
   },
   {
    "id": "qid11686/tans/0",
    "ja": "<o><size 140%>特許権</size>",
-   "en": ""
+   "en": "<o>Patent rights"
   },
   {
    "id": "qid11686/tans/1",
    "ja": "<o><size 110%>実用新案権</size>",
-   "en": ""
+   "en": "<o>Utility model<br>rights"
   },
   {
    "id": "qid11686/tans/2",
    "ja": "<o><size 140%>商標権</size>",
-   "en": ""
+   "en": "<o>Trademark rights"
   },
   {
    "id": "qid11686/tans/3",
    "ja": "<x><size 140%>永住権</size>",
-   "en": ""
+   "en": "<x>Permanent<br>residency"
   },
   {
    "id": "qid11686/tans/4",
    "ja": "<x><size 110%>アクセス権</size>",
-   "en": ""
+   "en": "<x>Right of access"
   },
   {
    "id": "qid11686/tans/5",
    "ja": "<x><size 140%>営業権</size>",
-   "en": ""
+   "en": "<x>Goodwill"
   },
   {
    "id": "qid11686/tans/6",
    "ja": "<x><size 140%>選手権</size>",
-   "en": ""
+   "en": "<x>Championship"
   },
   {
    "id": "qid11686/tans/7",
    "ja": "<x><size 140%>財産権</size>",
-   "en": ""
+   "en": "<x>Property rights"
   },
   {
    "id": "qid11686/tans/8",
    "ja": "<x><size 140%>会員権</size>",
-   "en": ""
+   "en": "<x>Membership<br>rights"
   },
   {
    "id": "qid11686/tans/9",
    "ja": "<x><size 140%>借地権</size>",
-   "en": ""
+   "en": "<x>Land lease<br>rights"
   },
   {
    "id": "qid11686/tans/10",
    "ja": "<x><size 140%>漁業権</size>",
-   "en": ""
+   "en": "<x>Fishing rights"
   },
   {
    "id": "qid11686/tans/11",
    "ja": "<x><size 140%>共益権</size>",
-   "en": ""
+   "en": "<x>Shareholder<br>rights"
   },
   {
    "id": "qid11686/texp/0",
    "ja": "産業財産権とは、産業上の発明、商標、意匠などを排他的に利用できる権利のことで、工業所有権ともいいます。\n特許権・実用新案権・商標権・意匠権などがこれにあたります。",
-   "en": ""
+   "en": "Industrial property rights are rights to exclusively use industrial inventions, trademarks, designs, and so on.\nPatent rights, utility model rights, trademark rights, design rights, and so on are examples."
   },
   {
    "id": "qid11686/tex1/0",
    "ja": "産業財産権とは、産業上の発明、商標などを排他的に利用できる権利です。",
-   "en": ""
+   "en": "Industrial property rights are exclusive rights to inventions, trademarks, and so on."
   },
   {
    "id": "qid11686/tqs1/0",
    "ja": "「産業財産権」と呼ばれるのはどれ？",
-   "en": ""
+   "en": "Which are \"industrial property rights\"?"
   },
   {
    "id": "qid11688/data/2",
@@ -3253,42 +3253,42 @@
   {
    "id": "qid11688/tqst/0",
    "ja": "厚生年金、または共済年金加入者にとっての「第３号被保険者」に該当するのはだれか。",
-   "en": ""
+   "en": "For someone in an employee pension plan, who counts as a \"Category 3 insured person\"?"
   },
   {
    "id": "qid11688/tans/0",
    "ja": "配偶者",
-   "en": ""
+   "en": "Their spouse"
   },
   {
    "id": "qid11688/tans/1",
    "ja": "祖父母",
-   "en": ""
+   "en": "Their grandparents"
   },
   {
    "id": "qid11688/tans/2",
    "ja": "親兄弟",
-   "en": ""
+   "en": "Their parents and siblings"
   },
   {
    "id": "qid11688/tans/3",
    "ja": "同級生",
-   "en": ""
+   "en": "Their classmates"
   },
   {
    "id": "qid11688/texp/0",
    "ja": "第３号被保険者とは、国民年金において、厚生年金や共済年金に加入している者(第２号被保険者)に扶養されている配偶者をさします。\n保険料を支払わなくても基礎年金が受け取れますが、国民年金の窓口への届け出が必要です。",
-   "en": ""
+   "en": "In Japan's National Pension, a Category 3 insured person is the dependent spouse of someone in an employee or mutual aid pension plan (a Category 2 insured person).\nThey can receive the basic pension without paying premiums, but must notify the National Pension office."
   },
   {
    "id": "qid11688/tex1/0",
    "ja": "第３号被保険者は、保険料を支払わなくても基礎年金が受け取れますが、届け出が必要です。",
-   "en": ""
+   "en": "Category 3 insured persons get the basic pension without paying premiums, but must register."
   },
   {
    "id": "qid11688/tqs1/0",
    "ja": "「第３号被保険者」は、厚生年金加入者にとっての何に該当する？",
-   "en": ""
+   "en": "Who is a \"Category 3 insured person\"?"
   },
   {
    "id": "qid11689/data/2",
@@ -3298,7 +3298,7 @@
   {
    "id": "qid11689/tqst/0",
    "ja": "日本民家において、ほかの柱より太い、家を支える柱を特に何というか。",
-   "en": ""
+   "en": "In a traditional Japanese house, what's the pillar that's thicker than the rest and holds up the house called?"
   },
   {
    "id": "qid11689/tans/0",
@@ -3313,17 +3313,17 @@
   {
    "id": "qid11689/texp/0",
    "ja": "日本民家の中央部にあって、家を支えている柱を大黒柱といいます。\nほかの柱より太く、家格の象徴とされるため、転じて「一家の大黒柱」のように、ある集団を支える働きをしている人の例えにも使われます。",
-   "en": ""
+   "en": "The pillar at the center of a traditional Japanese house that holds it up is called the daikoku-bashira.\nIt's thicker than the other pillars and a symbol of the family's standing, so it's also used for a person who holds up a group, as in \"the family's daikoku-bashira\" (breadwinner)."
   },
   {
    "id": "qid11689/tex1/0",
    "ja": "大黒柱は、日本民家の中央部にあって、家を支えている柱です。",
-   "en": ""
+   "en": "The daikoku-bashira is the central pillar holding up a Japanese house."
   },
   {
    "id": "qid11689/tqs1/0",
    "ja": "ほかの柱より太い、家を支える柱を何という？",
-   "en": ""
+   "en": "What's the thick pillar holding up the house?"
   },
   {
    "id": "qid11690/data/2",
@@ -3333,7 +3333,7 @@
   {
    "id": "qid11690/tqst/0",
    "ja": "臓器移植や骨髄移植における、臓器・骨髄を提供する側のことを「ドナー」という。",
-   "en": ""
+   "en": "In organ or bone marrow transplants, the person giving the organ or marrow is called the \"donor.\""
   },
   {
    "id": "qid11690/tans/0",
@@ -3343,17 +3343,17 @@
   {
    "id": "qid11690/texp/0",
    "ja": "臓器移植や骨髄移植において、臓器・骨髄を提供する側のことを、ドナーといいます。\n反対に、臓器・骨髄の提供を受ける側のことを、レシピエントといいます。",
-   "en": ""
+   "en": "In organ or bone marrow transplants, the person giving the organ or marrow is called the donor.\nThe person receiving it is called the recipient."
   },
   {
    "id": "qid11690/tex1/0",
    "ja": "ドナーとは反対に、臓器・骨髄の提供を受ける側を、「レシピエント」といいます。",
-   "en": ""
+   "en": "The opposite of the donor, the person receiving it, is the \"recipient.\""
   },
   {
    "id": "qid11690/tqs1/0",
    "ja": "臓器移植や骨髄移植における、臓器・骨髄を提供する側のことを「ドナー」という。",
-   "en": ""
+   "en": "In transplants, the person giving the organ or marrow is the \"donor.\""
   },
   {
    "id": "qid11691/data/2",
@@ -3363,37 +3363,37 @@
   {
    "id": "qid11691/tqst/0",
    "ja": "「アンチエイジング」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "Which is true of \"anti-aging\"?"
   },
   {
    "id": "qid11691/tans/0",
    "ja": "医療面や美容面から、老化を防止すること",
-   "en": ""
+   "en": "Preventing aging through medicine and beauty care"
   },
   {
    "id": "qid11691/tans/1",
    "ja": "医師が患者に対し、診療の目的や内容を十分に説明すること",
-   "en": ""
+   "en": "A doctor fully explaining treatment to a patient"
   },
   {
    "id": "qid11691/tans/2",
    "ja": "高血圧の要因が重なり、糖尿病や脳卒中が発症しやすくなること",
-   "en": ""
+   "en": "Risks of hypertension raising odds of diabetes and stroke"
   },
   {
    "id": "qid11691/texp/0",
    "ja": "アンチエイジングとは抗老、つまり老化を防止することをさします。\n多くの場合、医療や美容、整形などの観点からみた老化防止対策について使われることばです。",
-   "en": ""
+   "en": "Anti-aging means preventing aging.\nThe word is mostly used for measures against aging from the angles of medicine, beauty care, cosmetic surgery, and so on."
   },
   {
    "id": "qid11691/tex1/0",
    "ja": "アンチエイジングとは、老化を防止することをさします。",
-   "en": ""
+   "en": "Anti-aging means preventing aging."
   },
   {
    "id": "qid11691/tqs1/0",
    "ja": "「アンチエイジング」について、正しいのは？",
-   "en": ""
+   "en": "Which is true of \"anti-aging\"?"
   },
   {
    "id": "qid11692/data/2",
@@ -3403,42 +3403,42 @@
   {
    "id": "qid11692/tqst/0",
    "ja": "医者が、患者の症状や診療内容などを記す、診察簿を何というか。",
-   "en": ""
+   "en": "What's the medical record where a doctor writes a patient's symptoms and treatment called in Japan?"
   },
   {
    "id": "qid11692/tans/0",
    "ja": "カルテ",
-   "en": ""
+   "en": "Karte"
   },
   {
    "id": "qid11692/tans/1",
    "ja": "アンプル",
-   "en": ""
+   "en": "Ampule"
   },
   {
    "id": "qid11692/tans/2",
    "ja": "クランケ",
-   "en": ""
+   "en": "Kranke"
   },
   {
    "id": "qid11692/tans/3",
    "ja": "オペ",
-   "en": ""
+   "en": "Ope"
   },
   {
    "id": "qid11692/texp/0",
    "ja": "医師が患者ごとに作成する診察簿のことを、カルテといいます。\nカルテには患者の症状や診療内容などが記されます。\n医師法により、カルテは５年間の保存が義務づけられています。\nクランケは患者のこと、オペは手術のこと、アンプルとは注射用の薬液などを密封するガラス容器のことです。",
-   "en": ""
+   "en": "In Japan, the record a doctor makes for each patient is called a \"karte,\" from German.\nIt records the patient's symptoms, treatment, and so on.\nUnder the Medical Practitioners Act, kartes must be kept for 5 years.\n\"Kranke\" means a patient, \"ope\" an operation, and an ampule is a sealed glass container for injectable medicine."
   },
   {
    "id": "qid11692/tex1/0",
    "ja": "カルテは、それぞれの患者ごとに医師が作成します。",
-   "en": ""
+   "en": "Doctors make a karte for each patient."
   },
   {
    "id": "qid11692/tqs1/0",
    "ja": "診療内容などが記された診察簿を何という？",
-   "en": ""
+   "en": "What's the record of treatment called?"
   },
   {
    "id": "qid11693/data/2",
@@ -3448,7 +3448,7 @@
   {
    "id": "qid11693/tqst/0",
    "ja": "ノロウイルスは、食中毒の原因となるウイルスである。",
-   "en": ""
+   "en": "Norovirus is a virus that causes food poisoning."
   },
   {
    "id": "qid11693/tans/0",
@@ -3458,17 +3458,17 @@
   {
    "id": "qid11693/texp/0",
    "ja": "ノロウイルスは、食中毒や胃腸炎の原因となるウイルスです。\n従来は小型球形ウイルス(SRSV)と呼ばれていたもので、貝類などの食品を通して感染することが多いウイルスですが、人経由の感染も多数認められています。\n乳児や高齢者など、抵抗力が弱い人が感染すると重症となるおそれがあるため、注意が必要とされています。",
-   "en": ""
+   "en": "Norovirus is a virus that causes food poisoning and gastroenteritis.\nIt used to be called small round structured virus (SRSV). It's often caught through foods like shellfish, but many cases spread from person to person too.\nInfants, the elderly, and others with weak resistance can become seriously ill, so care is needed."
   },
   {
    "id": "qid11693/tex1/0",
    "ja": "ノロウイルスは、人経由の感染も多数認められています。",
-   "en": ""
+   "en": "Many norovirus infections spread from person to person too."
   },
   {
    "id": "qid11693/tqs1/0",
    "ja": "ノロウイルスは、食中毒の原因となるウイルスである。",
-   "en": ""
+   "en": "Norovirus is a virus that causes food poisoning."
   },
   {
    "id": "qid11694/data/2",
@@ -3478,42 +3478,42 @@
   {
    "id": "qid11694/tqst/0",
    "ja": "感染しやすい場所からその名がついた、アデノウイルスが引き起こす、咽頭結膜熱の別名はどれか。",
-   "en": ""
+   "en": "What's the other name for pharyngoconjunctival fever, caused by adenovirus and named after where it's often caught?"
   },
   {
    "id": "qid11694/tans/0",
    "ja": "プール熱",
-   "en": ""
+   "en": "Pool fever"
   },
   {
    "id": "qid11694/tans/1",
    "ja": "教室熱",
-   "en": ""
+   "en": "Classroom fever"
   },
   {
    "id": "qid11694/tans/2",
    "ja": "体育館熱",
-   "en": ""
+   "en": "Gym fever"
   },
   {
    "id": "qid11694/tans/3",
    "ja": "校庭熱",
-   "en": ""
+   "en": "Playground fever"
   },
   {
    "id": "qid11694/texp/0",
    "ja": "アデノウイルスによる、咽頭痛や結膜炎を主な症状とする病気を、プール熱または咽頭結膜熱といいます。\nプールで感染することが多いことから、この名前がつきました。",
-   "en": ""
+   "en": "The illness caused by adenovirus, with sore throat and conjunctivitis as its main symptoms, is called pool fever or pharyngoconjunctival fever.\nIt got the name because it's often caught at swimming pools."
   },
   {
    "id": "qid11694/tex1/0",
    "ja": "プール熱という呼び名は、プールで感染することが多いことからつけられました。",
-   "en": ""
+   "en": "It's called pool fever because it's often caught at swimming pools."
   },
   {
    "id": "qid11694/tqs1/0",
    "ja": "咽頭結膜熱の別名はどれ？",
-   "en": ""
+   "en": "What's another name for pharyngoconjunctival fever?"
   },
   {
    "id": "qid11695/data/2",
@@ -3523,37 +3523,37 @@
   {
    "id": "qid11695/tqst/0",
    "ja": "「飛沫感染」とは、どんな感染のことをいうか。",
-   "en": ""
+   "en": "What kind of infection is \"droplet infection\"?"
   },
   {
    "id": "qid11695/tans/0",
    "ja": "患者の咳、くしゃみによって飛び散った病原体による感染",
-   "en": ""
+   "en": "From germs spread by a patient's coughs and sneezes"
   },
   {
    "id": "qid11695/tans/1",
    "ja": "病原菌が血管に入り、血流によって新たな病巣が出来る感染",
-   "en": ""
+   "en": "Germs entering blood vessels and spreading in the blood"
   },
   {
    "id": "qid11695/tans/2",
    "ja": "病原体が口を通って、消化管から侵入する感染",
-   "en": ""
+   "en": "Germs entering through the mouth into the gut"
   },
   {
    "id": "qid11695/texp/0",
    "ja": "飛沫感染とは、患者が発した咳やくしゃみ、会話などによって病原体が飛び散り、その病原体を吸引することで感染してしまうことをいいます。\n感冒、インフルエンザ、結核、麻疹、猩紅熱などがこの方法で伝播します。",
-   "en": ""
+   "en": "Droplet infection is getting infected by breathing in germs a patient spreads by coughing, sneezing, talking, and so on.\nColds, flu, tuberculosis, measles, scarlet fever, and others spread this way."
   },
   {
    "id": "qid11695/tex1/0",
    "ja": "患者が飛び散らせた病原体を吸いこんで感染することを飛沫感染といいます。",
-   "en": ""
+   "en": "Getting infected by breathing in germs a patient spreads is droplet infection."
   },
   {
    "id": "qid11695/tqs1/0",
    "ja": "「飛沫感染」とは、どんな感染？",
-   "en": ""
+   "en": "What is \"droplet infection\"?"
   },
   {
    "id": "qid11696/data/2",
@@ -3563,7 +3563,7 @@
   {
    "id": "qid11696/tqst/0",
    "ja": "脳と脊髄を覆う３層の髄膜のうち、中層にあたる膜のことを、ある生き物の巣の形状にちなんで何というか。",
-   "en": ""
+   "en": "Of the 3 layers of meninges covering the brain and spinal cord, what's the middle one called, after the shape of a certain creature's home?"
   },
   {
    "id": "qid11696/tans/0",
@@ -3578,17 +3578,17 @@
   {
    "id": "qid11696/texp/0",
    "ja": "脳と脊髄を覆う３層の髄膜のうち、中層をなす薄い無血管性の膜のことを、クモ膜といいます。\nクモ膜とその内側の軟膜とのあいだにはすき間があり、クモの巣状の無数の線維の束でつながっていることからこの名がつきました。\n頭蓋内出血がこのクモ膜の下にあるすき間で起きると、クモ膜下出血と呼ばれます。",
-   "en": ""
+   "en": "Of the 3 meninges covering the brain and spinal cord, the thin, bloodless middle layer is called the arachnoid (spider) membrane.\nIt's named for the space between it and the inner pia mater being linked by countless web-like fibers.\nBleeding inside the skull in this space under the arachnoid is called a subarachnoid hemorrhage."
   },
   {
    "id": "qid11696/tex1/0",
    "ja": "軟膜とのあいだがクモの巣状の無数の線維の束でつながっていることから名づけられました。",
-   "en": ""
+   "en": "It's named for the countless web-like fibers linking it to the pia mater."
   },
   {
    "id": "qid11696/tqs1/0",
    "ja": "髄膜のうち、ある生き物の名前がついた膜を何という？",
-   "en": ""
+   "en": "Which meninx is named after a creature?"
   },
   {
    "id": "qid11699/data/2",
@@ -3598,7 +3598,7 @@
   {
    "id": "qid11699/tqst/0",
    "ja": "「食育」とは、料理の調理方法のみを集中的に教える教育法である。",
-   "en": ""
+   "en": "\"Shokuiku\" (food education) is a method teaching only cooking techniques."
   },
   {
    "id": "qid11699/tans/0",
@@ -3608,17 +3608,17 @@
   {
    "id": "qid11699/texp/0",
    "ja": "食育は、心身の健康の基本となる、食生活に関するさまざまな教育を行うことです。\n調理法だけでなく、食べる物を選ぶ力、食べ方、味覚形成、食べ物の生育に関する知識、豊かな食生活の楽しみを覚えることなど、さまざまな力をつけることを目指します。",
-   "en": ""
+   "en": "Shokuiku means education about many aspects of eating, the basis of physical and mental health.\nBeyond cooking, it aims to build many skills, like choosing food, how to eat, developing taste, knowing how food is grown, and learning to enjoy a rich food life."
   },
   {
    "id": "qid11699/tex1/0",
    "ja": "食育とは、食生活に関するさまざまな教育を行うことです。",
-   "en": ""
+   "en": "Shokuiku is education about many aspects of eating."
   },
   {
    "id": "qid11699/tqs1/0",
    "ja": "「食育」とは、料理の調理方法のみを集中的に教える教育法である。",
-   "en": ""
+   "en": "\"Shokuiku\" teaches only cooking techniques."
   },
   {
    "id": "qid11700/data/2",
@@ -3628,17 +3628,17 @@
   {
    "id": "qid11700/tqst/0",
    "ja": "「リトミック」とは、何を用いる教育法か。",
-   "en": ""
+   "en": "What does \"eurhythmics\" use to teach?"
   },
   {
    "id": "qid11700/tans/0",
    "ja": "音楽",
-   "en": ""
+   "en": "Music"
   },
   {
    "id": "qid11700/tans/1",
    "ja": "自転車",
-   "en": ""
+   "en": "Bicycles"
   },
   {
    "id": "qid11700/tans/2",
@@ -3648,22 +3648,22 @@
   {
    "id": "qid11700/tans/3",
    "ja": "コミック",
-   "en": ""
+   "en": "Comics"
   },
   {
    "id": "qid11700/texp/0",
    "ja": "リトミックとは、スイスの音楽教育家ダルクローズが創案した、音楽による教育法です。\nリズムをからだの運動によって把握させようとするもので、律動法とも呼ばれます。",
-   "en": ""
+   "en": "Eurhythmics (rythmique) is a method of teaching through music devised by Swiss music educator Jaques-Dalcroze.\nIt aims to make students grasp rhythm through body movement."
   },
   {
    "id": "qid11700/tex1/0",
    "ja": "リトミックとは、教育家ダルクローズが創案した音楽による教育法です。",
-   "en": ""
+   "en": "Eurhythmics is a method of teaching through music devised by Dalcroze."
   },
   {
    "id": "qid11700/tqs1/0",
    "ja": "「リトミック」は、何を用いる教育法？",
-   "en": ""
+   "en": "What does \"eurhythmics\" teach with?"
   },
   {
    "id": "qid11701/data/2",
@@ -3673,37 +3673,37 @@
   {
    "id": "qid11701/tqst/0",
    "ja": "国民運動計画「健やか親子21」の主題では<red>ない</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> a theme of the national campaign \"Healthy Parents and Children 21\"?"
   },
   {
    "id": "qid11701/tans/0",
    "ja": "インターネットを活用した教育や研修の普及",
-   "en": ""
+   "en": "Spreading online education and training"
   },
   {
    "id": "qid11701/tans/1",
    "ja": "思春期の保健対策の強化と健康教育の推進",
-   "en": ""
+   "en": "Better adolescent health and health education"
   },
   {
    "id": "qid11701/tans/2",
    "ja": "妊娠・出産に関する安全性と快適さの確保と不妊への支援",
-   "en": ""
+   "en": "Safe, comfortable pregnancy and birth, and infertility support"
   },
   {
    "id": "qid11701/texp/0",
    "ja": "「健やか親子21」は、母子保健に関する2010年までの国民運動計画です。\n思春期の保健対策の強化と健康教育の推進、妊娠・出産に関する安全性と快適さの確保と、不妊への支援、小児保健医療水準を維持・向上させるための環境整備、子どもの心の安らかな発達の促進と育児不安の軽減、を主要な課題としています。\nこれらの課題についての目標を設定し、関係機関・団体が一体となって推進しています。",
-   "en": ""
+   "en": "\"Healthy Parents and Children 21\" is a national campaign plan for maternal and child health through 2010.\nIts main themes are better adolescent health and health education; safe, comfortable pregnancy and birth and infertility support; keeping and raising the level of pediatric care; and promoting children's mental well-being and easing parenting anxiety.\nGoals are set for these themes and pursued by related bodies and groups together."
   },
   {
    "id": "qid11701/tex1/0",
    "ja": "2000年(平成12年)11月に厚生省(現厚生労働省)によって策定されました。",
-   "en": ""
+   "en": "It was drawn up in November 2000 by the Ministry of Health and Welfare (now Health, Labour and Welfare)."
   },
   {
    "id": "qid11701/tqs1/0",
    "ja": "「健やか親子21」の主題で<red>ない</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> a theme of \"Healthy Parents and Children 21\"?"
   },
   {
    "id": "qid11702/data/2",
@@ -3713,7 +3713,7 @@
   {
    "id": "qid11702/tqst/0",
    "ja": "母親が新生児を衣服の中で抱き、素肌を触れ合わせる育児手法を、動物の名前を使って何というか。",
-   "en": ""
+   "en": "What's the parenting method, named after an animal, where a mother holds her newborn skin to skin inside her clothes?"
   },
   {
    "id": "qid11702/tans/0",
@@ -3733,17 +3733,17 @@
   {
    "id": "qid11702/texp/0",
    "ja": "母親が新生児を衣服の中で抱き、素肌を触れ合わせる育児手法を、カンガルーケアといいます。\n母子が抱き合う形態が、カンガルーの親子に似ていることからこの名がつけられました。\n乳児の発育を促し、親子のきずなを深めることを目的としています。",
-   "en": ""
+   "en": "The parenting method where a mother holds her newborn inside her clothes, skin to skin, is called kangaroo care.\nIt's named for the way mother and baby hold each other, like a kangaroo and its young.\nIt aims to help the baby develop and deepen the parent-child bond."
   },
   {
    "id": "qid11702/tex1/0",
    "ja": "カンガルーケアは、乳児の発育を促し、親子のきずなを深めるとされています。",
-   "en": ""
+   "en": "Kangaroo care is said to help babies develop and deepen the bond."
   },
   {
    "id": "qid11702/tqs1/0",
    "ja": "素肌を触れさせる育児手法は？",
-   "en": ""
+   "en": "What's skin-to-skin parenting called?"
   },
   {
    "id": "qid11704/data/2",
@@ -3753,7 +3753,7 @@
   {
    "id": "qid11704/tqst/0",
    "ja": "「マタニティーブルー」とは、妊娠中の女性が着飾るドレスのことである。",
-   "en": ""
+   "en": "\"Maternity blues\" is a dress pregnant women dress up in."
   },
   {
    "id": "qid11704/tans/0",
@@ -3763,17 +3763,17 @@
   {
    "id": "qid11704/texp/0",
    "ja": "マタニティーブルーとは、妊娠中や出産直後の母親にみられる抑鬱や、精神的に不安定な状態をさすことばです。",
-   "en": ""
+   "en": "Maternity blues means the depression and emotional instability seen in mothers during pregnancy or right after giving birth."
   },
   {
    "id": "qid11704/tex1/0",
    "ja": "マタニティーブルーは、妊娠中の母親が精神的に不安定な状態になることです。",
-   "en": ""
+   "en": "Maternity blues is mothers becoming emotionally unstable around pregnancy."
   },
   {
    "id": "qid11704/tqs1/0",
    "ja": "「マタニティーブルー」とは、妊娠中の女性が着飾るドレスのことである。",
-   "en": ""
+   "en": "\"Maternity blues\" is a dress pregnant women wear."
   },
   {
    "id": "qid11705/data/2",
@@ -3783,42 +3783,42 @@
   {
    "id": "qid11705/tqst/0",
    "ja": "乳幼児の尻に見られる、青いあざのことを何というか。",
-   "en": ""
+   "en": "What's the blue birthmark seen on babies' bottoms called?"
   },
   {
    "id": "qid11705/tans/0",
    "ja": "蒙古斑",
-   "en": ""
+   "en": "Mongolian spot"
   },
   {
    "id": "qid11705/tans/1",
    "ja": "夏日斑",
-   "en": ""
+   "en": "Summer spot"
   },
   {
    "id": "qid11705/tans/2",
    "ja": "雀斑",
-   "en": ""
+   "en": "Freckles"
   },
   {
    "id": "qid11705/tans/3",
    "ja": "抱卵斑",
-   "en": ""
+   "en": "Brood patch"
   },
   {
    "id": "qid11705/texp/0",
    "ja": "乳幼児の尻などに見られる青いあざは、蒙古斑と呼ばれています。\n特に、黄色人種にみられるあざで、皮膚の深部にメラニン色素が沈着するために起こり、幼年期の終わりまでには消失します。",
-   "en": ""
+   "en": "The blue birthmark seen on the bottoms of babies and toddlers is called a Mongolian spot.\nIt's especially common in East Asian people, caused by melanin deposited deep in the skin, and fades by the end of early childhood."
   },
   {
    "id": "qid11705/tex1/0",
    "ja": "蒙古斑は、特に黄色人種にみられるあざです。",
-   "en": ""
+   "en": "Mongolian spots are especially common in East Asians."
   },
   {
    "id": "qid11705/tqs1/0",
    "ja": "乳幼児の尻の青いあざを何という？",
-   "en": ""
+   "en": "What's the blue mark on babies' bottoms?"
   },
   {
    "id": "qid11706/data/2",
@@ -3828,37 +3828,37 @@
   {
    "id": "qid11706/tqst/0",
    "ja": "出産法の一つ「ラマーズ法」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "Which is true of the \"Lamaze method\" of childbirth?"
   },
   {
    "id": "qid11706/tans/0",
    "ja": "呼吸とリラックスの訓練を反復して行う出産法",
-   "en": ""
+   "en": "Birth using repeated breathing and relaxation training"
   },
   {
    "id": "qid11706/tans/1",
    "ja": "人工介助を用いず、自然の娩出力によって胎児を産み出す出産法",
-   "en": ""
+   "en": "Birth with no medical help, by natural pushing alone"
   },
   {
    "id": "qid11706/tans/2",
    "ja": "妊婦が温水につかって、リラックスした状態で行う出産法",
-   "en": ""
+   "en": "Birth while relaxing in warm water"
   },
   {
    "id": "qid11706/texp/0",
    "ja": "ラマーズ法とは、精神予防性の無痛分娩法の一つです。\n呼吸とリラックスの訓練を反復して行うとともに、夫が分娩に積極的に立ち会うことで疼痛を和らげます。\nフランスの産科医ラマーズが開発しました。",
-   "en": ""
+   "en": "The Lamaze method is a psychoprophylactic method of reducing labor pain.\nIt eases pain through repeated breathing and relaxation training and by the husband actively attending the birth.\nIt was developed by French obstetrician Lamaze."
   },
   {
    "id": "qid11706/tex1/0",
    "ja": "ラマーズ法は、フランスの産科医ラマーズが開発した無痛分娩法の一つです。",
-   "en": ""
+   "en": "The Lamaze method was developed by French obstetrician Lamaze."
   },
   {
    "id": "qid11706/tqs1/0",
    "ja": "「ラマーズ法」について正しいのは？",
-   "en": ""
+   "en": "Which is true of the \"Lamaze method\"?"
   },
   {
    "id": "qid11707/data/2",
@@ -3868,42 +3868,42 @@
   {
    "id": "qid11707/tqst/0",
    "ja": "造血幹細胞を多く含んでいるため、白血病などの治療に活用されている血液は、からだのどこの血液か。",
-   "en": ""
+   "en": "Blood from which part, rich in blood stem cells, is used to treat leukemia and other diseases?"
   },
   {
    "id": "qid11707/tans/0",
    "ja": "へその緒",
-   "en": ""
+   "en": "Umbilical cord"
   },
   {
    "id": "qid11707/tans/1",
    "ja": "母乳",
-   "en": ""
+   "en": "Breast milk"
   },
   {
    "id": "qid11707/tans/2",
    "ja": "腎臓",
-   "en": ""
+   "en": "Kidneys"
   },
   {
    "id": "qid11707/tans/3",
    "ja": "胆嚢",
-   "en": ""
+   "en": "Gallbladder"
   },
   {
    "id": "qid11707/texp/0",
    "ja": "臍帯(へその緒)に含まれる血液のことを、臍帯血といいます。\n臍帯血は、造血幹細胞を多く含んでいるため、白血病などの治療に活用されています。",
-   "en": ""
+   "en": "Blood in the umbilical cord is called cord blood.\nCord blood is rich in blood-forming stem cells, so it's used to treat leukemia and other diseases."
   },
   {
    "id": "qid11707/tex1/0",
    "ja": "へその緒に含まれる血液を臍帯血といい、白血病の治療に活用されています。",
-   "en": ""
+   "en": "Blood in the umbilical cord, cord blood, is used to treat leukemia."
   },
   {
    "id": "qid11707/tqs1/0",
    "ja": "白血病治療に活用されているのはどこの血液？",
-   "en": ""
+   "en": "What blood is used to treat leukemia?"
   },
   {
    "id": "qid11708/data/2",
@@ -3913,17 +3913,17 @@
   {
    "id": "qid11708/tqst/0",
    "ja": "紅葉に例えられる、幼児の体の部分はどこか。",
-   "en": ""
+   "en": "In Japan, what part of a small child's body is likened to autumn maple leaves?"
   },
   {
    "id": "qid11708/tans/0",
    "ja": "手",
-   "en": ""
+   "en": "Hands"
   },
   {
    "id": "qid11708/tans/1",
    "ja": "頬",
-   "en": ""
+   "en": "Cheeks"
   },
   {
    "id": "qid11708/tans/2",
@@ -3933,22 +3933,22 @@
   {
    "id": "qid11708/tans/3",
    "ja": "足",
-   "en": ""
+   "en": "Feet"
   },
   {
    "id": "qid11708/texp/0",
    "ja": "「紅葉のような手」というように、赤ちゃんの小さくかわいい手は、よく紅葉の葉に例えられます。",
-   "en": ""
+   "en": "As in the phrase \"hands like maple leaves,\" a baby's small, cute hands are often likened to maple leaves in Japan."
   },
   {
    "id": "qid11708/tex1/0",
    "ja": "赤ちゃんの小さくかわいい手は、よく紅葉の葉に例えられます。",
-   "en": ""
+   "en": "A baby's small, cute hands are often likened to maple leaves."
   },
   {
    "id": "qid11708/tqs1/0",
    "ja": "紅葉に例えられる、幼児の体の部分は？",
-   "en": ""
+   "en": "What part of a child is likened to maple leaves?"
   },
   {
    "id": "qid11709/data/2",
@@ -3958,42 +3958,42 @@
   {
    "id": "qid11709/tqst/0",
    "ja": "その人が所有する衣装全部をさす場合もある、洋服ダンスの呼び名はどれか。",
-   "en": ""
+   "en": "What's a clothes cabinet called, a word that can also mean all the clothes someone owns?"
   },
   {
    "id": "qid11709/tans/0",
    "ja": "ワードローブ",
-   "en": ""
+   "en": "Wardrobe"
   },
   {
    "id": "qid11709/tans/1",
    "ja": "チェスト",
-   "en": ""
+   "en": "Chest"
   },
   {
    "id": "qid11709/tans/2",
    "ja": "キャビネット",
-   "en": ""
+   "en": "Cabinet"
   },
   {
    "id": "qid11709/tans/3",
    "ja": "パーティション",
-   "en": ""
+   "en": "Partition"
   },
   {
    "id": "qid11709/texp/0",
    "ja": "ワードローブとは、洋服ダンスのことです。\nまた、個人の衣装全体のことをさす場合もあります。\nチェストは、貴重品などを入れる、ふたつきの大きな箱です。\nキャビネットは、書類や備品などを収納する戸棚です。\nパーティションは、部屋や講堂など空間を仕切る、取りはずしが可能な壁のことです。",
-   "en": ""
+   "en": "A wardrobe is a clothes cabinet.\nIt can also mean a person's whole set of clothes.\nA chest is a large lidded box for valuables and the like.\nA cabinet is a cupboard for papers, supplies, and so on.\nA partition is a removable wall dividing a space like a room or hall."
   },
   {
    "id": "qid11709/tex1/0",
    "ja": "洋服ダンスのことを、ワードローブといいます。",
-   "en": ""
+   "en": "A clothes cabinet is called a wardrobe."
   },
   {
    "id": "qid11709/tqs1/0",
    "ja": "衣装全部をさす場合もある、洋服ダンスの呼び名は？",
-   "en": ""
+   "en": "What's a clothes cabinet called?"
   },
   {
    "id": "qid11711/data/2",
@@ -4003,42 +4003,42 @@
   {
    "id": "qid11711/tqst/0",
    "ja": "次の写真の中で、「オットマン」はどれか。",
-   "en": ""
+   "en": "Which of these is an \"ottoman\"?"
   },
   {
    "id": "qid11711/tans/0",
    "ja": "D(オットマン)",
-   "en": ""
+   "en": "D (Ottoman)"
   },
   {
    "id": "qid11711/tans/1",
    "ja": "B(タンス)",
-   "en": ""
+   "en": "B (Dresser)"
   },
   {
    "id": "qid11711/tans/2",
    "ja": "C(テーブル)",
-   "en": ""
+   "en": "C (Table)"
   },
   {
    "id": "qid11711/tans/3",
    "ja": "A(照明)",
-   "en": ""
+   "en": "A (Lamp)"
   },
   {
    "id": "qid11711/texp/0",
    "ja": "オットマンとは、椅子やソファとともに用いる足載せ台のことです。\nフットストール、フットスツールとも呼ばれます。",
-   "en": ""
+   "en": "An ottoman is a footrest used with a chair or sofa.\nIt's also called a footstool."
   },
   {
    "id": "qid11711/tex1/0",
    "ja": "オットマンとは、足を載せる台のことです。",
-   "en": ""
+   "en": "An ottoman is a stand for resting your feet."
   },
   {
    "id": "qid11711/tqs1/0",
    "ja": "「オットマン」はどれ？",
-   "en": ""
+   "en": "Which is an \"ottoman\"?"
   },
   {
    "id": "qid11712/data/2",
@@ -4048,42 +4048,42 @@
   {
    "id": "qid11712/tqst/0",
    "ja": "キッチンにおいて「シンク」とはどこをさすか。",
-   "en": ""
+   "en": "In a kitchen, which part is the \"sink\"?"
   },
   {
    "id": "qid11712/tans/0",
    "ja": "C(シンク)",
-   "en": ""
+   "en": "C (Sink)"
   },
   {
    "id": "qid11712/tans/1",
    "ja": "B(コンロ)",
-   "en": ""
+   "en": "B (Stove)"
   },
   {
    "id": "qid11712/tans/2",
    "ja": "D(引き出し)",
-   "en": ""
+   "en": "D (Drawer)"
   },
   {
    "id": "qid11712/tans/3",
    "ja": "A(換気扇)",
-   "en": ""
+   "en": "A (Range hood)"
   },
   {
    "id": "qid11712/texp/0",
    "ja": "シンクとは、キッチンの流しの部分です。\nちなみに英語のsinkは、シンクのほか、沈む、落ち込む、低くなるなどの意味を持ちます。",
-   "en": ""
+   "en": "The sink is the basin part of a kitchen where you wash things.\nBy the way, the English word sink also means to go under, to drop, or to get lower."
   },
   {
    "id": "qid11712/tex1/0",
    "ja": "シンクとは、キッチンにおける、流しの部分です。",
-   "en": ""
+   "en": "The sink is the basin part of a kitchen."
   },
   {
    "id": "qid11712/tqs1/0",
    "ja": "「シンク」はどこ？",
-   "en": ""
+   "en": "Which part is the \"sink\"?"
   },
   {
    "id": "qid11713/data/2",
@@ -4093,7 +4093,7 @@
   {
    "id": "qid11713/tqst/0",
    "ja": "「エアロビクス」とは、なるべく体内に酸素を取り入れないようにする運動である。",
-   "en": ""
+   "en": "\"Aerobics\" is exercise that takes in as little oxygen as possible."
   },
   {
    "id": "qid11713/tans/0",
@@ -4103,17 +4103,17 @@
   {
    "id": "qid11713/texp/0",
    "ja": "エアロビクスは、有酸素運動とも呼ばれるもので、酸素を多量に取り入れながら、できるだけ長く継続して行う全身運動のことです。\n心臓や肺の機能を高め、組織・細胞に酸素を送り込むことによって健康を増進させる運動法として知られています。",
-   "en": ""
+   "en": "Aerobics, also called aerobic exercise, is whole-body exercise done for as long as possible while taking in lots of oxygen.\nIt's known as a way to improve health by boosting heart and lung function and sending oxygen to tissues and cells."
   },
   {
    "id": "qid11713/tex1/0",
    "ja": "エアロビクスは、体内に酸素を多量に取り入れて行う運動です。",
-   "en": ""
+   "en": "Aerobics is exercise done while taking in lots of oxygen."
   },
   {
    "id": "qid11713/tqs1/0",
    "ja": "「エアロビクス」とは、なるべく体内に酸素を取り入れないようにする運動である。",
-   "en": ""
+   "en": "\"Aerobics\" is exercise that takes in as little oxygen as possible."
   },
   {
    "id": "qid11714/data/2",
@@ -4123,42 +4123,42 @@
   {
    "id": "qid11714/tqst/0",
    "ja": "次の体の部分のうち、「リフレクソロジー」で刺激する部分はどこか。",
-   "en": ""
+   "en": "Which part of the body is stimulated in \"reflexology\"?"
   },
   {
    "id": "qid11714/tans/0",
    "ja": "足の裏",
-   "en": ""
+   "en": "Soles of the feet"
   },
   {
    "id": "qid11714/tans/1",
    "ja": "額",
-   "en": ""
+   "en": "Forehead"
   },
   {
    "id": "qid11714/tans/2",
    "ja": "へそ",
-   "en": ""
+   "en": "Navel"
   },
   {
    "id": "qid11714/tans/3",
    "ja": "膝",
-   "en": ""
+   "en": "Knees"
   },
   {
    "id": "qid11714/texp/0",
    "ja": "リフレクソロジーとは、足の裏や掌、耳にある反射区と呼ばれる点を刺激し、それぞれの反射区とつながっていると考えられる内臓や内分泌腺の活性化を促す療法です。",
-   "en": ""
+   "en": "Reflexology is a therapy that stimulates points called reflex zones on the soles, palms, and ears, to activate the organs and glands each zone is thought to be linked to."
   },
   {
    "id": "qid11714/tex1/0",
    "ja": "リフレクソロジーは、足の裏などにある特定の点を刺激することで行う療法です。",
-   "en": ""
+   "en": "Reflexology stimulates certain points, like on the soles of the feet."
   },
   {
    "id": "qid11714/tqs1/0",
    "ja": "「リフレクソロジー」で刺激するのはどこ？",
-   "en": ""
+   "en": "What's stimulated in \"reflexology\"?"
   },
   {
    "id": "qid11715/data/2",
@@ -4168,42 +4168,42 @@
   {
    "id": "qid11715/tqst/0",
    "ja": "「ロイヤルゼリー」と関係が深い昆虫はどれか。",
-   "en": ""
+   "en": "Which insect is closely tied to \"royal jelly\"?"
   },
   {
    "id": "qid11715/tans/0",
    "ja": "ミツバチ",
-   "en": ""
+   "en": "Honeybee"
   },
   {
    "id": "qid11715/tans/1",
    "ja": "アゲハ",
-   "en": ""
+   "en": "Swallowtail"
   },
   {
    "id": "qid11715/tans/2",
    "ja": "セミ",
-   "en": ""
+   "en": "Cicada"
   },
   {
    "id": "qid11715/tans/3",
    "ja": "カナブン",
-   "en": ""
+   "en": "Flower chafer"
   },
   {
    "id": "qid11715/texp/0",
    "ja": "ロイヤルゼリーは、ミツバチのはたらきバチが、女王バチとなる幼虫にあたえる食物で、はたらきバチの口から分泌される液状の物質です。\nタンパク質をはじめ、栄養価の高い成分をふくむため、栄養剤や健康食品として注目されています。",
-   "en": ""
+   "en": "Royal jelly is the food honeybee workers give larvae that will become queens, a liquid secreted from the workers' mouths.\nIt contains highly nutritious ingredients, starting with protein, so it's popular as a supplement and health food."
   },
   {
    "id": "qid11715/tex1/0",
    "ja": "はたらきバチが、女王バチとなる幼虫にあたえる食物をロイヤルゼリーといいます。",
-   "en": ""
+   "en": "Royal jelly is the food workers feed to larvae that will become queens."
   },
   {
    "id": "qid11715/tqs1/0",
    "ja": "「ロイヤルゼリー」と関係が深い昆虫は？",
-   "en": ""
+   "en": "What insect is tied to \"royal jelly\"?"
   },
   {
    "id": "qid11717/data/2",
@@ -4213,7 +4213,7 @@
   {
    "id": "qid11717/tqst/0",
    "ja": "ビタミンに似た働きをすることから\n「ビタミンＱ」とも呼ばれる補酵素は何か。",
-   "en": ""
+   "en": "What coenzyme is also called \"vitamin Q\"\nbecause it works like a vitamin?"
   },
   {
    "id": "qid11717/tans/0",
@@ -4228,17 +4228,17 @@
   {
    "id": "qid11717/texp/0",
    "ja": "ビタミンＱという別名もある、生体内のエネルギー生産にかかわる補酵素は、コエンザイムＱ<sub>10</sub>です。\n抗酸化機能が認められ、日本では心筋代謝改善薬として用いられていましたが、2001年(平成13年)、食品に区分され栄養補助食品として注目されています。",
-   "en": ""
+   "en": "The coenzyme involved in making energy in the body, also called vitamin Q, is coenzyme Q<sub>10</sub>.\nIt's recognized as an antioxidant and was used in Japan as a drug to improve heart muscle metabolism, but in 2001 it was reclassified as a food, and it's now popular as a supplement."
   },
   {
    "id": "qid11717/tex1/0",
    "ja": "コエンザイムＱ<sub>10</sub>は、栄養補助食品として注目されています。",
-   "en": ""
+   "en": "Coenzyme Q<sub>10</sub> is now popular as a supplement."
   },
   {
    "id": "qid11717/tqs1/0",
    "ja": "「ビタミンＱ」とも呼ばれるのは？",
-   "en": ""
+   "en": "What's also called \"vitamin Q\"?"
   },
   {
    "id": "qid11718/data/2",
@@ -4248,82 +4248,82 @@
   {
    "id": "qid11718/tqst/0",
    "ja": "厚生労働省が実施している運動「健康日本21」において、管理、調査、啓発の対象となっている分野を、次の中から<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> areas monitored, studied, and promoted in \"Health Japan 21,\" a Ministry of Health, Labour and Welfare campaign."
   },
   {
    "id": "qid11718/tans/0",
    "ja": "<o>たばこ",
-   "en": ""
+   "en": "<o>Tobacco"
   },
   {
    "id": "qid11718/tans/1",
    "ja": "<o>アルコール",
-   "en": ""
+   "en": "<o>Alcohol"
   },
   {
    "id": "qid11718/tans/2",
    "ja": "<o>歯の健康",
-   "en": ""
+   "en": "<o>Dental health"
   },
   {
    "id": "qid11718/tans/3",
    "ja": "<x>学校の成績",
-   "en": ""
+   "en": "<x>School grades"
   },
   {
    "id": "qid11718/tans/4",
    "ja": "<x>年収",
-   "en": ""
+   "en": "<x>Income"
   },
   {
    "id": "qid11718/tans/5",
    "ja": "<x>ペット",
-   "en": ""
+   "en": "<x>Pets"
   },
   {
    "id": "qid11718/tans/6",
    "ja": "<x>視聴率",
-   "en": ""
+   "en": "<x>TV ratings"
   },
   {
    "id": "qid11718/tans/7",
    "ja": "<x>血液型",
-   "en": ""
+   "en": "<x>Blood type"
   },
   {
    "id": "qid11718/tans/8",
    "ja": "<x>運転免許",
-   "en": ""
+   "en": "<x>Driver's licenses"
   },
   {
    "id": "qid11718/tans/9",
    "ja": "<x>納税",
-   "en": ""
+   "en": "<x>Taxes"
   },
   {
    "id": "qid11718/tans/10",
    "ja": "<x>国道",
-   "en": ""
+   "en": "<x>Highways"
   },
   {
    "id": "qid11718/tans/11",
    "ja": "<x>住所",
-   "en": ""
+   "en": "<x>Addresses"
   },
   {
    "id": "qid11718/texp/0",
    "ja": "「健康日本21」とは、健康寿命の延伸や生活習慣病の予防などを目的に、厚生労働省が2000年(平成12年)に開始した、健康づくり運動のことです。\n「栄養・食生活」「身体活動・運動」「たばこ」「休養・こころの健康」「アルコール」「歯の健康」「糖尿病」「循環器病」「がん」の９分野70項目について、2010年までの目標値を掲げています。",
-   "en": ""
+   "en": "\"Health Japan 21\" is a health campaign the Ministry of Health, Labour and Welfare started in 2000 to extend healthy life expectancy and prevent lifestyle diseases.\nIt sets targets for 2010 for 70 items in 9 areas: nutrition and diet, physical activity, tobacco, rest and mental health, alcohol, dental health, diabetes, cardiovascular disease, and cancer."
   },
   {
    "id": "qid11718/tex1/0",
    "ja": "「健康日本21」は、生活習慣病の予防などを目的とした健康づくり運動です。",
-   "en": ""
+   "en": "\"Health Japan 21\" is a health campaign to prevent lifestyle diseases and more."
   },
   {
    "id": "qid11718/tqs1/0",
    "ja": "「健康日本21」の対象となっているのはどれ？",
-   "en": ""
+   "en": "Which areas does \"Health Japan 21\" cover?"
   },
   {
    "id": "qid11719/data/2",
@@ -4333,22 +4333,22 @@
   {
    "id": "qid11719/tqst/0",
    "ja": "非常に多くの人がかかってしまう疾患「齲蝕」はどこに起きるか。",
-   "en": ""
+   "en": "Where does \"caries,\" a disease very many people get, occur?"
   },
   {
    "id": "qid11719/tans/0",
    "ja": "歯",
-   "en": ""
+   "en": "Teeth"
   },
   {
    "id": "qid11719/tans/1",
    "ja": "目",
-   "en": ""
+   "en": "Eyes"
   },
   {
    "id": "qid11719/tans/2",
    "ja": "鼻",
-   "en": ""
+   "en": "Nose"
   },
   {
    "id": "qid11719/tans/3",
@@ -4358,17 +4358,17 @@
   {
    "id": "qid11719/texp/0",
    "ja": "齲蝕とは、歯の硬組織が侵食される疾患、つまり虫歯のことです。\n虫歯は自然に治癒することはありません。\n放置していると、その病原菌によって全身にまで影響をおよぼす場合もあるので、早期に治療することが重要です。",
-   "en": ""
+   "en": "Caries is a disease that eats away the hard tissue of teeth: tooth decay.\nCavities don't heal on their own.\nLeft alone, the bacteria can affect the whole body, so early treatment is important."
   },
   {
    "id": "qid11719/tex1/0",
    "ja": "齲蝕とは、虫歯のことです。",
-   "en": ""
+   "en": "Caries means tooth decay."
   },
   {
    "id": "qid11719/tqs1/0",
    "ja": "「齲蝕」は、どこに起きる疾患？",
-   "en": ""
+   "en": "Where does \"caries\" occur?"
   },
   {
    "id": "qid11720/data/2",
@@ -4378,7 +4378,7 @@
   {
    "id": "qid11720/tqst/0",
    "ja": "「琥珀」とは、近代に発明された人造宝石である。",
-   "en": ""
+   "en": "\"Amber\" is a man-made gem invented in modern times."
   },
   {
    "id": "qid11720/tans/0",
@@ -4388,17 +4388,17 @@
   {
    "id": "qid11720/texp/0",
    "ja": "琥珀は、植物の樹脂が、化石となったもののことです。\n黄褐色、または黄色で樹脂光沢があり、透明や半透明のものがあります。\nまれに、保存状態のよい昆虫化石が、その中に含まれていることもあります。",
-   "en": ""
+   "en": "Amber is fossilized plant resin.\nIt's yellowish-brown or yellow with a resinous luster, and some is clear or translucent.\nRarely, it contains well-preserved fossil insects."
   },
   {
    "id": "qid11720/tex1/0",
    "ja": "琥珀は、植物の樹脂が化石となったもののことです。",
-   "en": ""
+   "en": "Amber is fossilized plant resin."
   },
   {
    "id": "qid11720/tqs1/0",
    "ja": "「琥珀」とは、近代に発明された人造宝石である。",
-   "en": ""
+   "en": "\"Amber\" is a man-made gem invented in modern times."
   },
   {
    "id": "qid11721/data/2",
@@ -4408,42 +4408,42 @@
   {
    "id": "qid11721/tqst/0",
    "ja": "ドレスの襟元などにつける、婦人用の花飾りを何というか。",
-   "en": ""
+   "en": "What's a woman's floral ornament worn at the neckline of a dress called?"
   },
   {
    "id": "qid11721/tans/0",
    "ja": "コサージュ",
-   "en": ""
+   "en": "Corsage"
   },
   {
    "id": "qid11721/tans/1",
    "ja": "バングル",
-   "en": ""
+   "en": "Bangle"
   },
   {
    "id": "qid11721/tans/2",
    "ja": "カメオ",
-   "en": ""
+   "en": "Cameo"
   },
   {
    "id": "qid11721/tans/3",
    "ja": "チョーカー",
-   "en": ""
+   "en": "Choker"
   },
   {
    "id": "qid11721/texp/0",
    "ja": "婦人が、襟元に飾りとしてつける小さな花や花飾りを、「コサージュ」といいます。\n婦人服において肩からすそまでをさすことば「コルサージュ」から生まれた呼び方とされています。\nバングルとは、留め金のない、輪になった腕輪のことです。\nカメオとは、瑪瑙や貝殻を素材とした浮き彫りのことで、ブローチなどに用いられます。\nチョーカーとは、首につけるぴったりとした首飾りのことをさします。",
-   "en": ""
+   "en": "A small flower or floral ornament women wear at the neckline is called a corsage.\nThe name is said to come from \"corsage,\" the part of a woman's dress from the shoulders to the waist.\nA bangle is a ring-shaped bracelet without a clasp.\nA cameo is a relief carved in agate or shell, used in brooches and the like.\nA choker is a close-fitting necklace worn around the neck."
   },
   {
    "id": "qid11721/tex1/0",
    "ja": "コサージュは、婦人の襟元につける飾りです。",
-   "en": ""
+   "en": "A corsage is an ornament women wear at the neckline."
   },
   {
    "id": "qid11721/tqs1/0",
    "ja": "ドレスの襟元などにつける、婦人用の花飾りは？",
-   "en": ""
+   "en": "What's the floral ornament worn at the neckline?"
   },
   {
    "id": "qid11722/data/2",
@@ -4453,37 +4453,37 @@
   {
    "id": "qid11722/tqst/0",
    "ja": "「カチューシャ」の説明として、正しいものはどれか。",
-   "en": ""
+   "en": "Which is true of a \"katyusha\" (as Japan calls a headband)?"
   },
   {
    "id": "qid11722/tans/0",
    "ja": "前方から両耳までの髪をおさえる髪飾り",
-   "en": ""
+   "en": "A hair band holding hair back from the front to the ears"
   },
   {
    "id": "qid11722/tans/1",
    "ja": "らせん状にデザインされた指輪",
-   "en": ""
+   "en": "A ring with a spiral design"
   },
   {
    "id": "qid11722/tans/2",
    "ja": "真珠のネックレスのうち、最も長いもの",
-   "en": ""
+   "en": "The longest kind of pearl necklace"
   },
   {
    "id": "qid11722/texp/0",
    "ja": "カチューシャとは、弧の形をした、前方から両耳までの髪をおさえる髪飾りです。\n<img 1L>その名前は、大正時代の女優・松井須磨子が演じたトルストイ作の舞台『復活』の女主人公の名からつけられたとされています。",
-   "en": ""
+   "en": "In Japan, a katyusha is an arc-shaped hair band holding hair back from the front to both ears.\n<img 1L>The name is said to come from the heroine of Tolstoy's \"Resurrection,\" played on stage by Taisho-era actress Sumako Matsui."
   },
   {
    "id": "qid11722/tex1/0",
    "ja": "カチューシャとは、前方から両耳までの髪をおさえる髪飾りです。",
-   "en": ""
+   "en": "A katyusha is a hair band holding hair back from the front to the ears."
   },
   {
    "id": "qid11722/tqs1/0",
    "ja": "「カチューシャ」について、正しいのは？",
-   "en": ""
+   "en": "Which is true of a \"katyusha\"?"
   },
   {
    "id": "qid11724/data/2",
@@ -4493,82 +4493,82 @@
   {
    "id": "qid11724/tqst/0",
    "ja": "次のうち、ダイヤモンドの品質をはかる四つの要素「４Ｃ」に該当するのはどれか。\n<red>４つ</red>すべて選べ。",
-   "en": ""
+   "en": "Which are the \"4 Cs\" used to grade a diamond's quality?\nChoose all <red>4</red>."
   },
   {
    "id": "qid11724/tans/0",
    "ja": "<o>clarity<br>(透明度)",
-   "en": ""
+   "en": "<o>Clarity"
   },
   {
    "id": "qid11724/tans/1",
    "ja": "<o>color<br>(色)",
-   "en": ""
+   "en": "<o>Color"
   },
   {
    "id": "qid11724/tans/2",
    "ja": "<o>cut<br>(カット)",
-   "en": ""
+   "en": "<o>Cut"
   },
   {
    "id": "qid11724/tans/3",
    "ja": "<o>carat<br>(質量)",
-   "en": ""
+   "en": "<o>Carat"
   },
   {
    "id": "qid11724/tans/4",
    "ja": "<x>cute<br>(かわいい)",
-   "en": ""
+   "en": "<x>Cute"
   },
   {
    "id": "qid11724/tans/5",
    "ja": "<x>classy<br>(素敵な)",
-   "en": ""
+   "en": "<x>Classy"
   },
   {
    "id": "qid11724/tans/6",
    "ja": "<x>central<br>(中心)",
-   "en": ""
+   "en": "<x>Central"
   },
   {
    "id": "qid11724/tans/7",
    "ja": "<x>cheap<br>(安っぽい)",
-   "en": ""
+   "en": "<x>Cheap"
   },
   {
    "id": "qid11724/tans/8",
    "ja": "<x>culture<br>(文化)",
-   "en": ""
+   "en": "<x>Culture"
   },
   {
    "id": "qid11724/tans/9",
    "ja": "<x>carbon<br>(炭素)",
-   "en": ""
+   "en": "<x>Carbon"
   },
   {
    "id": "qid11724/tans/10",
    "ja": "<x>combine<br>(結合)",
-   "en": ""
+   "en": "<x>Combine"
   },
   {
    "id": "qid11724/tans/11",
    "ja": "<x>circle<br>(円)",
-   "en": ""
+   "en": "<x>Circle"
   },
   {
    "id": "qid11724/texp/0",
    "ja": "４Ｃとは、ダイヤモンドを鑑定する際の四つの要素のことです。\nclarity(透明度)、color(色)、cut(カット)、carat(質量)の四つの要素の頭文字がすべてＣであることから、４Ｃと呼ばれます。",
-   "en": ""
+   "en": "The 4 Cs are the four factors used in grading a diamond.\nThey're called the 4 Cs because clarity, color, cut, and carat (weight) all start with C."
   },
   {
    "id": "qid11724/tex1/0",
    "ja": "clarity、color、cut、caratの四つが、ダイヤモンドの品質を示す「４Ｃ」です。",
-   "en": ""
+   "en": "Clarity, color, cut, and carat are the \"4 Cs\" of diamond quality."
   },
   {
    "id": "qid11724/tqs1/0",
    "ja": "ダイヤモンドの品質を示す「４Ｃ」にあたるのはどれ？",
-   "en": ""
+   "en": "Which are a diamond's \"4 Cs\"?"
   }
  ]
 }

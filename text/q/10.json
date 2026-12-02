@@ -8,42 +8,42 @@
   {
    "id": "qid11844/tqst/0",
    "ja": "次の写真の中で、「ボルシチ」はどれか。",
-   "en": ""
+   "en": "Which of these photos is \"borscht\"?"
   },
   {
    "id": "qid11844/tans/0",
    "ja": "A(ボルシチ)",
-   "en": ""
+   "en": "A (Borscht)"
   },
   {
    "id": "qid11844/tans/1",
    "ja": "B(ピロシキ)",
-   "en": ""
+   "en": "B (Pirozhki)"
   },
   {
    "id": "qid11844/tans/2",
    "ja": "C(シャシリック)",
-   "en": ""
+   "en": "C (Shashlik)"
   },
   {
    "id": "qid11844/tans/3",
    "ja": "D(キャビア)",
-   "en": ""
+   "en": "D (Caviar)"
   },
   {
    "id": "qid11844/texp/0",
    "ja": "ロシア料理といえば、キャベツやビート、ジャガイモ、肉を煮こんでサワークリームをのせて食べる\n<img 1L>「ボルシチ」や、ひき肉や卵などの具をパン生地に包んで油であげたりオーブンで焼く「ピロシキ」などが有名です。",
-   "en": ""
+   "en": "Famous Russian dishes include borscht, cabbage, beets, potatoes, and meat simmered and eaten with sour cream,\n<img 1L>and pirozhki, ground meat, egg, and other fillings wrapped in bread dough and fried or baked."
   },
   {
    "id": "qid11844/tex1/0",
    "ja": "「ボルシチ」は、ロシアの代表的な家庭料理の１つです。",
-   "en": ""
+   "en": "Borscht is one of Russia's classic home dishes."
   },
   {
    "id": "qid11844/tqs1/0",
    "ja": "「ボルシチ」はどれ？",
-   "en": ""
+   "en": "Which is \"borscht\"?"
   },
   {
    "id": "qid11845/data/2",
@@ -53,42 +53,42 @@
   {
    "id": "qid11845/tqst/0",
    "ja": "ウーロン茶の主な産地である、中国の省はどこか。",
-   "en": ""
+   "en": "Which Chinese province is the main producer of oolong tea?"
   },
   {
    "id": "qid11845/tans/0",
    "ja": "福建省",
-   "en": ""
+   "en": "Fujian"
   },
   {
    "id": "qid11845/tans/1",
    "ja": "四川省",
-   "en": ""
+   "en": "Sichuan"
   },
   {
    "id": "qid11845/tans/2",
    "ja": "遼寧省",
-   "en": ""
+   "en": "Liaoning"
   },
   {
    "id": "qid11845/tans/3",
    "ja": "吉林省",
-   "en": ""
+   "en": "Jilin"
   },
   {
    "id": "qid11845/texp/0",
    "ja": "ウーロン茶は、中国福建省や台湾で生産される代表的な中国茶の１つで、茶葉が発酵していない緑茶と、完全に発酵した紅茶の中間に位置する半発酵茶です。\n脂肪分を分解する作用があるなどといわれ、健康茶として人気があります。",
-   "en": ""
+   "en": "Oolong tea is a classic Chinese tea made in Fujian Province and Taiwan, a semi-fermented tea between unfermented green tea and fully fermented black tea.\nIt's said to help break down fat and is popular as a health tea."
   },
   {
    "id": "qid11845/tex1/0",
    "ja": "ウーロン茶は、脂肪分を分解する作用があるといわれ、健康茶として人気があります。",
-   "en": ""
+   "en": "Oolong tea is said to break down fat and is popular as a health tea."
   },
   {
    "id": "qid11845/tqs1/0",
    "ja": "ウーロン茶の主な産地は？",
-   "en": ""
+   "en": "Where is oolong tea mainly made?"
   },
   {
    "id": "qid11846/data/2",
@@ -98,7 +98,7 @@
   {
    "id": "qid11846/tqst/0",
    "ja": "生産量が緑茶全体の約70％を占めている、日本でもっとも一般的なお茶はどれか。",
-   "en": ""
+   "en": "Which is Japan's most common tea, about 70% of all green tea produced?"
   },
   {
    "id": "qid11846/tans/0",
@@ -113,27 +113,27 @@
   {
    "id": "qid11846/tans/2",
    "ja": "抹茶",
-   "en": ""
+   "en": "Matcha"
   },
   {
    "id": "qid11846/tans/3",
    "ja": "番茶",
-   "en": ""
+   "en": "Bancha"
   },
   {
    "id": "qid11846/texp/0",
    "ja": "日本でもっとも一般的なお茶は、煎茶です。\n生産量は緑茶全体の約70％を占めており、茶をつむ時期によって、一番茶、二番茶、三番茶があります。\n江戸時代の中ごろに考えだされ、日本人の好みによく合ったことから一般に広まりました。",
-   "en": ""
+   "en": "Japan's most common tea is sencha.\nIt makes up about 70% of green tea production, and by picking season there's first flush, second flush, and third flush.\nIt was devised in the mid-Edo period and spread widely because it suited Japanese tastes."
   },
   {
    "id": "qid11846/tex1/0",
    "ja": "煎茶は、江戸時代に考えだされ、日本人の好みによく合ったことから広まりました。",
-   "en": ""
+   "en": "Sencha was devised in the Edo period and spread because it suited Japanese tastes."
   },
   {
    "id": "qid11846/tqs1/0",
    "ja": "日本でもっとも一般的なお茶は？",
-   "en": ""
+   "en": "What's Japan's most common tea?"
   },
   {
    "id": "qid11847/data/2",
@@ -143,82 +143,82 @@
   {
    "id": "qid11847/tqst/0",
    "ja": "次の中から、お茶の県別生産量１位～３位にあたる都道府県<red>３つ</red>をえらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> prefectures that are Japan's top 3 tea producers."
   },
   {
    "id": "qid11847/tans/0",
    "ja": "<o><size 140%>静岡県</size>",
-   "en": ""
+   "en": "<o><size 140%>Shizuoka</size>"
   },
   {
    "id": "qid11847/tans/1",
    "ja": "<o><size 130%>鹿児島県</size>",
-   "en": ""
+   "en": "<o><size 130%>Kagoshima</size>"
   },
   {
    "id": "qid11847/tans/2",
    "ja": "<o><size 140%>三重県</size>",
-   "en": ""
+   "en": "<o><size 140%>Mie</size>"
   },
   {
    "id": "qid11847/tans/3",
    "ja": "<x><size 140%>北海道</size>",
-   "en": ""
+   "en": "<x><size 140%>Hokkaido</size>"
   },
   {
    "id": "qid11847/tans/4",
    "ja": "<x><size 130%>和歌山県</size>",
-   "en": ""
+   "en": "<x><size 130%>Wakayama</size>"
   },
   {
    "id": "qid11847/tans/5",
    "ja": "<x><size 140%>栃木県</size>",
-   "en": ""
+   "en": "<x><size 140%>Tochigi</size>"
   },
   {
    "id": "qid11847/tans/6",
    "ja": "<x><size 140%>山梨県</size>",
-   "en": ""
+   "en": "<x><size 140%>Yamanashi</size>"
   },
   {
    "id": "qid11847/tans/7",
    "ja": "<x><size 140%>福島県</size>",
-   "en": ""
+   "en": "<x><size 140%>Fukushima</size>"
   },
   {
    "id": "qid11847/tans/8",
    "ja": "<x><size 140%>石川県</size>",
-   "en": ""
+   "en": "<x><size 140%>Ishikawa</size>"
   },
   {
    "id": "qid11847/tans/9",
    "ja": "<x><size 140%>青森県</size>",
-   "en": ""
+   "en": "<x><size 140%>Aomori</size>"
   },
   {
    "id": "qid11847/tans/10",
    "ja": "<x><size 140%>沖縄県</size>",
-   "en": ""
+   "en": "<x><size 140%>Okinawa</size>"
   },
   {
    "id": "qid11847/tans/11",
    "ja": "<x><size 140%>山形県</size>",
-   "en": ""
+   "en": "<x><size 140%>Yamagata</size>"
   },
   {
    "id": "qid11847/texp/0",
    "ja": "日本でのお茶の県別生産量は、圧倒的に静岡県が多く、次いで鹿児島県、三重県の２県がつづいています。",
-   "en": ""
+   "en": "Shizuoka is by far Japan's top tea-producing prefecture, followed by Kagoshima and Mie."
   },
   {
    "id": "qid11847/tex1/0",
    "ja": "お茶の生産量は、現在では静岡県が全国生産量の半分近くを占めています。",
-   "en": ""
+   "en": "Shizuoka now makes nearly half of Japan's tea."
   },
   {
    "id": "qid11847/tqs1/0",
    "ja": "お茶の県別生産量１位～３位は？",
-   "en": ""
+   "en": "Which are the top 3 tea-producing prefectures?"
   },
   {
    "id": "qid11848/data/2",
@@ -228,7 +228,7 @@
   {
    "id": "qid11848/tqst/0",
    "ja": "エスニック料理の「エスニック」とは、英語で「からい」という意味である。",
-   "en": ""
+   "en": "The \"ethnic\" in \"ethnic food\" means \"spicy\" in English."
   },
   {
    "id": "qid11848/tans/0",
@@ -238,17 +238,17 @@
   {
    "id": "qid11848/texp/0",
    "ja": "「エスニック」とは、英語で「民族の」「民族的な」という意味です。\nつまりエスニック料理とは、ある民族独特の料理をさすことばとして、一般的に用いられています。\nその意味では、和食もフランス料理もエスニック料理なのですが、日本ではとくに東南アジア、中近東、アフリカ、中南米諸国の料理をさす場合が多いです。\n1980年代後半から、からい料理の多い東南アジアやアフリカの料理店がふえ、そこから香辛料のきいたからい料理が、一般にエスニック料理とよばれるようになりました。",
-   "en": ""
+   "en": "\"Ethnic\" means \"of a people\" or \"of an ethnic group.\"\nSo ethnic food is commonly used to mean the food particular to a people.\nIn that sense Japanese and French food are ethnic too, but in Japan it usually means food of Southeast Asia, the Middle East, Africa, and Latin America.\nFrom the late 1980s, restaurants serving often-spicy Southeast Asian and African food multiplied, and spicy, well-seasoned food came to be called ethnic food."
   },
   {
    "id": "qid11848/tex1/0",
    "ja": "「エスニック」とは、英語で「民族の」「民族的な」という意味です。",
-   "en": ""
+   "en": "\"Ethnic\" means \"of a people\" or \"of an ethnic group.\""
   },
   {
    "id": "qid11848/tqs1/0",
    "ja": "エスニック料理の「エスニック」とは、英語で「からい」という意味である。",
-   "en": ""
+   "en": "The \"ethnic\" in \"ethnic food\" means \"spicy.\""
   },
   {
    "id": "qid11849/data/2",
@@ -258,7 +258,7 @@
   {
    "id": "qid11849/tqst/0",
    "ja": "「賞味期限」と「消費期限」。\nおいしく食べられる期限をあらわすのは、「賞味期限」である。",
-   "en": ""
+   "en": "\"Best before\" vs. \"use by.\"\nThe date until which food tastes good is the \"best before\" date."
   },
   {
    "id": "qid11849/tans/0",
@@ -268,17 +268,17 @@
   {
    "id": "qid11849/texp/0",
    "ja": "賞味期限は、冷蔵や常温で保存がきく商品に表示されています。市販されている食品を、定められた方法により保存した場合に、おいしく食べられることが保証されている期限のことです。\n<img 1L>ハム、ソーセージ、牛乳など、品質保証期間が３か月以内の食品には賞味期限の年月日を、缶詰、インスタント食品など、３か月をこえる食品には年月を製造業者がしめします。\nこれに対して消費期限は、長くは保存がきかない食品に表示してあります。市販されている食品において、定められた方法により保存した場合に、食べても安全であることが保証されている期限をさします。\n<img 1L>食肉、弁当、生菓子など、いたみやすく製造からだいたい５日以内には消費するべき食品を、いつまでに食べたらよいかの目安とするために、年月日を製造業者がしめします。",
-   "en": ""
+   "en": "Best-before dates are shown on products that keep in the fridge or at room temperature. It's the date until which food, stored as directed, is guaranteed to taste good.\n<img 1L>For foods with a quality period of 3 months or less, like ham, sausage, and milk, the maker shows the day, month, and year; for foods over 3 months, like canned and instant food, the month and year.\nUse-by dates are shown on food that doesn't keep long. It's the date until which food, stored as directed, is guaranteed safe to eat.\n<img 1L>For perishable foods to be eaten within about 5 days of making, like meat, boxed lunches, and fresh sweets, the maker shows the day, month, and year as a guide to when to eat it by."
   },
   {
    "id": "qid11849/tex1/0",
    "ja": "賞味期限と消費期限は似ていますが、その意味はことなります。",
-   "en": ""
+   "en": "\"Best before\" and \"use by\" look similar but mean different things."
   },
   {
    "id": "qid11849/tqs1/0",
    "ja": "「賞味期限」と「消費期限」。\nおいしく食べられる期限をあらわすのは、「賞味期限」である。",
-   "en": ""
+   "en": "\"Best before\" vs. \"use by.\"\nThe date food tastes good until is \"best before.\""
   },
   {
    "id": "qid11850/data/2",
@@ -288,7 +288,7 @@
   {
    "id": "qid11850/tqst/0",
    "ja": "インドなどで食べられているパン「ナン」は、別の地域では「チャパティ」とよばれている。",
-   "en": ""
+   "en": "\"Naan,\" the bread eaten in India and elsewhere, is called \"chapati\" in other regions."
   },
   {
    "id": "qid11850/tans/0",
@@ -298,17 +298,17 @@
   {
    "id": "qid11850/texp/0",
    "ja": "ナンとチャパティは、ともにインドなどで、カレー料理や肉料理とともに食べられているパンです。\n２つとも小麦粉をつかってつくりますが、原材料や製法がちがうので、別の食べ物です。\n<img 1L>ナンは、精製した小麦粉をねり、発酵させてから木の葉の形にのばし、タンドールというかまで焼きます。\n<img 1L>そしてチャパティは、精製していない小麦粉(全粒粉)をねり、発酵させずに焼いたものです。",
-   "en": ""
+   "en": "Naan and chapati are both breads eaten with curries and meat dishes in India and elsewhere.\nBoth are made with wheat flour, but their ingredients and methods differ, so they're different foods.\n<img 1L>Naan is refined flour kneaded, leavened, stretched into a leaf shape, and baked in an oven called a tandoor.\n<img 1L>Chapati is unrefined whole wheat flour kneaded and cooked without leavening."
   },
   {
    "id": "qid11850/tex1/0",
    "ja": "ナンとチャパティは似てはいますが、原材料や製法がことなる別の食べ物です。",
-   "en": ""
+   "en": "Naan and chapati are similar but differ in ingredients and method."
   },
   {
    "id": "qid11850/tqs1/0",
    "ja": "インドなどで食べられているパン「ナン」は、別の地域では「チャパティ」とよばれている。",
-   "en": ""
+   "en": "\"Naan\" is called \"chapati\" in other regions."
   },
   {
    "id": "qid11851/data/2",
@@ -318,7 +318,7 @@
   {
    "id": "qid11851/tqst/0",
    "ja": "この三日月形をした、フランスの代表的なパンを何というか。",
-   "en": ""
+   "en": "What's this crescent-shaped classic French bread called?"
   },
   {
    "id": "qid11851/tans/0",
@@ -328,32 +328,32 @@
   {
    "id": "qid11851/tans/1",
    "ja": "エピ",
-   "en": ""
+   "en": "Epi"
   },
   {
    "id": "qid11851/tans/2",
    "ja": "バタール",
-   "en": ""
+   "en": "Batard"
   },
   {
    "id": "qid11851/tans/3",
    "ja": "ブリオッシュ",
-   "en": ""
+   "en": "Brioche"
   },
   {
    "id": "qid11851/texp/0",
    "ja": "パイ生地風の三日月形のこのパンを、クロワッサンといいます。\nバターをたっぷりつかった、フランスの代表的なパンの１つです。\nかつて、オーストリアがウィーンに侵入したトルコ軍を撃退したときに、勝利に貢献したパン屋を記念し、トルコの国旗にある三日月をかたどったパンがつくられました。\nそれが、フランスで現在のようなクロワッサンになったといわれています。",
-   "en": ""
+   "en": "This flaky, crescent-shaped bread is called a croissant.\nMade with lots of butter, it's one of France's classic breads.\nWhen Austria drove off the Turkish army invading Vienna, bread shaped like the crescent on the Turkish flag was made to honor the bakers who helped win.\nThat's said to have become today's croissant in France."
   },
   {
    "id": "qid11851/tex1/0",
    "ja": "クロワッサンは、バターをたっぷりつかった、フランスの代表的なパンの1つです。",
-   "en": ""
+   "en": "The croissant, made with lots of butter, is one of France's classic breads."
   },
   {
    "id": "qid11851/tqs1/0",
    "ja": "三日月形のこのパンは？",
-   "en": ""
+   "en": "What's this crescent-shaped bread?"
   },
   {
    "id": "qid11852/data/2",
@@ -363,42 +363,42 @@
   {
    "id": "qid11852/tqst/0",
    "ja": "メキシコで食べられている、トウモロコシ粉からつくるうす焼きパンを何というか。",
-   "en": ""
+   "en": "What's the thin flatbread made from corn flour eaten in Mexico called?"
   },
   {
    "id": "qid11852/tans/0",
    "ja": "トルティーヤ",
-   "en": ""
+   "en": "Tortilla"
   },
   {
    "id": "qid11852/tans/1",
    "ja": "フォカッチャ",
-   "en": ""
+   "en": "Focaccia"
   },
   {
    "id": "qid11852/tans/2",
    "ja": "パニーニ",
-   "en": ""
+   "en": "Panini"
   },
   {
    "id": "qid11852/tans/3",
    "ja": "バケット",
-   "en": ""
+   "en": "Baguette"
   },
   {
    "id": "qid11852/texp/0",
    "ja": "メキシコのうす焼きパンを、トルティーヤといいます。\nトウモロコシ粉に塩を加え、よくねってからうすい円形にのばし、土製、または鉄製の鍋で焼きます。\n<img 1L>そのまま食べるほか、タコスやエンチラーダなどにつかいます。",
-   "en": ""
+   "en": "Mexico's thin flatbread is called a tortilla.\nCorn flour and salt are kneaded well, flattened into a thin circle, and cooked on a clay or iron griddle.\n<img 1L>It's eaten as is or used for tacos, enchiladas, and so on."
   },
   {
    "id": "qid11852/tex1/0",
    "ja": "トルティーヤは、メキシコ料理の１つ、タコスにも用いられます。",
-   "en": ""
+   "en": "Tortillas are also used for tacos, a Mexican dish."
   },
   {
    "id": "qid11852/tqs1/0",
    "ja": "トウモロコシ粉が原料のうす焼きパンは？",
-   "en": ""
+   "en": "What's the thin corn flour bread called?"
   },
   {
    "id": "qid11853/data/2",
@@ -408,42 +408,42 @@
   {
    "id": "qid11853/tqst/0",
    "ja": "次のうち、「マフィン」はどれか。",
-   "en": ""
+   "en": "Which of these is a \"muffin\"?"
   },
   {
    "id": "qid11853/tans/0",
    "ja": "(マフィン)",
-   "en": ""
+   "en": "(Muffin)"
   },
   {
    "id": "qid11853/tans/1",
    "ja": "(スコーン)",
-   "en": ""
+   "en": "(Scone)"
   },
   {
    "id": "qid11853/tans/2",
    "ja": "(ホットドッグ)",
-   "en": ""
+   "en": "(Hot dog)"
   },
   {
    "id": "qid11853/tans/3",
    "ja": "(フランスパン)",
-   "en": ""
+   "en": "(Baguette)"
   },
   {
    "id": "qid11853/texp/0",
    "ja": "マフィンは、小麦粉をベースとする生地を焼いてつくる小型のパンです。\n<img 1L>イーストで発酵させた生地を焼いてつくるイングリッシュマフィンと、ベーキングパウダーでふくらませた生地を焼くアメリカンマフィンがあります。\n食べるときにはジャムをぬることが多く、菓子としてつくるときは、チョコレートやレーズンなどを入れて焼きます。",
-   "en": ""
+   "en": "A muffin is a small bread made by baking a flour-based dough.\n<img 1L>There are English muffins, baked from a yeast-raised dough, and American muffins, baked from a batter raised with baking powder.\nThey're often eaten with jam, and when made as sweets, chocolate or raisins are baked in."
   },
   {
    "id": "qid11853/tex1/0",
    "ja": "マフィンは、小麦粉をベースとする生地を焼いてつくる小型のパンです。",
-   "en": ""
+   "en": "A muffin is a small bread baked from a flour-based dough."
   },
   {
    "id": "qid11853/tqs1/0",
    "ja": "「マフィン」はどれ？",
-   "en": ""
+   "en": "Which is a \"muffin\"?"
   },
   {
    "id": "qid11854/data/2",
@@ -453,7 +453,7 @@
   {
    "id": "qid11854/tqst/0",
    "ja": "パンを、卵、牛乳、砂糖などをまぜた中にひたし、フライパンで焼いたものを何というか。",
-   "en": ""
+   "en": "What's bread soaked in a mix of egg, milk, sugar, and so on and fried in a pan called?"
   },
   {
    "id": "qid11854/tans/0",
@@ -473,17 +473,17 @@
   {
    "id": "qid11854/texp/0",
    "ja": "切ったパンを、卵、牛乳、砂糖などをまぜた中にひたし、バターをひいたフライパンで焼いた食べ物を、フレンチトーストといいます。\n焼きあがったものにシナモンやシロップなどをかけることもあり、朝食やおやつとして親しまれています。",
-   "en": ""
+   "en": "Sliced bread soaked in a mix of egg, milk, sugar, and so on and fried in a buttered pan is called French toast.\nIt's sometimes topped with cinnamon or syrup and is a favorite for breakfast or a snack."
   },
   {
    "id": "qid11854/tex1/0",
    "ja": "フレンチトーストは、朝食やおやつとして親しまれています。",
-   "en": ""
+   "en": "French toast is a favorite for breakfast or a snack."
   },
   {
    "id": "qid11854/tqs1/0",
    "ja": "パンを、卵、牛乳、砂糖などにひたして焼くのは？",
-   "en": ""
+   "en": "What's bread soaked in egg and milk and fried?"
   },
   {
    "id": "qid11855/data/2",
@@ -493,7 +493,7 @@
   {
    "id": "qid11855/tqst/0",
    "ja": "「デンマークのパン」という意味がある、このパイ風の菓子パンを何というか。",
-   "en": ""
+   "en": "What's this flaky sweet bread, whose name means \"Danish bread\"?"
   },
   {
    "id": "qid11855/tans/0",
@@ -513,17 +513,17 @@
   {
    "id": "qid11855/texp/0",
    "ja": "このパイ風の菓子パンは、デニッシュです。\nデニッシュとは、「デンマークのパン」という意味の「デニッシュペストリー」を略した呼び名です。\nバターをたっぷりとつかってパイのようにおりこんだパン生地に、クリームや果物を組み合わせて渦巻きのような形につくったりします。\nオーストリアのパンがデンマークに伝えられ、その後現在のように改良されたといわれています。",
-   "en": ""
+   "en": "This flaky sweet bread is a Danish.\nDanish is short for Danish pastry.\nBread dough is folded with plenty of butter like pie crust and shaped into swirls and such with cream or fruit.\nAn Austrian bread is said to have been brought to Denmark and later improved into today's form."
   },
   {
    "id": "qid11855/tex1/0",
    "ja": "デニッシュは、パイのようなパン生地が特徴です。",
-   "en": ""
+   "en": "A Danish is known for its flaky, pie-like dough."
   },
   {
    "id": "qid11855/tqs1/0",
    "ja": "写真の菓子パンを何という？",
-   "en": ""
+   "en": "What's this sweet bread called?"
   },
   {
    "id": "qid11856/data/2",
@@ -533,42 +533,42 @@
   {
    "id": "qid11856/tqst/0",
    "ja": "札幌、旭川、喜多方、和歌山、博多などの地方で、それぞれに特色がみられるめん類といえば、どの料理か。",
-   "en": ""
+   "en": "What noodle dish has its own regional style in places like Sapporo, Asahikawa, Kitakata, Wakayama, and Hakata?"
   },
   {
    "id": "qid11856/tans/0",
    "ja": "ラーメン",
-   "en": ""
+   "en": "Ramen"
   },
   {
    "id": "qid11856/tans/1",
    "ja": "そうめん",
-   "en": ""
+   "en": "Somen"
   },
   {
    "id": "qid11856/tans/2",
    "ja": "うどん",
-   "en": ""
+   "en": "Udon"
   },
   {
    "id": "qid11856/tans/3",
    "ja": "そば",
-   "en": ""
+   "en": "Soba"
   },
   {
    "id": "qid11856/texp/0",
    "ja": "札幌、旭川、喜多方、和歌山、博多などのラーメンは、スープやめんにそれぞれの特色がみられることで有名です。\n<img 1L>ラーメンは、明治時代に横浜などで、中国風のめんをだす店ができ、その料理がしだいに日本風に改良されて、いまのようになったといわれています。",
-   "en": ""
+   "en": "Ramen from Sapporo, Asahikawa, Kitakata, Wakayama, Hakata, and elsewhere is famous for each place's distinct soup and noodles.\n<img 1L>Ramen is said to have begun in the Meiji era when shops serving Chinese-style noodles opened in Yokohama and elsewhere, the dish gradually adapting to Japanese tastes into what it is today."
   },
   {
    "id": "qid11856/tex1/0",
    "ja": "ラーメンは、中国風のめんがもとになっているといわれています。",
-   "en": ""
+   "en": "Ramen is said to come from Chinese-style noodles."
   },
   {
    "id": "qid11856/tqs1/0",
    "ja": "札幌、旭川、博多…といえば、どんなめん類で有名？",
-   "en": ""
+   "en": "Sapporo, Asahikawa, Hakata... are famous for what noodles?"
   },
   {
    "id": "qid11857/data/2",
@@ -578,7 +578,7 @@
   {
    "id": "qid11857/tqst/0",
    "ja": "名古屋の名産品として知られる、平たいめんを何というか。",
-   "en": ""
+   "en": "What are the flat noodles known as a specialty of Nagoya called?"
   },
   {
    "id": "qid11857/tans/0",
@@ -593,17 +593,17 @@
   {
    "id": "qid11857/texp/0",
    "ja": "名古屋の名産品として知られる、小麦粉でつくる平たいめんを、きしめんといいます。\nその名前の由来は、紀州(紀伊国)の人が考案した紀州めんがなまったものなど、さまざまな説があります。\nきしめんと同じ平たいめんを、ひもかわうどん、いもかわうどんとよぶ地方もあります。",
-   "en": ""
+   "en": "The flat wheat noodles known as a Nagoya specialty are called kishimen.\nThere are various theories on the name, like that it's a corruption of Kishu-men, devised by someone from Kishu (Kii Province).\nSome regions call the same flat noodles himokawa udon or imokawa udon."
   },
   {
    "id": "qid11857/tex1/0",
    "ja": "きしめんと同じ平たいめんを、ひもかわうどん、いもかわうどんとよぶ地方もあります。",
-   "en": ""
+   "en": "Some regions call kishimen-style flat noodles himokawa udon or imokawa udon."
   },
   {
    "id": "qid11857/tqs1/0",
    "ja": "名古屋の名産である、平たいめんは？",
-   "en": ""
+   "en": "What are Nagoya's flat noodles called?"
   },
   {
    "id": "qid11858/data/2",
@@ -613,42 +613,42 @@
   {
    "id": "qid11858/tqst/0",
    "ja": "次のうち、おとりをつかった「友釣り」で知られる淡水魚はどれか。",
-   "en": ""
+   "en": "Which freshwater fish is known for \"tomozuri,\" fishing with a live decoy?"
   },
   {
    "id": "qid11858/tans/0",
    "ja": "アユ",
-   "en": ""
+   "en": "Ayu (sweetfish)"
   },
   {
    "id": "qid11858/tans/1",
    "ja": "ウグイ",
-   "en": ""
+   "en": "Dace"
   },
   {
    "id": "qid11858/tans/2",
    "ja": "コイ",
-   "en": ""
+   "en": "Carp"
   },
   {
    "id": "qid11858/tans/3",
    "ja": "ニジマス",
-   "en": ""
+   "en": "Rainbow trout"
   },
   {
    "id": "qid11858/texp/0",
    "ja": "「友釣り」という釣り方が用いられるのは、アユです。\n<img 1L>アユは、えさ場になる岩のまわりにテリトリーをつくり、そこに入ってくる別のアユを追いはらう習性があります。\nこれを利用して、掛けばりをしかけた、おとりアユをつかった友釣りがおこなわれるのです。",
-   "en": ""
+   "en": "Tomozuri (\"friend fishing\") is used for ayu.\n<img 1L>Ayu stake out territories around feeding rocks and chase off other ayu that come in.\nUsing this habit, anglers fish with a decoy ayu rigged with hooks."
   },
   {
    "id": "qid11858/tex1/0",
    "ja": "アユの、別のアユを追いはらう習性を利用した釣り方を「友釣り」といいます。",
-   "en": ""
+   "en": "Fishing that uses ayu's habit of chasing off other ayu is called tomozuri."
   },
   {
    "id": "qid11858/tqs1/0",
    "ja": "「友釣り」で知られる魚は？",
-   "en": ""
+   "en": "What fish is known for \"tomozuri\"?"
   },
   {
    "id": "qid11859/data/2",
@@ -658,42 +658,42 @@
   {
    "id": "qid11859/tqst/0",
    "ja": "釣り人が氷に穴をあけて釣るようすが、諏訪湖などで冬の風物詩となっている魚はどれか。",
-   "en": ""
+   "en": "Which fish is caught through holes in the ice by anglers, a winter tradition at Lake Suwa and elsewhere?"
   },
   {
    "id": "qid11859/tans/0",
    "ja": "ワカサギ",
-   "en": ""
+   "en": "Wakasagi (smelt)"
   },
   {
    "id": "qid11859/tans/1",
    "ja": "カワマス",
-   "en": ""
+   "en": "Brook trout"
   },
   {
    "id": "qid11859/tans/2",
    "ja": "ギンブナ",
-   "en": ""
+   "en": "Silver crucian carp"
   },
   {
    "id": "qid11859/tans/3",
    "ja": "ヒメマス",
-   "en": ""
+   "en": "Kokanee"
   },
   {
    "id": "qid11859/texp/0",
    "ja": "氷に穴をあけて釣るようすが、真冬の風物詩となっているのは、ワカサギ釣りです。\n<img 1L>釣り魚としてだけでなく食用としても人気で、てんぷらやフライ、南蛮漬けなどにされます。",
-   "en": ""
+   "en": "Fishing for wakasagi (Japanese smelt) through holes in the ice is a midwinter tradition.\n<img 1L>It's popular as food as well as for fishing, made into tempura, fries, nanban-zuke, and so on."
   },
   {
    "id": "qid11859/tex1/0",
    "ja": "ワカサギは釣り魚としてだけでなく食用としても人気です。",
-   "en": ""
+   "en": "Wakasagi is popular as food as well as for fishing."
   },
   {
    "id": "qid11859/tqs1/0",
    "ja": "氷に穴をあけて釣る魚は？",
-   "en": ""
+   "en": "What fish is caught through holes in the ice?"
   },
   {
    "id": "qid11860/data/2",
@@ -703,42 +703,42 @@
   {
    "id": "qid11860/tqst/0",
    "ja": "次のうち、イイダコ釣りに用いられる食材はどれか。",
-   "en": ""
+   "en": "Which food is used to catch iidako (webfoot octopus)?"
   },
   {
    "id": "qid11860/tans/0",
    "ja": "ラッキョウ",
-   "en": ""
+   "en": "Rakkyo (pickling onion)"
   },
   {
    "id": "qid11860/tans/1",
    "ja": "トウガラシ",
-   "en": ""
+   "en": "Chili pepper"
   },
   {
    "id": "qid11860/tans/2",
    "ja": "ソラマメ",
-   "en": ""
+   "en": "Fava bean"
   },
   {
    "id": "qid11860/tans/3",
    "ja": "キュウリ",
-   "en": ""
+   "en": "Cucumber"
   },
   {
    "id": "qid11860/texp/0",
    "ja": "選択肢の中で、イイダコ釣りにつかわれるのは、ラッキョウです。\nイイダコは浅い海の砂底を好んですみ、貝類などを食べます。\n<img 1L>イイダコが、ラッキョウを白い貝殻だと思って抱きついたところを引き上げる、というわけです。",
-   "en": ""
+   "en": "Of the choices, rakkyo is used to catch iidako.\nIidako like to live on sandy shallow seabeds and eat shellfish and so on.\n<img 1L>The iidako mistakes the white rakkyo for a white shell and grabs it, and then it's pulled up."
   },
   {
    "id": "qid11860/tex1/0",
    "ja": "イイダコ釣りには白いラッキョウが用いられます。",
-   "en": ""
+   "en": "White rakkyo is used to catch iidako."
   },
   {
    "id": "qid11860/tqs1/0",
    "ja": "イイダコ釣りにも用いられる食材は？",
-   "en": ""
+   "en": "What food is used to catch iidako?"
   },
   {
    "id": "qid11862/data/2",
@@ -748,7 +748,7 @@
   {
    "id": "qid11862/tqst/0",
    "ja": "キャンプなどで用いる寝袋のことを何というか。",
-   "en": ""
+   "en": "What's a sleeping bag used for camping and the like called in Japan?"
   },
   {
    "id": "qid11862/tans/0",
@@ -768,17 +768,17 @@
   {
    "id": "qid11862/texp/0",
    "ja": "登山やキャンプなどでつかわれる携帯用の寝袋を、シュラフといいます。\n正式名は、寝袋を意味するドイツ語のシュラーフザック、英語ではスリーピングバッグといいます。\nタイプには、封筒型と人形型があり、登山ではかさばらない人形型が好まれます。",
-   "en": ""
+   "en": "A portable sleeping bag used for climbing and camping is called a \"schlaf\" in Japan.\nIt's short for the German Schlafsack, meaning sleeping bag; in English, a sleeping bag.\nThere are rectangular and mummy types, and climbers prefer the less bulky mummy type."
   },
   {
    "id": "qid11862/tex1/0",
    "ja": "シュラフのタイプには、封筒型と人形型があります。",
-   "en": ""
+   "en": "Sleeping bags come in rectangular and mummy types."
   },
   {
    "id": "qid11862/tqs1/0",
    "ja": "寝袋のことを何という？",
-   "en": ""
+   "en": "What's a sleeping bag called?"
   },
   {
    "id": "qid11863/data/2",
@@ -788,12 +788,12 @@
   {
    "id": "qid11863/tqst/0",
    "ja": "現在使用されている泳法の中で、もっとも速い泳法はどれか。",
-   "en": ""
+   "en": "Which is the fastest swimming stroke in use today?"
   },
   {
    "id": "qid11863/tans/0",
    "ja": "クロール",
-   "en": ""
+   "en": "Crawl"
   },
   {
    "id": "qid11863/tans/1",
@@ -813,17 +813,17 @@
   {
    "id": "qid11863/texp/0",
    "ja": "現在使用されている泳法の中で、もっとも速いのはクロールです。\nそのため、競泳の自由形(どの泳法で泳いでもよい種目)では、ほとんどの選手がクロールで泳ぎます。",
-   "en": ""
+   "en": "The fastest stroke in use today is the crawl.\nSo in freestyle swimming events (where any stroke is allowed), almost all swimmers swim the crawl."
   },
   {
    "id": "qid11863/tex1/0",
    "ja": "クロールはもっとも速い泳法なので、自由形でもほとんどの選手が使用します。",
-   "en": ""
+   "en": "The crawl is the fastest stroke, so almost everyone uses it in freestyle."
   },
   {
    "id": "qid11863/tqs1/0",
    "ja": "もっとも速い泳法は？",
-   "en": ""
+   "en": "What's the fastest stroke?"
   },
   {
    "id": "qid11864/data/2",
@@ -833,82 +833,82 @@
   {
    "id": "qid11864/tqst/0",
    "ja": "国際水泳連盟が主催する「世界水泳選手権」においておこなわれる競技を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> events held at the \"World Aquatics Championships\" run by FINA."
   },
   {
    "id": "qid11864/tans/0",
    "ja": "<o>競泳",
-   "en": ""
+   "en": "<o>Swimming"
   },
   {
    "id": "qid11864/tans/1",
    "ja": "<o>飛びこみ",
-   "en": ""
+   "en": "<o>Diving"
   },
   {
    "id": "qid11864/tans/2",
    "ja": "<o>水球",
-   "en": ""
+   "en": "<o>Water polo"
   },
   {
    "id": "qid11864/tans/3",
    "ja": "<x>素潜り",
-   "en": ""
+   "en": "<x>Free diving"
   },
   {
    "id": "qid11864/tans/4",
    "ja": "<x>スキューバ<br>ダイビング",
-   "en": ""
+   "en": "<x>Scuba<br>diving"
   },
   {
    "id": "qid11864/tans/5",
    "ja": "<x>サーフィン",
-   "en": ""
+   "en": "<x>Surfing"
   },
   {
    "id": "qid11864/tans/6",
    "ja": "<x>ラフティング",
-   "en": ""
+   "en": "<x>Rafting"
   },
   {
    "id": "qid11864/tans/7",
    "ja": "<x>スポーツ<br>フィッシング",
-   "en": ""
+   "en": "<x>Sport<br>fishing"
   },
   {
    "id": "qid11864/tans/8",
    "ja": "<x>ボート",
-   "en": ""
+   "en": "<x>Rowing"
   },
   {
    "id": "qid11864/tans/9",
    "ja": "<x>フィン<br>スイミング",
-   "en": ""
+   "en": "<x>Fin<br>swimming"
   },
   {
    "id": "qid11864/tans/10",
    "ja": "<x>トライアスロン",
-   "en": ""
+   "en": "<x>Triathlon"
   },
   {
    "id": "qid11864/tans/11",
    "ja": "<x>ウィンド<br>サーフィン",
-   "en": ""
+   "en": "<x>Windsurfing"
   },
   {
    "id": "qid11864/texp/0",
    "ja": "世界水泳選手権は、国際水泳連盟が主催する、世界最高峰の水泳大会として創設されました。\nおこなわれる競技には、競泳、飛びこみ、水球、オープンウォータースイミング(屋外での長距離水泳)、シンクロナイズドスイミングがあります。",
-   "en": ""
+   "en": "The World Aquatics Championships were founded as the world's top swimming competition, run by FINA.\nEvents include swimming, diving, water polo, open water swimming (long-distance outdoor swimming), and synchronized swimming."
   },
   {
    "id": "qid11864/tex1/0",
    "ja": "世界水泳選手権では、競泳、飛びこみ、水球などがおこなわれます。",
-   "en": ""
+   "en": "The World Aquatics Championships include swimming, diving, water polo, and more."
   },
   {
    "id": "qid11864/tqs1/0",
    "ja": "「世界水泳選手権」でおこなわれる競技はどれ？",
-   "en": ""
+   "en": "Which events are at the World Aquatics Championships?"
   },
   {
    "id": "qid11865/data/2",
@@ -918,7 +918,7 @@
   {
    "id": "qid11865/tqst/0",
    "ja": "筋力トレーニングに用いられる、この用具の名前は何というか。",
-   "en": ""
+   "en": "What's this tool used in strength training called?"
   },
   {
    "id": "qid11865/tans/0",
@@ -938,17 +938,17 @@
   {
    "id": "qid11865/texp/0",
    "ja": "写真のトレーニング用具は、ダンベルです。亜鈴ともいいます。\n長さ約20～30cmの棒の両端におもりをつけたもので、片手でもてるほどの大きさであつかいやすいため、腕や肩、胸などの筋力の強化に幅広くつかわれます。",
-   "en": ""
+   "en": "The training tool in the photo is a dumbbell.\nIt's a bar about 20 to 30 cm long with weights on both ends, small enough to hold in one hand and easy to use, so it's widely used to build arm, shoulder, and chest strength."
   },
   {
    "id": "qid11865/tex1/0",
    "ja": "ダンベルは、腕や肩、胸などの筋力の強化につかわれます。",
-   "en": ""
+   "en": "Dumbbells are used to build arm, shoulder, and chest strength."
   },
   {
    "id": "qid11865/tqs1/0",
    "ja": "この用具の名前は？",
-   "en": ""
+   "en": "What's this tool called?"
   },
   {
    "id": "qid11866/data/2",
@@ -958,42 +958,42 @@
   {
    "id": "qid11866/tqst/0",
    "ja": "英語で「運動競技の」という意味がある、からだをきたえることを目的とする運動施設を何というか。",
-   "en": ""
+   "en": "What's the fitness facility for building up your body, with a name meaning \"of sports\" in English, called?"
   },
   {
    "id": "qid11866/tans/0",
    "ja": "アスレチッククラブ",
-   "en": ""
+   "en": "Athletic club"
   },
   {
    "id": "qid11866/tans/1",
    "ja": "レクリエーションクラブ",
-   "en": ""
+   "en": "Recreation club"
   },
   {
    "id": "qid11866/tans/2",
    "ja": "レジャークラブ",
-   "en": ""
+   "en": "Leisure club"
   },
   {
    "id": "qid11866/tans/3",
    "ja": "カントリークラブ",
-   "en": ""
+   "en": "Country club"
   },
   {
    "id": "qid11866/texp/0",
    "ja": "英語で「運動競技の」という意味がある、からだをきたえることを目的とした運動施設を、アスレチッククラブといいます。\n多くは会員制で運営されており、トレーニング機器や水泳プールなどをそなえています。\n本来はアスリートの競技能力の向上をめざすクラブでしたが、近年は健康ブームを反映して、健康や美容のために利用する人が多くみられます。",
-   "en": ""
+   "en": "A fitness facility for building up your body, named with the English word for \"of sports,\" is called an athletic club.\nMost are membership-based, with training machines, swimming pools, and so on.\nThey were originally clubs for improving athletes' performance, but reflecting the recent health boom, many people now use them for health and beauty."
   },
   {
    "id": "qid11866/tex1/0",
    "ja": "近年のアスレチッククラブでは、健康や美容のために利用する人が多くみられます。",
-   "en": ""
+   "en": "Many people now use athletic clubs for health and beauty."
   },
   {
    "id": "qid11866/tqs1/0",
    "ja": "「運動競技の」という意味がある運動施設は？",
-   "en": ""
+   "en": "What fitness facility means \"of sports\"?"
   },
   {
    "id": "qid11867/data/2",
@@ -1003,22 +1003,22 @@
   {
    "id": "qid11867/tqst/0",
    "ja": "筋肉、関節の保護などのために、布テープなどをはることを何というか。",
-   "en": ""
+   "en": "What's applying cloth tape and the like to protect muscles and joints called?"
   },
   {
    "id": "qid11867/tans/0",
    "ja": "テーピング",
-   "en": ""
+   "en": "Taping"
   },
   {
    "id": "qid11867/tans/1",
    "ja": "ドーピング",
-   "en": ""
+   "en": "Doping"
   },
   {
    "id": "qid11867/tans/2",
    "ja": "アイシング",
-   "en": ""
+   "en": "Icing"
   },
   {
    "id": "qid11867/tans/3",
@@ -1028,17 +1028,17 @@
   {
    "id": "qid11867/texp/0",
    "ja": "筋肉や関節などの保護や補強のために、布テープなどをはったりまいたりすることを、テーピングといいます。\n<img 1L>故障しやすい部分を一時的に固定するつかい方が主流でしたが、最近では、のびちぢみするストレッチタイプのテープをつかって、筋肉疲労をふせぎ、血行をよくする方法が開発されています。",
-   "en": ""
+   "en": "Applying or wrapping cloth tape and the like to protect or support muscles and joints is called taping.\n<img 1L>It was mostly used to temporarily fix injury-prone areas, but recently methods using stretchy tape to prevent muscle fatigue and improve circulation have been developed."
   },
   {
    "id": "qid11867/tex1/0",
    "ja": "テーピングは、主に故障しやすい部分を固定するように用いられます。",
-   "en": ""
+   "en": "Taping is mainly used to fix injury-prone areas."
   },
   {
    "id": "qid11867/tqs1/0",
    "ja": "筋肉、関節の保護のために、布テープをはることを何という？",
-   "en": ""
+   "en": "What's taping muscles and joints called?"
   },
   {
    "id": "qid11868/data/2",
@@ -1048,7 +1048,7 @@
   {
    "id": "qid11868/tqst/0",
    "ja": "ほぼ４年ごとに開催される、国際ヨットレースの最高峰といえば、何というレースのことか。",
-   "en": ""
+   "en": "What's the race called that's held about every 4 years and is the pinnacle of international yacht racing?"
   },
   {
    "id": "qid11868/tans/0",
@@ -1063,17 +1063,17 @@
   {
    "id": "qid11868/texp/0",
    "ja": "ほぼ４年ごとに開催され、国際ヨットレースの最高峰とよばれているのは、アメリカズカップです。\n予選レースを勝ちぬいたチームが、決勝戦で前回の優勝チームに挑戦する方式でおこなわれています。",
-   "en": ""
+   "en": "The America's Cup, held about every 4 years, is called the pinnacle of international yacht racing.\nThe team that wins the qualifying races challenges the previous champion in the final."
   },
   {
    "id": "qid11868/tex1/0",
    "ja": "アメリカズカップは、1870年から開催されている国際ヨットレースの最高峰です。",
-   "en": ""
+   "en": "The America's Cup, held since 1870, is the pinnacle of yacht racing."
   },
   {
    "id": "qid11868/tqs1/0",
    "ja": "国際ヨットレースの最高峰は？",
-   "en": ""
+   "en": "What's the pinnacle of yacht racing?"
   },
   {
    "id": "qid11869/data/2",
@@ -1083,7 +1083,7 @@
   {
    "id": "qid11869/tqst/0",
    "ja": "クマのぬいぐるみ「テディベア」の「テディ」は、アメリカ大統領の愛称に由来している。",
-   "en": ""
+   "en": "The \"Teddy\" in \"teddy bear\" comes from a US president's nickname."
   },
   {
    "id": "qid11869/tans/0",
@@ -1093,17 +1093,17 @@
   {
    "id": "qid11869/texp/0",
    "ja": "第26代アメリカ大統領のセオドア=ルーズベルトは「テディ」という愛称でよばれていました。\n一説には、彼が狩りのときに子グマを助けたエピソードをもとに、このぬいぐるみがつくられたといわれています。\nそれで、このぬいぐるみはテディベアとよばれるようになり、現在でも、世界中の多くの人々に愛されています。",
-   "en": ""
+   "en": "Theodore Roosevelt, the 26th US president, was nicknamed \"Teddy.\"\nOne story says the stuffed toy was made based on an episode where he spared a bear cub while hunting.\nSo the toy came to be called the teddy bear, and it's still loved by many people around the world."
   },
   {
    "id": "qid11869/tex1/0",
    "ja": "テディベアの名前は、セオドア=ルーズベルトの愛称「テディ」からつけられたといわれています。",
-   "en": ""
+   "en": "The teddy bear is said to be named after Theodore Roosevelt's nickname \"Teddy.\""
   },
   {
    "id": "qid11869/tqs1/0",
    "ja": "クマのぬいぐるみ「テディベア」の「テディ」は、アメリカ大統領の愛称に由来している。",
-   "en": ""
+   "en": "The \"Teddy\" in \"teddy bear\" comes from a US president's nickname."
   },
   {
    "id": "qid11871/data/2",
@@ -1113,7 +1113,7 @@
   {
    "id": "qid11871/tqst/0",
    "ja": "英語で「糸のこ」という意味がつく、このパズルを何というか。",
-   "en": ""
+   "en": "What's this puzzle, whose name includes the English word for a fine saw, called?"
   },
   {
    "id": "qid11871/tans/0",
@@ -1128,17 +1128,17 @@
   {
    "id": "qid11871/texp/0",
    "ja": "写真のようなパズルを、ジグソーパズルといいます。\nジグソーパズルは、厚紙などに印刷された絵や写真をばらばらに切りはなし、その断片(ピース)を組み合わせて、もとどおりにする遊びです。\nジグソーとは英語で「糸のこ」という意味です。",
-   "en": ""
+   "en": "A puzzle like the one in the photo is called a jigsaw puzzle.\nIn a jigsaw puzzle, a picture or photo printed on cardboard or the like is cut into pieces, and you put them back together.\nA jigsaw is a fine-bladed saw."
   },
   {
    "id": "qid11871/tex1/0",
    "ja": "ジグソーパズルは、厚紙などに印刷された絵や写真をばらばらにして、その断片をもとどおりにする遊びです。",
-   "en": ""
+   "en": "In a jigsaw puzzle, a picture is cut into pieces and you put it back together."
   },
   {
    "id": "qid11871/tqs1/0",
    "ja": "このパズルを何という？",
-   "en": ""
+   "en": "What's this puzzle called?"
   },
   {
    "id": "qid11872/data/2",
@@ -1148,7 +1148,7 @@
   {
    "id": "qid11872/tqst/0",
    "ja": "円形の的に矢を投げ、得点をきそうゲームを何というか。",
-   "en": ""
+   "en": "What's the game where you throw small arrows at a round target and compete for points?"
   },
   {
    "id": "qid11872/tans/0",
@@ -1163,17 +1163,17 @@
   {
    "id": "qid11872/texp/0",
    "ja": "写真のゲームは、ダーツです。\nダーツは、円形の的に矢(ダーツ)を投げ、ダーツのささった位置で得点をきそうゲームで、15世紀にイギリスの兵士たちのあいだではじまったといわれています。\n競技会では、１回に３本ずつダーツを投げ合い、ささった位置に応じた得点を持ち点からひいて、先になくなったほうが勝ちとなる方式でおこなわれることが一般的です。",
-   "en": ""
+   "en": "The game in the photo is darts.\nIn darts you throw darts at a round board and compete for points based on where they land; it's said to have started among English soldiers in the 15th century.\nIn competitions, players usually take turns throwing 3 darts at a time, subtracting the points scored from a starting total, and whoever reaches zero first wins."
   },
   {
    "id": "qid11872/tex1/0",
    "ja": "ダーツでは、矢のささった位置で得点をきそいます。",
-   "en": ""
+   "en": "In darts you compete for points based on where the darts land."
   },
   {
    "id": "qid11872/tqs1/0",
    "ja": "矢を投げ、得点をきそうゲームは何か？",
-   "en": ""
+   "en": "What game has you throw darts for points?"
   },
   {
    "id": "qid11873/data/2",
@@ -1183,42 +1183,42 @@
   {
    "id": "qid11873/tqst/0",
    "ja": "次のうち、チャイコフスキーのバレエ音楽で<red>ない</red>のはどれか。",
-   "en": ""
+   "en": "Which of these is <red>NOT</red> a Tchaikovsky ballet?"
   },
   {
    "id": "qid11873/tans/0",
    "ja": "『火の鳥』",
-   "en": ""
+   "en": "The Firebird"
   },
   {
    "id": "qid11873/tans/1",
    "ja": "『くるみ割り人形』",
-   "en": ""
+   "en": "The Nutcracker"
   },
   {
    "id": "qid11873/tans/2",
    "ja": "『白鳥の湖』",
-   "en": ""
+   "en": "Swan Lake"
   },
   {
    "id": "qid11873/tans/3",
    "ja": "『眠れる森の美女』",
-   "en": ""
+   "en": "The Sleeping Beauty"
   },
   {
    "id": "qid11873/texp/0",
    "ja": "チャイコフスキーは19世紀のロシアの作曲家です。\nバレエ音楽『くるみ割り人形』『白鳥の湖』『眠れる森の美女』、オーケストラ曲『スラブ行進曲』などのすぐれた作品を書き、ロシアの音楽を国際的水準にまで高めました。\nちなみに、バレエ音楽『火の鳥』は、同じロシア出身の作曲家、ストラビンスキーの作品です。",
-   "en": ""
+   "en": "Tchaikovsky was a 19th-century Russian composer.\nHe wrote fine works like the ballets \"The Nutcracker,\" \"Swan Lake,\" and \"The Sleeping Beauty\" and the orchestral \"Slavonic March,\" raising Russian music to international standards.\nThe ballet \"The Firebird\" is by Stravinsky, another Russian-born composer."
   },
   {
    "id": "qid11873/tex1/0",
    "ja": "チャイコフスキーは、『くるみ割り人形』『白鳥の湖』などで知られる作曲家です。",
-   "en": ""
+   "en": "Tchaikovsky is known for \"The Nutcracker,\" \"Swan Lake,\" and more."
   },
   {
    "id": "qid11873/tqs1/0",
    "ja": "チャイコフスキーのバレエ音楽で<red>ない</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> a Tchaikovsky ballet?"
   },
   {
    "id": "qid11875/data/2",
@@ -1228,82 +1228,82 @@
   {
    "id": "qid11875/tqst/0",
    "ja": "次の中から、シューベルト作の歌曲、歌曲集を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> songs and song cycles by Schubert."
   },
   {
    "id": "qid11875/tans/0",
    "ja": "<o>『魔王』",
-   "en": ""
+   "en": "<o>Erlkonig"
   },
   {
    "id": "qid11875/tans/1",
    "ja": "<o>『野ばら』",
-   "en": ""
+   "en": "<o>Heidenroslein"
   },
   {
    "id": "qid11875/tans/2",
    "ja": "<o>『冬の旅』",
-   "en": ""
+   "en": "<o>Winterreise"
   },
   {
    "id": "qid11875/tans/3",
    "ja": "<x>『カルメン』",
-   "en": ""
+   "en": "<x>Carmen"
   },
   {
    "id": "qid11875/tans/4",
    "ja": "<x>『運命』",
-   "en": ""
+   "en": "<x>Fate<br>Symphony"
   },
   {
    "id": "qid11875/tans/5",
    "ja": "<x>『メサイア』",
-   "en": ""
+   "en": "<x>Messiah"
   },
   {
    "id": "qid11875/tans/6",
    "ja": "<x>『天地創造』",
-   "en": ""
+   "en": "<x>The Creation"
   },
   {
    "id": "qid11875/tans/7",
    "ja": "<x>『ローエン<br>グリン』",
-   "en": ""
+   "en": "<x>Lohengrin"
   },
   {
    "id": "qid11875/tans/8",
    "ja": "<x>『フィデリオ』",
-   "en": ""
+   "en": "<x>Fidelio"
   },
   {
    "id": "qid11875/tans/9",
    "ja": "<x>『アイーダ』",
-   "en": ""
+   "en": "<x>Aida"
   },
   {
    "id": "qid11875/tans/10",
    "ja": "<x>『わが祖国』",
-   "en": ""
+   "en": "<x>Ma Vlast"
   },
   {
    "id": "qid11875/tans/11",
    "ja": "<x>『はげ山の<br>一夜』",
-   "en": ""
+   "en": "<x>Night on<br>Bald Mountain"
   },
   {
    "id": "qid11875/texp/0",
    "ja": "フランツ=シューベルトは18世紀～19世紀のオーストリアの作曲家です。\n短い生涯でしたが、多くのすぐれた歌曲をのこし、「歌曲の王」とよばれています。\n代表的な作品に、歌曲『魔王』『野ばら』、歌曲集『美しき水車小屋の娘』『冬の旅』『白鳥の歌』、ピアノ五重奏曲『ます』、『未完成交響曲』などがあります。",
-   "en": ""
+   "en": "Franz Schubert was an Austrian composer of the 18th and 19th centuries.\nThough his life was short, he left many fine songs and is called \"the king of song.\"\nHis major works include the songs \"Erlkonig\" and \"Heidenroslein,\" the song cycles \"Die schone Mullerin,\" \"Winterreise,\" and \"Schwanengesang,\" the \"Trout\" piano quintet, and the \"Unfinished Symphony.\""
   },
   {
    "id": "qid11875/tex1/0",
    "ja": "シューベルトの作品には、歌曲『魔王』、歌曲集『冬の旅』などがあります。",
-   "en": ""
+   "en": "Schubert's works include the song \"Erlkonig\" and the cycle \"Winterreise.\""
   },
   {
    "id": "qid11875/tqs1/0",
    "ja": "シューベルトの歌曲、歌曲集はどれ？",
-   "en": ""
+   "en": "Which are Schubert's songs?"
   },
   {
    "id": "qid11876/data/2",
@@ -1313,82 +1313,82 @@
   {
    "id": "qid11876/tqst/0",
    "ja": "次の中から、ショパンが作曲した曲を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> pieces composed by Chopin."
   },
   {
    "id": "qid11876/tans/0",
    "ja": "<o>『幻想<br>ポロネーズ』",
-   "en": ""
+   "en": "<o>Polonaise-<br>Fantaisie"
   },
   {
    "id": "qid11876/tans/1",
    "ja": "<o>『小犬の<br>ワルツ』",
-   "en": ""
+   "en": "<o>Minute Waltz"
   },
   {
    "id": "qid11876/tans/2",
    "ja": "<o>『別れの曲』",
-   "en": ""
+   "en": "<o>Tristesse"
   },
   {
    "id": "qid11876/tans/3",
    "ja": "<x>『新世界<br>より』",
-   "en": ""
+   "en": "<x>From the<br>New World"
   },
   {
    "id": "qid11876/tans/4",
    "ja": "<x>『星条旗よ<br>永遠なれ』",
-   "en": ""
+   "en": "<x>Stars and<br>Stripes Forever"
   },
   {
    "id": "qid11876/tans/5",
    "ja": "<x>『ラデツキー<br>行進曲』",
-   "en": ""
+   "en": "<x>Radetzky<br>March"
   },
   {
    "id": "qid11876/tans/6",
    "ja": "<x>『子供の<br>情景』",
-   "en": ""
+   "en": "<x>Kinderszenen"
   },
   {
    "id": "qid11876/tans/7",
    "ja": "<x>『おお<br>スザンナ』",
-   "en": ""
+   "en": "<x>Oh! Susanna"
   },
   {
    "id": "qid11876/tans/8",
    "ja": "<x>『真夏の<br>夜の夢』",
-   "en": ""
+   "en": "<x>A Midsummer<br>Night's Dream"
   },
   {
    "id": "qid11876/tans/9",
    "ja": "<x>『トルコ<br>行進曲』",
-   "en": ""
+   "en": "<x>Turkish March"
   },
   {
    "id": "qid11876/tans/10",
    "ja": "<x>『大学祝典<br>序曲』",
-   "en": ""
+   "en": "<x>Academic<br>Festival<br>Overture"
   },
   {
    "id": "qid11876/tans/11",
    "ja": "<x>『水上の<br>音楽』",
-   "en": ""
+   "en": "<x>Water Music"
   },
   {
    "id": "qid11876/texp/0",
    "ja": "フレデリック=ショパンは、19世紀のポーランドの作曲家です。\n作品のほとんどはピアノ曲で、独特の繊細な叙情性から「ピアノの詩人」とよばれています。\n主な作品に『幻想ポロネーズ』『小犬のワルツ』などがあります。",
-   "en": ""
+   "en": "Frederic Chopin was a 19th-century Polish composer.\nAlmost all his works are for piano, and his delicate lyricism earned him the name \"poet of the piano.\"\nHis major works include the \"Polonaise-Fantaisie\" and the \"Minute Waltz.\""
   },
   {
    "id": "qid11876/tex1/0",
    "ja": "ショパンの主な作品には『幻想ポロネーズ』『小犬のワルツ』などがあります。",
-   "en": ""
+   "en": "Chopin's major works include the \"Polonaise-Fantaisie\" and \"Minute Waltz.\""
   },
   {
    "id": "qid11876/tqs1/0",
    "ja": "ショパンが作曲した曲はどれ？",
-   "en": ""
+   "en": "Which pieces did Chopin compose?"
   },
   {
    "id": "qid11877/data/2",
@@ -1398,7 +1398,7 @@
   {
    "id": "qid11877/tqst/0",
    "ja": "イタリア・ミラノにあるこの歌劇場は「オペラ座」である。",
-   "en": ""
+   "en": "This opera house in Milan, Italy, is the \"Opera Garnier.\""
   },
   {
    "id": "qid11877/tans/0",
@@ -1408,17 +1408,17 @@
   {
    "id": "qid11877/texp/0",
    "ja": "この写真は、イタリアのミラノにある歌劇場、スカラ座です。\nスカラ座は、オーストリアのウィーン国立歌劇場、アメリカのニューヨークにあるメトロポリタン歌劇場などとならぶ、世界的な歌劇場の１つです。\nロッシーニ、ベッリーニ、ベルディなどの名作オペラの初演がおこなわれてきました。",
-   "en": ""
+   "en": "This photo shows La Scala, the opera house in Milan, Italy.\nLa Scala is one of the world's great opera houses, alongside the Vienna State Opera in Austria and the Metropolitan Opera in New York.\nMany famous operas by Rossini, Bellini, Verdi, and others premiered there."
   },
   {
    "id": "qid11877/tex1/0",
    "ja": "この歌劇場はスカラ座です。オペラ座ではありません。",
-   "en": ""
+   "en": "This opera house is La Scala, not the Opera Garnier."
   },
   {
    "id": "qid11877/tqs1/0",
    "ja": "イタリア・ミラノにあるこの歌劇場は「オペラ座」である。",
-   "en": ""
+   "en": "This opera house in Milan is the \"Opera Garnier.\""
   },
   {
    "id": "qid11878/data/2",
@@ -1428,42 +1428,42 @@
   {
    "id": "qid11878/tqst/0",
    "ja": "次の楽譜上の記号で、「スラー」はどれか。",
-   "en": ""
+   "en": "Which of these musical symbols is a \"slur\"?"
   },
   {
    "id": "qid11878/tans/0",
    "ja": "C(スラー)",
-   "en": ""
+   "en": "C (Slur)"
   },
   {
    "id": "qid11878/tans/1",
    "ja": "A(ト音記号)",
-   "en": ""
+   "en": "A (Treble clef)"
   },
   {
    "id": "qid11878/tans/2",
    "ja": "D(アクセント)",
-   "en": ""
+   "en": "D (Accent)"
   },
   {
    "id": "qid11878/tans/3",
    "ja": "B(テヌート)",
-   "en": ""
+   "en": "B (Tenuto)"
   },
   {
    "id": "qid11878/texp/0",
    "ja": "音楽の演奏記号のスラーは、高さがことなる２つ以上の音符の、上または下に書かれる弧線であらわされます。\n<img 1L>スラーがかかった部分の旋律は、つながったひとかたまりの旋律という意味で、なめらかな演奏が要求されます。",
-   "en": ""
+   "en": "A slur is a curved line written above or below two or more notes of different pitches.\n<img 1L>The notes under a slur form one connected phrase and are to be played smoothly."
   },
   {
    "id": "qid11878/tex1/0",
    "ja": "スラーがかかった部分の旋律は、なめらかな演奏が要求されます。",
-   "en": ""
+   "en": "Notes under a slur are to be played smoothly."
   },
   {
    "id": "qid11878/tqs1/0",
    "ja": "「スラー」はどれ？",
-   "en": ""
+   "en": "Which is a \"slur\"?"
   },
   {
    "id": "qid11879/data/2",
@@ -1473,7 +1473,7 @@
   {
    "id": "qid11879/tqst/0",
    "ja": "このようなタイプのピアノを、「アップライトピアノ」という。",
-   "en": ""
+   "en": "This type of piano is called an \"upright piano.\""
   },
   {
    "id": "qid11879/tans/0",
@@ -1483,17 +1483,17 @@
   {
    "id": "qid11879/texp/0",
    "ja": "平型の大きなグランドピアノに対して、オルガンのような縦型のピアノのことを、アップライトピアノといいます。\n音量やひびきはグランドピアノにおよびませんが、場所をとらないので家庭用として広く普及しています。",
-   "en": ""
+   "en": "Compared with the big, flat grand piano, an upright piano is a vertical piano shaped like an organ.\nIts volume and resonance can't match a grand, but it takes little space, so it's widely used at home."
   },
   {
    "id": "qid11879/tex1/0",
    "ja": "アップライトピアノは縦型のピアノで、家庭用として普及しています。",
-   "en": ""
+   "en": "The upright piano is a vertical piano, common in homes."
   },
   {
    "id": "qid11879/tqs1/0",
    "ja": "このようなタイプのピアノを、「アップライトピアノ」という。",
-   "en": ""
+   "en": "This type of piano is called an \"upright piano.\""
   },
   {
    "id": "qid11880/data/2",
@@ -1503,7 +1503,7 @@
   {
    "id": "qid11880/tqst/0",
    "ja": "沖縄や奄美諸島に伝わるこの弦楽器を、「二胡」という。",
-   "en": ""
+   "en": "This string instrument of Okinawa and the Amami Islands is called the \"erhu.\""
   },
   {
    "id": "qid11880/tans/0",
@@ -1513,17 +1513,17 @@
   {
    "id": "qid11880/texp/0",
    "ja": "写真の楽器は、三線です。沖縄や奄美諸島に伝わる楽器で、弦をはじいて音をだします。\n組踊や琉球歌謡の伴奏楽器として用いられます。\n中国の三弦という楽器が琉球に伝わり、三線となり、それが16世紀に日本に伝わって三味線となった、とされています。\n<img 1R>胴にはヘビの皮がはられているため「蛇皮線」とよばれることもあります。\n<img 1L>ちなみに、二胡は中国の弦楽器で、２本の弦を弓でこすって音をだします。",
-   "en": ""
+   "en": "The instrument in the photo is the sanshin, an instrument of Okinawa and the Amami Islands played by plucking its strings.\nIt accompanies kumiodori dance-drama and Ryukyuan songs.\nThe Chinese sanxian is said to have reached Ryukyu and become the sanshin, which reached Japan in the 16th century and became the shamisen.\n<img 1R>Its body is covered with snakeskin, so it's also called \"jabisen\" (snakeskin strings).\n<img 1L>The erhu is a Chinese instrument played by bowing two strings."
   },
   {
    "id": "qid11880/tex1/0",
    "ja": "写真の楽器は三線といい、琉球歌謡の伴奏楽器として用いられます。",
-   "en": ""
+   "en": "This is the sanshin, used to accompany Ryukyuan songs."
   },
   {
    "id": "qid11880/tqs1/0",
    "ja": "沖縄や奄美諸島に伝わるこの弦楽器を、「二胡」という。",
-   "en": ""
+   "en": "This string instrument from Okinawa is called the \"erhu.\""
   },
   {
    "id": "qid11881/data/2",
@@ -1533,42 +1533,42 @@
   {
    "id": "qid11881/tqst/0",
    "ja": "この楽器、「スーザフォーン」の「スーザ」という名前の由来はどれか。",
-   "en": ""
+   "en": "Where does the \"Sousa\" in \"sousaphone\" come from?"
   },
   {
    "id": "qid11881/tans/0",
    "ja": "考案した作曲家の名前",
-   "en": ""
+   "en": "The composer who designed it"
   },
   {
    "id": "qid11881/tans/1",
    "ja": "はじめて演奏された曲の名前",
-   "en": ""
+   "en": "The first piece it played"
   },
   {
    "id": "qid11881/tans/2",
    "ja": "生産されている村の名前",
-   "en": ""
+   "en": "The village where it's made"
   },
   {
    "id": "qid11881/tans/3",
    "ja": "用いられる演奏法の名前",
-   "en": ""
+   "en": "The way it's played"
   },
   {
    "id": "qid11881/texp/0",
    "ja": "写真の楽器・スーザフォーンは、行進しながら演奏するためにつくられたチューバの一種です。\nこれは、「マーチ王」とよばれたアメリカの吹奏楽指揮者で作曲家のスーザが考案したため、スーザフォーンという名がつけられました。\nスーザは『星条旗よ永遠なれ』をはじめ、多数の行進曲や舞曲などを作曲したことでも知られています。",
-   "en": ""
+   "en": "The sousaphone in the photo is a kind of tuba made for playing while marching.\nIt's named after Sousa, the American bandleader and composer called \"the March King,\" who designed it.\nSousa is also known for composing many marches and dances, starting with \"The Stars and Stripes Forever.\""
   },
   {
    "id": "qid11881/tex1/0",
    "ja": "スーザは『星条旗よ永遠なれ』などを作曲したことでも知られています。",
-   "en": ""
+   "en": "Sousa is also known for composing \"The Stars and Stripes Forever.\""
   },
   {
    "id": "qid11881/tqs1/0",
    "ja": "「スーザフォーン」の「スーザ」とは？",
-   "en": ""
+   "en": "Who's the \"Sousa\" in \"sousaphone\"?"
   },
   {
    "id": "qid11882/data/2",
@@ -1578,17 +1578,17 @@
   {
    "id": "qid11882/tqst/0",
    "ja": "次のうち、「琵琶」はどれか。",
-   "en": ""
+   "en": "Which of these is a \"biwa\"?"
   },
   {
    "id": "qid11882/tans/0",
    "ja": "(琵琶)",
-   "en": ""
+   "en": "(Biwa)"
   },
   {
    "id": "qid11882/tans/1",
    "ja": "(月琴)",
-   "en": ""
+   "en": "(Gekkin)"
   },
   {
    "id": "qid11882/tans/2",
@@ -1598,22 +1598,22 @@
   {
    "id": "qid11882/tans/3",
    "ja": "(箏)",
-   "en": ""
+   "en": "(Koto)"
   },
   {
    "id": "qid11882/texp/0",
    "ja": "琵琶とは、ビワ形の胴に先の折れ曲がったさおをつけた、東洋の弦楽器です。\n<img 1L>起源は古代ペルシアといわれ、日本には奈良時代に伝わったとされています。\n琵琶の種類には、雅楽で用いる楽琵琶、『平家物語』を語るときに伴奏した平家琵琶、江戸時代に鹿児島で武士のたしなみとして流行した薩摩琵琶などがあります。",
-   "en": ""
+   "en": "The biwa is an Eastern string instrument with a loquat-shaped body and a neck bent back at the end.\n<img 1L>It's said to come from ancient Persia and to have reached Japan in the Nara period.\nKinds include the gakubiwa used in gagaku court music, the heike biwa used to accompany recitals of \"The Tale of the Heike,\" and the satsuma biwa, popular as a samurai pastime in Kagoshima in the Edo period."
   },
   {
    "id": "qid11882/tex1/0",
    "ja": "琵琶とは、ビワ形の胴に先の折れ曲がったさおをつけた、東洋の弦楽器です。",
-   "en": ""
+   "en": "The biwa is an Eastern string instrument with a loquat-shaped body."
   },
   {
    "id": "qid11882/tqs1/0",
    "ja": "「琵琶」はどれ？",
-   "en": ""
+   "en": "Which is a \"biwa\"?"
   },
   {
    "id": "qid11883/data/2",
@@ -1623,37 +1623,37 @@
   {
    "id": "qid11883/tqst/0",
    "ja": "イギリス・スコットランドのものが有名な、この楽器を何というか。",
-   "en": ""
+   "en": "What's this instrument, famous in Scotland, called?"
   },
   {
    "id": "qid11883/tans/0",
    "ja": "バグパイプ",
-   "en": ""
+   "en": "Bagpipes"
   },
   {
    "id": "qid11883/tans/1",
    "ja": "アルペンホルン",
-   "en": ""
+   "en": "Alphorn"
   },
   {
    "id": "qid11883/tans/2",
    "ja": "ファゴット",
-   "en": ""
+   "en": "Bassoon"
   },
   {
    "id": "qid11883/tans/3",
    "ja": "ケーナ",
-   "en": ""
+   "en": "Quena"
   },
   {
    "id": "qid11883/texp/0",
    "ja": "映像の楽器はバグパイプです。\n\n<img 1L>革の袋(バッグ)にためた空気をおしだし、音をだす楽器で、ヨーロッパや北アフリカ、インドなどで広く用いられ、イギリスのスコットランドのものが有名です。\n大きな多声音がだせるため、野外で演奏されることが多いです。",
-   "en": ""
+   "en": "The instrument in the video is the bagpipes.\n<img 1L>It's played by squeezing air stored in a leather bag; it's widely used in Europe, North Africa, India, and elsewhere, and Scotland's are famous.\nIt makes a loud, many-voiced sound, so it's often played outdoors."
   },
   {
    "id": "qid11883/tex1/0",
    "ja": "バグパイプは革の袋にためた空気をおしだして音をだす楽器です。",
-   "en": ""
+   "en": "Bagpipes are played by squeezing air from a leather bag."
   },
   {
    "id": "qid11883/tqs1/0",
@@ -1668,7 +1668,7 @@
   {
    "id": "qid11884/tqst/0",
    "ja": "この写真の大きな楽器を何というか。",
-   "en": ""
+   "en": "What's the large instrument in this photo called?"
   },
   {
    "id": "qid11884/tans/0",
@@ -1683,17 +1683,17 @@
   {
    "id": "qid11884/texp/0",
    "ja": "写真のように、たくさんのパイプと送風器と鍵盤の３つの部分からなる大型のオルガンを、パイプオルガンといいます。\n鍵盤をたたくことによって、大きな縦笛のような金属、または木製のパイプから音をだします。\n今日では、ほとんどが電動式ですが、昔は教会の裏庭で数人の男たちがふいごで空気を送っていました。\n当時もいまも、持ち運びのできない楽器です。",
-   "en": ""
+   "en": "A large organ made of three parts, many pipes, a blower, and keyboards, as in the photo, is called a pipe organ.\nPressing the keys makes sound come from metal or wooden pipes like big recorders.\nToday almost all are electric, but long ago several men pumped bellows behind the church to send in air.\nThen and now, it's an instrument you can't carry around."
   },
   {
    "id": "qid11884/tex1/0",
    "ja": "パイプオルガンは、パイプと送風器と鍵盤の３つの部分からなる大型楽器です。",
-   "en": ""
+   "en": "The pipe organ is a large instrument of pipes, a blower, and keyboards."
   },
   {
    "id": "qid11884/tqs1/0",
    "ja": "写真の楽器は？",
-   "en": ""
+   "en": "What's the instrument in the photo?"
   },
   {
    "id": "qid11887/data/2",
@@ -1703,17 +1703,17 @@
   {
    "id": "qid11887/tqst/0",
    "ja": "この絵画作品をえがいたのは、だれか。",
-   "en": ""
+   "en": "Who painted this painting?"
   },
   {
    "id": "qid11887/tans/0",
    "ja": "ムンク",
-   "en": ""
+   "en": "Munch"
   },
   {
    "id": "qid11887/tans/1",
    "ja": "ダリ",
-   "en": ""
+   "en": "Dali"
   },
   {
    "id": "qid11887/tans/2",
@@ -1723,22 +1723,22 @@
   {
    "id": "qid11887/tans/3",
    "ja": "ゴッホ",
-   "en": ""
+   "en": "Van Gogh"
   },
   {
    "id": "qid11887/texp/0",
    "ja": "この作品は、ノルウェーの画家・版画家ムンクの代表作である『叫び』です。\nムンクは、表現主義絵画にいち早くとりくみ、人間の心の中にある、不安や孤独、恐怖などを、強い色彩とデフォルメによって表現しました。\nほかの作品に『病める少女』『春』などがあります。",
-   "en": ""
+   "en": "This is \"The Scream,\" the masterpiece of Norwegian painter and printmaker Munch.\nMunch was an early expressionist who showed the anxiety, loneliness, and fear inside people with strong colors and distortion.\nHis other works include \"The Sick Child\" and \"Spring.\""
   },
   {
    "id": "qid11887/tex1/0",
    "ja": "この作品は、ノルウェーの画家・版画家ムンクの代表作である『叫び』です。",
-   "en": ""
+   "en": "This is \"The Scream,\" Norwegian painter Munch's masterpiece."
   },
   {
    "id": "qid11887/tqs1/0",
    "ja": "この絵画の作者は？",
-   "en": ""
+   "en": "Who painted this?"
   },
   {
    "id": "qid11890/data/2",
@@ -1748,7 +1748,7 @@
   {
    "id": "qid11890/tqst/0",
    "ja": "パキスタンのプルシャプラ(現在のペシャーワル)を中心とする地方で発達した仏教美術を何というか。",
-   "en": ""
+   "en": "What's the Buddhist art that developed in the region around Purushapura (today's Peshawar) in Pakistan called?"
   },
   {
    "id": "qid11890/tans/0",
@@ -1763,17 +1763,17 @@
   {
    "id": "qid11890/texp/0",
    "ja": "パキスタンのプルシャプラ(現在のペシャーワル)を中心とする地方で発達した仏教美術を、その地方の名をとってガンダーラ美術といいます。\nガンダーラ地方は、東はインドと中国、西はペルシアをへてギリシャやローマに通じる交通の要衝にあたり、古くからそれらの文化の影響を受けてきました。\nガンダーラ地方を拠点としてクシャーナ朝がおこると、仏教寺院が次々に建てられ、ギリシャ文化から発展したヘレニズム彫刻の影響を受け、それまでになかった仏像がつくられるようになりました。\n以後、数世紀にわたって仏教美術が栄え、やがてインドや中央アジア、中国、さらに日本の飛鳥文化などに大きな影響をあたえました。",
-   "en": ""
+   "en": "The Buddhist art that developed around Purushapura (today's Peshawar), Pakistan, is called Gandhara art, after the region.\nGandhara was a crossroads leading east to India and China and west through Persia to Greece and Rome, and long felt the influence of those cultures.\nWhen the Kushan dynasty rose with Gandhara as its base, Buddhist temples were built one after another, and under the influence of Hellenistic sculpture from Greek culture, statues of the Buddha, never made before, began to be made.\nBuddhist art flourished there for centuries and greatly influenced India, Central Asia, China, and even Japan's Asuka culture."
   },
   {
    "id": "qid11890/tex1/0",
    "ja": "ガンダーラ美術は、インドや中国、日本に大きな影響をあたえました。",
-   "en": ""
+   "en": "Gandhara art greatly influenced India, China, and Japan."
   },
   {
    "id": "qid11890/tqs1/0",
    "ja": "パキスタンで発達した仏教美術は？",
-   "en": ""
+   "en": "What Buddhist art developed in Pakistan?"
   },
   {
    "id": "qid11891/data/2",
@@ -1783,7 +1783,7 @@
   {
    "id": "qid11891/tqst/0",
    "ja": "色彩豊かなガラスを組み合わせて、鉛の縁どりで固定したガラスを何というか。",
-   "en": ""
+   "en": "What's glass made of colorful pieces fitted together and held in lead frames called?"
   },
   {
    "id": "qid11891/tans/0",
@@ -1803,17 +1803,17 @@
   {
    "id": "qid11891/texp/0",
    "ja": "色ガラスや彩色ガラスを組み合わせて、鉛の縁どりで固定したガラスを、ステンドグラスといいます。\n古代ローマのころから、木や青銅、大理石などの窓枠に色ガラスをはめて固定したものがつくられ、やがてキリスト教の教会内部を美しくいろどる窓として広まりました。\n８世紀ごろにはさまざまな色をガラスに焼きつける技術が考えだされ、キリスト像やマリア像、聖書の中の説話などをステンドグラスであらわすようになりました。",
-   "en": ""
+   "en": "Glass of colored or painted pieces fitted together and held in lead frames is called stained glass.\nSince ancient Rome, colored glass was fitted into wood, bronze, or marble window frames, and it spread as windows beautifully decorating Christian churches.\nAround the 8th century, techniques for firing colors onto glass were devised, and stained glass came to show Christ, Mary, and stories from the Bible."
   },
   {
    "id": "qid11891/tex1/0",
    "ja": "ステンドグラスは、キリスト教の教会内部を美しくいろどる窓として広まりました。",
-   "en": ""
+   "en": "Stained glass spread as windows beautifully decorating Christian churches."
   },
   {
    "id": "qid11891/tqs1/0",
    "ja": "写真のガラスを何という？",
-   "en": ""
+   "en": "What's this glass called?"
   },
   {
    "id": "qid11893/data/2",
@@ -1823,82 +1823,82 @@
   {
    "id": "qid11893/tqst/0",
    "ja": "次の中から、フランスの画家、モネの作品を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> works by French painter Monet."
   },
   {
    "id": "qid11893/tans/0",
    "ja": "<o>『印象―<br>日の出』",
-   "en": ""
+   "en": "<o>Impression,<br>Sunrise"
   },
   {
    "id": "qid11893/tans/1",
    "ja": "<o>『睡蓮』",
-   "en": ""
+   "en": "<o>Water Lilies"
   },
   {
    "id": "qid11893/tans/2",
    "ja": "<o>『日傘の女』",
-   "en": ""
+   "en": "<o>Woman with<br>a Parasol"
   },
   {
    "id": "qid11893/tans/3",
    "ja": "<x>『記憶の<br>固執』",
-   "en": ""
+   "en": "<x>The Persistence<br>of Memory"
   },
   {
    "id": "qid11893/tans/4",
    "ja": "<x>『ビーナスの<br>誕生』",
-   "en": ""
+   "en": "<x>The Birth<br>of Venus"
   },
   {
    "id": "qid11893/tans/5",
    "ja": "<x>『着衣の<br>マハ』",
-   "en": ""
+   "en": "<x>The Clothed<br>Maja"
   },
   {
    "id": "qid11893/tans/6",
    "ja": "<x>『タヒチの女たち』",
-   "en": ""
+   "en": "<x>Tahitian Women"
   },
   {
    "id": "qid11893/tans/7",
    "ja": "<x>『ムーラン・ルージュ』",
-   "en": ""
+   "en": "<x>Moulin Rouge"
   },
   {
    "id": "qid11893/tans/8",
    "ja": "<x>『モナリザ』",
-   "en": ""
+   "en": "<x>Mona Lisa"
   },
   {
    "id": "qid11893/tans/9",
    "ja": "<x>『夜警』",
-   "en": ""
+   "en": "<x>The Night<br>Watch"
   },
   {
    "id": "qid11893/tans/10",
    "ja": "<x>『キオス島の<br>虐殺』",
-   "en": ""
+   "en": "<x>Massacre<br>at Chios"
   },
   {
    "id": "qid11893/tans/11",
    "ja": "<x>『オルナンの<br>埋葬』",
-   "en": ""
+   "en": "<x>A Burial<br>at Ornans"
   },
   {
    "id": "qid11893/texp/0",
    "ja": "クロード=モネは、19世紀～20世紀初頭のフランスの画家です。\n印象派の先駆者ともいわれる画家ブーダンに見いだされ、油絵や風景画を学びました。\nその後、色彩を分割する技法などにより、屋外の光の色と微妙な変化をえがく作風を生みだしました。\n<img 1L>1874年に発表した作品『印象―日の出』という作品名をとって、印象派(印象主義)という呼び名が生まれました。\n<img 1L>ほかの代表作に『睡蓮』『日傘の女』『ルーアン大聖堂』などがあります。",
-   "en": ""
+   "en": "Claude Monet was a French painter of the 19th and early 20th centuries.\nDiscovered by Boudin, called a forerunner of Impressionism, he learned oil painting and landscapes.\nHe went on to create a style that captured the colors and subtle shifts of outdoor light, using techniques like breaking up colors.\n<img 1L>The name Impressionism came from his 1874 work \"Impression, Sunrise.\"\n<img 1L>His other major works include \"Water Lilies,\" \"Woman with a Parasol,\" and \"Rouen Cathedral.\""
   },
   {
    "id": "qid11893/tex1/0",
    "ja": "モネの作品には、『印象―日の出』『睡蓮』『日傘の女』などがあります。",
-   "en": ""
+   "en": "Monet's works include \"Impression, Sunrise,\" \"Water Lilies,\" and \"Woman with a Parasol.\""
   },
   {
    "id": "qid11893/tqs1/0",
    "ja": "モネの作品はどれ？",
-   "en": ""
+   "en": "Which are works by Monet?"
   },
   {
    "id": "qid11894/data/2",
@@ -1908,7 +1908,7 @@
   {
    "id": "qid11894/tqst/0",
    "ja": "彫刻家の高村光雲と高村光太郎は、親子である。",
-   "en": ""
+   "en": "Sculptors Koun Takamura and Kotaro Takamura are father and son."
   },
   {
    "id": "qid11894/tans/0",
@@ -1918,17 +1918,17 @@
   {
    "id": "qid11894/texp/0",
    "ja": "彫刻家として知られる高村光雲と高村光太郎は親子です。\n高村光雲は1852年生まれ。\n日本の伝統的な木彫に西洋風の技術をとり入れて、新しい彫刻への道を開きました。\n<img 1L>代表作に『老猿』、東京上野公園の『西郷隆盛像』などがあります。\n高村光太郎は1883年生まれ。\n詩人としても知られ、詩集『道程』『智恵子抄』などを発表しました。\n<img 1L>彫刻の代表作に、十和田湖のシンボル『乙女の像』などがあります。",
-   "en": ""
+   "en": "Koun Takamura and Kotaro Takamura, known as sculptors, are father and son.\nKoun Takamura was born in 1852.\nHe brought Western techniques into traditional Japanese wood carving, opening the way to a new sculpture.\n<img 1L>His major works include \"Old Monkey\" and the statue of Saigo Takamori in Tokyo's Ueno Park.\nKotaro Takamura was born in 1883.\nAlso known as a poet, he published poetry collections like \"Dotei\" and \"Chieko-sho.\"\n<img 1L>His major sculptures include \"Statue of Maidens,\" the symbol of Lake Towada."
   },
   {
    "id": "qid11894/tex1/0",
    "ja": "高村光雲が父、高村光太郎が息子です。",
-   "en": ""
+   "en": "Koun Takamura is the father and Kotaro Takamura the son."
   },
   {
    "id": "qid11894/tqs1/0",
    "ja": "彫刻家の高村光雲と高村光太郎は、親子である。",
-   "en": ""
+   "en": "Sculptors Koun and Kotaro Takamura are father and son."
   },
   {
    "id": "qid11895/data/2",
@@ -1938,42 +1938,42 @@
   {
    "id": "qid11895/tqst/0",
    "ja": "代表作に『黒船屋』などがある、明治時代の末から大正時代、昭和時代のはじめにかけて、美人画で人気をよんだ画家といえばだれか。",
-   "en": ""
+   "en": "Who's the painter, known for works like \"Kurofuneya,\" who was popular for paintings of beautiful women from the late Meiji to the early Showa era?"
   },
   {
    "id": "qid11895/tans/0",
    "ja": "竹久夢二",
-   "en": ""
+   "en": "Yumeji Takehisa"
   },
   {
    "id": "qid11895/tans/1",
    "ja": "青木繁",
-   "en": ""
+   "en": "Shigeru Aoki"
   },
   {
    "id": "qid11895/tans/2",
    "ja": "岸田劉生",
-   "en": ""
+   "en": "Ryusei Kishida"
   },
   {
    "id": "qid11895/tans/3",
    "ja": "梅原龍三郎",
-   "en": ""
+   "en": "Ryuzaburo Umehara"
   },
   {
    "id": "qid11895/texp/0",
    "ja": "明治時代の末から大正時代、昭和時代のはじめにかけて、美人画で人気をよんだのは、岡山県出身の画家・詩人、竹久夢二です。\n目が大きく、ものうげな、夢二式とよばれる美人画をかき、また、絵はがきや雑貨など、商業美術を最初に手がけた人としても知られています。\n代表作に、日本画『黒船屋』、水彩画『女十題』『長崎十二景』などがあります。",
-   "en": ""
+   "en": "The painter popular for pictures of beautiful women from the late Meiji to the early Showa era was Yumeji Takehisa, a painter and poet from Okayama.\nHe painted languid, big-eyed beauties in what's called the Yumeji style, and is also known as the first to work in commercial art like postcards and goods.\nHis major works include the Japanese-style painting \"Kurofuneya\" and the watercolors \"Ten Women\" and \"Twelve Views of Nagasaki.\""
   },
   {
    "id": "qid11895/tex1/0",
    "ja": "竹久夢二のえがく美人画は「夢二式」とよばれ、多くの人に親しまれました。",
-   "en": ""
+   "en": "Yumeji Takehisa's beauties, in the \"Yumeji style,\" were loved by many."
   },
   {
    "id": "qid11895/tqs1/0",
    "ja": "代表作『黒船屋』。美人画で人気をよんだ画家は？",
-   "en": ""
+   "en": "Who painted \"Kurofuneya\" and was popular for beauties?"
   },
   {
    "id": "qid11896/data/2",
@@ -1983,42 +1983,42 @@
   {
    "id": "qid11896/tqst/0",
    "ja": "『天橋立図』『秋冬山水図』などで知られる、水墨画の大成者といえばだれか。",
-   "en": ""
+   "en": "Who perfected ink painting, known for works like \"View of Amanohashidate\" and \"Landscapes of Autumn and Winter\"?"
   },
   {
    "id": "qid11896/tans/0",
    "ja": "雪舟",
-   "en": ""
+   "en": "Sesshu"
   },
   {
    "id": "qid11896/tans/1",
    "ja": "空海",
-   "en": ""
+   "en": "Kukai"
   },
   {
    "id": "qid11896/tans/2",
    "ja": "最澄",
-   "en": ""
+   "en": "Saicho"
   },
   {
    "id": "qid11896/tans/3",
    "ja": "一遍",
-   "en": ""
+   "en": "Ippen"
   },
   {
    "id": "qid11896/texp/0",
    "ja": "日本の水墨画の大成者は、室町時代の画僧である雪舟です。\n1467年に交易船で明にわたり、宋や元の名作をみて大きな影響を受けた雪舟は、帰国後も晩年まで創作をつづけました。\nそして、各地をめぐりながら独特の技法で自然の風景をえがき、日本独自の水墨による山水画を完成させたのです。\n代表作に『秋冬山水図』『破墨山水図』『天橋立図』などがあります。",
-   "en": ""
+   "en": "The master who perfected Japanese ink painting was Sesshu, a painter-monk of the Muromachi period.\nIn 1467 he sailed to Ming China on a trade ship, was greatly influenced by Song and Yuan masterpieces, and kept creating after returning until late in life.\nTraveling around the country painting nature with his unique technique, he perfected a uniquely Japanese style of ink landscape.\nHis major works include \"Landscapes of Autumn and Winter,\" \"Splashed-Ink Landscape,\" and \"View of Amanohashidate.\""
   },
   {
    "id": "qid11896/tex1/0",
    "ja": "室町時代の画僧である雪舟は、日本独自の水墨による山水画を完成させました。",
-   "en": ""
+   "en": "Sesshu, a Muromachi painter-monk, perfected Japan's own ink landscape painting."
   },
   {
    "id": "qid11896/tqs1/0",
    "ja": "『天橋立図』などで知られる、水墨画の大成者は？",
-   "en": ""
+   "en": "Who perfected ink painting?"
   },
   {
    "id": "qid11898/data/2",
@@ -2028,42 +2028,42 @@
   {
    "id": "qid11898/tqst/0",
    "ja": "春を告げる行事として知られる、この「お水取り」がおこなわれる奈良県の寺院はどこか。",
-   "en": ""
+   "en": "At which temple in Nara is this \"Omizutori,\" known as a herald of spring, held?"
   },
   {
    "id": "qid11898/tans/0",
    "ja": "東大寺",
-   "en": ""
+   "en": "Todai-ji"
   },
   {
    "id": "qid11898/tans/1",
    "ja": "広隆寺",
-   "en": ""
+   "en": "Koryu-ji"
   },
   {
    "id": "qid11898/tans/2",
    "ja": "鹿苑寺",
-   "en": ""
+   "en": "Rokuon-ji"
   },
   {
    "id": "qid11898/tans/3",
    "ja": "天竜寺",
-   "en": ""
+   "en": "Tenryu-ji"
   },
   {
    "id": "qid11898/texp/0",
    "ja": "これは、お水取りで知られる東大寺二月堂の修二会です。\n修二会とは、２月におこなう法会(仏の教えを説き聞かせる会合)のことで、旧暦２月１日～14日までのあいだにおこなわれていました。現在では３月１日～14日までおこなわれ、国の平和や人々の幸せを祈ります。\nお水取りは、12日の深夜に二月堂前の井戸から水をくみ上げて観音にささげる儀式です。\n東大寺の大仏が完成した752年から毎年つづけられ、春を告げる行事としていまも親しまれています。",
-   "en": ""
+   "en": "This is the Shuni-e at Todai-ji's Nigatsudo, known for the Omizutori.\nShuni-e is a Buddhist service held in the 2nd month, from the 1st to the 14th of the 2nd lunar month. Today it's held March 1 to 14, praying for peace and people's happiness.\nOmizutori is a ritual late on the 12th, drawing water from the well in front of the Nigatsudo and offering it to Kannon.\nIt's been held every year since 752, when Todai-ji's Great Buddha was completed, and is still loved as a herald of spring."
   },
   {
    "id": "qid11898/tex1/0",
    "ja": "東大寺でおこなわれるお水取りは、春を告げる行事として親しまれています。",
-   "en": ""
+   "en": "Todai-ji's Omizutori is loved as a herald of spring."
   },
   {
    "id": "qid11898/tqs1/0",
    "ja": "「お水取り」がおこなわれるのは？",
-   "en": ""
+   "en": "Where is the \"Omizutori\" held?"
   },
   {
    "id": "qid11899/data/2",
@@ -2073,12 +2073,12 @@
   {
    "id": "qid11899/tqst/0",
    "ja": "スイスのアルプス地方で発達した、このスポーツを何とよぶか。",
-   "en": ""
+   "en": "What's this sport, developed in the Swiss Alps, called?"
   },
   {
    "id": "qid11899/tans/0",
    "ja": "ボブスレー",
-   "en": ""
+   "en": "Bobsleigh"
   },
   {
    "id": "qid11899/tans/1",
@@ -2098,17 +2098,17 @@
   {
    "id": "qid11899/texp/0",
    "ja": "このスポーツは、ボブスレーです。\nハンドルとブレーキをそなえ、流線型の風防でおおわれたそりで氷上のコースを滑走し、スピードをきそいます。",
-   "en": ""
+   "en": "This sport is bobsleigh.\nCompetitors race down an ice track in a sled with steering and brakes, covered by a streamlined cowl, competing for speed."
   },
   {
    "id": "qid11899/tex1/0",
    "ja": "ボブスレーは、そりで氷上のコースを滑走し、スピードをきそう競技です。",
-   "en": ""
+   "en": "In bobsleigh, sleds race down an ice track for speed."
   },
   {
    "id": "qid11899/tqs1/0",
    "ja": "このスポーツを何という？",
-   "en": ""
+   "en": "What's this sport called?"
   },
   {
    "id": "qid11900/data/2",
