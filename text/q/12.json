@@ -2098,42 +2098,42 @@
   {
    "id": "qid12128/tqst/0",
    "ja": "次の中で、領土上に「赤道」が通る国はどれか。",
-   "en": ""
+   "en": "Which of these countries does the \"equator\" pass through?"
   },
   {
    "id": "qid12128/tans/0",
    "ja": "<o>ケニア",
-   "en": ""
+   "en": "<o>Kenya"
   },
   {
    "id": "qid12128/tans/1",
    "ja": "<x>ジンバブエ",
-   "en": ""
+   "en": "<x>Zimbabwe"
   },
   {
    "id": "qid12128/tans/2",
    "ja": "<x>アンゴラ",
-   "en": ""
+   "en": "<x>Angola"
   },
   {
    "id": "qid12128/tans/3",
    "ja": "<x>ボツワナ",
-   "en": ""
+   "en": "<x>Botswana"
   },
   {
    "id": "qid12128/texp/0",
    "ja": "赤道とは、南極点と北極点をむすぶ自転軸に地球の中心で垂直に交わる平面が、地球の表面と交わる線です。\n赤道直下の地域は、年間を通じて受ける太陽エネルギーが多いので、高温多湿の熱帯気候となります。\nアフリカ大陸の国では、ガボン、ウガンダ、ケニア、ソマリア、サントメ・プリンシペ、コンゴ共和国、コンゴ民主共和国が、赤道直下の国になります。",
-   "en": ""
+   "en": "The equator is the line where the plane through Earth's center, at right angles to the axis joining the North and South Poles, meets Earth's surface.\nPlaces right on the equator get lots of solar energy all year, so they have a hot, humid tropical climate.\nIn Africa, the countries on the equator are Gabon, Uganda, Kenya, Somalia, Sao Tome and Principe, the Republic of the Congo, and the Democratic Republic of the Congo."
   },
   {
    "id": "qid12128/tex1/0",
    "ja": "赤道直下の国には、アフリカ大陸ではウガンダ、ケニア、ソマリアなどがあります。",
-   "en": ""
+   "en": "African countries on the equator include Uganda, Kenya, and Somalia."
   },
   {
    "id": "qid12128/tqs1/0",
    "ja": "領土上に「赤道」が通る国はどれ？",
-   "en": ""
+   "en": "Which country does the \"equator\" pass through?"
   },
   {
    "id": "qid12129/data/2",
@@ -2143,37 +2143,37 @@
   {
    "id": "qid12129/tqst/0",
    "ja": "「バーター貿易」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "Which is the correct description of \"barter trade\"?"
   },
   {
    "id": "qid12129/tans/0",
    "ja": "代金の決済に通貨をつかわず、物と物とを交換する貿易のこと",
-   "en": ""
+   "en": "Trade swapping goods for goods without using money"
   },
   {
    "id": "qid12129/tans/1",
    "ja": "商品を外国市場で売る際に、国内の値段より安い値段で商品を輸出すること",
-   "en": ""
+   "en": "Exporting goods for less than their price at home"
   },
   {
    "id": "qid12129/tans/2",
    "ja": "日本企業が、自社の海外工場でつくった製品を日本に輸入すること",
-   "en": ""
+   "en": "A Japanese firm importing goods made at its own overseas plants"
   },
   {
    "id": "qid12129/texp/0",
    "ja": "バーター貿易とは、代金の決済に通貨をつかわず、物と物とを交換する貿易のことです。\nバーター貿易は、主に外貨不足に悩む各国でおこなわれており、その形態は大きく分けると２つあります。\n１つは、２国間であらかじめ輸出額と輸入額を協定で決めておき、その範囲内で同額の輸出と輸入をおこなう総合バーター方式です。\nそしてもう１つは、個々の商品について、輸出額と輸入額が同額になるように取り引きをまとめる個別バーター方式です。\n総合バーター方式の場合は、互いに必要とする品物や数量が一致しないことが、しばしば問題になります。",
-   "en": ""
+   "en": "Barter trade is trade that swaps goods for goods without using money for payment.\nIt's done mainly by countries short of foreign currency, and there are two main types.\nOne is overall barter, where two countries agree on export and import totals in advance and trade equal amounts within them.\nThe other is individual barter, where each deal is set up so exports and imports of particular goods are equal.\nWith overall barter, the goods and amounts each side needs often don't match."
   },
   {
    "id": "qid12129/tex1/0",
    "ja": "バーター貿易は、主に外貨不足に悩む各国でおこなわれています。",
-   "en": ""
+   "en": "Barter trade is done mainly by countries short of foreign currency."
   },
   {
    "id": "qid12129/tqs1/0",
    "ja": "「バーター貿易」について正しいのは？",
-   "en": ""
+   "en": "Which is true of \"barter trade\"?"
   },
   {
    "id": "qid12131/data/2",
@@ -2183,7 +2183,7 @@
   {
    "id": "qid12131/tqst/0",
    "ja": "海外に子会社を設立するなどして、複数の国にまたがり経営活動を展開する大企業を、特に何というか。",
-   "en": ""
+   "en": "What's a big company that does business across several countries, for example by setting up subsidiaries abroad, called?"
   },
   {
    "id": "qid12131/tans/0",
@@ -2198,17 +2198,17 @@
   {
    "id": "qid12131/texp/0",
    "ja": "複数の国にまたがって経営活動を展開する国際的な大企業を、多国籍企業といいます。\n海外に子会社を設立し、それぞれの国の条件を生かして、有利な場所で原材料を調達し、生産し、高く売れるところで販売することで、多大な利益を上げることを目的としています。\n1950年代からアメリカの巨大企業がヨーロッパに進出したのをきっかけに、1960年代にはヨーロッパの大企業が世界に進出をはじめ、1970年代には日本の大企業も多国籍化を進めました。\n代表的な多国籍企業には、ゼネラルモーターズ(アメリカ)、IBM(アメリカ)、トヨタ自動車(日本)などがあります。",
-   "en": ""
+   "en": "A big international company doing business across several countries is called a multinational corporation.\nIt sets up subsidiaries abroad and uses each country's conditions to buy materials and produce where it's cheapest and sell where prices are highest, aiming for big profits.\nAfter giant U.S. firms moved into Europe in the 1950s, big European firms began expanding worldwide in the 1960s, and big Japanese firms went multinational in the 1970s.\nWell-known multinationals include General Motors (U.S.), IBM (U.S.), and Toyota (Japan)."
   },
   {
    "id": "qid12131/tex1/0",
    "ja": "代表的な多国籍企業には、ゼネラルモーターズやトヨタ自動車などがあります。",
-   "en": ""
+   "en": "Well-known multinationals include General Motors and Toyota."
   },
   {
    "id": "qid12131/tqs1/0",
    "ja": "複数の国にまたがり経営活動する大企業は？",
-   "en": ""
+   "en": "What's a company working across many countries?"
   },
   {
    "id": "qid12132/data/2",
@@ -2218,42 +2218,42 @@
   {
    "id": "qid12132/tqst/0",
    "ja": "せりふと身ぶり手ぶりによる写実的で庶民的な劇として知られる伝統芸能「狂言」の演目は、次のうちどれか。",
-   "en": ""
+   "en": "Which of these is a play of \"Kyogen,\" the traditional art known as realistic, everyday comedy of dialogue and gestures?"
   },
   {
    "id": "qid12132/tans/0",
    "ja": "『附子』",
-   "en": ""
+   "en": "Busu"
   },
   {
    "id": "qid12132/tans/1",
    "ja": "『羽衣』",
-   "en": ""
+   "en": "Hagoromo"
   },
   {
    "id": "qid12132/tans/2",
    "ja": "『大江山』",
-   "en": ""
+   "en": "Oeyama"
   },
   {
    "id": "qid12132/tans/3",
    "ja": "『曾我物語』",
-   "en": ""
+   "en": "Soga Monogatari"
   },
   {
    "id": "qid12132/texp/0",
    "ja": "『附子』は狂言の演目の１つで、太郎冠者と次郎冠者が、けちな主人をとんちでやりこめるというおもしろい内容で知られています。\nそもそも狂言は能と同じころに成立した劇で、能が音楽と舞踊を中心とする幻想的な芸能であったのに対し、狂言はせりふと身ぶり手ぶりによる庶民的な劇として発達しました。\n室町時代の大名や家臣である太郎冠者、山伏、僧侶などを風刺したものが多く、『附子』のほかには、『福の神』『靱猿』などが有名です。",
-   "en": ""
+   "en": "\"Busu\" is a Kyogen play known for its funny story of the servants Taro-kaja and Jiro-kaja outwitting their stingy master.\nKyogen arose around the same time as Noh; while Noh was a dreamlike art centered on music and dance, Kyogen developed as popular theater of dialogue and gestures.\nMany plays satirize Muromachi-era lords, their servants like Taro-kaja, mountain monks, and priests; besides \"Busu,\" \"Fuku no Kami\" and \"Utsubozaru\" are famous."
   },
   {
    "id": "qid12132/tex1/0",
    "ja": "『附子』は、２人の主人公のとんちがきいたいいわけがおもしろい、狂言の演目の１つです。",
-   "en": ""
+   "en": "\"Busu\" is a Kyogen play known for its two heroes' clever excuses."
   },
   {
    "id": "qid12132/tqs1/0",
    "ja": "「狂言」の演目としてあるものは？",
-   "en": ""
+   "en": "Which is a \"Kyogen\" play?"
   },
   {
    "id": "qid12133/data/2",
@@ -2263,7 +2263,7 @@
   {
    "id": "qid12133/tqst/0",
    "ja": "『見返り美人図』で知られる、江戸時代の浮世絵師はだれか。",
-   "en": ""
+   "en": "Which Edo-period ukiyo-e artist is known for \"Beauty Looking Back\"?"
   },
   {
    "id": "qid12133/tans/0",
@@ -2273,32 +2273,32 @@
   {
    "id": "qid12133/tans/1",
    "ja": "山東京伝",
-   "en": ""
+   "en": "Santo Kyoden"
   },
   {
    "id": "qid12133/tans/2",
    "ja": "歌川豊国",
-   "en": ""
+   "en": "Utagawa Toyokuni"
   },
   {
    "id": "qid12133/tans/3",
    "ja": "鈴木春信",
-   "en": ""
+   "en": "Suzuki Harunobu"
   },
   {
    "id": "qid12133/texp/0",
    "ja": "『見返り美人図』が代表作である浮世絵師は、菱川師宣です。\nおおらかで優美な線を用いる画法によって、遊女や町の人々のようすを生き生きとえがきだし、浮世絵の基礎を確立しました。\n歌川豊国、鈴木春信も浮世絵師です。\n山東京伝は浮世絵師でもありますが、戯作者として有名です。",
-   "en": ""
+   "en": "The ukiyo-e artist whose masterpiece is \"Beauty Looking Back\" is Hishikawa Moronobu.\nWith his broad, graceful lines he vividly drew courtesans and townspeople, laying the foundation of ukiyo-e.\nUtagawa Toyokuni and Suzuki Harunobu were ukiyo-e artists too.\nSanto Kyoden was also an ukiyo-e artist, but is famous as a popular fiction writer."
   },
   {
    "id": "qid12133/tex1/0",
    "ja": "菱川師宣は、遊女や町の人々のようすをえがきだし、浮世絵の基礎を確立しました。",
-   "en": ""
+   "en": "Hishikawa Moronobu drew courtesans and townspeople, founding ukiyo-e."
   },
   {
    "id": "qid12133/tqs1/0",
    "ja": "『見返り美人図』の作者は？",
-   "en": ""
+   "en": "Who made \"Beauty Looking Back\"?"
   },
   {
    "id": "qid12134/data/2",
@@ -2308,7 +2308,7 @@
   {
    "id": "qid12134/tqst/0",
    "ja": "国宝にも指定されている、この絵巻の題名を何というか。",
-   "en": ""
+   "en": "What's the title of this picture scroll, a National Treasure?"
   },
   {
    "id": "qid12134/tans/0",
@@ -2323,17 +2323,17 @@
   {
    "id": "qid12134/texp/0",
    "ja": "国宝にも指定されている、京都市右京区の高山寺に伝わるこの絵巻は、『鳥獣戯画』とよばれるものです。\n平安時代末期から鎌倉初期にかけて成立した絵巻で、擬人化されたウサギ、サル、カエルなどが遊ぶさまを水墨画でえがいた甲巻など、全４巻からなります。\n作者は鳥羽僧正覚猷と伝えられていますが、さだかではありません。",
-   "en": ""
+   "en": "This picture scroll, a National Treasure handed down at Kozan-ji in Ukyo-ku, Kyoto, is called the \"Choju-giga\" (Scrolls of Frolicking Animals).\nMade in the late Heian to early Kamakura periods, it has 4 scrolls, including the first scroll, which shows humanlike rabbits, monkeys, frogs, and others at play in ink painting.\nIt's said to be by the priest Toba Sojo Kakuyu, but this isn't certain."
   },
   {
    "id": "qid12134/tex1/0",
    "ja": "『鳥獣戯画』は平安時代から鎌倉時代にかけて成立した絵巻です。",
-   "en": ""
+   "en": "The \"Choju-giga\" was made in the Heian to Kamakura periods."
   },
   {
    "id": "qid12134/tqs1/0",
    "ja": "この絵巻の題名は？",
-   "en": ""
+   "en": "What's this scroll's title?"
   },
   {
    "id": "qid12135/data/2",
@@ -2343,7 +2343,7 @@
   {
    "id": "qid12135/tqst/0",
    "ja": "江戸時代前期の名工、左甚五郎の作品といわれる『眠り猫』は、どこにあるか。",
-   "en": ""
+   "en": "Where is \"Sleeping Cat,\" said to be by Hidari Jingoro, a master carver of the early Edo period?"
   },
   {
    "id": "qid12135/tans/0",
@@ -2353,37 +2353,37 @@
   {
    "id": "qid12135/tans/1",
    "ja": "<o>36.3344,139.2966,日光",
-   "en": ""
+   "en": "<o>36.3344,139.2966,Nikko"
   },
   {
    "id": "qid12135/tans/2",
    "ja": "<x>35.4219,139.4735,上野",
-   "en": ""
+   "en": "<x>35.4219,139.4735,Ueno"
   },
   {
    "id": "qid12135/tans/3",
    "ja": "<x>34.6344,135.3525,京都",
-   "en": ""
+   "en": "<x>34.6344,135.3525,Kyoto"
   },
   {
    "id": "qid12135/tans/4",
    "ja": "<x>34.4273,134.2759,姫路",
-   "en": ""
+   "en": "<x>34.4273,134.2759,Himeji"
   },
   {
    "id": "qid12135/texp/0",
    "ja": "『眠り猫』があるのは、栃木県日光市の日光東照宮です。\nこの『眠り猫』をはじめ、上野寛永寺の『鐘楼の登り竜』、京都知恩院の『鶯張り』などを手がけた人物とされるのが、左甚五郎です。\nそのほかにも、甚五郎やその作品にまつわる話は数多く存在するのですが、現在のところ実在の人物だったかどうかもふくめ、まだはっきりわかっていないという、なぞの多い人物なのです。",
-   "en": ""
+   "en": "\"Sleeping Cat\" is at Nikko Toshogu shrine in Nikko, Tochigi.\nHidari Jingoro is said to have made it, along with the \"climbing dragon of the bell tower\" at Kan'ei-ji in Ueno and the \"nightingale floors\" of Chion-in in Kyoto.\nThere are many other tales about Jingoro and his work, but even whether he really existed is still unclear: a man of many mysteries."
   },
   {
    "id": "qid12135/tex1/0",
    "ja": "『眠り猫』は栃木県日光市の日光東照宮にあります。",
-   "en": ""
+   "en": "\"Sleeping Cat\" is at Nikko Toshogu in Nikko, Tochigi."
   },
   {
    "id": "qid12135/tqs1/0",
    "ja": "左甚五郎の作品といわれる『眠り猫』があるのは？",
-   "en": ""
+   "en": "Where is \"Sleeping Cat\"?"
   },
   {
    "id": "qid12136/data/2",
@@ -2393,42 +2393,42 @@
   {
    "id": "qid12136/tqst/0",
    "ja": "童謡『かわいいかくれんぼ』『小さい秋みつけた』などの作詞で知られる人物はだれか。",
-   "en": ""
+   "en": "Who is known for writing the lyrics of children's songs like \"Kawaii Kakurenbo\" and \"Chiisai Aki Mitsuketa\"?"
   },
   {
    "id": "qid12136/tans/0",
    "ja": "サトウハチロー",
-   "en": ""
+   "en": "Hachiro Sato"
   },
   {
    "id": "qid12136/tans/1",
    "ja": "西条八十",
-   "en": ""
+   "en": "Yaso Saijo"
   },
   {
    "id": "qid12136/tans/2",
    "ja": "北原白秋",
-   "en": ""
+   "en": "Hakushu Kitahara"
   },
   {
    "id": "qid12136/tans/3",
    "ja": "野口雨情",
-   "en": ""
+   "en": "Ujo Noguchi"
   },
   {
    "id": "qid12136/texp/0",
    "ja": "『かわいいかくれんぼ』『小さい秋みつけた』などの作詞で知られる詩人は、サトウハチローです。\n第２次世界大戦後は、童謡を創作活動の中心にして、童謡集『叱られ坊主』『木のぼり小僧』などを出版しました。\nまた、1944年(昭和19年)には日本童謡協会をつくり、童謡の発展に力をつくしました。\n西条八十、北原白秋、野口雨情も童謡で知られる詩人です。",
-   "en": ""
+   "en": "The poet known for the lyrics of \"Kawaii Kakurenbo\" and \"Chiisai Aki Mitsuketa\" is Hachiro Sato.\nAfter World War II he made children's songs the center of his work, publishing collections like \"Shikarare Bozu\" and \"Kinobori Kozo.\"\nIn 1944 he founded the Japan Children's Song Association and worked to develop children's songs.\nYaso Saijo, Hakushu Kitahara, and Ujo Noguchi are also poets known for children's songs."
   },
   {
    "id": "qid12136/tex1/0",
    "ja": "サトウハチローは、童謡集『叱られ坊主』『木のぼり小僧』などでも知られます。",
-   "en": ""
+   "en": "Hachiro Sato is also known for song collections like \"Shikarare Bozu.\""
   },
   {
    "id": "qid12136/tqs1/0",
    "ja": "童謡『かわいいかくれんぼ』の作詞者は？",
-   "en": ""
+   "en": "Who wrote \"Kawaii Kakurenbo\"?"
   },
   {
    "id": "qid12137/data/2",
@@ -2438,42 +2438,42 @@
   {
    "id": "qid12137/tqst/0",
    "ja": "「うさぎ追いしかの山、こぶな釣りしかの川」という歌い出しではじまる唱歌といえば何か。",
-   "en": ""
+   "en": "Which school song begins \"The mountain where I chased rabbits, the river where I fished for minnows\"?"
   },
   {
    "id": "qid12137/tans/0",
    "ja": "『ふるさと』",
-   "en": ""
+   "en": "Furusato"
   },
   {
    "id": "qid12137/tans/1",
    "ja": "『おぼろづきよ』",
-   "en": ""
+   "en": "Oborozukiyo"
   },
   {
    "id": "qid12137/tans/2",
    "ja": "『春の小川』",
-   "en": ""
+   "en": "Haru no Ogawa"
   },
   {
    "id": "qid12137/tans/3",
    "ja": "『もみじ』",
-   "en": ""
+   "en": "Momiji"
   },
   {
    "id": "qid12137/texp/0",
    "ja": "「うさぎ追いしかの山、こぶな釣りしかの川」という歌い出しが有名なこの曲は、『ふるさと』です。\n作詞は高野辰之、作曲は岡野貞一とされ、生まれ育った故郷をなつかしむ気持ちを、流れるような旋律にのせて歌った名曲です。\n小学校の音楽の教科書に長くとり入れられ、いまなお多くの人に愛唱されています。",
-   "en": ""
+   "en": "This song, famous for the opening \"The mountain where I chased rabbits, the river where I fished for minnows,\" is \"Furusato\" (Hometown).\nWith lyrics by Tatsuyuki Takano and music by Teiichi Okano, it's a classic singing of longing for the hometown where you grew up, set to a flowing melody.\nIt was in elementary school music textbooks for a long time and is still loved and sung by many."
   },
   {
    "id": "qid12137/tex1/0",
    "ja": "唱歌『ふるさと』は、生まれ育った故郷をなつかしむ気持ちを歌った名曲です。",
-   "en": ""
+   "en": "\"Furusato\" is a classic about longing for the hometown where you grew up."
   },
   {
    "id": "qid12137/tqs1/0",
    "ja": "「うさぎ追いしかの山」と歌う唱歌は？",
-   "en": ""
+   "en": "Which song goes \"The mountain where I chased rabbits\"?"
   },
   {
    "id": "qid12138/data/2",
@@ -2483,7 +2483,7 @@
   {
    "id": "qid12138/tqst/0",
    "ja": "ニシン漁の際に歌われていたものがもととなっている、北海道の民謡を何というか。",
-   "en": ""
+   "en": "What's the Hokkaido folk song that grew out of songs sung during herring fishing called?"
   },
   {
    "id": "qid12138/tans/0",
@@ -2498,17 +2498,17 @@
   {
    "id": "qid12138/texp/0",
    "ja": "ニシン漁がさかんであったころに歌われていた仕事歌が独立した北海道の民謡、それは『ソーラン節』です。\nもともと、「ソーラン」とはニシンを船にくみ上げる沖揚げのときのかけ声でした。\nそれが転じて、作業の中でも特に重労働である沖揚げの際に、漁師たちがお互いを力づけはげますために歌われるようになりました。",
-   "en": ""
+   "en": "The Hokkaido folk song that grew out of a work song sung when herring fishing thrived is \"Soran Bushi.\"\n\"Soran\" was originally the call shouted while hauling herring up into the boats.\nIt came to be sung by fishermen to cheer each other on during the hauling, the hardest part of the work."
   },
   {
    "id": "qid12138/tex1/0",
    "ja": "『ソーラン節』の「ソーラン」とは、ニシン漁で沖揚げをするときのかけ声でした。",
-   "en": ""
+   "en": "The \"Soran\" in \"Soran Bushi\" was a call shouted while hauling herring."
   },
   {
    "id": "qid12138/tqs1/0",
    "ja": "ニシン漁で歌われていたものがもととなっている北海道の民謡は？",
-   "en": ""
+   "en": "What Hokkaido folk song came from herring fishing?"
   },
   {
    "id": "qid12139/data/2",
@@ -2518,82 +2518,82 @@
   {
    "id": "qid12139/tqst/0",
    "ja": "次の中から、作曲家・山田耕筰の作品を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> works by composer Kosaku Yamada."
   },
   {
    "id": "qid12139/tans/0",
    "ja": "<o>『赤とんぼ』",
-   "en": ""
+   "en": "<o>Akatombo"
   },
   {
    "id": "qid12139/tans/1",
    "ja": "<o>『待ちぼうけ』",
-   "en": ""
+   "en": "<o>Machibouke"
   },
   {
    "id": "qid12139/tans/2",
    "ja": "<o>『この道』",
-   "en": ""
+   "en": "<o>Kono Michi"
   },
   {
    "id": "qid12139/tans/3",
    "ja": "<x>『さくら<br>変奏曲』",
-   "en": ""
+   "en": "<x>Sakura<br>Variations"
   },
   {
    "id": "qid12139/tans/4",
    "ja": "<x>『花』",
-   "en": ""
+   "en": "<x>Hana"
   },
   {
    "id": "qid12139/tans/5",
    "ja": "<x>『ぞうさん』",
-   "en": ""
+   "en": "<x>Zou-san"
   },
   {
    "id": "qid12139/tans/6",
    "ja": "<x>『箱根八里』",
-   "en": ""
+   "en": "<x>Hakone<br>Hachiri"
   },
   {
    "id": "qid12139/tans/7",
    "ja": "<x>『夏の<br>思い出』",
-   "en": ""
+   "en": "<x>Natsu no<br>Omoide"
   },
   {
    "id": "qid12139/tans/8",
    "ja": "<x>『雪の降る<br>まちを』",
-   "en": ""
+   "en": "<x>Yuki no<br>Furu Machi wo"
   },
   {
    "id": "qid12139/tans/9",
    "ja": "<x>『めだかの<br>学校』",
-   "en": ""
+   "en": "<x>Medaka no<br>Gakko"
   },
   {
    "id": "qid12139/tans/10",
    "ja": "<x>『小さい秋<br>みつけた』",
-   "en": ""
+   "en": "<x>Chiisai Aki<br>Mitsuketa"
   },
   {
    "id": "qid12139/tans/11",
    "ja": "<x>『てるてる<br>坊主』",
-   "en": ""
+   "en": "<x>Teru Teru<br>Bozu"
   },
   {
    "id": "qid12139/texp/0",
    "ja": "山田耕筰は、大正時代から昭和時代の作曲家、指揮者です。\n日本ではじめて交響曲を作曲するなど、日本における西洋音楽の発展につくしました。\nオペラや交響曲など、手がけた作品は1600曲にものぼりますが、とくに『赤とんぼ』『待ちぼうけ』『この道』『からたちの花』などの童謡や歌曲が、いまも広く親しまれています。",
-   "en": ""
+   "en": "Kosaku Yamada was a composer and conductor of the Taisho and Showa eras.\nHe wrote Japan's first symphony and worked to develop Western music in Japan.\nHe wrote as many as 1600 works, including operas and symphonies, but his children's songs and art songs like \"Akatombo\" (Red Dragonfly), \"Machibouke,\" \"Kono Michi,\" and \"Karatachi no Hana\" are especially loved today."
   },
   {
    "id": "qid12139/tex1/0",
    "ja": "『赤とんぼ』『待ちぼうけ』など、山田耕筰の童謡や歌曲は、いまも親しまれています。",
-   "en": ""
+   "en": "Kosaku Yamada's songs like \"Akatombo\" and \"Machibouke\" are still loved today."
   },
   {
    "id": "qid12139/tqs1/0",
    "ja": "作曲家・山田耕筰の作品はどれ？",
-   "en": ""
+   "en": "Which are Kosaku Yamada's works?"
   },
   {
    "id": "qid12140/data/2",
@@ -2603,7 +2603,7 @@
   {
    "id": "qid12140/tqst/0",
    "ja": "『五木の子守唄』が伝わる五木地方がある県はどこか。",
-   "en": ""
+   "en": "In which prefecture is the Itsuki area, home of the \"Itsuki Lullaby\"?"
   },
   {
    "id": "qid12140/tans/0",
@@ -2613,37 +2613,37 @@
   {
    "id": "qid12140/tans/1",
    "ja": "<x>33.8890,130.9733,山口県",
-   "en": ""
+   "en": "<x>33.8890,130.9733,Yamaguchi"
   },
   {
    "id": "qid12140/tans/2",
    "ja": "<x>33.2688,133.2388,高知県",
-   "en": ""
+   "en": "<x>33.2688,133.2388,Kochi"
   },
   {
    "id": "qid12140/tans/3",
    "ja": "<o>32.5334,130.4043,熊本県",
-   "en": ""
+   "en": "<o>32.5334,130.4043,Kumamoto"
   },
   {
    "id": "qid12140/tans/4",
    "ja": "<x>31.3533,130.2505,鹿児島県",
-   "en": ""
+   "en": "<x>31.3533,130.2505,Kagoshima"
   },
   {
    "id": "qid12140/texp/0",
    "ja": "「おどま盆ぎり盆ぎり、盆からさきゃおらんと…」ではじまる『五木の子守唄』は、もともとは熊本県の五木地方に伝わる子守歌でした。\n作曲家の古関裕而が編曲したものがラジオ放送やレコードなどで紹介され、全国に知られるようになりました。",
-   "en": ""
+   "en": "The \"Itsuki Lullaby,\" which begins \"Odoma bongiri bongiri...,\" was originally a lullaby handed down in the Itsuki area of Kumamoto.\nAn arrangement by composer Yuji Koseki was played on the radio and on records, making it known nationwide."
   },
   {
    "id": "qid12140/tex1/0",
    "ja": "『五木の子守唄』は、もともとは熊本県の五木地方に伝わる子守歌でした。",
-   "en": ""
+   "en": "The \"Itsuki Lullaby\" was originally from the Itsuki area of Kumamoto."
   },
   {
    "id": "qid12140/tqs1/0",
    "ja": "『五木の子守唄』の五木地方があるのは？",
-   "en": ""
+   "en": "Where is Itsuki, of the \"Itsuki Lullaby\"?"
   },
   {
    "id": "qid12141/data/2",
@@ -2653,7 +2653,7 @@
   {
    "id": "qid12141/tqst/0",
    "ja": "この道具を用いるのは、何というゲームか。",
-   "en": ""
+   "en": "What game uses this equipment?"
   },
   {
    "id": "qid12141/tans/0",
@@ -2668,17 +2668,17 @@
   {
    "id": "qid12141/texp/0",
    "ja": "写真の道具を用いておこなうゲームは、ビンゴゲームです。\nビンゴゲームとは、縦横５列ずつ、計25個のマス目のあるカードにしるされた数字と、抽選で次々にえらばれる数字をあわせ、縦、横、ななめにマス目の列をそろえるゲームです。\n大勢が参加するパーティーなどでおこなわれることが多く、列がそろった人は「ビンゴ！」とさけびます。\n列がそろうと賞品などがもらえる場合もあります。",
-   "en": ""
+   "en": "The game played with the equipment in the photo is bingo.\nIn bingo, you match numbers drawn one by one against a card with a 5x5 grid of 25 squares, trying to complete a row up, across, or diagonally.\nIt's often played at big parties, and whoever completes a row shouts \"Bingo!\"\nSometimes you win a prize for completing a row."
   },
   {
    "id": "qid12141/tex1/0",
    "ja": "ビンゴゲームは、パーティーなどでおこなわれることが多いゲームです。",
-   "en": ""
+   "en": "Bingo is often played at parties and the like."
   },
   {
    "id": "qid12141/tqs1/0",
    "ja": "この道具を用いるのは？",
-   "en": ""
+   "en": "What game uses this equipment?"
   },
   {
    "id": "qid12142/data/2",
@@ -2688,7 +2688,7 @@
   {
    "id": "qid12142/tqst/0",
    "ja": "空いたマス目を文字でうめていく、このパズルを何というか。",
-   "en": ""
+   "en": "What's this puzzle of filling empty squares with letters called?"
   },
   {
    "id": "qid12142/tans/0",
@@ -2703,12 +2703,12 @@
   {
    "id": "qid12142/texp/0",
    "ja": "写真のようなパズルを、クロスワードパズルといいます。\nクロスワードパズルは、碁盤のようにひいたマス目の中に、ヒントにしたがって、文字を入れていく遊びです。\nマス目にはヒントから推理して、縦と横のどちらから読んでも意味が通ることばになるように文字を入れていきます。",
-   "en": ""
+   "en": "A puzzle like the one in the photo is called a crossword puzzle.\nIn a crossword, you fill a grid like a Go board with letters following the clues.\nYou work out words from the clues and fill them in so they make sense reading both across and down."
   },
   {
    "id": "qid12142/tex1/0",
    "ja": "クロスワードパズルは、マス目の中にヒントにしたがって文字を入れていきます。",
-   "en": ""
+   "en": "In a crossword, you fill the grid with letters following the clues."
   },
   {
    "id": "qid12142/tqs1/0",
@@ -2723,37 +2723,37 @@
   {
    "id": "qid12143/tqst/0",
    "ja": "三角形や四角形などの７枚の板をつかって、さまざまな形をつくるパズルを何というか。",
-   "en": ""
+   "en": "What's the puzzle of making shapes with seven pieces, like triangles and squares, called?"
   },
   {
    "id": "qid12143/tans/0",
    "ja": "タングラム",
-   "en": ""
+   "en": "Tangram"
   },
   {
    "id": "qid12143/tans/1",
    "ja": "ドミノ",
-   "en": ""
+   "en": "Dominoes"
   },
   {
    "id": "qid12143/tans/2",
    "ja": "魔方陣",
-   "en": ""
+   "en": "Magic square"
   },
   {
    "id": "qid12143/tans/3",
    "ja": "ルーレット",
-   "en": ""
+   "en": "Roulette"
   },
   {
    "id": "qid12143/texp/0",
    "ja": "三角形や四角形などの７枚の板を全部つかって、いろいろな形をつくる図形パズルを、タングラムといいます。\nもともとは中国で生まれ、19世紀前半にヨーロッパに伝わりました。\nいろいろな形の何枚かの板をならべて、ある図形をつくるパズルを「知恵の板」といいますが、タングラムは代表的な「知恵の板」であるといえます。",
-   "en": ""
+   "en": "The shape puzzle of making various figures using all seven pieces, like triangles and squares, is called a tangram.\nIt was born in China and reached Europe in the early 19th century.\nPuzzles of arranging several pieces to make a figure are called \"wisdom boards\" in Japan, and the tangram is the classic example."
   },
   {
    "id": "qid12143/tex1/0",
    "ja": "タングラムは中国で生まれ、19世紀前半にヨーロッパに伝わりました。",
-   "en": ""
+   "en": "The tangram was born in China and reached Europe in the early 19th century."
   },
   {
    "id": "qid12143/tqs1/0",
@@ -2768,7 +2768,7 @@
   {
    "id": "qid12144/tqst/0",
    "ja": "水泳競技には、飛びこむ技術やフォームの美しさをきそう「飛びこみ競技」というものがある。",
-   "en": ""
+   "en": "Swimming has an event called \"diving,\" judged on technique and beauty of form."
   },
   {
    "id": "qid12144/tans/0",
@@ -2778,17 +2778,17 @@
   {
    "id": "qid12144/texp/0",
    "ja": "飛びこみ競技とは、一定の高さに設置された飛びこみ台から空中に舞い、水面に落下して入水するまでの技術やフォームの美しさをきそう水泳競技です。\n競技には、飛び板飛びこみと高飛びこみの２種類があり、オリンピックでは、飛び板飛びこみは３ｍ、高飛びこみは10ｍの高さからおこなわれます。",
-   "en": ""
+   "en": "Diving is a swimming event judged on the technique and beauty of form from leaping off a board at a set height, through the air, into the water.\nThere are two kinds, springboard and platform; at the Olympics, springboard is from 3m and platform from 10m."
   },
   {
    "id": "qid12144/tex1/0",
    "ja": "飛びこみ競技には、飛び板飛びこみと高飛びこみの２種類があります。",
-   "en": ""
+   "en": "Diving has two kinds: springboard and platform."
   },
   {
    "id": "qid12144/tqs1/0",
    "ja": "水泳競技には、飛びこむ技術やフォームの美しさをきそう「飛びこみ競技」というものがある。",
-   "en": ""
+   "en": "Swimming has an event called \"diving,\" judged on technique and beauty of form."
   },
   {
    "id": "qid12145/data/2",
@@ -2798,37 +2798,37 @@
   {
    "id": "qid12145/tqst/0",
    "ja": "ウツボカズラ、モウセンゴケ、ハエトリグサといったら、どんな特徴をもつ植物か。",
-   "en": ""
+   "en": "What do pitcher plants, sundews, and Venus flytraps have in common?"
   },
   {
    "id": "qid12145/tans/0",
    "ja": "昆虫などの小動物をとらえて栄養分とする植物",
-   "en": ""
+   "en": "They catch insects and other small animals for food"
   },
   {
    "id": "qid12145/tans/1",
    "ja": "水中や水面、湿地などで生活する植物",
-   "en": ""
+   "en": "They live in water, on the surface, or in wetlands"
   },
   {
    "id": "qid12145/tans/2",
    "ja": "樹木の幹や露出した岩などの上で生育する植物",
-   "en": ""
+   "en": "They grow on tree trunks or bare rock"
   },
   {
    "id": "qid12145/texp/0",
    "ja": "ウツボカズラ、モウセンゴケ、ハエトリグサは、いずれも昆虫などの小動物をとらえて栄養分とする、食虫植物です。\n<img 1L>食虫植物は、養分の少ないやせた土地に生えていることが多いため、根からは成長に必要な養分を十分にとることができません。\nそのため、小動物をとらえて食べることによって、窒素、リン酸などの足りない養分を補っているのです。\n虫をとらえる方法には、粘着質の液体で獲物をねばりつかせる「鳥もち式」、獲物の動きを感じると葉が急に閉じてはさむ「わな式」、つぼ形の袋に虫を落とす「落とし穴式」などがあります。",
-   "en": ""
+   "en": "Pitcher plants, sundews, and Venus flytraps are all carnivorous plants, catching insects and other small animals for nutrients.\n<img 1L>Carnivorous plants often grow in poor soil, so they can't get enough nutrients through their roots.\nSo they make up for missing nutrients like nitrogen and phosphate by catching and eating small animals.\nWays of catching insects include \"flypaper\" traps with sticky liquid, \"snap\" traps whose leaves close fast when they sense prey, and \"pitfall\" traps that drop insects into a jar-shaped pouch."
   },
   {
    "id": "qid12145/tex1/0",
    "ja": "昆虫などの小動物をとらえて栄養分とする植物を食虫植物といいます。",
-   "en": ""
+   "en": "Plants that catch insects and other small animals for food are called carnivorous plants."
   },
   {
    "id": "qid12145/tqs1/0",
    "ja": "ウツボカズラ、ハエトリグサは、どんな植物？",
-   "en": ""
+   "en": "What are pitcher plants and flytraps?"
   },
   {
    "id": "qid12147/data/2",
@@ -2838,7 +2838,7 @@
   {
    "id": "qid12147/tqst/0",
    "ja": "ネコが瞳の大きさを変えるのは、目に入る光の量を調節するためである。",
-   "en": ""
+   "en": "Cats change the size of their pupils to control how much light enters their eyes."
   },
   {
    "id": "qid12147/tans/0",
@@ -2848,17 +2848,17 @@
   {
    "id": "qid12147/texp/0",
    "ja": "ネコの目は、明るいところでは光が入りすぎないように瞳が細くなり、暗いところではたくさんの光が入るように瞳が大きくなります。\n<img 1L>このような目をもっているため、ネコは、人間が必要とするよりも少ない光で、物を見分けることができます。",
-   "en": ""
+   "en": "In bright places a cat's pupils narrow so too much light doesn't get in, and in the dark they widen to let in lots of light.\n<img 1L>Thanks to these eyes, cats can make things out with less light than people need."
   },
   {
    "id": "qid12147/tex1/0",
    "ja": "ネコの目は、明るい場所では瞳が細くなり、暗い場所では大きくなります。",
-   "en": ""
+   "en": "A cat's pupils narrow in bright places and widen in the dark."
   },
   {
    "id": "qid12147/tqs1/0",
    "ja": "ネコが瞳の大きさを変えるのは、目に入る光の量を調節するためである。",
-   "en": ""
+   "en": "Cats change the size of their pupils to control how much light enters their eyes."
   },
   {
    "id": "qid12148/data/2",
@@ -2868,42 +2868,42 @@
   {
    "id": "qid12148/tqst/0",
    "ja": "次のうち、「メインクーン」はどれか。",
-   "en": ""
+   "en": "Which of these is a \"Maine Coon\"?"
   },
   {
    "id": "qid12148/tans/0",
    "ja": "(メインクーン)",
-   "en": ""
+   "en": "(Maine Coon)"
   },
   {
    "id": "qid12148/tans/1",
    "ja": "(コラット)",
-   "en": ""
+   "en": "(Korat)"
   },
   {
    "id": "qid12148/tans/2",
    "ja": "(スコティッシュフォールド)",
-   "en": ""
+   "en": "(Scottish Fold)"
   },
   {
    "id": "qid12148/tans/3",
    "ja": "(コーニッシュレックス)",
-   "en": ""
+   "en": "(Cornish Rex)"
   },
   {
    "id": "qid12148/texp/0",
    "ja": "メインクーンは、アメリカ原産の大型のネコの品種です。\n<img 1L>成長が遅い品種といわれていますが、雄の中には、体重が８kgになるものもいます。",
-   "en": ""
+   "en": "The Maine Coon is a large cat breed from America.\n<img 1L>It's said to grow slowly, but some males reach 8kg."
   },
   {
    "id": "qid12148/tex1/0",
    "ja": "メインクーンは大型のネコの品種で、雄の中には８kgになるものもいます。",
-   "en": ""
+   "en": "The Maine Coon is a large breed; some males reach 8kg."
   },
   {
    "id": "qid12148/tqs1/0",
    "ja": "「メインクーン」はどれ？",
-   "en": ""
+   "en": "Which is the \"Maine Coon\"?"
   },
   {
    "id": "qid12149/data/2",
@@ -2913,7 +2913,7 @@
   {
    "id": "qid12149/tqst/0",
    "ja": "「三輪そうめん」で知られる桜井市がある県はどこか。",
-   "en": ""
+   "en": "In which prefecture is Sakurai, known for \"Miwa somen\" noodles?"
   },
   {
    "id": "qid12149/tans/0",
@@ -2923,37 +2923,37 @@
   {
    "id": "qid12149/tans/1",
    "ja": "34.4054,135.6020,奈良県",
-   "en": ""
+   "en": "34.4054,135.6020,Nara"
   },
   {
    "id": "qid12149/tans/2",
    "ja": "32.3872,129.4803,長崎県",
-   "en": ""
+   "en": "32.3872,129.4803,Nagasaki"
   },
   {
    "id": "qid12149/tans/3",
    "ja": "34.4325,134.6757,兵庫県",
-   "en": ""
+   "en": "34.4325,134.6757,Hyogo"
   },
   {
    "id": "qid12149/tans/4",
    "ja": "33.9615,133.6551,香川県",
-   "en": ""
+   "en": "33.9615,133.6551,Kagawa"
   },
   {
    "id": "qid12149/texp/0",
    "ja": "「三輪そうめん」の生産地である桜井市は、奈良県の奈良盆地南東端に位置する市です。\nほかにもそうめんの産地としては、「揖保の糸」のたつの市(兵庫県)、「手のべそうめん」の小豆島(香川県)などが有名です。",
-   "en": ""
+   "en": "Sakurai, where \"Miwa somen\" is made, is a city at the southeastern edge of the Nara Basin in Nara Prefecture.\nOther famous somen areas include Tatsuno (Hyogo), home of \"Ibo no Ito,\" and Shodoshima (Kagawa), known for hand-stretched somen."
   },
   {
    "id": "qid12149/tex1/0",
    "ja": "桜井市は、奈良県の奈良盆地南東端に位置する市です。",
-   "en": ""
+   "en": "Sakurai is a city at the southeastern edge of the Nara Basin."
   },
   {
    "id": "qid12149/tqs1/0",
    "ja": "「三輪そうめん」で知られる桜井市がある県は？",
-   "en": ""
+   "en": "Where is Sakurai, home of \"Miwa somen\"?"
   },
   {
    "id": "qid12150/data/2",
@@ -2963,7 +2963,7 @@
   {
    "id": "qid12150/tqst/0",
    "ja": "包丁をはじめとする、刃物の生産高日本一を誇る都市、関市は、どの県にあるか。",
-   "en": ""
+   "en": "In which prefecture is Seki, the city that makes the most knives and other blades in Japan?"
   },
   {
    "id": "qid12150/tans/0",
@@ -2973,37 +2973,37 @@
   {
    "id": "qid12150/tans/1",
    "ja": "<x>37.6182,138.7319,新潟県",
-   "en": ""
+   "en": "<x>37.6182,138.7319,Niigata"
   },
   {
    "id": "qid12150/tans/2",
    "ja": "<x>35.7934,135.9194,福井県",
-   "en": ""
+   "en": "<x>35.7934,135.9194,Fukui"
   },
   {
    "id": "qid12150/tans/3",
    "ja": "<x>36.3772,137.8750,長野県",
-   "en": ""
+   "en": "<x>36.3772,137.8750,Nagano"
   },
   {
    "id": "qid12150/tans/4",
    "ja": "<o>35.2606,136.4358,岐阜県",
-   "en": ""
+   "en": "<o>35.2606,136.4358,Gifu"
   },
   {
    "id": "qid12150/texp/0",
    "ja": "刃物類の生産高日本一を誇る関市は、岐阜県中南部に位置する市です。\n関市における刃物の歴史は鎌倉時代の刀鍛冶にまでさかのぼります。\n江戸時代には刀鍛冶から生活用刃物や農具の生産への移りかわりがみられ、明治時代以降は包丁、ポケットナイフ、かみそり、はさみ、つめ切りなどの生産へとかわりました。",
-   "en": ""
+   "en": "Seki, Japan's top producer of blades, is a city in south-central Gifu Prefecture.\nIts history of blades goes back to the swordsmiths of the Kamakura period.\nIn the Edo period it shifted from swords to everyday blades and farm tools, and from the Meiji era on to kitchen knives, pocket knives, razors, scissors, nail clippers, and more."
   },
   {
    "id": "qid12150/tex1/0",
    "ja": "岐阜県関市における刃物の歴史は、鎌倉時代の刀鍛冶にまでさかのぼります。",
-   "en": ""
+   "en": "Seki's history of blades goes back to Kamakura-period swordsmiths."
   },
   {
    "id": "qid12150/tqs1/0",
    "ja": "刃物の生産高日本一を誇る関市があるのは？",
-   "en": ""
+   "en": "Where is Seki, Japan's top blade maker?"
   },
   {
    "id": "qid12151/data/2",
@@ -3013,7 +3013,7 @@
   {
    "id": "qid12151/tqst/0",
    "ja": "人が肺に出し入れできる、空気の最大の容量を何というか。",
-   "en": ""
+   "en": "What's the most air a person can move in and out of the lungs called?"
   },
   {
    "id": "qid12151/tans/0",
@@ -3028,17 +3028,17 @@
   {
    "id": "qid12151/texp/0",
    "ja": "肺に出し入れできる空気の最大の容量を、肺活量といいます。\n深く吸いこんだ息を最後まではきだして、その空気の容積によって測定されます。\n年齢、性別、体格によってことなりますが、一般に、スポーツなどで運動量が多い人は、肺活量も大きくなります。\nまた、30歳をすぎると下降線をたどり、呼吸器系の病気にかかった場合も減少します。",
-   "en": ""
+   "en": "The most air you can move in and out of your lungs is called vital capacity.\nIt's measured by the volume of air you breathe out completely after a deep breath in.\nIt varies with age, sex, and build, but people who exercise a lot, as in sports, generally have a larger vital capacity.\nIt declines after age 30 and also drops with respiratory illness."
   },
   {
    "id": "qid12151/tex1/0",
    "ja": "肺活量は、深く吸いこんだ息を最後まではきだし、その空気の容積を測定します。",
-   "en": ""
+   "en": "Vital capacity measures the air breathed out fully after a deep breath in."
   },
   {
    "id": "qid12151/tqs1/0",
    "ja": "肺に出し入れできる、空気の最大容量は？",
-   "en": ""
+   "en": "What's the lungs' maximum air volume?"
   },
   {
    "id": "qid12152/data/2",
@@ -3048,82 +3048,82 @@
   {
    "id": "qid12152/tqst/0",
    "ja": "次の中から、脂溶性ビタミンを<red>４つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>4</red> fat-soluble vitamins."
   },
   {
    "id": "qid12152/tans/0",
    "ja": "<o>ビタミンＡ",
-   "en": ""
+   "en": "<o>Vitamin A"
   },
   {
    "id": "qid12152/tans/1",
    "ja": "<o>ビタミンＤ",
-   "en": ""
+   "en": "<o>Vitamin D"
   },
   {
    "id": "qid12152/tans/2",
    "ja": "<o>ビタミンＥ",
-   "en": ""
+   "en": "<o>Vitamin E"
   },
   {
    "id": "qid12152/tans/3",
    "ja": "<o>ビタミンＫ",
-   "en": ""
+   "en": "<o>Vitamin K"
   },
   {
    "id": "qid12152/tans/4",
    "ja": "<x>ビタミンＢ<sub>1</sub>",
-   "en": ""
+   "en": "<x>Vitamin B<sub>1</sub>"
   },
   {
    "id": "qid12152/tans/5",
    "ja": "<x>ビタミンＢ<sub>2</sub>",
-   "en": ""
+   "en": "<x>Vitamin B<sub>2</sub>"
   },
   {
    "id": "qid12152/tans/6",
    "ja": "<x>ビタミンＢ<sub>6</sub>",
-   "en": ""
+   "en": "<x>Vitamin B<sub>6</sub>"
   },
   {
    "id": "qid12152/tans/7",
    "ja": "<x>ビタミンＢ<sub>12</sub>",
-   "en": ""
+   "en": "<x>Vitamin B<sub>12</sub>"
   },
   {
    "id": "qid12152/tans/8",
    "ja": "<x>ビタミンＣ",
-   "en": ""
+   "en": "<x>Vitamin C"
   },
   {
    "id": "qid12152/tans/9",
    "ja": "<x>ナイアシン",
-   "en": ""
+   "en": "<x>Niacin"
   },
   {
    "id": "qid12152/tans/10",
    "ja": "<x>パントテン酸",
-   "en": ""
+   "en": "<x>Pantothenic<br>acid"
   },
   {
    "id": "qid12152/tans/11",
    "ja": "<x>葉酸",
-   "en": ""
+   "en": "<x>Folic acid"
   },
   {
    "id": "qid12152/texp/0",
    "ja": "ビタミンは、水にとけやすい「水溶性ビタミン」と、水にとけず脂肪質のものにとけこみやすい「脂溶性ビタミン」に分けられます。\n水溶性ビタミンには、ビタミンＢ<sub>12</sub>、Ｃなどが、脂溶性ビタミンにはビタミンＡ、Ｄ、Ｅ、Ｋがあります。\nそれぞれのビタミンをふくむ代表的な食品は、以下のとおりです。\n\nビタミンＢ<sub>12</sub>…卵黄、魚肉など。\nビタミンＣ…かんきつ類、緑黄色野菜、緑茶など。\nビタミンＡ…動物の肝臓など(体内でビタミンＡにかえられるカロテンという物質は、ニンジンやトマトなどに多くふくまれます)。\nビタミンＤ…バター、肝油、卵黄など。\nビタミンＥ…コムギはい芽、綿実油など。\nビタミンＫ…緑黄色野菜、海藻など。",
-   "en": ""
+   "en": "Vitamins are divided into \"water-soluble vitamins,\" which dissolve easily in water, and \"fat-soluble vitamins,\" which don't dissolve in water but do in fats.\nWater-soluble ones include vitamins B<sub>12</sub> and C; the fat-soluble ones are A, D, E, and K.\nTypical foods with each vitamin are:\n\nB<sub>12</sub>: egg yolk, fish.\nC: citrus, green and yellow vegetables, green tea.\nA: animal liver (carotene, which the body turns into vitamin A, is plentiful in carrots and tomatoes).\nD: butter, cod liver oil, egg yolk.\nE: wheat germ, cottonseed oil.\nK: green and yellow vegetables, seaweed."
   },
   {
    "id": "qid12152/tex1/0",
    "ja": "脂溶性ビタミンは、脂肪質のものにとけこみやすいビタミンです。",
-   "en": ""
+   "en": "Fat-soluble vitamins dissolve easily in fats."
   },
   {
    "id": "qid12152/tqs1/0",
    "ja": "脂溶性ビタミンはどれ？",
-   "en": ""
+   "en": "Which are fat-soluble vitamins?"
   },
   {
    "id": "qid12153/data/2",
@@ -3133,82 +3133,82 @@
   {
    "id": "qid12153/tqst/0",
    "ja": "次の中から、「血液型」の分類方式を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> systems for classifying \"blood types.\""
   },
   {
    "id": "qid12153/tans/0",
    "ja": "<o>ABO式",
-   "en": ""
+   "en": "<o>ABO"
   },
   {
    "id": "qid12153/tans/1",
    "ja": "<o>Rh式",
-   "en": ""
+   "en": "<o>Rh"
   },
   {
    "id": "qid12153/tans/2",
    "ja": "<o>MN式",
-   "en": ""
+   "en": "<o>MN"
   },
   {
    "id": "qid12153/tans/3",
    "ja": "<x>コスタリカ方式",
-   "en": ""
+   "en": "<x>Costa Rica<br>method"
   },
   {
    "id": "qid12153/tans/4",
    "ja": "<x>かんばん方式",
-   "en": ""
+   "en": "<x>Kanban"
   },
   {
    "id": "qid12153/tans/5",
    "ja": "<x>ソナタ形式",
-   "en": ""
+   "en": "<x>Sonata form"
   },
   {
    "id": "qid12153/tans/6",
    "ja": "<x>ドント方式",
-   "en": ""
+   "en": "<x>D'Hondt"
   },
   {
    "id": "qid12153/tans/7",
    "ja": "<x>ニュートン式",
-   "en": ""
+   "en": "<x>Newtonian"
   },
   {
    "id": "qid12153/tans/8",
    "ja": "<x>ハワイ式",
-   "en": ""
+   "en": "<x>Hawaiian"
   },
   {
    "id": "qid12153/tans/9",
    "ja": "<x>ヘボン式",
-   "en": ""
+   "en": "<x>Hepburn"
   },
   {
    "id": "qid12153/tans/10",
    "ja": "<x>リアス式",
-   "en": ""
+   "en": "<x>Ria"
   },
   {
    "id": "qid12153/tans/11",
    "ja": "<x>ロータリー式",
-   "en": ""
+   "en": "<x>Rotary"
   },
   {
    "id": "qid12153/texp/0",
    "ja": "血液型の分類方式には、代表的なABO式とRh式のほかに、MN式、ルイス式、Ｐ式などがあります。\nその人の血液型にあわない血液を輸血すると、血液がかたまってしまうため、輸血する際には、血液型がとても重要になります。\nABO式では血液型が同じでも、Rh式などほかの血液型がことなっていると輸血できない場合があるので、輸血するときは慎重に血液型を調べる必要があります。",
-   "en": ""
+   "en": "Besides the main ABO and Rh systems, blood types are also classified by the MN, Lewis, P, and other systems.\nTransfusing blood that doesn't match a person's type makes it clot, so blood type is very important for transfusions.\nEven with the same ABO type, a transfusion may not be possible if another type like Rh differs, so blood types must be checked carefully."
   },
   {
    "id": "qid12153/tex1/0",
    "ja": "血液型の分類方式には、ABO式とRh式のほか、MN式、ルイス式などがあります。",
-   "en": ""
+   "en": "Besides ABO and Rh, blood types are classified by MN, Lewis, and more."
   },
   {
    "id": "qid12153/tqs1/0",
    "ja": "「血液型」の分類方式にあるのはどれ？",
-   "en": ""
+   "en": "Which are \"blood type\" systems?"
   },
   {
    "id": "qid12154/data/2",
@@ -3218,62 +3218,62 @@
   {
    "id": "qid12154/tqst/0",
    "ja": "次にあげる元素のうち、元素記号がアルファベット１文字であらわされるものを、<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> elements whose symbols are a single letter."
   },
   {
    "id": "qid12154/tans/0",
    "ja": "<o>水素",
-   "en": ""
+   "en": "<o>Hydrogen"
   },
   {
    "id": "qid12154/tans/1",
    "ja": "<o>酸素",
-   "en": ""
+   "en": "<o>Oxygen"
   },
   {
    "id": "qid12154/tans/2",
    "ja": "<o>炭素",
-   "en": ""
+   "en": "<o>Carbon"
   },
   {
    "id": "qid12154/tans/3",
    "ja": "<x>カルシウム",
-   "en": ""
+   "en": "<x>Calcium"
   },
   {
    "id": "qid12154/tans/4",
    "ja": "<x>マンガン",
-   "en": ""
+   "en": "<x>Manganese"
   },
   {
    "id": "qid12154/tans/5",
    "ja": "<x>ナトリウム",
-   "en": ""
+   "en": "<x>Sodium"
   },
   {
    "id": "qid12154/tans/6",
    "ja": "<x>塩素",
-   "en": ""
+   "en": "<x>Chlorine"
   },
   {
    "id": "qid12154/tans/7",
    "ja": "<x>水銀",
-   "en": ""
+   "en": "<x>Mercury"
   },
   {
    "id": "qid12154/tans/8",
    "ja": "<x>バリウム",
-   "en": ""
+   "en": "<x>Barium"
   },
   {
    "id": "qid12154/tans/9",
    "ja": "<x>鉄",
-   "en": ""
+   "en": "<x>Iron"
   },
   {
    "id": "qid12154/tans/10",
    "ja": "<x>銅",
-   "en": ""
+   "en": "<x>Copper"
   },
   {
    "id": "qid12154/tans/11",
@@ -3283,17 +3283,17 @@
   {
    "id": "qid12154/texp/0",
    "ja": "選択肢の12の元素のうち、元素記号がアルファベット１文字であらわされるのは、水素(Ｈ)、酸素(Ｏ)、炭素(Ｃ)です。\n2007年１月現在117種の元素が知られていますが、そのうち自然界に安定して存在するのは83種で、ほかは天然の放射性元素か人工的につくられた放射性元素です。",
-   "en": ""
+   "en": "Of the 12 elements listed, the ones with one-letter symbols are hydrogen (H), oxygen (O), and carbon (C).\nAs of January 2007, 117 elements are known; 83 exist stably in nature, and the rest are natural or man-made radioactive elements."
   },
   {
    "id": "qid12154/tex1/0",
    "ja": "水素はＨ、酸素はＯ、炭素はＣであらわされます。",
-   "en": ""
+   "en": "Hydrogen is H, oxygen is O, and carbon is C."
   },
   {
    "id": "qid12154/tqs1/0",
    "ja": "アルファベット１文字であらわされる元素記号はどれ？",
-   "en": ""
+   "en": "Which have one-letter symbols?"
   },
   {
    "id": "qid12155/data/2",
@@ -3303,42 +3303,42 @@
   {
    "id": "qid12155/tqst/0",
    "ja": "毎年１月におこなわれる「山焼き」が有名な、奈良県の山を何というか。",
-   "en": ""
+   "en": "Which mountain in Nara is famous for the \"Yamayaki\" grass burning held every January?"
   },
   {
    "id": "qid12155/tans/0",
    "ja": "若草山",
-   "en": ""
+   "en": "Mt. Wakakusa"
   },
   {
    "id": "qid12155/tans/1",
    "ja": "金剛山",
-   "en": ""
+   "en": "Mt. Kongo"
   },
   {
    "id": "qid12155/tans/2",
    "ja": "吉野山",
-   "en": ""
+   "en": "Mt. Yoshino"
   },
   {
    "id": "qid12155/tans/3",
    "ja": "三輪山",
-   "en": ""
+   "en": "Mt. Miwa"
   },
   {
    "id": "qid12155/texp/0",
    "ja": "奈良市を代表する有名な年中行事「山焼き」は、１月に市街地東部の若草山でおこなわれます。\n若草山は奈良公園の一部で、山全体が芝におおわれ、頂上からは周囲にある奈良盆地や笠置山地、吉野連山などをみわたすことができます。\nまた、山の形が３重になっているため、三笠山とよばれることもあります。",
-   "en": ""
+   "en": "Yamayaki, a famous annual event in Nara, is held in January on Mt. Wakakusa east of the city center.\nMt. Wakakusa is part of Nara Park; it's covered in grass, and from the top you can see the Nara Basin, the Kasagi Mountains, the Yoshino range, and more.\nBecause it's shaped in three tiers, it's also called Mt. Mikasa."
   },
   {
    "id": "qid12155/tex1/0",
    "ja": "若草山は奈良公園の一部で、三笠山とよばれることもあります。",
-   "en": ""
+   "en": "Mt. Wakakusa is part of Nara Park and is also called Mt. Mikasa."
   },
   {
    "id": "qid12155/tqs1/0",
    "ja": "毎年１月に「山焼き」がおこなわれる山は？",
-   "en": ""
+   "en": "Which mountain has \"Yamayaki\" every January?"
   },
   {
    "id": "qid12156/data/2",
@@ -3348,7 +3348,7 @@
   {
    "id": "qid12156/tqst/0",
    "ja": "「司書」といったら、どんな施設ではたらく職員のことか。",
-   "en": ""
+   "en": "Where does a \"librarian\" work?"
   },
   {
    "id": "qid12156/tans/0",
@@ -3358,32 +3358,32 @@
   {
    "id": "qid12156/tans/1",
    "ja": "税務署",
-   "en": ""
+   "en": "Tax office"
   },
   {
    "id": "qid12156/tans/2",
    "ja": "警察署",
-   "en": ""
+   "en": "Police station"
   },
   {
    "id": "qid12156/tans/3",
    "ja": "保健所",
-   "en": ""
+   "en": "Health center"
   },
   {
    "id": "qid12156/texp/0",
    "ja": "司書とは、図書館の本の保存や整理、利用者に対する閲覧や貸し出し、レファレンス(本を探したり、相談にのる業務)などのサービスをする職員のことです。\n司書になるためには、図書館学の講習を受けて、資格をとる必要があります。",
-   "en": ""
+   "en": "A librarian keeps and organizes a library's books and provides services like reading, lending, and reference (helping find books and answering questions).\nTo become one in Japan, you take library science courses and get qualified."
   },
   {
    "id": "qid12156/tex1/0",
    "ja": "司書は、図書館の本の整理、貸し出しなどのサービスをおこないます。",
-   "en": ""
+   "en": "Librarians organize and lend out library books."
   },
   {
    "id": "qid12156/tqs1/0",
    "ja": "「司書」はどんな施設の職員？",
-   "en": ""
+   "en": "Where does a \"librarian\" work?"
   },
   {
    "id": "qid12157/data/2",
@@ -3393,42 +3393,42 @@
   {
    "id": "qid12157/tqst/0",
    "ja": "シャンプーや毛のカットなど、ペットの手入れを専門にする職業を何というか。",
-   "en": ""
+   "en": "What's the job of specializing in pet grooming, like shampooing and cutting fur, called?"
   },
   {
    "id": "qid12157/tans/0",
    "ja": "トリマー",
-   "en": ""
+   "en": "Trimmer"
   },
   {
    "id": "qid12157/tans/1",
    "ja": "ブリーダー",
-   "en": ""
+   "en": "Breeder"
   },
   {
    "id": "qid12157/tans/2",
    "ja": "パピーウォーカー",
-   "en": ""
+   "en": "Puppy walker"
   },
   {
    "id": "qid12157/tans/3",
    "ja": "トレーナー",
-   "en": ""
+   "en": "Trainer"
   },
   {
    "id": "qid12157/texp/0",
    "ja": "ペットとして飼育されているイヌやネコの、シャンプーやブラッシング、毛のカットなどの手入れを専門にする職業の人のことを、トリマー(またはグルーマー)といいます。\n日本では、民間の団体の認定資格があり、この資格をとるために必要な技術や知識を身につけるための専門学校もあります。",
-   "en": ""
+   "en": "A person whose job is grooming pet dogs and cats, like shampooing, brushing, and cutting their fur, is called a trimmer (or groomer).\nIn Japan there are certifications from private groups, and vocational schools teach the skills and knowledge needed to get them."
   },
   {
    "id": "qid12157/tex1/0",
    "ja": "トリマーは、日本では民間の団体の認定資格があります。",
-   "en": ""
+   "en": "In Japan, trimmers can get certified by private groups."
   },
   {
    "id": "qid12157/tqs1/0",
    "ja": "ペットの手入れの専門家は？",
-   "en": ""
+   "en": "What's a pet-grooming expert called?"
   },
   {
    "id": "qid12158/data/2",
@@ -3438,82 +3438,82 @@
   {
    "id": "qid12158/tqst/0",
    "ja": "次の中から、司法試験に合格しなければなれない職業を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> jobs you can't do in Japan without passing the bar exam."
   },
   {
    "id": "qid12158/tans/0",
    "ja": "<o><size 140%>裁判官</size>",
-   "en": ""
+   "en": "<o><size 120%>Judge</size>"
   },
   {
    "id": "qid12158/tans/1",
    "ja": "<o><size 140%>検察官</size>",
-   "en": ""
+   "en": "<o><size 120%>Prosecutor</size>"
   },
   {
    "id": "qid12158/tans/2",
    "ja": "<o><size 140%>弁護士</size>",
-   "en": ""
+   "en": "<o><size 120%>Lawyer</size>"
   },
   {
    "id": "qid12158/tans/3",
    "ja": "<x><size 110%>公認会計士</size>",
-   "en": ""
+   "en": "<x>Accountant"
   },
   {
    "id": "qid12158/tans/4",
    "ja": "<x><size 140%>看護師</size>",
-   "en": ""
+   "en": "<x><size 120%>Nurse</size>"
   },
   {
    "id": "qid12158/tans/5",
    "ja": "<x><size 110%>気象予報士</size>",
-   "en": ""
+   "en": "<x>Weather<br>forecaster"
   },
   {
    "id": "qid12158/tans/6",
    "ja": "<x><size 130%>司法書士</size>",
-   "en": ""
+   "en": "<x>Judicial<br>scrivener"
   },
   {
    "id": "qid12158/tans/7",
    "ja": "<x><size 140%>税理士</size>",
-   "en": ""
+   "en": "<x>Tax<br>accountant"
   },
   {
    "id": "qid12158/tans/8",
    "ja": "<x><size 140%>通関士</size>",
-   "en": ""
+   "en": "<x>Customs<br>broker"
   },
   {
    "id": "qid12158/tans/9",
    "ja": "<x><size 140%>保育士</size>",
-   "en": ""
+   "en": "<x>Childcare<br>worker"
   },
   {
    "id": "qid12158/tans/10",
    "ja": "<x><size 140%>理容師</size>",
-   "en": ""
+   "en": "<x><size 120%>Barber</size>"
   },
   {
    "id": "qid12158/tans/11",
    "ja": "<x><size 110%>社会福祉士</size>",
-   "en": ""
+   "en": "<x>Social worker"
   },
   {
    "id": "qid12158/texp/0",
    "ja": "司法試験の合格が必要とされるのは、裁判官、検察官、弁護士です。これらを一般に法曹といいます。\n司法試験は難関とされる国家試験で、合格者は司法修習生となります。そして、司法修習生として学んだのち、卒業試験にあたる司法修習生考試に合格した者のみが、原則として法曹となることができます。",
-   "en": ""
+   "en": "Passing the bar exam is required for judges, prosecutors, and lawyers, together called the legal profession.\nThe bar exam is a tough national exam, and those who pass become legal apprentices. After training, only those who pass the final apprentice exam can, as a rule, enter the legal profession."
   },
   {
    "id": "qid12158/tex1/0",
    "ja": "裁判官、検察官、弁護士になるには司法試験の合格が必要です。",
-   "en": ""
+   "en": "Judges, prosecutors, and lawyers must pass the bar exam."
   },
   {
    "id": "qid12158/tqs1/0",
    "ja": "司法試験に合格しなければなれないのは？",
-   "en": ""
+   "en": "Which need the bar exam?"
   },
   {
    "id": "qid12159/data/2",
@@ -3523,7 +3523,7 @@
   {
    "id": "qid12159/tqst/0",
    "ja": "建築現場作業への従事を２年間つづければ、「建築士」の資格を得ることができる。",
-   "en": ""
+   "en": "In Japan, working on construction sites for 2 years qualifies you as an \"architect.\""
   },
   {
    "id": "qid12159/tans/0",
@@ -3533,17 +3533,17 @@
   {
    "id": "qid12159/texp/0",
    "ja": "建築士の資格には、一級建築士と二級建築士、そして木造建築士がありますが、いずれも国家資格であり、建築士法に定められた資格試験に合格しなければなりません。\n建築士とは、家やビルなどの建築物を設計したり、設計図通りに工事が進められているかを監督・管理する資格をもっている人です。\n建築士の仕事は、建物をつくるうえでたいせつな業務であり、建築技術者にとってなくてはならない資格です。\nまた、地震の多い日本では、設計や施工が建物の安全性に直接かかわるため、建築士の役割と責任は大きいといえるでしょう。",
-   "en": ""
+   "en": "Japan's architect licenses are first-class, second-class, and wooden-structure architect; all are national licenses requiring you to pass the exam set by the Architects Act.\nAn architect is someone licensed to design buildings like houses and offices and to supervise that construction follows the plans.\nIt's key work in making buildings and an essential license for building engineers.\nIn earthquake-prone Japan, design and construction bear directly on a building's safety, so the architect's role and responsibility are great."
   },
   {
    "id": "qid12159/tex1/0",
    "ja": "建築士は国家資格なので、資格試験に合格しなければ資格を得ることはできません。",
-   "en": ""
+   "en": "Architect is a national license, so you must pass the exam to get it."
   },
   {
    "id": "qid12159/tqs1/0",
    "ja": "建築現場作業への従事を２年間つづければ、「建築士」の資格を得ることができる。",
-   "en": ""
+   "en": "In Japan, working on construction sites for 2 years qualifies you as an \"architect.\""
   },
   {
    "id": "qid12160/data/2",
@@ -3553,7 +3553,7 @@
   {
    "id": "qid12160/tqst/0",
    "ja": "日本の国土の測量と、地図の作成をおこなう、国土交通省に属する国の機関を何というか。",
-   "en": ""
+   "en": "What's the national agency under the Ministry of Land, Infrastructure and Transport that surveys Japan and makes its maps?"
   },
   {
    "id": "qid12160/tans/0",
@@ -3568,17 +3568,17 @@
   {
    "id": "qid12160/texp/0",
    "ja": "日本の国土の測量と、基本となる地図の作成などをおこなう国の機関を、国土地理院といいます。\n国土交通省に属し、本院が茨城県つくば市の筑波研究学園都市におかれています。\n国土地理院でつくられる代表的な市販の地図には、地形図や地勢図、土地利用図、湖沼図などがあります。",
-   "en": ""
+   "en": "The national agency that surveys Japan and makes its basic maps is the Geospatial Information Authority of Japan.\nIt's under the Ministry of Land, Infrastructure and Transport, with headquarters in Tsukuba Science City, Ibaraki.\nTypical maps it sells include topographic maps, regional maps, land use maps, and lake maps."
   },
   {
    "id": "qid12160/tex1/0",
    "ja": "国土地理院でつくられる市販の地図には、地形図や地勢図などがあります。",
-   "en": ""
+   "en": "Its maps on sale include topographic and regional maps."
   },
   {
    "id": "qid12160/tqs1/0",
    "ja": "国土の測量、地図の作成をおこなう国の機関は？",
-   "en": ""
+   "en": "What agency surveys and maps Japan?"
   },
   {
    "id": "qid12161/data/2",
@@ -3588,42 +3588,42 @@
   {
    "id": "qid12161/tqst/0",
    "ja": "国や地方公共団体が、重要な問題を決める前に、関係者や専門家から意見を聞き、決定の参考とする会合を何というか。",
-   "en": ""
+   "en": "What's a meeting where the government hears from stakeholders and experts before deciding an important issue called?"
   },
   {
    "id": "qid12161/tans/0",
    "ja": "公聴会",
-   "en": ""
+   "en": "Public hearing"
   },
   {
    "id": "qid12161/tans/1",
    "ja": "緊急集会",
-   "en": ""
+   "en": "Emergency session"
   },
   {
    "id": "qid12161/tans/2",
    "ja": "常任委員会",
-   "en": ""
+   "en": "Standing committee"
   },
   {
    "id": "qid12161/tans/3",
    "ja": "両院協議会",
-   "en": ""
+   "en": "Joint committee"
   },
   {
    "id": "qid12161/texp/0",
    "ja": "国や地方公共団体が重要な問題を決める前に、関係者や学者、専門家などをよび、意見を聞いて決定や実行の参考にする会合を、公聴会といいます。\nとくに、国会の衆議院や参議院の委員会では、予算と重要法案について、かならず公聴会を開くことが決められています。",
-   "en": ""
+   "en": "A meeting where the national or local government invites stakeholders, scholars, and experts before deciding an important issue, hearing their views to guide decisions and actions, is called a public hearing.\nCommittees of the Diet's House of Representatives and House of Councillors must hold public hearings on the budget and key bills."
   },
   {
    "id": "qid12161/tex1/0",
    "ja": "国会の委員会では、予算と重要法案について、かならず公聴会を開きます。",
-   "en": ""
+   "en": "Diet committees must hold public hearings on the budget and key bills."
   },
   {
    "id": "qid12161/tqs1/0",
    "ja": "重要な問題を決める前に、専門家などの意見を聞く会合は？",
-   "en": ""
+   "en": "What meeting hears experts before a decision?"
   },
   {
    "id": "qid12162/data/2",
@@ -3633,7 +3633,7 @@
   {
    "id": "qid12162/tqst/0",
    "ja": "「ポークカツレツ」とは、豚肉のステーキのことである。",
-   "en": ""
+   "en": "A \"pork cutlet\" is a pork steak."
   },
   {
    "id": "qid12162/tans/0",
@@ -3643,17 +3643,17 @@
   {
    "id": "qid12162/texp/0",
    "ja": "ポークカツレツともよばれる料理、それはとんカツです。\n<img 1L>そもそもカツレツは、英語のカットレットがなまったもので、本来は、肉をバターで焼くか肉と同じ脂(豚肉ならラード)であげる料理のことです。\nとんカツは、明治時代に洋食屋が西洋のカツレツをもとに、日本人の口に合うようにくふうして、現在のようになったのです。",
-   "en": ""
+   "en": "The dish also called pork cutlet is tonkatsu.\n<img 1L>The Japanese \"katsuretsu\" comes from the English \"cutlet,\" originally meat fried in butter or in its own fat (lard, for pork).\nTonkatsu took its present form in the Meiji era, when Western-style restaurants adapted the Western cutlet to Japanese tastes."
   },
   {
    "id": "qid12162/tex1/0",
    "ja": "「ポークカツレツ」は「とんカツ」のことです。",
-   "en": ""
+   "en": "A \"pork cutlet\" is \"tonkatsu.\""
   },
   {
    "id": "qid12162/tqs1/0",
    "ja": "「ポークカツレツ」とは、豚肉のステーキのことである。",
-   "en": ""
+   "en": "A \"pork cutlet\" is a pork steak."
   },
   {
    "id": "qid12163/data/2",
@@ -3663,42 +3663,42 @@
   {
    "id": "qid12163/tqst/0",
    "ja": "次のうち、西洋料理の「ハッシュドビーフ」をもとにして考えだされたといわれるのはどれか。",
-   "en": ""
+   "en": "Which of these is said to have been created based on the Western dish \"hashed beef\"?"
   },
   {
    "id": "qid12163/tans/0",
    "ja": "ハヤシライス",
-   "en": ""
+   "en": "Hayashi rice"
   },
   {
    "id": "qid12163/tans/1",
    "ja": "ビーフシチュー",
-   "en": ""
+   "en": "Beef stew"
   },
   {
    "id": "qid12163/tans/2",
    "ja": "ビーフカレー",
-   "en": ""
+   "en": "Beef curry"
   },
   {
    "id": "qid12163/tans/3",
    "ja": "ハンバーグ",
-   "en": ""
+   "en": "Hamburg steak"
   },
   {
    "id": "qid12163/texp/0",
    "ja": "西洋料理のハッシュドビーフをもとにして、日本で独自に発展したといわれる料理、それはハヤシライスです。\n<img 1L>日本で考えだされた西洋風の料理で、牛肉の薄切りとタマネギをじっくりいため、ブラウンソースやドミグラスソースを加えて煮こみ、それをご飯にかけたものです。\n明治時代に考えだされたといわれています。",
-   "en": ""
+   "en": "The dish said to have grown in Japan from Western hashed beef is hayashi rice.\n<img 1L>A Western-style dish created in Japan, it's thin-sliced beef and onion slowly fried, simmered with brown or demi-glace sauce, and poured over rice.\nIt's said to have been created in the Meiji era."
   },
   {
    "id": "qid12163/tex1/0",
    "ja": "ハヤシライスは、日本で独自に発展した西洋風の料理です。",
-   "en": ""
+   "en": "Hayashi rice is a Western-style dish that grew up in Japan."
   },
   {
    "id": "qid12163/tqs1/0",
    "ja": "「ハッシュドビーフ」がもととなっているとされるのは？",
-   "en": ""
+   "en": "What's based on \"hashed beef\"?"
   },
   {
    "id": "qid12164/data/2",
@@ -3708,7 +3708,7 @@
   {
    "id": "qid12164/tqst/0",
    "ja": "味つけしたひき肉をゆでたキャベツで包み煮こんだ、この西洋料理を何というか。",
-   "en": ""
+   "en": "What's this Western dish of seasoned ground meat wrapped in boiled cabbage and simmered called?"
   },
   {
    "id": "qid12164/tans/0",
@@ -3723,17 +3723,17 @@
   {
    "id": "qid12164/texp/0",
    "ja": "写真の料理は、ロールキャベツです。\nロールキャベツは、味つけしたひき肉をゆでたキャベツで包み、それを煮こんだ西洋料理です。\nその原型は、キャベツを丸ごとゆで、葉のあいだに味つけしたひき肉をはさんで、スープで煮こんだフランスの家庭料理、シューファルシといわれています。\n煮こむ際には、ブイヨンやホワイトソース、トマトソースなどが多くつかわれます。",
-   "en": ""
+   "en": "The dish in the photo is cabbage rolls.\nCabbage rolls are a Western dish of seasoned ground meat wrapped in boiled cabbage and simmered.\nThey're said to come from chou farci, a French home dish of a whole boiled cabbage with seasoned meat between its leaves, simmered in soup.\nThey're often simmered in bouillon, white sauce, or tomato sauce."
   },
   {
    "id": "qid12164/tex1/0",
    "ja": "ロールキャベツの原型は、フランスの家庭料理にあるといわれています。",
-   "en": ""
+   "en": "Cabbage rolls are said to come from a French home dish."
   },
   {
    "id": "qid12164/tqs1/0",
    "ja": "ひき肉をキャベツで包み煮こんだ写真の料理は？",
-   "en": ""
+   "en": "What's this cabbage-wrapped dish?"
   },
   {
    "id": "qid12165/data/2",
@@ -3743,82 +3743,82 @@
   {
    "id": "qid12165/tqst/0",
    "ja": "「ビーフステーキ」の焼き加減の呼び名にあるものはどれか。\n次の中から、<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> words used for how done a \"beef steak\" is."
   },
   {
    "id": "qid12165/tans/0",
    "ja": "<o>レア",
-   "en": ""
+   "en": "<o>Rare"
   },
   {
    "id": "qid12165/tans/1",
    "ja": "<o>ミディアム",
-   "en": ""
+   "en": "<o>Medium"
   },
   {
    "id": "qid12165/tans/2",
    "ja": "<o>ウェルダン",
-   "en": ""
+   "en": "<o>Well-done"
   },
   {
    "id": "qid12165/tans/3",
    "ja": "<x>ペスカトーレ",
-   "en": ""
+   "en": "<x>Pescatore"
   },
   {
    "id": "qid12165/tans/4",
    "ja": "<x>ヴィンテージ",
-   "en": ""
+   "en": "<x>Vintage"
   },
   {
    "id": "qid12165/tans/5",
    "ja": "<x>スコッタータ",
-   "en": ""
+   "en": "<x>Scottata"
   },
   {
    "id": "qid12165/tans/6",
    "ja": "<x>モルト",
-   "en": ""
+   "en": "<x>Malt"
   },
   {
    "id": "qid12165/tans/7",
    "ja": "<x>グレーン",
-   "en": ""
+   "en": "<x>Grain"
   },
   {
    "id": "qid12165/tans/8",
    "ja": "<x>エール",
-   "en": ""
+   "en": "<x>Ale"
   },
   {
    "id": "qid12165/tans/9",
    "ja": "<x>ラガー",
-   "en": ""
+   "en": "<x>Lager"
   },
   {
    "id": "qid12165/tans/10",
    "ja": "<x>ボロネーゼ",
-   "en": ""
+   "en": "<x>Bolognese"
   },
   {
    "id": "qid12165/tans/11",
    "ja": "<x>ヴォンゴレ",
-   "en": ""
+   "en": "<x>Vongole"
   },
   {
    "id": "qid12165/texp/0",
    "ja": "ビーフステーキの焼き方は、焼き加減の少ない順に、レア、ミディアムレア、ミディアム、ウェルダンとよばれます。\nちなみに、豚肉を使用したステーキはポークステーキ、子羊肉はラムステーキといいます。\nひき肉をつかったハンバーグステーキ、厚切りのハムを焼くハムステーキ、サケの切り身を焼くサーモンステーキなどもステーキの一種です。",
-   "en": ""
+   "en": "From least to most cooked, beef steak doneness is called rare, medium-rare, medium, and well-done.\nA steak of pork is a pork steak, and of young lamb a lamb steak.\nHamburg steak of ground meat, ham steak of thick-sliced ham, and salmon steak of grilled salmon fillet are also kinds of steak."
   },
   {
    "id": "qid12165/tex1/0",
    "ja": "焼き加減の少ない順に、レア、ミディアムレア、ミディアム、ウェルダンとよばれます。",
-   "en": ""
+   "en": "From least to most cooked: rare, medium-rare, medium, well-done."
   },
   {
    "id": "qid12165/tqs1/0",
    "ja": "「ビーフステーキ」の焼き加減にあるのはどれ？",
-   "en": ""
+   "en": "Which are \"beef steak\" doneness terms?"
   },
   {
    "id": "qid12166/data/2",
@@ -3828,7 +3828,7 @@
   {
    "id": "qid12166/tqst/0",
    "ja": "中国料理によくつかわれ、「木耳」と書かれるこの食材を何とよぶか。",
-   "en": ""
+   "en": "What's this ingredient, common in Chinese cooking and written \"tree ear\" in kanji, called?"
   },
   {
    "id": "qid12166/tans/0",
@@ -3848,17 +3848,17 @@
   {
    "id": "qid12166/texp/0",
    "ja": "キクラゲは食用キノコで、かんだときの感触がクラゲに似ているので、この名がついたといわれます。\n木耳と書くのは、木の枝に耳がついているように生えるためです。\n乾燥するとかたくなりますが、水分を吸収すればふたたびやわらかくなり、中国料理でよく利用されます。",
-   "en": ""
+   "en": "Kikurage (wood ear) is an edible mushroom said to be named for feeling like a jellyfish (kurage) when you bite it.\nIt's written \"tree ear\" because it grows on branches like ears.\nIt gets hard when dried, but softens again when it soaks up water, and is used a lot in Chinese cooking."
   },
   {
    "id": "qid12166/tex1/0",
    "ja": "キクラゲを木耳と書くのは、木の枝に耳がついているように生えるためです。",
-   "en": ""
+   "en": "It's written \"tree ear\" because it grows on branches like ears."
   },
   {
    "id": "qid12166/tqs1/0",
    "ja": "「木耳」と書かれるこの食材は？",
-   "en": ""
+   "en": "What's this \"tree ear\" ingredient?"
   },
   {
    "id": "qid12168/data/2",
@@ -3868,7 +3868,7 @@
   {
    "id": "qid12168/tqst/0",
    "ja": "北海道の特産品である「サトウダイコン」からは、砂糖が精製される。",
-   "en": ""
+   "en": "Sugar is refined from the \"sugar beet,\" a specialty of Hokkaido."
   },
   {
    "id": "qid12168/tans/0",
@@ -3878,17 +3878,17 @@
   {
    "id": "qid12168/texp/0",
    "ja": "サトウダイコンの根は、砂糖の原料になります。サトウキビが育たない温帯や冷涼な地域において、砂糖の原料として重要な植物です。\nまた、サトウダイコンは、テンサイともよばれます。\n<img 1L>ロシアやフランス、アメリカ合衆国などが主産地で、日本では北海道で栽培されています。\nサトウダイコンの根からつくられる砂糖は、テンサイ糖と総称されます。",
-   "en": ""
+   "en": "The root of the sugar beet is a raw material for sugar. It's an important sugar crop in temperate and cool areas where sugarcane won't grow.\nIn Japan it's also called \"tensai.\"\n<img 1L>It's grown mainly in Russia, France, and the U.S., and in Japan in Hokkaido.\nSugar made from sugar beet roots is called beet sugar."
   },
   {
    "id": "qid12168/tex1/0",
    "ja": "サトウダイコンは、サトウキビが育たない地域において、重要な砂糖の原料です。",
-   "en": ""
+   "en": "Sugar beet is a key sugar crop where sugarcane won't grow."
   },
   {
    "id": "qid12168/tqs1/0",
    "ja": "北海道の特産品である「サトウダイコン」からは、砂糖が精製される。",
-   "en": ""
+   "en": "Sugar is refined from the \"sugar beet,\" a specialty of Hokkaido."
   },
   {
    "id": "qid12169/data/2",
@@ -3898,42 +3898,42 @@
   {
    "id": "qid12169/tqst/0",
    "ja": "健康によい食品としても人気がある、この果物を何というか。",
-   "en": ""
+   "en": "What's this fruit, also popular as a health food?"
   },
   {
    "id": "qid12169/tans/0",
    "ja": "プルーン",
-   "en": ""
+   "en": "Prune"
   },
   {
    "id": "qid12169/tans/1",
    "ja": "アセロラ",
-   "en": ""
+   "en": "Acerola"
   },
   {
    "id": "qid12169/tans/2",
    "ja": "グァバ",
-   "en": ""
+   "en": "Guava"
   },
   {
    "id": "qid12169/tans/3",
    "ja": "ライム",
-   "en": ""
+   "en": "Lime"
   },
   {
    "id": "qid12169/texp/0",
    "ja": "写真の果実は、プルーンです。\n鉄分や食物繊維を多くふくむ食品として人気がある果物で、乾燥させたものやシロップ煮にしたものなどが食用とされています。\n日本では、主に長野県で生産されています。",
-   "en": ""
+   "en": "The fruit in the photo is the prune.\nIt's popular as a food rich in iron and dietary fiber, and is eaten dried or stewed in syrup.\nIn Japan it's grown mainly in Nagano."
   },
   {
    "id": "qid12169/tex1/0",
    "ja": "プルーンは、鉄分や食物繊維を多くふくむ食品として人気がある果物です。",
-   "en": ""
+   "en": "Prunes are popular as a food rich in iron and fiber."
   },
   {
    "id": "qid12169/tqs1/0",
    "ja": "この果物は何か？",
-   "en": ""
+   "en": "What's this fruit?"
   },
   {
    "id": "qid12170/data/2",
@@ -3943,42 +3943,42 @@
   {
    "id": "qid12170/tqst/0",
    "ja": "「マッシュルーム」は、次のうち、どれか。",
-   "en": ""
+   "en": "Which of these is a \"button mushroom\"?"
   },
   {
    "id": "qid12170/tans/0",
    "ja": "(マッシュルーム)",
-   "en": ""
+   "en": "(Button mushroom)"
   },
   {
    "id": "qid12170/tans/1",
    "ja": "(ブナシメジ)",
-   "en": ""
+   "en": "(Buna shimeji)"
   },
   {
    "id": "qid12170/tans/2",
    "ja": "(マイタケ)",
-   "en": ""
+   "en": "(Maitake)"
   },
   {
    "id": "qid12170/tans/3",
    "ja": "(エノキタケ)",
-   "en": ""
+   "en": "(Enoki)"
   },
   {
    "id": "qid12170/texp/0",
    "ja": "マッシュルームは、ハラタケ科ハラタケ属のキノコで、和名をツクリタケといいます。\n<img 1L>フランス語でキノコという意味もある「シャンピニオン」の名でもよばれています。\n食用キノコの代表格で、多くの品種がさかんに栽培されています。\nバターいためや、スープの具など、さまざまな料理に用いられるキノコです。",
-   "en": ""
+   "en": "The button mushroom is a mushroom of the Agaricus genus, called \"tsukuritake\" in Japanese.\n<img 1L>It's also called \"champignon,\" which also means mushroom in French.\nIt's the classic edible mushroom, with many varieties widely farmed.\nIt's used in all kinds of dishes, like butter sautes and soups."
   },
   {
    "id": "qid12170/tex1/0",
    "ja": "フランス語でキノコという意味もある「シャンピニオン」の名でもよばれています。",
-   "en": ""
+   "en": "It's also called \"champignon,\" which also means mushroom in French."
   },
   {
    "id": "qid12170/tqs1/0",
    "ja": "「マッシュルーム」はどれ？",
-   "en": ""
+   "en": "Which is the \"button mushroom\"?"
   },
   {
    "id": "qid12171/data/2",
@@ -3988,42 +3988,42 @@
   {
    "id": "qid12171/tqst/0",
    "ja": "キャッサバの根からとれるデンプンを何というか。",
-   "en": ""
+   "en": "What's the starch taken from cassava root called?"
   },
   {
    "id": "qid12171/tans/0",
    "ja": "タピオカ",
-   "en": ""
+   "en": "Tapioca"
   },
   {
    "id": "qid12171/tans/1",
    "ja": "タロイモ",
-   "en": ""
+   "en": "Taro"
   },
   {
    "id": "qid12171/tans/2",
    "ja": "ヤムイモ",
-   "en": ""
+   "en": "Yam"
   },
   {
    "id": "qid12171/tans/3",
    "ja": "スターチ",
-   "en": ""
+   "en": "Starch"
   },
   {
    "id": "qid12171/texp/0",
    "ja": "キャッサバの根からとれるデンプンを、タピオカといいます。\nまた、タピオカを小さな球状にしたものをタピオカパールといい、デザートや飲料に用いられることもあります。\nキャッサバは、食用とするために、熱帯の多くの国で栽培されている植物です。",
-   "en": ""
+   "en": "Starch taken from cassava root is called tapioca.\nTapioca made into small balls is called tapioca pearls, sometimes used in desserts and drinks.\nCassava is grown for food in many tropical countries."
   },
   {
    "id": "qid12171/tex1/0",
    "ja": "小さな球状にしたタピオカパールをデザートや飲料に用いることもあります。",
-   "en": ""
+   "en": "Tapioca pearls are sometimes used in desserts and drinks."
   },
   {
    "id": "qid12171/tqs1/0",
    "ja": "キャッサバの根からとれるデンプンは？",
-   "en": ""
+   "en": "What starch comes from cassava root?"
   },
   {
    "id": "qid12172/data/2",
@@ -4033,7 +4033,7 @@
   {
    "id": "qid12172/tqst/0",
    "ja": "粘液でヌルヌルしていることで知られる、この食用海藻を何というか。",
-   "en": ""
+   "en": "What's this edible seaweed, known for being slimy, called?"
   },
   {
    "id": "qid12172/tans/0",
@@ -4048,17 +4048,17 @@
   {
    "id": "qid12172/texp/0",
    "ja": "写真の食用海藻は、モズクです。\n粘液質でヌルヌルしていることで知られるモズクは、日本全国に分布しています。\n酢の物などに用いられます。",
-   "en": ""
+   "en": "The edible seaweed in the photo is mozuku.\nKnown for its slimy texture, mozuku is found all over Japan.\nIt's used in vinegared dishes and the like."
   },
   {
    "id": "qid12172/tex1/0",
    "ja": "モズクは、酢の物などに用いられる海藻です。",
-   "en": ""
+   "en": "Mozuku is a seaweed used in vinegared dishes and the like."
   },
   {
    "id": "qid12172/tqs1/0",
    "ja": "このヌルヌルした海藻は？",
-   "en": ""
+   "en": "What's this slimy seaweed?"
   },
   {
    "id": "qid12197/data/2",
@@ -4068,7 +4068,7 @@
   {
    "id": "qid12197/tqst/0",
    "ja": "北大西洋条約機構(NATO)加盟国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> member countries of NATO, the North Atlantic Treaty Organization."
   },
   {
    "id": "qid12197/tans/0",
@@ -4078,7 +4078,7 @@
   {
    "id": "qid12197/tans/1",
    "ja": "<o>49.0378,2.2851,フランス",
-   "en": ""
+   "en": "<o>49.0378,2.2851,France"
   },
   {
    "id": "qid12197/tans/2",
@@ -4088,7 +4088,7 @@
   {
    "id": "qid12197/tans/3",
    "ja": "<o>52.4158,4.8779,オランダ",
-   "en": ""
+   "en": "<o>52.4158,4.8779,Netherlands"
   },
   {
    "id": "qid12197/tans/4",
@@ -4098,7 +4098,7 @@
   {
    "id": "qid12197/tans/5",
    "ja": "<x>53,-7,アイルランド",
-   "en": ""
+   "en": "<x>53,-7,Ireland"
   },
   {
    "id": "qid12197/tans/6",
@@ -4108,22 +4108,22 @@
   {
    "id": "qid12197/tans/7",
    "ja": "<x>51,30,ウクライナ",
-   "en": ""
+   "en": "<x>51,30,Ukraine"
   },
   {
    "id": "qid12197/texp/0",
    "ja": "北大西洋条約機構は、第２次世界大戦後の1949年４月、北大西洋をはさむ位置にあるアメリカ合衆国、カナダとイギリス、フランス、オランダ、ベルギーなど12か国が調印した北大西洋条約にもとづく軍事同盟です。\n英語ではNorth Atlantic Treaty Organization(略称はNATO)とあらわされ、東西冷戦がつづくあいだ、当時ソビエト連邦を中心に東ヨーロッパ諸国がむすんでいたワルシャワ条約機構とにらみあう形となりました。\n冷戦が終わり、ワルシャワ条約機構が解体すると、大幅な兵力削減と戦術核兵器の80％削減、地上ミサイルの全廃などがおこなわれました。\n1999年にはハンガリー、チェコ、ポーランドの東欧３か国が加盟し、2002年には仮想敵国としてきたロシアが準加盟国となり、北大西洋条約機構は大きな変化をとげました。\nその後、リトアニア、ラトビア、エストニア、スロバキア、スロベニア、ルーマニア、ブルガリアの東欧７か国が2004年に加盟し、東方への拡大が進んでいます。",
-   "en": ""
+   "en": "NATO is a military alliance based on the North Atlantic Treaty, signed in April 1949 after World War II by 12 countries on both sides of the North Atlantic, including the U.S., Canada, the UK, France, the Netherlands, and Belgium.\nDuring the Cold War it faced off against the Warsaw Pact of Eastern European countries led by the Soviet Union.\nAfter the Cold War ended and the Warsaw Pact dissolved, NATO made big troop cuts, cut tactical nuclear weapons by 80%, and scrapped ground-launched missiles.\nIn 1999 Hungary, the Czech Republic, and Poland joined, and in 2002 Russia, once its assumed enemy, became a partner, a big change for NATO.\nIn 2004 seven more Eastern European countries joined: Lithuania, Latvia, Estonia, Slovakia, Slovenia, Romania, and Bulgaria, as it expands eastward."
   },
   {
    "id": "qid12197/tex1/0",
    "ja": "北大西洋条約機構は、フランスやイタリア、オランダなどが加盟している軍事同盟です。",
-   "en": ""
+   "en": "NATO is a military alliance whose members include France, Italy, and the Netherlands."
   },
   {
    "id": "qid12197/tqs1/0",
    "ja": "北大西洋条約機構の加盟国は？",
-   "en": ""
+   "en": "Which are NATO members?"
   },
   {
    "id": "qid12198/data/2",
@@ -4133,7 +4133,7 @@
   {
    "id": "qid12198/tqst/0",
    "ja": "1967年に結成された地域協力機構「ASEAN」に加盟している国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> members of \"ASEAN,\" the regional cooperation group formed in 1967."
   },
   {
    "id": "qid12198/tans/0",
@@ -4148,7 +4148,7 @@
   {
    "id": "qid12198/tans/2",
    "ja": "<o>13.9660,100.4589,タイ",
-   "en": ""
+   "en": "<o>13.9660,100.4589,Thailand"
   },
   {
    "id": "qid12198/tans/3",
@@ -4163,22 +4163,22 @@
   {
    "id": "qid12198/tans/5",
    "ja": "<x>24,90,バングラデシュ",
-   "en": ""
+   "en": "<x>24,90,Bangladesh"
   },
   {
    "id": "qid12198/tans/6",
    "ja": "<x>8,81,スリランカ",
-   "en": ""
+   "en": "<x>8,81,Sri Lanka"
   },
   {
    "id": "qid12198/tans/7",
    "ja": "<x>39,116,中国",
-   "en": ""
+   "en": "<x>39,116,China"
   },
   {
    "id": "qid12198/tans/8",
    "ja": "<x>38,127,韓国",
-   "en": ""
+   "en": "<x>38,127,South Korea"
   },
   {
    "id": "qid12198/tans/9",
@@ -4188,17 +4188,17 @@
   {
    "id": "qid12198/texp/0",
    "ja": "東南アジア諸国連合とは、1967年に東南アジア地域の経済発展、社会の進歩、文化の発展と政治分野での地域的協力、地域内の安定確保などを目的として結成された地域協力機構です。\n英語ではAssociation of South East Asian Nations(略称はASEAN)とあらわされます。\nインドネシア、マレーシア、フィリピン、シンガポール、タイの５か国で設立され、1984年にブルネイ、1995年にベトナム、1997年にラオス、ミャンマーが加入し、1999年４月からはカンボジアをふくめASEAN10か国体制となりました。\n当初は、社会主義勢力に対抗するという性格が強かったのですが、現在は経済協力中心の組織となっています。",
-   "en": ""
+   "en": "The Association of Southeast Asian Nations (ASEAN) is a regional group formed in 1967 for economic growth, social progress, cultural development, political cooperation, and stability in Southeast Asia.\nIt was founded by five countries: Indonesia, Malaysia, the Philippines, Singapore, and Thailand. Brunei joined in 1984, Vietnam in 1995, and Laos and Myanmar in 1997, and with Cambodia it became 10 countries in April 1999.\nAt first it was strongly aimed at countering socialist forces, but today it focuses on economic cooperation."
   },
   {
    "id": "qid12198/tex1/0",
    "ja": "ASEANこと東南アジア諸国連合は、インドネシア、タイ、フィリピンなどアジア10か国による地域協力機構です。",
-   "en": ""
+   "en": "ASEAN is a group of 10 Asian countries, including Indonesia, Thailand, and the Philippines."
   },
   {
    "id": "qid12198/tqs1/0",
    "ja": "ASEANの加盟国は？",
-   "en": ""
+   "en": "Which are ASEAN members?"
   },
   {
    "id": "qid12199/data/2",
@@ -4208,7 +4208,7 @@
   {
    "id": "qid12199/tqst/0",
    "ja": "アジア太平洋経済協力会議(APEC)加盟国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> members of APEC, Asia-Pacific Economic Cooperation."
   },
   {
    "id": "qid12199/tans/0",
@@ -4223,7 +4223,7 @@
   {
    "id": "qid12199/tans/2",
    "ja": "<o>36,140,日本",
-   "en": ""
+   "en": "<o>36,140,Japan"
   },
   {
    "id": "qid12199/tans/3",
@@ -4233,7 +4233,7 @@
   {
    "id": "qid12199/tans/4",
    "ja": "<x>12,105,カンボジア",
-   "en": ""
+   "en": "<x>12,105,Cambodia"
   },
   {
    "id": "qid12199/tans/5",
@@ -4248,27 +4248,27 @@
   {
    "id": "qid12199/tans/7",
    "ja": "<x>28,90,ブータン",
-   "en": ""
+   "en": "<x>28,90,Bhutan"
   },
   {
    "id": "qid12199/tans/8",
    "ja": "<x>8,81,スリランカ",
-   "en": ""
+   "en": "<x>8,81,Sri Lanka"
   },
   {
    "id": "qid12199/texp/0",
    "ja": "アジア太平洋経済協力会議は、アジア太平洋地域の持続可能な開発を目的に、域内の国や地域が参加する会議です。\n英語ではAsia-Pacific Economic Cooperation(略称はAPEC)とあらわされ、域内の貿易、投資の自由化・円滑化、経済・技術協力のため、経済担当、外務担当の閣僚らが会合をおこないます。\n1989年の第１回閣僚会合にはじまり、以来毎年開催されています。\n1993年からは首脳会合も開かれており、2001年のアメリカ同時多発テロ以降はテロ対策が重要な課題となりました。\n参加国は、日本やアメリカをはじめ、東南アジア諸国連合(ASEAN)から７か国と、中国、台湾、メキシコなど、21の国と地域におよびます。",
-   "en": ""
+   "en": "Asia-Pacific Economic Cooperation (APEC) is a forum of countries and regions in the Asia-Pacific aiming for sustainable development there.\nEconomic and foreign ministers meet to free up and ease trade and investment in the region and for economic and technical cooperation.\nIt began with the first ministers' meeting in 1989 and has been held every year since.\nLeaders' meetings began in 1993, and after the September 11 attacks in 2001, counterterrorism became a key issue.\nIts 21 members include Japan, the U.S., 7 ASEAN countries, China, Taiwan, and Mexico."
   },
   {
    "id": "qid12199/tex1/0",
    "ja": "アジア太平洋経済協力会議の加盟国は、日本、インドネシア、フィリピンなどです。",
-   "en": ""
+   "en": "APEC members include Japan, Indonesia, and the Philippines."
   },
   {
    "id": "qid12199/tqs1/0",
    "ja": "アジア太平洋経済協力会議の加盟国は？",
-   "en": ""
+   "en": "Which are APEC members?"
   },
   {
    "id": "qid12200/data/2",
@@ -4278,7 +4278,7 @@
   {
    "id": "qid12200/tqst/0",
    "ja": "経済協力開発機構(OECD)に加盟している国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> members of the OECD, the Organisation for Economic Co-operation and Development."
   },
   {
    "id": "qid12200/tans/0",
@@ -4293,12 +4293,12 @@
   {
    "id": "qid12200/tans/2",
    "ja": "<o>59,17,スウェーデン",
-   "en": ""
+   "en": "<o>59,17,Sweden"
   },
   {
    "id": "qid12200/tans/3",
    "ja": "<o>52,21,ポーランド",
-   "en": ""
+   "en": "<o>52,21,Poland"
   },
   {
    "id": "qid12200/tans/4",
@@ -4308,12 +4308,12 @@
   {
    "id": "qid12200/tans/5",
    "ja": "<x>46,16,クロアチア",
-   "en": ""
+   "en": "<x>46,16,Croatia"
   },
   {
    "id": "qid12200/tans/6",
    "ja": "<x>51,30,ウクライナ",
-   "en": ""
+   "en": "<x>51,30,Ukraine"
   },
   {
    "id": "qid12200/tans/7",
@@ -4323,22 +4323,22 @@
   {
    "id": "qid12200/tans/8",
    "ja": "<x>59,25,エストニア",
-   "en": ""
+   "en": "<x>59,25,Estonia"
   },
   {
    "id": "qid12200/texp/0",
    "ja": "経済協力開発機構とは、先進国を中心とする加盟国が協力して経済の安定成長と貿易の拡大につとめ、さらに開発途上国への援助の促進と調整をはかることを目的とする国際協力機関です。\n英語ではOrganization for Economic Co-operation and Development(略称はOECD)とあらわされ、本部はパリにおかれています。\n第２次世界大戦後、アメリカ合衆国がおこなったマーシャルプラン(ヨーロッパ復興計画)の受け入れ機関として設立されたヨーロッパ経済協力機構(OEEC)が母体となって、1961年に発足しました。\n日本も1964年(昭和39年)より加盟しています。",
-   "en": ""
+   "en": "The OECD is an international body whose members, mainly developed countries, work together for stable economic growth and more trade, and to promote and coordinate aid to developing countries.\nIts headquarters are in Paris.\nIt started in 1961, growing out of the OEEC, set up after World War II to receive the U.S. Marshall Plan for rebuilding Europe.\nJapan has been a member since 1964."
   },
   {
    "id": "qid12200/tex1/0",
    "ja": "経済協力開発機構の加盟国はオランダ、ポーランド、スウェーデンなどです。",
-   "en": ""
+   "en": "OECD members include the Netherlands, Poland, and Sweden."
   },
   {
    "id": "qid12200/tqs1/0",
    "ja": "経済協力開発機構の加盟国は？",
-   "en": ""
+   "en": "Which are OECD members?"
   },
   {
    "id": "qid12201/data/2",
@@ -4348,7 +4348,7 @@
   {
    "id": "qid12201/tqst/0",
    "ja": "石油輸出国機構(OPEC)に加盟している国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> members of OPEC, the Organization of the Petroleum Exporting Countries."
   },
   {
    "id": "qid12201/tans/0",
@@ -4363,12 +4363,12 @@
   {
    "id": "qid12201/tans/2",
    "ja": "<o>25,46,サウジアラビア",
-   "en": ""
+   "en": "<o>25,46,Saudi Arabia"
   },
   {
    "id": "qid12201/tans/3",
    "ja": "<o>33,13,リビア",
-   "en": ""
+   "en": "<o>33,13,Libya"
   },
   {
    "id": "qid12201/tans/4",
@@ -4388,22 +4388,22 @@
   {
    "id": "qid12201/tans/7",
    "ja": "<x>9,39,エチオピア",
-   "en": ""
+   "en": "<x>9,39,Ethiopia"
   },
   {
    "id": "qid12201/tans/8",
    "ja": "<x>15,33,スーダン",
-   "en": ""
+   "en": "<x>15,33,Sudan"
   },
   {
    "id": "qid12201/tans/9",
    "ja": "<x>35,69,アフガニスタン",
-   "en": ""
+   "en": "<x>35,69,Afghanistan"
   },
   {
    "id": "qid12201/tans/10",
    "ja": "<x>4,11,カメルーン",
-   "en": ""
+   "en": "<x>4,11,Cameroon"
   },
   {
    "id": "qid12201/tans/11",
@@ -4413,17 +4413,17 @@
   {
    "id": "qid12201/texp/0",
    "ja": "石油輸出国機構とは、1960年、イラク政府が中心になってイラン、クウェート、サウジアラビア、ベネズエラの代表によびかけ、５か国で結成した産油国の協議会です。\n英語ではOrganization of the Petroleum Exporting Countries(略称はOPEC)とあらわされ、国際石油資本(メジャー)とよばれるアメリカやヨーロッパの石油資本カルテルに対抗するために、産油国のカルテルとして結成されました。\n2007年10月現在の加盟国は、前述した５か国と、カタール、インドネシア、リビア、アラブ首長国連邦、アルジェリア、ナイジェリア、アンゴラ、エクアドルの計13か国です。",
-   "en": ""
+   "en": "OPEC is a council of oil-producing countries formed in 1960 by five countries, when the Iraqi government called on Iran, Kuwait, Saudi Arabia, and Venezuela.\nIt was formed as a producers' cartel to stand up to the U.S. and European oil cartel known as the \"majors.\"\nAs of October 2007 its 13 members are those five plus Qatar, Indonesia, Libya, the UAE, Algeria, Nigeria, Angola, and Ecuador."
   },
   {
    "id": "qid12201/tex1/0",
    "ja": "石油輸出国機構の加盟国は、イラン、サウジアラビア、リビアなどです。",
-   "en": ""
+   "en": "OPEC members include Iran, Saudi Arabia, and Libya."
   },
   {
    "id": "qid12201/tqs1/0",
    "ja": "石油輸出国機構の加盟国は？",
-   "en": ""
+   "en": "Which are OPEC members?"
   },
   {
    "id": "qid12202/data/2",
@@ -4588,7 +4588,7 @@
   {
    "id": "qid12204/tans/2",
    "ja": "<o>59,17,スウェーデン",
-   "en": ""
+   "en": "<o>59,17,Sweden"
   },
   {
    "id": "qid12204/tans/3",
@@ -4658,7 +4658,7 @@
   {
    "id": "qid12209/tans/2",
    "ja": "<o>52.4158,4.8779,オランダ",
-   "en": ""
+   "en": "<o>52.4158,4.8779,Netherlands"
   },
   {
    "id": "qid12209/tans/3",
@@ -4738,7 +4738,7 @@
   {
    "id": "qid12210/tans/3",
    "ja": "<o>59,17,スウェーデン",
-   "en": ""
+   "en": "<o>59,17,Sweden"
   },
   {
    "id": "qid12210/tans/4",
@@ -4843,7 +4843,7 @@
   {
    "id": "qid12211/tans/9",
    "ja": "<x>8,81,スリランカ",
-   "en": ""
+   "en": "<x>8,81,Sri Lanka"
   },
   {
    "id": "qid12211/texp/0",
