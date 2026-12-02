@@ -2,9 +2,10 @@
 
     python3 tools/build.py <extracted disc> <out dir>
 
-Writes every changed game file to <out dir>/files/<path> (the Riivolution file tree), then links in the rest
+Writes every changed game file to <out dir>/files/<path> (the Riivolution file tree) and the patched
+<out dir>/sys/main.dol (tools/patch.py), then links in the rest
 of the disc as <out dir>/disc/ so Dolphin can boot <out dir>/disc/sys/main.dol and wit can pack it.
-Needs wbmgt (Wiimms SZS Tools) on PATH.
+Needs wbmgt (Wiimms SZS Tools) on PATH and devkitPPC.
 """
 import os
 import shutil
@@ -12,17 +13,20 @@ import subprocess
 import sys
 
 import pack
+import patch
 import text
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def write(out, rel, data):
-    dst = os.path.join(out, "files", rel)
+    """rel is relative to the disc root (files/... or sys/main.dol)."""
+    dst = os.path.join(out, rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     with open(dst, "wb") as f:
         f.write(data)
     print(rel)
+    return rel
 
 
 def build(disc, out):
@@ -31,8 +35,7 @@ def build(disc, out):
     changed = []
     arc = text.apply_msg(open(os.path.join(files, text.MSG_ARC), "rb").read(), tr)
     if arc:
-        write(out, text.MSG_ARC, arc)
-        changed.append(text.MSG_ARC)
+        changed.append(write(out, "files/" + text.MSG_ARC, arc))
     q = {}
     for k, v in tr.items():
         if k.startswith("q/"):
@@ -43,17 +46,17 @@ def build(disc, out):
             new = text.apply_record(rec, name[:-4], q)
             n += new is not None
             recs.append((name, new or rec))
-        write(out, text.QDB, pack.build(recs))
-        changed.append(text.QDB)
+        changed.append(write(out, "files/" + text.QDB, pack.build(recs)))
         print(f"  {n} questions translated")
+    changed.append(write(out, "sys/main.dol", patch.apply(open(os.path.join(disc, "sys/main.dol"), "rb").read())))
     # A bootable copy: changed files plus hard links to the rest of the disc.
     full = os.path.join(out, "disc")
     shutil.rmtree(full, ignore_errors=True)
     subprocess.run(["rsync", "-a", f"--link-dest={os.path.abspath(disc)}", disc + "/", full + "/"], check=True)
     for rel in changed:
-        dst = os.path.join(full, "files", rel)
+        dst = os.path.join(full, rel)
         os.remove(dst)
-        os.link(os.path.join(out, "files", rel), dst)
+        os.link(os.path.join(out, rel), dst)
     print(f"{len(changed)} files changed")
 
 
