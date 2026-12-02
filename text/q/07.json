@@ -1258,82 +1258,82 @@
   {
    "id": "qid11500/tqst/0",
    "ja": "次にあげる山のうち、標高の高さが世界第３位までに入るものを<red>３つ</red>すべてえらべ。",
-   "en": ""
+   "en": "Choose all <red>3</red> mountains in the world's top three by height."
   },
   {
    "id": "qid11500/tans/0",
    "ja": "<o>エベレスト山",
-   "en": ""
+   "en": "<o>Everest"
   },
   {
    "id": "qid11500/tans/1",
    "ja": "<o>Ｋ２",
-   "en": ""
+   "en": "<o>K2"
   },
   {
    "id": "qid11500/tans/2",
    "ja": "<o>カンチェンジュンガ山",
-   "en": ""
+   "en": "<o>Kangchenjunga"
   },
   {
    "id": "qid11500/tans/3",
    "ja": "<x>アイガー山",
-   "en": ""
+   "en": "<x>Eiger"
   },
   {
    "id": "qid11500/tans/4",
    "ja": "<x>キラウエア山",
-   "en": ""
+   "en": "<x>Kilauea"
   },
   {
    "id": "qid11500/tans/5",
    "ja": "<x>マナスル山",
-   "en": ""
+   "en": "<x>Manaslu"
   },
   {
    "id": "qid11500/tans/6",
    "ja": "<x>アンナプルナ山",
-   "en": ""
+   "en": "<x>Annapurna"
   },
   {
    "id": "qid11500/tans/7",
    "ja": "<x>モンブラン山",
-   "en": ""
+   "en": "<x>Mont Blanc"
   },
   {
    "id": "qid11500/tans/8",
    "ja": "<x>キリマンジャロ山",
-   "en": ""
+   "en": "<x>Kilimanjaro"
   },
   {
    "id": "qid11500/tans/9",
    "ja": "<x>マッキンリー山",
-   "en": ""
+   "en": "<x>McKinley"
   },
   {
    "id": "qid11500/tans/10",
    "ja": "<x>アコンカグア山",
-   "en": ""
+   "en": "<x>Aconcagua"
   },
   {
    "id": "qid11500/tans/11",
    "ja": "<x>コジウスコ山",
-   "en": ""
+   "en": "<x>Kosciuszko"
   },
   {
    "id": "qid11500/texp/0",
    "ja": "世界最高峰、つまり世界でいちばん高い山は、ネパールと中国チベット自治区の国境線上にあるエベレスト山です。\n<img 1L>標高は8848ｍ。1852年にインドの測量局長官ウォーが世界最高峰であることを発見し、困難な測量事業に貢献のあった前任者エベレスト大佐の名前をつけました。\n初登頂は1953年、イギリス隊のヒラリーとシェルパ族のテンジンによってなされました。\n日本では、1970年(昭和45年)に冒険家の植村直己らが初登頂し、また1975年には田部井淳子が女性として世界初登頂に成功しています。\n現在も世界中の登山家たちが挑戦する人気の高い山ですが、登山のときに捨てられた廃棄物があちらこちらにみられるなど、問題もおきています。\n２位のＫ２は8611ｍ、３位のカンチェンジュンガ山は8586ｍ、４位のローツェ山は8516ｍ、５位のマカルー山は8463ｍです。",
-   "en": ""
+   "en": "The world's highest mountain is Mount Everest, on the border of Nepal and the Tibet Autonomous Region of China.\n<img 1L>It's 8,848 m high. In 1852 Waugh, head of the Survey of India, found it was the highest and named it after his predecessor, Colonel Everest, who had led the difficult survey.\nIt was first climbed in 1953 by Hillary of the British team and Tenzing, a Sherpa.\nThe first Japanese to reach the top were adventurer Naomi Uemura and others in 1970, and in 1975 Junko Tabei became the first woman in the world to do it.\nIt's still a popular challenge for climbers worldwide, but problems like trash left by climbers have arisen.\nSecond is K2 at 8,611 m, third Kangchenjunga at 8,586 m, fourth Lhotse at 8,516 m, and fifth Makalu at 8,463 m."
   },
   {
    "id": "qid11500/tex1/0",
    "ja": "世界最高峰はエベレスト山で、以下、Ｋ２、カンチェンジュンガ山とつづきます。",
-   "en": ""
+   "en": "The highest is Everest, followed by K2 and Kangchenjunga."
   },
   {
    "id": "qid11500/tqs1/0",
    "ja": "標高の高さ世界第３位までに入るのはどの山？",
-   "en": ""
+   "en": "Which are the world's three highest mountains?"
   },
   {
    "id": "qid11501/data/2",
@@ -1343,7 +1343,7 @@
   {
    "id": "qid11501/tqst/0",
    "ja": "首都機能をもつ都市として、世界でもっとも高いところにあるラパスは、どこの国の都市か。",
-   "en": ""
+   "en": "La Paz, the world's highest city with capital functions, is in which country?"
   },
   {
    "id": "qid11501/tans/0",
@@ -1353,37 +1353,37 @@
   {
    "id": "qid11501/tans/1",
    "ja": "-16,-64,ボリビア",
-   "en": ""
+   "en": "-16,-64,Bolivia"
   },
   {
    "id": "qid11501/tans/2",
    "ja": "-35,-71,チリ",
-   "en": ""
+   "en": "-35,-71,Chile"
   },
   {
    "id": "qid11501/tans/3",
    "ja": "-34,-59,アルゼンチン",
-   "en": ""
+   "en": "-34,-59,Argentina"
   },
   {
    "id": "qid11501/tans/4",
    "ja": "-1,-78,エクアドル",
-   "en": ""
+   "en": "-1,-78,Ecuador"
   },
   {
    "id": "qid11501/texp/0",
    "ja": "ラパスは南アメリカ大陸中西部の国ボリビアの事実上の首都です。\n憲法上の首都はスクレですが、1900年以降は最高裁判所以外の政府機関はすべてラパスに移されました。\nアンデス山脈の標高3600ｍにあるため、首都機能をもつ都市としては世界でもっとも高いところにある都市です。",
-   "en": ""
+   "en": "La Paz is the de facto capital of Bolivia, in central-western South America.\nThe constitutional capital is Sucre, but since 1900 every government body except the Supreme Court has been in La Paz.\nAt 3,600 m in the Andes, it's the highest city in the world with capital functions."
   },
   {
    "id": "qid11501/tex1/0",
    "ja": "ボリビアの事実上の首都ラパスは、標高3600ｍに位置しています。",
-   "en": ""
+   "en": "La Paz, Bolivia's de facto capital, is 3,600 m above sea level."
   },
   {
    "id": "qid11501/tqs1/0",
    "ja": "ラパスは、どこの国の都市か？",
-   "en": ""
+   "en": "Which country is La Paz in?"
   },
   {
    "id": "qid11502/data/2",
@@ -1393,7 +1393,7 @@
   {
    "id": "qid11502/tqst/0",
    "ja": "そりにうつぶせに乗り、氷のコースを頭からすべりおりて速さをきそう競技は「リュージュ」である。",
-   "en": ""
+   "en": "The event where you lie face down on a sled and slide headfirst down an ice track is \"luge.\""
   },
   {
    "id": "qid11502/tans/0",
@@ -1403,17 +1403,17 @@
   {
    "id": "qid11502/texp/0",
    "ja": "スケルトンは、鋼鉄製のそりに頭を前にしてうつぶせで乗り、氷のコースを頭からすべりおりて速さをきそうスポーツです。\nそりには、ハンドルやブレーキなどはなく、からだの重心を移動させてそりを操作し、氷のコースを滑走します。\nリュージュはスケルトンとは逆に、強化プラスチック製のそりにあおむけに乗り、足首で先端をはさんでコントロールしながら、氷のコースをすべりおりてスピードをきそうスポーツです。",
-   "en": ""
+   "en": "Skeleton is the sport where you lie face down, head first, on a steel sled and race headfirst down an ice track.\nThe sled has no steering or brakes; you steer by shifting your weight.\nIn luge, by contrast, you lie face up on a reinforced plastic sled, steering by gripping the front with your ankles."
   },
   {
    "id": "qid11502/tex1/0",
    "ja": "そりにうつぶせに乗り、頭からすべりおりる競技は、「スケルトン」です。",
-   "en": ""
+   "en": "Riding face down and sliding headfirst is \"skeleton.\""
   },
   {
    "id": "qid11502/tqs1/0",
    "ja": "そりにうつぶせに乗り、氷のコースを頭からすべりおりて速さをきそう競技は「リュージュ」である。",
-   "en": ""
+   "en": "Sliding face down headfirst on a sled is \"luge.\""
   },
   {
    "id": "qid11503/data/2",
@@ -1423,42 +1423,42 @@
   {
    "id": "qid11503/tqst/0",
    "ja": "スキーの距離競技とライフル射撃競技を組み合わせた競技を何というか。",
-   "en": ""
+   "en": "What's the event that combines cross-country skiing and rifle shooting?"
   },
   {
    "id": "qid11503/tans/0",
    "ja": "バイアスロン",
-   "en": ""
+   "en": "Biathlon"
   },
   {
    "id": "qid11503/tans/1",
    "ja": "ノルディック複合",
-   "en": ""
+   "en": "Nordic combined"
   },
   {
    "id": "qid11503/tans/2",
    "ja": "スキーマラソン",
-   "en": ""
+   "en": "Ski marathon"
   },
   {
    "id": "qid11503/tans/3",
    "ja": "クロスカントリー",
-   "en": ""
+   "en": "Cross-country"
   },
   {
    "id": "qid11503/texp/0",
    "ja": "スキーの距離競技とライフル射撃競技を組み合わせた競技をバイアスロンといいます。\nライフルをたずさえた選手が定められたコースをスキーですべり、一定の地点にくると標的を射撃し、ゴールするまでのタイムをきそいます。\nはげしいスキーの滑走の直後にすばやく息をととのえて、いかに正確に射撃できるかがみどころの競技です。",
-   "en": ""
+   "en": "The event combining cross-country skiing and rifle shooting is the biathlon.\nCarrying rifles, athletes ski a set course, shoot at targets at set points, and race to the finish.\nThe highlight is how quickly they can steady their breathing after hard skiing and shoot accurately."
   },
   {
    "id": "qid11503/tex1/0",
    "ja": "バイアスロンは、はげしいスキーの直後に、いかに正確に射撃できるかがみどころの競技です。",
-   "en": ""
+   "en": "The biathlon's highlight is shooting accurately right after hard skiing."
   },
   {
    "id": "qid11503/tqs1/0",
    "ja": "スキーとライフル射撃を組み合わせた競技は？",
-   "en": ""
+   "en": "What combines skiing and rifle shooting?"
   },
   {
    "id": "qid11504/data/2",
@@ -1468,42 +1468,42 @@
   {
    "id": "qid11504/tqst/0",
    "ja": "ブレード(刃)が靴に固定されず、ばねじかけになっているスケートシューズを何というか。",
-   "en": ""
+   "en": "What's the skate whose blade isn't fixed to the boot but hinged on a spring?"
   },
   {
    "id": "qid11504/tans/0",
    "ja": "スラップスケート",
-   "en": ""
+   "en": "Clap skate"
   },
   {
    "id": "qid11504/tans/1",
    "ja": "ローラースケート",
-   "en": ""
+   "en": "Roller skate"
   },
   {
    "id": "qid11504/tans/2",
    "ja": "インラインスケート",
-   "en": ""
+   "en": "Inline skate"
   },
   {
    "id": "qid11504/tans/3",
    "ja": "スピードスケート",
-   "en": ""
+   "en": "Speed skate"
   },
   {
    "id": "qid11504/texp/0",
    "ja": "このように、ブレード(刃)が靴に固定されないで、ばねじかけになっているスケート靴を、スラップスケートといいます。\nかかとを上げてもブレードが氷をおさえているので、けった力が効率的に氷に伝わり、スピードが増します。\nまた、選手の筋肉の疲労が少なくてすむという利点もあります。\n1996年にスラップスケート靴をはいてすべったヨーロッパの選手たちが競技会で好成績をおさめて以来、世界に広まり、次々とスケート競技の記録が更新されています。",
-   "en": ""
+   "en": "A skate whose blade isn't fixed to the boot but hinged on a spring is a clap skate.\nThe blade stays on the ice even when the heel lifts, so the push goes into the ice efficiently and speed increases.\nIt also tires the skater's muscles less.\nAfter European skaters won with clap skates in 1996, they spread worldwide and skating records have been broken one after another."
   },
   {
    "id": "qid11504/tex1/0",
    "ja": "スラップスケートには、スピードが増す、筋肉疲労がおさえられるなどの利点があります。",
-   "en": ""
+   "en": "Clap skates add speed and reduce muscle fatigue."
   },
   {
    "id": "qid11504/tqs1/0",
    "ja": "ブレードが靴に固定されないスケートシューズは？",
-   "en": ""
+   "en": "What skate's blade isn't fixed to the boot?"
   },
   {
    "id": "qid11505/data/2",
@@ -1513,12 +1513,12 @@
   {
    "id": "qid11505/tqst/0",
    "ja": "次のうち、スキー競技として正式にあるものはどれか。",
-   "en": ""
+   "en": "Which of these is an official ski event?"
   },
   {
    "id": "qid11505/tans/0",
    "ja": "フリースタイル",
-   "en": ""
+   "en": "Freestyle"
   },
   {
    "id": "qid11505/tans/1",
@@ -1533,22 +1533,22 @@
   {
    "id": "qid11505/tans/3",
    "ja": "アイスダンス",
-   "en": ""
+   "en": "Ice dance"
   },
   {
    "id": "qid11505/texp/0",
    "ja": "スキーの競技には、大きく分けてノルディック競技、アルペン競技、フリースタイルスキーがあります。\nノルディックの種目には距離競技(クロスカントリー)、ジャンプ、複合(距離競技とジャンプを組み合わせたもの)があります。\nアルペンの種目には、滑降、回転、大回転、スーパー大回転などの種目があります。\nすべるときの技術や空中での演技の華麗さをきそうフリースタイルスキーには、エアリアル、モーグルなどの種目があります。",
-   "en": ""
+   "en": "Ski events fall broadly into Nordic, Alpine, and freestyle skiing.\nNordic events are cross-country, jumping, and combined (cross-country plus jumping).\nAlpine events include downhill, slalom, giant slalom, and super-G.\nFreestyle, judged on technique and the grace of aerial moves, includes aerials and moguls."
   },
   {
    "id": "qid11505/tex1/0",
    "ja": "スキー競技には、ノルディック競技、アルペン競技、フリースタイルなどがあります。",
-   "en": ""
+   "en": "Ski events include Nordic, Alpine, and freestyle."
   },
   {
    "id": "qid11505/tqs1/0",
    "ja": "スキー競技にあるものは？",
-   "en": ""
+   "en": "Which is a ski event?"
   },
   {
    "id": "qid11506/data/2",
@@ -1558,42 +1558,42 @@
   {
    "id": "qid11506/tqst/0",
    "ja": "「文化財保護法」は、ある寺が火事になったことがきっかけとなって制定されたが、その寺とはどれか。",
-   "en": ""
+   "en": "The \"Law for the Protection of Cultural Properties\" was passed after a fire at which temple?"
   },
   {
    "id": "qid11506/tans/0",
    "ja": "法隆寺金堂",
-   "en": ""
+   "en": "Horyu-ji Kondo"
   },
   {
    "id": "qid11506/tans/1",
    "ja": "東大寺南大門",
-   "en": ""
+   "en": "Todai-ji Great South Gate"
   },
   {
    "id": "qid11506/tans/2",
    "ja": "円覚寺舎利殿",
-   "en": ""
+   "en": "Engaku-ji Shariden"
   },
   {
    "id": "qid11506/tans/3",
    "ja": "東本願寺の御影堂",
-   "en": ""
+   "en": "Higashi Hongan-ji Goeido"
   },
   {
    "id": "qid11506/texp/0",
    "ja": "文化財保護法は、文化財の保存・活用をはかり、国民の文化の向上に役だてるとともに、世界文化の進歩に貢献することを目的とする法律です。\n1949年(昭和24年)、法隆寺金堂壁画が焼失したことをきっかけに、1950年に制定されました。\n文部科学省の文化審議会文化財分科会の審議をへて、国宝、重要文化財、重要無形文化財、特別史跡などが指定され、必要な保護活動がおこなわれます。",
-   "en": ""
+   "en": "The Law for the Protection of Cultural Properties aims to preserve and use cultural properties, raise the nation's culture, and contribute to world culture.\nIt was passed in 1950 after the murals of Horyu-ji's Kondo (Golden Hall) burned in 1949.\nAfter review by a council under the education ministry, National Treasures, Important Cultural Properties, Important Intangible Cultural Properties, Special Historic Sites, and so on are designated and protected."
   },
   {
    "id": "qid11506/tex1/0",
    "ja": "1949年の法隆寺金堂壁画の焼失が、文化財保護法制定のきっかけとなりました。",
-   "en": ""
+   "en": "The 1949 fire at Horyu-ji's Kondo led to the law."
   },
   {
    "id": "qid11506/tqs1/0",
    "ja": "「文化財保護法」制定のきっかけとなったのは、どこの火事？",
-   "en": ""
+   "en": "Which fire led to the cultural properties law?"
   },
   {
    "id": "qid11507/data/2",
@@ -1603,42 +1603,42 @@
   {
    "id": "qid11507/tqst/0",
    "ja": "国宝にも指定されている「平等院」はどれか。",
-   "en": ""
+   "en": "Which is \"Byodo-in,\" a designated National Treasure?"
   },
   {
    "id": "qid11507/tans/0",
    "ja": "(平等院鳳凰堂)",
-   "en": ""
+   "en": "(Byodo-in Phoenix Hall)"
   },
   {
    "id": "qid11507/tans/1",
    "ja": "(白水阿弥陀堂)",
-   "en": ""
+   "en": "(Shiramizu Amidado)"
   },
   {
    "id": "qid11507/tans/2",
    "ja": "(三仏寺投入堂)",
-   "en": ""
+   "en": "(Sanbutsu-ji Nageiredo)"
   },
   {
    "id": "qid11507/tans/3",
    "ja": "(瑠璃光寺五重塔)",
-   "en": ""
+   "en": "(Ruriko-ji Pagoda)"
   },
   {
    "id": "qid11507/texp/0",
    "ja": "平等院は、京都府宇治市にある寺で、もとは藤原道長の別荘でした。\n道長の子の頼通がゆずりうけ、仏法がおとろえる末法の世に入ったとされた1052年に寺となり、名前も平等院とあらためられました。\n<img 1L>1053年に阿弥陀堂(鳳凰堂)を建て、その後法華堂、多宝塔などを建てて、この世に極楽浄土をあらわしたといわれました。\n阿弥陀堂、本尊の阿弥陀如来坐像、梵鐘などの国宝のほか、観音堂、十一面観音立像など貴重な文化財が多くおさめられています。",
-   "en": ""
+   "en": "Byodo-in is a temple in Uji, Kyoto, originally a villa of Fujiwara no Michinaga.\nHis son Yorimichi inherited it and made it a temple in 1052, the year the age of the \"end of the Dharma\" was said to begin, renaming it Byodo-in.\n<img 1L>He built the Amida Hall (Phoenix Hall) in 1053, then the Hokke Hall and a pagoda, said to show the Pure Land on earth.\nBesides National Treasures like the Amida Hall, its seated Amida Buddha, and bronze bell, it holds many precious properties like the Kannon Hall and an eleven-faced Kannon."
   },
   {
    "id": "qid11507/tex1/0",
    "ja": "平等院は京都府宇治市にある寺で、国宝や文化財が多くおさめられています。",
-   "en": ""
+   "en": "Byodo-in is a temple in Uji, Kyoto, holding many National Treasures."
   },
   {
    "id": "qid11507/tqs1/0",
    "ja": "「平等院」はどれ？",
-   "en": ""
+   "en": "Which is \"Byodo-in\"?"
   },
   {
    "id": "qid11508/data/2",
@@ -1648,7 +1648,7 @@
   {
    "id": "qid11508/tqst/0",
    "ja": "重要無形文化財に指定された人を、特に何というか。",
-   "en": ""
+   "en": "What's the popular name for people designated as Important Intangible Cultural Properties?"
   },
   {
    "id": "qid11508/tans/0",
@@ -1663,17 +1663,17 @@
   {
    "id": "qid11508/texp/0",
    "ja": "重要無形文化財に指定された人の通称を、人間国宝といいます。\n文化財保護法によって指定された、伝統芸能や伝統工芸などについて、かけがえのないすぐれた技能を身につけているとしてみとめられた人をさします。",
-   "en": ""
+   "en": "People designated as Important Intangible Cultural Properties are popularly called Living National Treasures.\nThey're recognized under the cultural properties law as having irreplaceable skill in traditional performing arts or crafts."
   },
   {
    "id": "qid11508/tex1/0",
    "ja": "人間国宝とは、伝統芸能・工芸において、そのすぐれた技能をみとめられた人のことです。",
-   "en": ""
+   "en": "Living National Treasures are people recognized for great skill in traditional arts or crafts."
   },
   {
    "id": "qid11508/tqs1/0",
    "ja": "重要無形文化財に指定された人を何という？",
-   "en": ""
+   "en": "What are holders of intangible cultural properties called?"
   },
   {
    "id": "qid11510/data/2",
@@ -1683,82 +1683,82 @@
   {
    "id": "qid11510/tqst/0",
    "ja": "次にあげる麻雀の役の中で、「役満」にあたるものを<red>６つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>6</red> mahjong hands that are \"yakuman\" (limit hands)."
   },
   {
    "id": "qid11510/tans/0",
    "ja": "<o><size 160%>天和</size>",
-   "en": ""
+   "en": "<o><size 120%>Tenho</size>"
   },
   {
    "id": "qid11510/tans/1",
    "ja": "<o><size 140%>国士無双</size>",
-   "en": ""
+   "en": "<o><size 100%>Thirteen Orphans</size>"
   },
   {
    "id": "qid11510/tans/2",
    "ja": "<o><size 160%>大三元</size>",
-   "en": ""
+   "en": "<o><size 100%>Big Three Dragons</size>"
   },
   {
    "id": "qid11510/tans/3",
    "ja": "<o><size 160%>字一色</size>",
-   "en": ""
+   "en": "<o><size 120%>All Honors</size>"
   },
   {
    "id": "qid11510/tans/4",
    "ja": "<o><size 160%>四暗刻</size>",
-   "en": ""
+   "en": "<o><size 100%>Four Concealed Triplets</size>"
   },
   {
    "id": "qid11510/tans/5",
    "ja": "<o><size 160%>緑一色</size>",
-   "en": ""
+   "en": "<o><size 120%>All Green</size>"
   },
   {
    "id": "qid11510/tans/6",
    "ja": "<x><size 160%>平和</size>",
-   "en": ""
+   "en": "<x><size 120%>Pinfu</size>"
   },
   {
    "id": "qid11510/tans/7",
    "ja": "<x><size 140%>一気通貫</size>",
-   "en": ""
+   "en": "<x><size 120%>Straight</size>"
   },
   {
    "id": "qid11510/tans/8",
    "ja": "<x><size 160%>対々和</size>",
-   "en": ""
+   "en": "<x><size 120%>All Triplets</size>"
   },
   {
    "id": "qid11510/tans/9",
    "ja": "<x><size 160%>混老頭</size>",
-   "en": ""
+   "en": "<x><size 100%>All Terminals and Honors</size>"
   },
   {
    "id": "qid11510/tans/10",
    "ja": "<x><size 160%>七対子</size>",
-   "en": ""
+   "en": "<x><size 120%>Seven Pairs</size>"
   },
   {
    "id": "qid11510/tans/11",
    "ja": "<x><size 160%>混一色</size>",
-   "en": ""
+   "en": "<x><size 120%>Half Flush</size>"
   },
   {
    "id": "qid11510/texp/0",
    "ja": "麻雀は、中国起源の室内ゲームです。136枚の牌を用いて、普通４人で行います。\n各自13枚の配牌をもとに、順次牌の取捨を行なって規定の組み合わせ(役)を早く達成した者が和了を宣言でき、役に応じた点数を得ます。\nその役の中で最も得点の高い役を「役満」といい、天和、国士無双、大三元、四暗刻などの種類があります。",
-   "en": ""
+   "en": "Mahjong is an indoor game from China, usually played by 4 people with 136 tiles.\nFrom a starting hand of 13 tiles, players draw and discard in turn, and whoever first completes a set combination (a hand) can declare a win and score points based on the hand.\nThe highest-scoring hands are called \"yakuman,\" such as Tenho, Thirteen Orphans, Big Three Dragons, and Four Concealed Triplets."
   },
   {
    "id": "qid11510/tex1/0",
    "ja": "「役満」は、麻雀の中で最も得点の高い役です。",
-   "en": ""
+   "en": "\"Yakuman\" are the highest-scoring hands in mahjong."
   },
   {
    "id": "qid11510/tqs1/0",
    "ja": "麻雀の役の中で、「役満」はどれ？",
-   "en": ""
+   "en": "Which mahjong hands are \"yakuman\"?"
   },
   {
    "id": "qid11511/data/2",
@@ -1768,42 +1768,42 @@
   {
    "id": "qid11511/tqst/0",
    "ja": "剣道でつかう刀の材料として用いられるのはどれか。",
-   "en": ""
+   "en": "What material is used for the swords in kendo?"
   },
   {
    "id": "qid11511/tans/0",
    "ja": "竹",
-   "en": ""
+   "en": "Bamboo"
   },
   {
    "id": "qid11511/tans/1",
    "ja": "松",
-   "en": ""
+   "en": "Pine"
   },
   {
    "id": "qid11511/tans/2",
    "ja": "杉",
-   "en": ""
+   "en": "Cedar"
   },
   {
    "id": "qid11511/tans/3",
    "ja": "檜",
-   "en": ""
+   "en": "Cypress"
   },
   {
    "id": "qid11511/texp/0",
    "ja": "剣道では「竹刀」とよばれる竹製の刀をつかって競技をします。\n<img 1L>割った竹をあわせて、柄と先端に革をかぶせ、つるをはり、つばをつけたもので、けいこと試合の両方で用いられます。\n江戸時代中期に、それまでつかっていた木刀より、ずっと危険が少ないけいこ用の刀として考案されました。",
-   "en": ""
+   "en": "Kendo is played with bamboo swords called \"shinai.\"\n<img 1L>Split bamboo staves are bound together, leather covers the grip and tip, a cord is strung along it, and a guard is attached. They're used in both practice and matches.\nThey were devised in the mid-Edo period as practice swords far less dangerous than the wooden swords used until then."
   },
   {
    "id": "qid11511/tex1/0",
    "ja": "竹製の刀「竹刀」は、江戸時代中期にけいこ用の刀として考案されました。",
-   "en": ""
+   "en": "The bamboo \"shinai\" was devised in the mid-Edo period as a practice sword."
   },
   {
    "id": "qid11511/tqs1/0",
    "ja": "剣道でつかう刀の材料は？",
-   "en": ""
+   "en": "What are kendo swords made of?"
   },
   {
    "id": "qid11512/data/2",
@@ -1813,42 +1813,42 @@
   {
    "id": "qid11512/tqst/0",
    "ja": "次のうち、教育家・嘉納治五郎が広めたのはどれか。",
-   "en": ""
+   "en": "Which of these did educator Jigoro Kano spread?"
   },
   {
    "id": "qid11512/tans/0",
    "ja": "柔道",
-   "en": ""
+   "en": "Judo"
   },
   {
    "id": "qid11512/tans/1",
    "ja": "空手",
-   "en": ""
+   "en": "Karate"
   },
   {
    "id": "qid11512/tans/2",
    "ja": "テコンドー",
-   "en": ""
+   "en": "Taekwondo"
   },
   {
    "id": "qid11512/tans/3",
    "ja": "ボクシング",
-   "en": ""
+   "en": "Boxing"
   },
   {
    "id": "qid11512/texp/0",
    "ja": "明治時代から昭和時代にかけての教育家・嘉納治五郎が広めたのは柔道です。\n<img 1L>嘉納治五郎は、さまざまな流派があった柔術(または、やわら)を改良して１つに体系づけ、講道館柔道を創始しました。\n1909年(明治42年)には、東洋で最初のIOC(国際オリンピック委員会)委員となり、1911年には大日本体育協会を組織して初代会長に就任するなど、日本のスポーツ振興につくしました。",
-   "en": ""
+   "en": "Jigoro Kano, an educator of the Meiji to Showa eras, spread judo.\n<img 1L>He improved jujutsu, which had many different schools, organized it into one system, and founded Kodokan judo.\nIn 1909 he became Asia's first IOC member, and in 1911 he organized the Japan Amateur Sports Association and became its first president, working hard to promote sports in Japan."
   },
   {
    "id": "qid11512/tex1/0",
    "ja": "嘉納治五郎は、柔術を改良して講道館柔道を創始した人物です。",
-   "en": ""
+   "en": "Jigoro Kano improved jujutsu and founded Kodokan judo."
   },
   {
    "id": "qid11512/tqs1/0",
    "ja": "嘉納治五郎が広めたのは？",
-   "en": ""
+   "en": "What did Jigoro Kano spread?"
   },
   {
    "id": "qid11513/data/2",
@@ -1858,7 +1858,7 @@
   {
    "id": "qid11513/tqst/0",
    "ja": "ボクシングの練習につかわれる、円筒形の袋を何というか。",
-   "en": ""
+   "en": "What's the cylindrical bag used in boxing practice called?"
   },
   {
    "id": "qid11513/tans/0",
@@ -1873,17 +1873,17 @@
   {
    "id": "qid11513/texp/0",
    "ja": "ボクシングの練習場でみられるこの練習用具は、サンドバッグといいます。\n革製やナイロン製、あるいは布製の細長い円筒形の袋に、布きれやスポンジなどをかたくつめたもので、天井からつるしてパンチの練習をおこないます。\n昔は砂がつめられていたので、サンド(砂)の名称がそのままつかわれていますが、現在では、パンチングバッグやパンチバッグとよばれることもあります。",
-   "en": ""
+   "en": "This piece of training equipment seen in boxing gyms is called a sandbag.\nIt's a long cylindrical bag of leather, nylon, or cloth packed tightly with rags or sponge, hung from the ceiling for punching practice.\nIt used to be filled with sand, hence the name, but today it's also called a punching bag."
   },
   {
    "id": "qid11513/tex1/0",
    "ja": "サンドバッグは、主にパンチの練習に用います。",
-   "en": ""
+   "en": "A sandbag is used mainly for punching practice."
   },
   {
    "id": "qid11513/tqs1/0",
    "ja": "ボクシングの練習に用いる円筒形の袋は？",
-   "en": ""
+   "en": "What's the cylindrical bag for boxing practice?"
   },
   {
    "id": "qid11517/data/2",
@@ -1893,42 +1893,42 @@
   {
    "id": "qid11517/tqst/0",
    "ja": "体操競技の種目の１つ「ゆか」の説明として<red>正しくない</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of the gymnastics event \"floor exercise\"?"
   },
   {
    "id": "qid11517/tans/0",
    "ja": "競技時間は長いほど高得点",
-   "en": ""
+   "en": "Longer routines score higher"
   },
   {
    "id": "qid11517/tans/1",
    "ja": "12ｍ四方の床でおこなう",
-   "en": ""
+   "en": "It's done on a 12 m square floor"
   },
   {
    "id": "qid11517/tans/2",
    "ja": "回転、宙返りなどの演技がある",
-   "en": ""
+   "en": "It has rolls, flips, and so on"
   },
   {
    "id": "qid11517/tans/3",
    "ja": "女子の演技には伴奏音楽がある",
-   "en": ""
+   "en": "Women perform to music"
   },
   {
    "id": "qid11517/texp/0",
    "ja": "体操競技の種目「ゆか」は、12ｍ四方のマットをしき、その上で回転、跳躍、宙返り、静止バランスなどの演技をおこないます。\n演技時間は男子が70秒以内、女子が90秒以内で、決められた競技時間より演技が長すぎると減点の対象となります。\nまた、女子の演技には伴奏音楽の使用が義務づけられています。",
-   "en": ""
+   "en": "In the floor exercise, a 12 m square mat is laid out and gymnasts perform rolls, leaps, flips, balances, and so on.\nRoutines are up to 70 seconds for men and 90 seconds for women, and going over the set time costs points.\nWomen's routines must also be performed to music."
   },
   {
    "id": "qid11517/tex1/0",
    "ja": "決められた競技時間より、演技が長すぎると減点対象になります。",
-   "en": ""
+   "en": "Going over the set time costs points."
   },
   {
    "id": "qid11517/tqs1/0",
    "ja": "体操競技「ゆか」について<red>正しくない</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of the \"floor exercise\"?"
   },
   {
    "id": "qid11518/data/2",
@@ -1938,22 +1938,22 @@
   {
    "id": "qid11518/tqst/0",
    "ja": "「バーベル」とよばれる用具をつかい、「スナッチ」と「ジャーク」という２種目がある競技はどれか。",
-   "en": ""
+   "en": "What sport uses a \"barbell\" and has the \"snatch\" and the \"jerk\"?"
   },
   {
    "id": "qid11518/tans/0",
    "ja": "重量挙げ",
-   "en": ""
+   "en": "Weightlifting"
   },
   {
    "id": "qid11518/tans/1",
    "ja": "トランポリン",
-   "en": ""
+   "en": "Trampoline"
   },
   {
    "id": "qid11518/tans/2",
    "ja": "フェンシング",
-   "en": ""
+   "en": "Fencing"
   },
   {
    "id": "qid11518/tans/3",
@@ -1963,17 +1963,17 @@
   {
    "id": "qid11518/texp/0",
    "ja": "スナッチとジャークという種目があるのは、重量挙げです。ウェートリフティングともいいます。\n<img 1L>重量挙げは、バーベルを頭上に両腕がのびきるまでもち上げて、その重さをきそう競技です。\nスナッチは、バーベルを一挙に頭上にもち上げる種目で、ジャークは、まずバーベルを肩の高さまで上げ、次の動作で頭上にもち上げる種目です。\n体重別で、男女とも競技があります。",
-   "en": ""
+   "en": "Weightlifting has the snatch and the jerk.\n<img 1L>Lifters raise a barbell overhead until their arms are fully straight, competing on the weight.\nIn the snatch the barbell is lifted overhead in one motion; in the jerk it's first raised to the shoulders, then overhead in a second motion.\nThere are weight classes for both men and women."
   },
   {
    "id": "qid11518/tex1/0",
    "ja": "重量挙げは、バーベルのもち上げ方で種目がことなります。",
-   "en": ""
+   "en": "Weightlifting events differ in how the barbell is lifted."
   },
   {
    "id": "qid11518/tqs1/0",
    "ja": "「スナッチ」と「ジャーク」がある競技は？",
-   "en": ""
+   "en": "What sport has the \"snatch\" and \"jerk\"?"
   },
   {
    "id": "qid11520/data/2",
@@ -1983,7 +1983,7 @@
   {
    "id": "qid11520/tqst/0",
    "ja": "馬術、フェンシング、射撃、水泳、クロスカントリーの５種目の総合得点で順位をきそう競技を何というか。",
-   "en": ""
+   "en": "What's the sport ranked on total points from riding, fencing, shooting, swimming, and cross-country running?"
   },
   {
    "id": "qid11520/tans/0",
@@ -1998,17 +1998,17 @@
   {
    "id": "qid11520/texp/0",
    "ja": "馬術、フェンシング、射撃、水泳、クロスカントリーの５種目をおこない、その総合得点で順位をきそう競技を、近代五種競技といいます。\n1912年におこなわれた第５回ストックホルム大会(スウェーデン)で、オリンピック正式種目にも採用されました。「敵を狙撃し、剣で決闘したあと、川を泳いでわたり、ウマで走り、最後は自分の足で陣地まで帰りつく」ことを想定した競技といわれます。",
-   "en": ""
+   "en": "The sport combining riding, fencing, shooting, swimming, and cross-country running, ranked on total points, is the modern pentathlon.\nIt became an official Olympic event at the 5th Games in Stockholm, Sweden, in 1912. It's said to imagine a soldier who \"shoots the enemy, duels with a sword, swims across a river, rides a horse, and finally runs back to camp.\""
   },
   {
    "id": "qid11520/tex1/0",
    "ja": "近代五種競技といい、クーベルタン男爵が競技化を提案したのがはじまりとされています。",
-   "en": ""
+   "en": "It's the modern pentathlon, first proposed as a sport by Baron de Coubertin."
   },
   {
    "id": "qid11520/tqs1/0",
    "ja": "馬術、フェンシングなどの５種目の総合得点をきそう競技は？",
-   "en": ""
+   "en": "What sport totals points from riding, fencing, and 3 more?"
   },
   {
    "id": "qid11523/data/2",
@@ -2018,7 +2018,7 @@
   {
    "id": "qid11523/tqst/0",
    "ja": "公的扶助である「生活保護」は、その費用をすべて国および地方公共団体が負担する。",
-   "en": ""
+   "en": "All costs of public assistance (\"welfare\") are paid by the national and local governments."
   },
   {
    "id": "qid11523/tans/0",
@@ -2028,17 +2028,17 @@
   {
    "id": "qid11523/texp/0",
    "ja": "生活保護とは、生活にこまっている国民を無差別平等に、生活、教育、住宅、医療などの面で援助するものです。\n費用はすべて国および地方公共団体が負担します。",
-   "en": ""
+   "en": "Public assistance helps citizens in need, equally and without discrimination, with living, education, housing, medical care, and so on.\nAll its costs are paid by the national and local governments."
   },
   {
    "id": "qid11523/tex1/0",
    "ja": "生活保護にかかる費用は、すべて国および地方公共団体が負担します。",
-   "en": ""
+   "en": "All costs of public assistance are paid by the national and local governments."
   },
   {
    "id": "qid11523/tqs1/0",
    "ja": "公的扶助である「生活保護」は、その費用をすべて国および地方公共団体が負担する。",
-   "en": ""
+   "en": "All costs of public assistance are paid by the national and local governments."
   },
   {
    "id": "qid11524/data/2",
@@ -2048,7 +2048,7 @@
   {
    "id": "qid11524/tqst/0",
    "ja": "社会保障の充実のために、所得税の税率が高く定められていることから、「福祉国家」として有名な国はどこか。",
-   "en": ""
+   "en": "Which country, with high income tax rates to fund rich social security, is famous as a \"welfare state\"?"
   },
   {
    "id": "qid11524/tans/0",
@@ -2058,37 +2058,37 @@
   {
    "id": "qid11524/tans/1",
    "ja": "59,17,スウェーデン",
-   "en": ""
+   "en": "59,17,Sweden"
   },
   {
    "id": "qid11524/tans/2",
    "ja": "52,5,オランダ",
-   "en": ""
+   "en": "52,5,Netherlands"
   },
   {
    "id": "qid11524/tans/3",
    "ja": "43,24,ブルガリア",
-   "en": ""
+   "en": "43,24,Bulgaria"
   },
   {
    "id": "qid11524/tans/4",
    "ja": "43,7,モナコ",
-   "en": ""
+   "en": "43,7,Monaco"
   },
   {
    "id": "qid11524/texp/0",
    "ja": "社会福祉が充実していることから「福祉国家」とよばれているのは、スウェーデンです。\n福祉が充実することは、国民にとって喜ばしいことなのですが、反面、所得税の税率が大変高くなっています。\nちなみに、日本で社会保障にかけられる金額は90兆円(2006年度)で、国民所得の２割近くを占めています。",
-   "en": ""
+   "en": "Sweden is called a \"welfare state\" for its rich social welfare.\nGood welfare is welcome for citizens, but on the other hand income tax rates are very high.\nBy the way, Japan spent 90 trillion yen on social security in FY2006, nearly 20% of national income."
   },
   {
    "id": "qid11524/tex1/0",
    "ja": "スウェーデンは、社会福祉が充実していることから「福祉国家」とよばれています。",
-   "en": ""
+   "en": "Sweden is called a \"welfare state\" for its rich social welfare."
   },
   {
    "id": "qid11524/tqs1/0",
    "ja": "「福祉国家」として有名な国は？",
-   "en": ""
+   "en": "Which country is a famous \"welfare state\"?"
   },
   {
    "id": "qid11525/data/2",
@@ -2098,37 +2098,37 @@
   {
    "id": "qid11525/tqst/0",
    "ja": "「介護保険」に関する説明として、<red>まちがっている</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of Japan's \"long-term care insurance\"?"
   },
   {
    "id": "qid11525/tans/0",
    "ja": "利用者の自己負担は介護費用の３割",
-   "en": ""
+   "en": "Users pay 30% of care costs themselves"
   },
   {
    "id": "qid11525/tans/1",
    "ja": "「どの程度の介護が必要か」についての判定を受ける必要がある",
-   "en": ""
+   "en": "You must be assessed for how much care you need"
   },
   {
    "id": "qid11525/tans/2",
    "ja": "３年ごとに制度の見直しがおこなわれる",
-   "en": ""
+   "en": "The system is reviewed every 3 years"
   },
   {
    "id": "qid11525/texp/0",
    "ja": "介護保険とは、介護を必要とする高齢者などに介護サービスをおこなう社会保障制度です。\n1997年(平成９年)公布の介護保険法にもとづいて、2000年４月からはじまり、2006年４月からは、改正介護保険法によって実施されています。\n対象となるのは40歳以上のすべての人で、65歳以上の第１号被保険者と、40～64歳の第２号被保険者に区分されます。\n介護を希望する人は、市町村に申請し、認定審査会の審査によって、介護が必要であるかどうか、どの程度必要かの判定を受けます。\n利用者は介護費用の１割を自己負担し、のこる９割の費用の半分は保険料、半分は税金でまかなわれます。\n介護保険法は、３年ごとに制度の見直しがおこなわれます。現行の改正介護保険法では、予防重視型システムへの転換がおこなわれ、地域密着型サービスが導入されました。",
-   "en": ""
+   "en": "Long-term care insurance is a social security system that provides care services to elderly people and others who need care.\nIt began in April 2000 under the Long-Term Care Insurance Act of 1997, and since April 2006 has run under the revised act.\nEveryone aged 40 or over is covered, divided into Category 1 (65 and over) and Category 2 (40 to 64).\nPeople wanting care apply to their municipality, and a certification board judges whether they need care and how much.\nUsers pay 10% of care costs themselves; half of the remaining 90% comes from premiums and half from taxes.\nThe system is reviewed every 3 years. The current revised act shifted to a prevention-focused system and introduced community-based services."
   },
   {
    "id": "qid11525/tex1/0",
    "ja": "介護保険における利用者の自己負担は、介護費用の１割です。",
-   "en": ""
+   "en": "Users of long-term care insurance pay 10% of care costs themselves."
   },
   {
    "id": "qid11525/tqs1/0",
    "ja": "「介護保険」について、<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"long-term care insurance\"?"
   },
   {
    "id": "qid11526/data/2",
@@ -2138,42 +2138,42 @@
   {
    "id": "qid11526/tqst/0",
    "ja": "各種社会保険の申請書類の作成などを業務とする職業は「社会保険( ？ )」。\n( ？ )に当てはまるものを選べ。",
-   "en": ""
+   "en": "The job of preparing social insurance applications is \"Social Insurance ( ? ).\"\nChoose what fits in ( ? )."
   },
   {
    "id": "qid11526/tans/0",
    "ja": "労務士",
-   "en": ""
+   "en": "Labor Consultant"
   },
   {
    "id": "qid11526/tans/1",
    "ja": "弁護士",
-   "en": ""
+   "en": "Lawyer"
   },
   {
    "id": "qid11526/tans/2",
    "ja": "弁理士",
-   "en": ""
+   "en": "Patent Attorney"
   },
   {
    "id": "qid11526/tans/3",
    "ja": "会計士",
-   "en": ""
+   "en": "Accountant"
   },
   {
    "id": "qid11526/texp/0",
    "ja": "各種社会保険の申請書類の作成や、企業の人事・労務の指導などを行う者を、「社会保険労務士」といいます。\n専門的知識に基づいて、労働基準法、雇用保険法、職業能力開発促進法など、多岐にわたる法律を取り扱います。",
-   "en": ""
+   "en": "People who prepare applications for social insurance and advise companies on personnel and labor management are called \"Social Insurance Labor Consultants.\"\nUsing expert knowledge, they handle a wide range of laws, such as the Labor Standards Act, the Employment Insurance Act, and the Vocational Ability Development Promotion Act."
   },
   {
    "id": "qid11526/tex1/0",
    "ja": "「社会保険労務士」は、企業の人事・労務の指導なども行います。",
-   "en": ""
+   "en": "\"Social Insurance Labor Consultants\" also advise companies on personnel and labor."
   },
   {
    "id": "qid11526/tqs1/0",
    "ja": "社会保険の申請書類の作成を業務とするのは「社会保険( ？ )」。",
-   "en": ""
+   "en": "Preparing social insurance applications is \"Social Insurance ( ? ).\""
   },
   {
    "id": "qid11527/data/2",
@@ -2183,82 +2183,82 @@
   {
    "id": "qid11527/tqst/0",
    "ja": "次にあげる公共サービスの中から、すべての人が無料で利用できる「公共財」とよばれるものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "From these public services, choose the <red>3</red> \"public goods\" that everyone can use for free."
   },
   {
    "id": "qid11527/tans/0",
    "ja": "<o>警察",
-   "en": ""
+   "en": "<o>Police"
   },
   {
    "id": "qid11527/tans/1",
    "ja": "<o>道路",
-   "en": ""
+   "en": "<o>Roads"
   },
   {
    "id": "qid11527/tans/2",
    "ja": "<o>公園",
-   "en": ""
+   "en": "<o>Parks"
   },
   {
    "id": "qid11527/tans/3",
    "ja": "<x>空気",
-   "en": ""
+   "en": "<x>Air"
   },
   {
    "id": "qid11527/tans/4",
    "ja": "<x>太陽光線",
-   "en": ""
+   "en": "<x>Sunlight"
   },
   {
    "id": "qid11527/tans/5",
    "ja": "<x>海",
-   "en": ""
+   "en": "<x>The sea"
   },
   {
    "id": "qid11527/tans/6",
    "ja": "<x>義務教育",
-   "en": ""
+   "en": "<x>Compulsory education"
   },
   {
    "id": "qid11527/tans/7",
    "ja": "<x>社会福祉施設",
-   "en": ""
+   "en": "<x>Welfare facilities"
   },
   {
    "id": "qid11527/tans/8",
    "ja": "<x>保健所",
-   "en": ""
+   "en": "<x>Health centers"
   },
   {
    "id": "qid11527/tans/9",
    "ja": "<x>公立病院",
-   "en": ""
+   "en": "<x>Public hospitals"
   },
   {
    "id": "qid11527/tans/10",
    "ja": "<x>電気",
-   "en": ""
+   "en": "<x>Electricity"
   },
   {
    "id": "qid11527/tans/11",
    "ja": "<x>水道",
-   "en": ""
+   "en": "<x>Water supply"
   },
   {
    "id": "qid11527/texp/0",
    "ja": "公共サービスとは、社会生活が円滑にいくように、国や地方公共団体などが税金をつかって提供する各種のサービスのことです。\n大きく分けて、公共財、教育・福祉・医療、公益事業の３種類があります。\n公共財は、すべての人が無料で利用できる消防、警察、国防、道路、公園、図書館などのサービス。\n<img 1L>教育・福祉・医療は、義務教育、社会福祉施設、保健所、公立病院など。\n公益事業はガス、水道などがあります。",
-   "en": ""
+   "en": "Public services are the services national and local governments provide with taxes so society runs smoothly.\nThey fall broadly into 3 kinds: public goods; education, welfare, and medical care; and public utilities.\nPublic goods are services everyone can use for free, like fire departments, police, national defense, roads, parks, and libraries.\n<img 1L>Education, welfare, and medical care include compulsory education, welfare facilities, health centers, and public hospitals.\nPublic utilities include gas and water."
   },
   {
    "id": "qid11527/tex1/0",
    "ja": "警察、公園など、すべての人が無料で利用できる公共サービスを、公共財といいます。",
-   "en": ""
+   "en": "Public services anyone can use for free, like police and parks, are called public goods."
   },
   {
    "id": "qid11527/tqs1/0",
    "ja": "「公共財」とよばれるものはどれ？",
-   "en": ""
+   "en": "Which are \"public goods\"?"
   },
   {
    "id": "qid11528/data/2",
@@ -2268,7 +2268,7 @@
   {
    "id": "qid11528/tqst/0",
    "ja": "「紹興酒」は、日本独自の酒である。",
-   "en": ""
+   "en": "\"Shaoxing wine\" is a uniquely Japanese alcohol."
   },
   {
    "id": "qid11528/tans/0",
@@ -2278,17 +2278,17 @@
   {
    "id": "qid11528/texp/0",
    "ja": "紹興酒とは、中国の代表的な醸造酒・黄酒のうち、浙江省紹興周辺でつくられたもののことです。\n紹興酒が有名で生産量も多いため、日本では黄酒のことを紹興酒とよんでいました。\nまた、黄酒を長期間貯蔵したものが老酒で、こちらも紹興周辺でつくられたものが有名です。\n独特の甘味と香りがあり、あたためたり、話梅というあまい梅干しを入れて飲むこともあります。\nまた、中国料理では料理酒としても用いられています。",
-   "en": ""
+   "en": "Shaoxing wine is a kind of huangjiu, China's classic brewed yellow wine, made around Shaoxing in Zhejiang Province.\nBecause Shaoxing wine is famous and made in large amounts, huangjiu used to be called Shaoxing wine in Japan.\nHuangjiu aged for a long time is called laojiu, and the kind made around Shaoxing is also famous.\nIt has a distinctive sweetness and aroma, and is sometimes drunk warm or with sweet dried plums added.\nIt's also used as cooking wine in Chinese cuisine."
   },
   {
    "id": "qid11528/tex1/0",
    "ja": "紹興酒は、中国の醸造酒である黄酒のうち、浙江省紹興周辺でつくられたもののことをさします。",
-   "en": ""
+   "en": "Shaoxing wine is Chinese huangjiu made around Shaoxing in Zhejiang Province."
   },
   {
    "id": "qid11528/tqs1/0",
    "ja": "「紹興酒」は、日本独自の酒である。",
-   "en": ""
+   "en": "\"Shaoxing wine\" is a uniquely Japanese alcohol."
   },
   {
    "id": "qid11529/data/2",
@@ -2298,42 +2298,42 @@
   {
    "id": "qid11529/tqst/0",
    "ja": "各酒蔵で、清酒をつくる最高責任者のことを何というか。",
-   "en": ""
+   "en": "What's the chief brewer in charge of making sake at each brewery called?"
   },
   {
    "id": "qid11529/tans/0",
    "ja": "杜氏",
-   "en": ""
+   "en": "Toji"
   },
   {
    "id": "qid11529/tans/1",
    "ja": "尚氏",
-   "en": ""
+   "en": "Shoshi"
   },
   {
    "id": "qid11529/tans/2",
    "ja": "宗氏",
-   "en": ""
+   "en": "Soshi"
   },
   {
    "id": "qid11529/tans/3",
    "ja": "平氏",
-   "en": ""
+   "en": "Heishi"
   },
   {
    "id": "qid11529/texp/0",
    "ja": "酒をつくる職人、また、その親方のことを杜氏といいます。\n各酒蔵での、清酒をつくる最高責任者をさすことが多いです。\nその呼び名には、中国ではじめて酒をつくった杜康の名からきたという説、大昔は酒をつくるのは主婦の仕事であったことから主婦を意味する「刀自」からきたとする説などがあります。",
-   "en": ""
+   "en": "A craftsman who makes sake, or their master, is called a toji.\nIt usually means the chief brewer responsible for making sake at each brewery.\nOne theory says the name comes from Du Kang, said to have first made alcohol in China; another says it comes from \"toji,\" a word for housewife, since long ago making sake was a housewife's job."
   },
   {
    "id": "qid11529/tex1/0",
    "ja": "酒をつくる職人、また、その親方のことを杜氏といいます。",
-   "en": ""
+   "en": "A craftsman who makes sake, or their master, is called a toji."
   },
   {
    "id": "qid11529/tqs1/0",
    "ja": "清酒製造の最高責任者は？",
-   "en": ""
+   "en": "What's the chief sake brewer called?"
   },
   {
    "id": "qid11530/data/2",
@@ -2343,7 +2343,7 @@
   {
    "id": "qid11530/tqst/0",
    "ja": "シャンペンの生産地・シャンパーニュ地方がある国はどこか。",
-   "en": ""
+   "en": "Champagne, the region where champagne is made, is in which country?"
   },
   {
    "id": "qid11530/tans/0",
@@ -2353,37 +2353,37 @@
   {
    "id": "qid11530/tans/1",
    "ja": "49,2,フランス",
-   "en": ""
+   "en": "49,2,France"
   },
   {
    "id": "qid11530/tans/2",
    "ja": "52,-1,イギリス",
-   "en": ""
+   "en": "52,-1,UK"
   },
   {
    "id": "qid11530/tans/3",
    "ja": "42,12,イタリア",
-   "en": ""
+   "en": "42,12,Italy"
   },
   {
    "id": "qid11530/tans/4",
    "ja": "53,13,ドイツ",
-   "en": ""
+   "en": "53,13,Germany"
   },
   {
    "id": "qid11530/texp/0",
    "ja": "シャンペンは、フランスのシャンパーニュ地方でつくられる、炭酸ガスをふくむ発泡性のワインのことで、シャンパンともいいます。発泡性のワインは、他の地方や国でもつくられていますが、これらはシャンペンを名のることは許されていません。\n食前酒、食中酒に合うものが比較的多く、冷やして飲みます。\n結婚式での乾杯や、自動車レースの表彰式など、祝いの席で多く飲まれます。",
-   "en": ""
+   "en": "Champagne is a sparkling wine with carbon dioxide made in France's Champagne region. Sparkling wines are made in other regions and countries too, but they aren't allowed to call themselves champagne.\nMany suit being drunk before or with a meal, and it's served chilled.\nIt's often drunk at celebrations, like wedding toasts and car-race award ceremonies."
   },
   {
    "id": "qid11530/tex1/0",
    "ja": "シャンペンは、炭酸ガスをふくむ発泡性のワインです。",
-   "en": ""
+   "en": "Champagne is a sparkling wine with carbon dioxide."
   },
   {
    "id": "qid11530/tqs1/0",
    "ja": "シャンパーニュ地方がある国は？",
-   "en": ""
+   "en": "Which country has the Champagne region?"
   },
   {
    "id": "qid11531/data/2",
@@ -2393,37 +2393,37 @@
   {
    "id": "qid11531/tqst/0",
    "ja": "「ボージョレーヌーボー」の説明として、<red>まちがっている</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"Beaujolais Nouveau\"?"
   },
   {
    "id": "qid11531/tans/0",
    "ja": "毎年４月の第３木曜日に販売が解禁される",
-   "en": ""
+   "en": "Sales open on the 3rd Thursday of April"
   },
   {
    "id": "qid11531/tans/1",
    "ja": "「ヌーボー」はフランス語で新しいという意味",
-   "en": ""
+   "en": "\"Nouveau\" is French for new"
   },
   {
    "id": "qid11531/tans/2",
    "ja": "発酵期間が約２か月と、通常のワインより短い",
-   "en": ""
+   "en": "It ferments about 2 months, less than usual wine"
   },
   {
    "id": "qid11531/texp/0",
    "ja": "ボージョレーヌーボーは、フランス南東部のボージョレー地方でつくられるワインです。\n「ヌーボー」とはフランス語で新しいという意味で、その名の通り、その年の新酒をさします。\nふつうのワインと違い、収穫から発酵、醸造などの工程をへて飲まれるまでの期間が短く、フルーティーな味わいと口当たりの軽さが人気となっています。\n毎年11月の第３木曜日に一般への販売が解禁され、日本でも多くの愛好家がいます。",
-   "en": ""
+   "en": "Beaujolais Nouveau is a wine made in the Beaujolais region of southeastern France.\n\"Nouveau\" is French for new, and as the name says, it's that year's new wine.\nUnlike ordinary wine, little time passes from harvest through fermentation and brewing to drinking, and its fruity flavor and light taste are popular.\nSales to the public open on the 3rd Thursday of November every year, and it has many fans in Japan too."
   },
   {
    "id": "qid11531/tex1/0",
    "ja": "ボージョレーヌーボーは、毎年11月の第３木曜日に、一般への販売が解禁されます。",
-   "en": ""
+   "en": "Beaujolais Nouveau goes on sale on the 3rd Thursday of November every year."
   },
   {
    "id": "qid11531/tqs1/0",
    "ja": "「ボージョレーヌーボー」の説明として、<red>まちがっている</red>ものは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"Beaujolais Nouveau\"?"
   },
   {
    "id": "qid11532/data/2",
@@ -2433,12 +2433,12 @@
   {
    "id": "qid11532/tqst/0",
    "ja": "「バーボンウイスキー」の主原料は何か。",
-   "en": ""
+   "en": "What's the main ingredient of \"bourbon whiskey\"?"
   },
   {
    "id": "qid11532/tans/0",
    "ja": "トウモロコシ",
-   "en": ""
+   "en": "Corn"
   },
   {
    "id": "qid11532/tans/1",
@@ -2448,27 +2448,27 @@
   {
    "id": "qid11532/tans/2",
    "ja": "ラッカセイ",
-   "en": ""
+   "en": "Peanuts"
   },
   {
    "id": "qid11532/tans/3",
    "ja": "タマネギ",
-   "en": ""
+   "en": "Onions"
   },
   {
    "id": "qid11532/texp/0",
    "ja": "バーボンはウイスキーの一種で、トウモロコシを主原料につくられます。\nアメリカ合衆国のケンタッキー州が、産地として知られています。",
-   "en": ""
+   "en": "Bourbon is a kind of whiskey made mainly from corn.\nKentucky in the United States is known for making it."
   },
   {
    "id": "qid11532/tex1/0",
    "ja": "トウモロコシからつくられるバーボンウイスキーは、アメリカが主産地です。",
-   "en": ""
+   "en": "Bourbon whiskey, made from corn, comes mainly from the US."
   },
   {
    "id": "qid11532/tqs1/0",
    "ja": "「バーボンウイスキー」の主原料は？",
-   "en": ""
+   "en": "What's bourbon whiskey's main ingredient?"
   },
   {
    "id": "qid11533/data/2",
@@ -2478,37 +2478,37 @@
   {
    "id": "qid11533/tqst/0",
    "ja": "酒の一種である「リキュール」についての説明として、<red>まちがっている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"liqueur\"?"
   },
   {
    "id": "qid11533/tans/0",
    "ja": "一般的にビールよりもアルコール度数が低い",
-   "en": ""
+   "en": "It's generally lower in alcohol than beer"
   },
   {
    "id": "qid11533/tans/1",
    "ja": "中世ヨーロッパの修道院でさかんだった薬酒づくりが発達したもの",
-   "en": ""
+   "en": "It grew from medicinal drinks made in medieval monasteries"
   },
   {
    "id": "qid11533/tans/2",
    "ja": "ウメの実を焼酎に漬けてつくる梅酒も一種のリキュールといえる",
-   "en": ""
+   "en": "Plum wine, ume soaked in shochu, is a kind of liqueur"
   },
   {
    "id": "qid11533/texp/0",
    "ja": "リキュールは、蒸留酒に薬草や香草、果実、ナッツ、砂糖などを加えてつくった酒です。\nこのような酒を混成酒といいます。\n中世ヨーロッパの修道院でさかんだった薬酒づくりが発達したもので、さまざまな種類のリキュールがつくられています。\nアルコール度数はビールなどの醸造酒にくらべて高く、小さなグラスに入れて食後に飲んだり、ジュースやほかの酒とまぜてカクテルにしたり、洋菓子の香りづけにつかわれたりします。\nオレンジ・キュラソー、アブサン、アマレットなどが有名です。\nまた、ウメの実を焼酎に漬けてつくる梅酒も一種のリキュールといえます。",
-   "en": ""
+   "en": "Liqueur is made by adding herbs, fruit, nuts, sugar, and so on to distilled spirits.\nSuch drinks are called compounded liquors.\nIt grew from the medicinal drinks made in medieval European monasteries, and many kinds are made.\nIts alcohol content is higher than brewed drinks like beer; it's drunk after meals in small glasses, mixed with juice or other drinks into cocktails, or used to flavor Western sweets.\nOrange curacao, absinthe, and amaretto are famous.\nPlum wine, made by soaking ume fruit in shochu, can also be called a liqueur."
   },
   {
    "id": "qid11533/tex1/0",
    "ja": "リキュールのアルコール度数は、ビールなどの醸造酒にくらべて高めです。",
-   "en": ""
+   "en": "Liqueur is higher in alcohol than brewed drinks like beer."
   },
   {
    "id": "qid11533/tqs1/0",
    "ja": "「リキュール」について、<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"liqueur\"?"
   },
   {
    "id": "qid11535/data/2",
@@ -2518,47 +2518,47 @@
   {
    "id": "qid11535/tqst/0",
    "ja": "次の中から「蒸留酒」を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> \"distilled spirits.\""
   },
   {
    "id": "qid11535/tans/0",
    "ja": "<o>ウイスキー",
-   "en": ""
+   "en": "<o>Whiskey"
   },
   {
    "id": "qid11535/tans/1",
    "ja": "<o>ウオッカ",
-   "en": ""
+   "en": "<o>Vodka"
   },
   {
    "id": "qid11535/tans/2",
    "ja": "<o>焼酎",
-   "en": ""
+   "en": "<o>Shochu"
   },
   {
    "id": "qid11535/tans/3",
    "ja": "<x>シャンペン",
-   "en": ""
+   "en": "<x>Champagne"
   },
   {
    "id": "qid11535/tans/4",
    "ja": "<x>どぶろく",
-   "en": ""
+   "en": "<x>Doburoku"
   },
   {
    "id": "qid11535/tans/5",
    "ja": "<x>発泡酒",
-   "en": ""
+   "en": "<x>Happoshu"
   },
   {
    "id": "qid11535/tans/6",
    "ja": "<x>みりん",
-   "en": ""
+   "en": "<x>Mirin"
   },
   {
    "id": "qid11535/tans/7",
    "ja": "<x>ワイン",
-   "en": ""
+   "en": "<x>Wine"
   },
   {
    "id": "qid11535/tans/8",
@@ -2568,32 +2568,32 @@
   {
    "id": "qid11535/tans/9",
    "ja": "<x>ビール",
-   "en": ""
+   "en": "<x>Beer"
   },
   {
    "id": "qid11535/tans/10",
    "ja": "<x>甘酒",
-   "en": ""
+   "en": "<x>Amazake"
   },
   {
    "id": "qid11535/tans/11",
    "ja": "<x>紹興酒",
-   "en": ""
+   "en": "<x>Shaoxing wine"
   },
   {
    "id": "qid11535/texp/0",
    "ja": "蒸留酒とは、発酵させたもろみなどを蒸留してつくるアルコール分の強い酒です。\nウイスキー、ブランデー、ウオッカ、焼酎、ジンなどがこれにあたります。\nこれに対し、米や麦などの穀物や果物などを発酵させたものを醸造酒といい、日本酒やワイン、ビールなどがあります。",
-   "en": ""
+   "en": "Distilled spirits are strong drinks made by distilling a fermented mash.\nWhiskey, brandy, vodka, shochu, and gin are examples.\nDrinks made by fermenting grains like rice and barley, or fruit, are called brewed drinks, like sake, wine, and beer."
   },
   {
    "id": "qid11535/tex1/0",
    "ja": "蒸留酒とは、発酵させたもろみなどを蒸留してつくるアルコール分の強い酒です。",
-   "en": ""
+   "en": "Distilled spirits are strong drinks made by distilling a fermented mash."
   },
   {
    "id": "qid11535/tqs1/0",
    "ja": "「蒸留酒」はどれ？",
-   "en": ""
+   "en": "Which are \"distilled spirits\"?"
   },
   {
    "id": "qid11536/data/2",
@@ -2603,22 +2603,22 @@
   {
    "id": "qid11536/tqst/0",
    "ja": "次のカクテルのうち、ウォッカベースのものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> vodka-based cocktails."
   },
   {
    "id": "qid11536/tans/0",
    "ja": "<o>スクリュー<br>ドライバー",
-   "en": ""
+   "en": "<o>Screw-<br>driver"
   },
   {
    "id": "qid11536/tans/1",
    "ja": "<o>ソルティ<br>ドッグ",
-   "en": ""
+   "en": "<o>Salty<br>Dog"
   },
   {
    "id": "qid11536/tans/2",
    "ja": "<o>ブラッディ・<br>メアリ",
-   "en": ""
+   "en": "<o>Bloody<br>Mary"
   },
   {
    "id": "qid11536/tans/3",
@@ -2628,57 +2628,57 @@
   {
    "id": "qid11536/tans/4",
    "ja": "<x>マティーニ",
-   "en": ""
+   "en": "<x>Martini"
   },
   {
    "id": "qid11536/tans/5",
    "ja": "<x>ジン・<br>トニック",
-   "en": ""
+   "en": "<x>Gin and<br>Tonic"
   },
   {
    "id": "qid11536/tans/6",
    "ja": "<x>ワイン<br>クーラー",
-   "en": ""
+   "en": "<x>Wine<br>Cooler"
   },
   {
    "id": "qid11536/tans/7",
    "ja": "<x>テキーラ<br>サンライズ",
-   "en": ""
+   "en": "<x>Tequila<br>Sunrise"
   },
   {
    "id": "qid11536/tans/8",
    "ja": "<x>カルーア<br>ミルク",
-   "en": ""
+   "en": "<x>Kahlua<br>and Milk"
   },
   {
    "id": "qid11536/tans/9",
    "ja": "<x>カンパリ<br>オレンジ",
-   "en": ""
+   "en": "<x>Campari<br>Orange"
   },
   {
    "id": "qid11536/tans/10",
    "ja": "<x>カシスソーダ",
-   "en": ""
+   "en": "<x>Cassis Soda"
   },
   {
    "id": "qid11536/tans/11",
    "ja": "<x>玉子酒",
-   "en": ""
+   "en": "<x>Egg Sake"
   },
   {
    "id": "qid11536/texp/0",
    "ja": "ウォッカはロシアの代表的な酒です。\nスクリュードライバー、ソルティドッグなど、カクテルのベースにもよく用いられます。\n大麦・ライ麦・小麦・トウモロコシなどに麦芽を加えて糖化・発酵させ蒸留した後、白樺の木炭で脱臭・濾過してつくられます。\nアルコール分は40～60％と高く、無色透明・無味無臭です。",
-   "en": ""
+   "en": "Vodka is Russia's signature drink.\nIt's often the base for cocktails like the Screwdriver and Salty Dog.\nBarley, rye, wheat, corn, and so on are malted, fermented, and distilled, then deodorized and filtered through birch charcoal.\nIt's high in alcohol, 40 to 60%, and clear, tasteless, and odorless."
   },
   {
    "id": "qid11536/tex1/0",
    "ja": "ウォッカは、スクリュードライバー、ソルティドッグなどに用いられます。",
-   "en": ""
+   "en": "Vodka is used in the Screwdriver, Salty Dog, and others."
   },
   {
    "id": "qid11536/tqs1/0",
    "ja": "ウォッカベースのカクテルはどれ？",
-   "en": ""
+   "en": "Which cocktails are vodka-based?"
   },
   {
    "id": "qid11537/data/2",
@@ -2688,7 +2688,7 @@
   {
    "id": "qid11537/tqst/0",
    "ja": "チョコレートが日本でつくられるようになったのは明治時代からである。",
-   "en": ""
+   "en": "Chocolate began to be made in Japan in the Meiji era."
   },
   {
    "id": "qid11537/tans/0",
@@ -2698,17 +2698,17 @@
   {
    "id": "qid11537/texp/0",
    "ja": "チョコレートはカカオ豆を原料にした菓子や飲み物です。\nチョコレートは最初、飲み物としてヨーロッパに広がりました。\n菓子のチョコレートは、日本では明治時代のはじめごろからつくられるようになり、大正時代には板チョコが広まりました。",
-   "en": ""
+   "en": "Chocolate is a sweet or drink made from cacao beans.\nIt first spread through Europe as a drink.\nIn Japan, chocolate sweets began to be made in the early Meiji era, and chocolate bars spread in the Taisho era."
   },
   {
    "id": "qid11537/tex1/0",
    "ja": "チョコレートは最初、飲み物としてヨーロッパに広がりました。",
-   "en": ""
+   "en": "Chocolate first spread through Europe as a drink."
   },
   {
    "id": "qid11537/tqs1/0",
    "ja": "チョコレートが日本でつくられるようになったのは明治時代からである。",
-   "en": ""
+   "en": "Chocolate began to be made in Japan in the Meiji era."
   },
   {
    "id": "qid11538/data/2",
@@ -2718,22 +2718,22 @@
   {
    "id": "qid11538/tqst/0",
    "ja": "フランス語で「いなずま」という意味がある菓子はどれか。",
-   "en": ""
+   "en": "Which sweet's name means \"lightning\" in French?"
   },
   {
    "id": "qid11538/tans/0",
    "ja": "エクレア",
-   "en": ""
+   "en": "Eclair"
   },
   {
    "id": "qid11538/tans/1",
    "ja": "ナタデココ",
-   "en": ""
+   "en": "Nata de coco"
   },
   {
    "id": "qid11538/tans/2",
    "ja": "マロングラッセ",
-   "en": ""
+   "en": "Marron glace"
   },
   {
    "id": "qid11538/tans/3",
@@ -2743,17 +2743,17 @@
   {
    "id": "qid11538/texp/0",
    "ja": "「いなずま」という意味があるのはエクレア(フランス語でエクレール)です。\n上にぬられたチョコレートが光ることから、こう名づけられました。\n<img 1L>エクレアは、細長い形のシュークリームの皮の表面に、とかしたチョコレートをぬった菓子です。",
-   "en": ""
+   "en": "The eclair's name means \"lightning\" (eclair in French).\nIt's said to be named for the shine of the chocolate on top.\n<img 1L>An eclair is a long choux pastry shell coated with melted chocolate."
   },
   {
    "id": "qid11538/tex1/0",
    "ja": "エクレアは、細長い形のシュークリームの皮にチョコレートをぬった菓子です。",
-   "en": ""
+   "en": "An eclair is a long choux pastry shell coated with chocolate."
   },
   {
    "id": "qid11538/tqs1/0",
    "ja": "「いなずま」という意味がある菓子は？",
-   "en": ""
+   "en": "Which sweet's name means \"lightning\"?"
   },
   {
    "id": "qid11539/data/2",
@@ -2763,12 +2763,12 @@
   {
    "id": "qid11539/tqst/0",
    "ja": "次のうち、アーモンドの粉末や牛乳、生クリームなどからつくられる洋菓子はどれか。",
-   "en": ""
+   "en": "Which Western sweet is made from ground almonds, milk, cream, and so on?"
   },
   {
    "id": "qid11539/tans/0",
    "ja": "ブランマンジェ",
-   "en": ""
+   "en": "Blancmange"
   },
   {
    "id": "qid11539/tans/1",
@@ -2778,7 +2778,7 @@
   {
    "id": "qid11539/tans/2",
    "ja": "ババロア",
-   "en": ""
+   "en": "Bavarois"
   },
   {
    "id": "qid11539/tans/3",
@@ -2788,17 +2788,17 @@
   {
    "id": "qid11539/texp/0",
    "ja": "アーモンドの粉末、牛乳、生クリーム、砂糖などをまぜあわせ、ゼラチンまたはコーンスターチでかためた冷たい洋菓子のことを、ブランマンジェといいます。\n<img 1L>フランス語で、「白い食べ物」という意味があります。",
-   "en": ""
+   "en": "Blancmange is a cold Western sweet of ground almonds, milk, cream, sugar, and so on, set with gelatin or cornstarch.\n<img 1L>Its French name means \"white food.\""
   },
   {
    "id": "qid11539/tex1/0",
    "ja": "ブランマンジェは、フランス語で「白い食べ物」という意味があります。",
-   "en": ""
+   "en": "Blancmange means \"white food\" in French."
   },
   {
    "id": "qid11539/tqs1/0",
    "ja": "アーモンドの粉末や生クリームなどからつくられる洋菓子は？",
-   "en": ""
+   "en": "What sweet is made from ground almonds and cream?"
   },
   {
    "id": "qid11540/data/2",
@@ -2808,42 +2808,42 @@
   {
    "id": "qid11540/tqst/0",
    "ja": "次のうち、「ワッフル」はどれか。",
-   "en": ""
+   "en": "Which of these is a \"waffle\"?"
   },
   {
    "id": "qid11540/tans/0",
    "ja": "(ワッフル)",
-   "en": ""
+   "en": "(Waffle)"
   },
   {
    "id": "qid11540/tans/1",
    "ja": "(ヌガー)",
-   "en": ""
+   "en": "(Nougat)"
   },
   {
    "id": "qid11540/tans/2",
    "ja": "(ホットケーキ)",
-   "en": ""
+   "en": "(Pancakes)"
   },
   {
    "id": "qid11540/tans/3",
    "ja": "(シュークリーム)",
-   "en": ""
+   "en": "(Cream puff)"
   },
   {
    "id": "qid11540/texp/0",
    "ja": "ワッフルは、鉄製の焼き型をつかって焼いた洋菓子です。\n<img 1L>小麦粉、卵、砂糖でつくった生地を、型に流しこんでやわらかく焼き、クリームやジャムをはさんで食べます。\nまた、イーストをつかった生地を格子模様がついた鉄板ではさんで焼きあげたものもあり、これをとくに「ベルギーワッフル」といいます。",
-   "en": ""
+   "en": "A waffle is a Western sweet baked in an iron mold.\n<img 1L>A batter of flour, eggs, and sugar is poured into the mold and baked soft, then eaten with cream or jam.\nThere are also ones made from yeast dough baked between grid-patterned iron plates, called \"Belgian waffles.\""
   },
   {
    "id": "qid11540/tex1/0",
    "ja": "ワッフルは、鉄製の焼き型をつかって焼いた洋菓子です。",
-   "en": ""
+   "en": "A waffle is a Western sweet baked in an iron mold."
   },
   {
    "id": "qid11540/tqs1/0",
    "ja": "「ワッフル」はどれ？",
-   "en": ""
+   "en": "Which is a \"waffle\"?"
   },
   {
    "id": "qid11541/data/2",
@@ -2853,42 +2853,42 @@
   {
    "id": "qid11541/tqst/0",
    "ja": "フランス料理において、菓子やデザートを専門につくる職人を何というか。",
-   "en": ""
+   "en": "In French cuisine, what's the chef who specializes in sweets and desserts called?"
   },
   {
    "id": "qid11541/tans/0",
    "ja": "パティシエ",
-   "en": ""
+   "en": "Patissier"
   },
   {
    "id": "qid11541/tans/1",
    "ja": "ソムリエ",
-   "en": ""
+   "en": "Sommelier"
   },
   {
    "id": "qid11541/tans/2",
    "ja": "ポアソニエ",
-   "en": ""
+   "en": "Poissonnier"
   },
   {
    "id": "qid11541/tans/3",
    "ja": "ソーシェ",
-   "en": ""
+   "en": "Saucier"
   },
   {
    "id": "qid11541/texp/0",
    "ja": "フランス料理のレストランで、菓子やデザートを専門につくる職人のことを、パティシエといいます。\nレストランなどから独立して、洋菓子店などで活躍する人のこともパティシエということがあります。\nソムリエはレストランなどではたらくワインの専門家で、客がワインをえらぶ手助けをします。\nポアソニエ、ソーシェは調理担当者の名称です。",
-   "en": ""
+   "en": "In French restaurants, the chef who specializes in sweets and desserts is called a patissier.\nPeople who go independent and work in pastry shops are also called patissiers.\nA sommelier is a wine expert working in restaurants who helps guests choose wine.\nPoissonnier and saucier are names of cooking positions."
   },
   {
    "id": "qid11541/tex1/0",
    "ja": "菓子やデザートを専門につくる職人のことを、パティシエといいます。",
-   "en": ""
+   "en": "A chef who specializes in sweets and desserts is called a patissier."
   },
   {
    "id": "qid11541/tqs1/0",
    "ja": "菓子やデザートを専門につくる職人は？",
-   "en": ""
+   "en": "What's a sweets and dessert chef called?"
   },
   {
    "id": "qid11542/data/2",
@@ -2898,7 +2898,7 @@
   {
    "id": "qid11542/tqst/0",
    "ja": "バター、小麦粉、砂糖、卵を、それぞれ１ポンドずつつかってつくることから名づけられたケーキを何とよぶか。",
-   "en": ""
+   "en": "What cake is named for using 1 pound each of butter, flour, sugar, and eggs?"
   },
   {
    "id": "qid11542/tans/0",
@@ -2913,17 +2913,17 @@
   {
    "id": "qid11542/texp/0",
    "ja": "１ポンド(約453.6ｇ)ずつのバター、小麦粉、砂糖、卵をまぜあわせてつくることから名づけられたケーキ、それがパウンドケーキです。\nレーズンやクルミなどのドライフルーツ、ナッツなどを生地にまぜてつくることもあります。",
-   "en": ""
+   "en": "The cake named for mixing 1 pound (about 453.6 g) each of butter, flour, sugar, and eggs is the pound cake.\nDried fruit like raisins, or nuts like walnuts, are sometimes mixed into the batter."
   },
   {
    "id": "qid11542/tex1/0",
    "ja": "材料をそれぞれ１ポンドずつまぜてつくることからこの名がつきました。",
-   "en": ""
+   "en": "It's named for mixing 1 pound of each ingredient."
   },
   {
    "id": "qid11542/tqs1/0",
    "ja": "このケーキの名前は？",
-   "en": ""
+   "en": "What's this cake called?"
   },
   {
    "id": "qid11544/data/2",
@@ -2933,7 +2933,7 @@
   {
    "id": "qid11544/tqst/0",
    "ja": "大相撲において「向正面」とは、どの方角をさすか。",
-   "en": ""
+   "en": "In sumo, which direction is the \"mukojomen\" (opposite side)?"
   },
   {
    "id": "qid11544/tans/0",
@@ -2943,12 +2943,12 @@
   {
    "id": "qid11544/tans/1",
    "ja": "<x>西",
-   "en": ""
+   "en": "<x>West"
   },
   {
    "id": "qid11544/tans/2",
    "ja": "<o>南",
-   "en": ""
+   "en": "<o>South"
   },
   {
    "id": "qid11544/tans/3",
@@ -2958,17 +2958,17 @@
   {
    "id": "qid11544/texp/0",
    "ja": "一般的には向かって正面にあたる前面を「向正面」と呼びますが、大相撲では北側を「土俵正面」というため、そこに相対する南側のことをさして「向正面」といいます。\nそのほか、劇場では舞台から見て正面の観客席を、競技場ではメーンスタンドの反対側の客席をそれぞれ「向正面」と呼びます。",
-   "en": ""
+   "en": "Generally, \"mukojomen\" means the side facing you, but in sumo the north side is called \"dohyo shomen\" (front), so the south side facing it is the \"mukojomen.\"\nIn theaters, the audience seats facing the stage, and in stadiums, the seats opposite the main stand, are also called \"mukojomen.\""
   },
   {
    "id": "qid11544/tex1/0",
    "ja": "大相撲では、北側を土俵正面といい、「向正面」はその反対の南側をさします。",
-   "en": ""
+   "en": "In sumo the north side is the front, so \"mukojomen\" is the opposite south side."
   },
   {
    "id": "qid11544/tqs1/0",
    "ja": "大相撲の「向正面」は、どの方角？",
-   "en": ""
+   "en": "Which direction is sumo's \"mukojomen\"?"
   },
   {
    "id": "qid11545/data/2",
@@ -2978,42 +2978,42 @@
   {
    "id": "qid11545/tqst/0",
    "ja": "大相撲の土俵において、「徳俵」とよばれる部分はどこか。",
-   "en": ""
+   "en": "Which part of the sumo ring is called the \"tokudawara\"?"
   },
   {
    "id": "qid11545/tans/0",
    "ja": "C(俵１つ分外側にとびだした部分)",
-   "en": ""
+   "en": "C (bales sticking out 1 bale)"
   },
   {
    "id": "qid11545/tans/1",
    "ja": "D(内円の円周部分)",
-   "en": ""
+   "en": "D (the inner circle's edge)"
   },
   {
    "id": "qid11545/tans/2",
    "ja": "A(角の部分)",
-   "en": ""
+   "en": "A (the corners)"
   },
   {
    "id": "qid11545/tans/3",
    "ja": "B(外周部分)",
-   "en": ""
+   "en": "B (the outer edge)"
   },
   {
    "id": "qid11545/texp/0",
    "ja": "徳俵とは、大相撲の土俵で、東西南北の４か所にある、俵１つ分の幅だけ外側にとびだした俵のことをいいます。",
-   "en": ""
+   "en": "The tokudawara are the bales at 4 points of the sumo ring, north, south, east, and west, that stick out by the width of 1 bale."
   },
   {
    "id": "qid11545/tex1/0",
    "ja": "徳俵とは、土俵において、東西南北の４か所に、円の外側にとびだした俵のことです。",
-   "en": ""
+   "en": "The tokudawara are the bales sticking out of the ring at its 4 compass points."
   },
   {
    "id": "qid11545/tqs1/0",
    "ja": "土俵の「徳俵」とはどこ？",
-   "en": ""
+   "en": "Where is the ring's \"tokudawara\"?"
   },
   {
    "id": "qid11546/data/2",
@@ -3058,7 +3058,7 @@
   {
    "id": "qid11547/tqst/0",
    "ja": "陸上のハードル競走では、ならべられたハードルを１つでもたおすと失格になる。",
-   "en": ""
+   "en": "In hurdle races, knocking over even 1 hurdle disqualifies you."
   },
   {
    "id": "qid11547/tans/0",
@@ -3068,17 +3068,17 @@
   {
    "id": "qid11547/texp/0",
    "ja": "ハードル競走は、走路上に同じ間隔でおかれた10個のハードルをとびこえて走り、タイムをきそう競技です。\nとびこすときに足がハードルの外側にはみだしてバーの高さより低い位置を通ったときや、故意にたおした場合は失格となります。\nただし、故意でなければ、仮にすべてのハードルをたおしても失格にはなりません。",
-   "en": ""
+   "en": "In hurdle races, runners jump 10 evenly spaced hurdles on the track and race for time.\nYou're disqualified if your leg passes outside the hurdle lower than the bar while jumping, or if you knock one over on purpose.\nBut if it isn't on purpose, you aren't disqualified even if you knock over every hurdle."
   },
   {
    "id": "qid11547/tex1/0",
    "ja": "故意でなければ、仮にすべてのハードルをたおしても失格にはなりません。",
-   "en": ""
+   "en": "If it isn't on purpose, knocking over every hurdle doesn't disqualify you."
   },
   {
    "id": "qid11547/tqs1/0",
    "ja": "陸上のハードル競走では、ならべられたハードルを１つでもたおすと失格になる。",
-   "en": ""
+   "en": "In hurdle races, knocking over even 1 hurdle disqualifies you."
   },
   {
    "id": "qid11548/data/2",
@@ -3088,37 +3088,37 @@
   {
    "id": "qid11548/tqst/0",
    "ja": "「マラソン」についての説明として、<red>まちがっている</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of the \"marathon\"?"
   },
   {
    "id": "qid11548/tans/0",
    "ja": "男子と女子で走る距離がちがう",
-   "en": ""
+   "en": "Men and women run different distances"
   },
   {
    "id": "qid11548/tans/1",
    "ja": "紀元前のギリシャ軍に由来する",
-   "en": ""
+   "en": "It comes from an ancient Greek army"
   },
   {
    "id": "qid11548/tans/2",
    "ja": "近代オリンピック第１回大会から正式種目",
-   "en": ""
+   "en": "It's been an event since the 1st modern Olympics"
   },
   {
    "id": "qid11548/texp/0",
    "ja": "陸上の長距離ロードレース・マラソンは、紀元前490年(諸説あり)にギリシャ軍の兵士が戦争に勝ったことを知らせるために、マラトンからアテネまで一気に走った、という話がその由来とされています。\n近代オリンピックの第１回目より種目としてとり入れられましたが、そのときの距離はマラトン～アテネ間の約40kmでした。\nその後、第８回のパリ大会(フランス)から現在の距離、42.195kmに統一されました。男子と女子で距離に差はありません。",
-   "en": ""
+   "en": "The marathon, a long-distance road race, is said to come from a Greek soldier who in 490 BC (accounts vary) ran nonstop from Marathon to Athens to report a victory in battle.\nIt was an event from the 1st modern Olympics, when the distance was about 40 km, from Marathon to Athens.\nFrom the 8th Games in Paris, France, it was standardized at today's 42.195 km. Men and women run the same distance."
   },
   {
    "id": "qid11548/tex1/0",
    "ja": "男子も女子も、走る距離は42.195kmです。",
-   "en": ""
+   "en": "Men and women both run 42.195 km."
   },
   {
    "id": "qid11548/tqs1/0",
    "ja": "「マラソン」について、<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of the \"marathon\"?"
   },
   {
    "id": "qid11549/data/2",
@@ -3128,42 +3128,42 @@
   {
    "id": "qid11549/tqst/0",
    "ja": "ロールオーバー、ベリーロール、背面とびといったとび方がある陸上競技はどれか。",
-   "en": ""
+   "en": "Which track and field event has jumping styles like the roll-over, straddle, and Fosbury flop?"
   },
   {
    "id": "qid11549/tans/0",
    "ja": "走り高とび",
-   "en": ""
+   "en": "High jump"
   },
   {
    "id": "qid11549/tans/1",
    "ja": "走り幅とび",
-   "en": ""
+   "en": "Long jump"
   },
   {
    "id": "qid11549/tans/2",
    "ja": "三段とび",
-   "en": ""
+   "en": "Triple jump"
   },
   {
    "id": "qid11549/tans/3",
    "ja": "棒高とび",
-   "en": ""
+   "en": "Pole vault"
   },
   {
    "id": "qid11549/texp/0",
    "ja": "からだをバーと平行にしてとぶロールオーバー、バーの上で腹ばいになるベリーロール、そして背面とびなどのとび方があるのは、走り高とびです。\n<img 1L>走り高とびは、助走して片足でふみ切り、支柱に水平にかけたバーをとびこしてその高さをきそう競技です。\n1968年のオリンピック・メキシコシティ大会(メキシコ)で、アメリカのフォスベリー選手が背面とびで優勝して以来、世界陸上競技選手権やオリンピックなどでは、背面とびが主流となっています。",
-   "en": ""
+   "en": "The high jump has styles like the roll-over, jumping with the body parallel to the bar; the straddle, belly-down over the bar; and the Fosbury flop, going over backward.\n<img 1L>In the high jump, athletes run up, take off from one foot, and clear a bar set across two posts, competing on height.\nSince American Dick Fosbury won with the flop at the 1968 Mexico City Olympics, the flop has become standard at the World Championships, Olympics, and so on."
   },
   {
    "id": "qid11549/tex1/0",
    "ja": "走り高とびは、水平にかけたバーをとびこしてその高さをきそう競技です。",
-   "en": ""
+   "en": "The high jump competes on height over a horizontal bar."
   },
   {
    "id": "qid11549/tqs1/0",
    "ja": "ロールオーバー、背面とびといったとび方があるのは？",
-   "en": ""
+   "en": "What event has the roll-over and the Fosbury flop?"
   },
   {
    "id": "qid11550/data/2",
@@ -3173,7 +3173,7 @@
   {
    "id": "qid11550/tqst/0",
    "ja": "野原や森林といった、自然の地形を利用したコースでおこなわれる長距離競走を何というか。",
-   "en": ""
+   "en": "What's the long-distance race held on courses using natural terrain like fields and forests?"
   },
   {
    "id": "qid11550/tans/0",
@@ -3193,17 +3193,17 @@
   {
    "id": "qid11550/texp/0",
    "ja": "野原や丘、森林など自然の地形をそのまま利用したコースでおこなわれる長距離競走を、クロスカントリーレースといいます。\n19世紀のイギリスで、こどもの追いかけっこをヒントにはじまったといわれています。\nオリンピックでは、1924年の第８回パリ大会まで採用されましたが、第９回以降、単独種目としては中止となりました。\n現在では、近代五種競技のうちの１種目として採用されています。",
-   "en": ""
+   "en": "A long-distance race on courses using natural terrain like fields, hills, and forests is called a cross-country race.\nIt's said to have started in 19th-century Britain, inspired by children's chasing games.\nIt was in the Olympics up to the 8th Games in Paris in 1924, but was dropped as a separate event from the 9th on.\nToday it's one of the events of the modern pentathlon."
   },
   {
    "id": "qid11550/tex1/0",
    "ja": "クロスカントリーレースは、現在、近代五種競技のうちの１種目になっています。",
-   "en": ""
+   "en": "Cross-country running is now one of the events of the modern pentathlon."
   },
   {
    "id": "qid11550/tqs1/0",
    "ja": "自然の地形を利用する長距離競走は？",
-   "en": ""
+   "en": "What's the long-distance race over natural terrain?"
   },
   {
    "id": "qid11551/data/2",
@@ -3213,82 +3213,82 @@
   {
    "id": "qid11551/tqst/0",
    "ja": "次の陸上競技の中から、「トラック競技」を<red>４つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>4</red> \"track events.\""
   },
   {
    "id": "qid11551/tans/0",
    "ja": "<o>100ｍ競走",
-   "en": ""
+   "en": "<o>100 m dash"
   },
   {
    "id": "qid11551/tans/1",
    "ja": "<o>110ｍハードル競走",
-   "en": ""
+   "en": "<o>110 m hurdles"
   },
   {
    "id": "qid11551/tans/2",
    "ja": "<o>400ｍリレー<br>競走",
-   "en": ""
+   "en": "<o>4x100 m relay"
   },
   {
    "id": "qid11551/tans/3",
    "ja": "<o>3000ｍ障害",
-   "en": ""
+   "en": "<o>3000 m<br>steeplechase"
   },
   {
    "id": "qid11551/tans/4",
    "ja": "<x>円盤投げ",
-   "en": ""
+   "en": "<x>Discus throw"
   },
   {
    "id": "qid11551/tans/5",
    "ja": "<x>やり投げ",
-   "en": ""
+   "en": "<x>Javelin throw"
   },
   {
    "id": "qid11551/tans/6",
    "ja": "<x>砲丸投げ",
-   "en": ""
+   "en": "<x>Shot put"
   },
   {
    "id": "qid11551/tans/7",
    "ja": "<x>ハンマー<br>投げ",
-   "en": ""
+   "en": "<x>Hammer<br>throw"
   },
   {
    "id": "qid11551/tans/8",
    "ja": "<x>走り幅とび",
-   "en": ""
+   "en": "<x>Long jump"
   },
   {
    "id": "qid11551/tans/9",
    "ja": "<x>三段とび",
-   "en": ""
+   "en": "<x>Triple jump"
   },
   {
    "id": "qid11551/tans/10",
    "ja": "<x>走り高とび",
-   "en": ""
+   "en": "<x>High jump"
   },
   {
    "id": "qid11551/tans/11",
    "ja": "<x>棒高とび",
-   "en": ""
+   "en": "<x>Pole vault"
   },
   {
    "id": "qid11551/texp/0",
    "ja": "陸上競技のトラック競技とは、走路でおこなう競技種目のことをさします。\n<img 1L>短・中・長距離走、リレー、ハードル競走、障害物競走などがこれにあたります。\nちなみに、陸上競技場で走路(トラック)以外でおこなわれる陸上競技全般をフィールド競技といいます。\n砲丸投げ、やり投げといった投てき競技、走り幅とびや棒高とびといった跳躍競技がこれにあたります。",
-   "en": ""
+   "en": "Track events in athletics are events held on the running track.\n<img 1L>Sprints, middle- and long-distance races, relays, hurdles, and steeplechase are examples.\nBy the way, athletics events held in the stadium off the track are called field events.\nThese include throws like the shot put and javelin, and jumps like the long jump and pole vault."
   },
   {
    "id": "qid11551/tex1/0",
    "ja": "陸上競技のトラック競技とは、走路でおこなう競技種目のことです。",
-   "en": ""
+   "en": "Track events are events held on the running track."
   },
   {
    "id": "qid11551/tqs1/0",
    "ja": "「トラック競技」はどれ？",
-   "en": ""
+   "en": "Which are \"track events\"?"
   },
   {
    "id": "qid11553/data/2",
@@ -3298,42 +3298,42 @@
   {
    "id": "qid11553/tqst/0",
    "ja": "サッカーのフィールドにおいて、「ペナルティーエリア」と呼ばれるのはどこか。",
-   "en": ""
+   "en": "Which part of a soccer field is called the \"penalty area\"?"
   },
   {
    "id": "qid11553/tans/0",
    "ja": "B(ペナルティーエリア)",
-   "en": ""
+   "en": "B (Penalty area)"
   },
   {
    "id": "qid11553/tans/1",
    "ja": "D(センターサークル)",
-   "en": ""
+   "en": "D (Center circle)"
   },
   {
    "id": "qid11553/tans/2",
    "ja": "A(コーナーフラッグあたり)",
-   "en": ""
+   "en": "A (Near the corner flag)"
   },
   {
    "id": "qid11553/tans/3",
    "ja": "C(ペナルティーアーク)",
-   "en": ""
+   "en": "C (Penalty arc)"
   },
   {
    "id": "qid11553/texp/0",
    "ja": "ペナルティーエリアとは、左右ゴールポストの内側から16.5ｍの所で、ゴールラインと直角に引かれた16.5ｍの２本の線を結んで出来る地域です。\n<img 1L>ゴールキーパーはこのエリア内でだけ、手でボールを扱うことができます。\n自陣のペナルティーエリア内で反則を犯すと、相手側にはペナルティーキック(PK)が与えられます。\nペナルティーキックは、ゴール正面で、しかもゴールキーパー以外の選手はシュートを防げないため、得点する大きなチャンスです。",
-   "en": ""
+   "en": "The penalty area is the area marked by two 16.5 m lines drawn at right angles to the goal line, 16.5 m out from the inside of each goalpost, and the line joining them.\n<img 1L>The goalkeeper may handle the ball only inside this area.\nA foul inside your own penalty area gives the other team a penalty kick (PK).\nA penalty kick is taken right in front of goal, and no player but the goalkeeper can block the shot, so it's a big scoring chance."
   },
   {
    "id": "qid11553/tex1/0",
    "ja": "ペナルティーエリアは、図の赤で示された部分です。",
-   "en": ""
+   "en": "The penalty area is the part shown in red."
   },
   {
    "id": "qid11553/tqs1/0",
    "ja": "サッカーの「ペナルティーエリア」はどこ？",
-   "en": ""
+   "en": "Where's the soccer \"penalty area\"?"
   },
   {
    "id": "qid11554/data/2",
@@ -3343,42 +3343,42 @@
   {
    "id": "qid11554/tqst/0",
    "ja": "「ハンドル」という意味がある、サッカーにおいて中盤に位置し、自由に動いて味方の攻撃の起点となる選手を何というか。",
-   "en": ""
+   "en": "What's the soccer midfielder, whose name means \"steering wheel,\" who moves freely and starts their team's attacks?"
   },
   {
    "id": "qid11554/tans/0",
    "ja": "ボランチ",
-   "en": ""
+   "en": "Volante"
   },
   {
    "id": "qid11554/tans/1",
    "ja": "リベロ",
-   "en": ""
+   "en": "Libero"
   },
   {
    "id": "qid11554/tans/2",
    "ja": "スイーパー",
-   "en": ""
+   "en": "Sweeper"
   },
   {
    "id": "qid11554/tans/3",
    "ja": "サイドバック",
-   "en": ""
+   "en": "Fullback"
   },
   {
    "id": "qid11554/texp/0",
    "ja": "サッカーで、中盤に位置し比較的自由に動いて相手の攻撃を早期に潰し、味方の攻撃の起点となる働きをする選手を、ボランチといいます。\nちなみに、ボランチとはポルトガル語で「ハンドル・舵」を意味します。\nリベロは、イタリア語で「自由な」の意味です。ディフェンスラインの後ろで守備を統率し、戦術に応じて自由に位置を変更し、守備と攻撃をバランスよく両立するディフェンダーの通称です。\nスイーパーは、リベロと同じポジションですが、攻撃にはほとんど参加せず、ディフェンスのカバーを主な役割とする選手です。\nサイドバックは、ディフェンダーが３人以上いる場合、左右両端に位置する選手のことをいいます。",
-   "en": ""
+   "en": "In soccer, a midfielder who moves fairly freely, breaks up the opponent's attacks early, and starts their own team's attacks is called a volante.\nBy the way, volante is Portuguese for \"steering wheel.\"\nLibero is Italian for \"free.\" It's the name for a defender behind the back line who leads the defense, moves freely as tactics demand, and balances defense and attack.\nA sweeper plays the same position as a libero but hardly joins attacks, mainly covering the defense.\nFullbacks are the players on the far left and right when there are 3 or more defenders."
   },
   {
    "id": "qid11554/tex1/0",
    "ja": "ボランチには、相手の攻撃を早めに潰し、味方の攻撃の起点になることが求められます。",
-   "en": ""
+   "en": "A volante must break up attacks early and start their own team's attacks."
   },
   {
    "id": "qid11554/tqs1/0",
    "ja": "サッカーで、「ハンドル」という意味がある、味方の攻撃の起点となる選手は？",
-   "en": ""
+   "en": "What soccer player's name means \"steering wheel\"?"
   },
   {
    "id": "qid11557/data/2",
@@ -3388,37 +3388,37 @@
   {
    "id": "qid11557/tqst/0",
    "ja": "日本のプロ野球における「フリーエージェント制度」の説明として、<red>まちがっている</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"free agency\" in Japanese pro baseball?"
   },
   {
    "id": "qid11557/tans/0",
    "ja": "権利をつかわなかった場合、その選手は二度と他球団に移籍できない",
-   "en": ""
+   "en": "A player who doesn't use it can never move teams"
   },
   {
    "id": "qid11557/tans/1",
    "ja": "アメリカのメジャーリーグではじめられた",
-   "en": ""
+   "en": "It started in American Major League Baseball"
   },
   {
    "id": "qid11557/tans/2",
    "ja": "権利をつかった選手と交渉が成立した球団は旧球団に金銭などで補償をする",
-   "en": ""
+   "en": "The new team compensates the old one with money and so on"
   },
   {
    "id": "qid11557/texp/0",
    "ja": "「フリーエージェント制度」とは、プロ野球において、規定の条件に達した選手が自由に他球団と契約をむすぶことができる制度です。\n1976年にアメリカのメジャーリーグではじめられ、日本では1993年(平成５年)から採用されました。\nこの権利をつかった選手と交渉が成立した球団は、旧球団にかわりの選手か、金銭での補償をしなくてはなりません。\nまた、権利をつかわなかった選手は、次年度まで権利を保留でき、また権利をつかった選手でも、条件を満たした年数が４年になればふたたび権利をもつことができます。",
-   "en": ""
+   "en": "\"Free agency\" lets pro baseball players who meet set conditions sign freely with other teams.\nIt started in American Major League Baseball in 1976, and Japan adopted it in 1993.\nA team that signs a player using this right must compensate the old team with a replacement player or money.\nPlayers who don't use the right can keep it until the next year, and even players who used it can earn it again after 4 more qualifying years."
   },
   {
    "id": "qid11557/tex1/0",
    "ja": "「フリーエージェント制度」の権利をつかわなかった場合、次年度まで権利を保留できます。",
-   "en": ""
+   "en": "Players who don't use free agency can keep the right until the next year."
   },
   {
    "id": "qid11557/tqs1/0",
    "ja": "「フリーエージェント制度」について<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"free agency\"?"
   },
   {
    "id": "qid11558/data/2",
@@ -3428,82 +3428,82 @@
   {
    "id": "qid11558/tqst/0",
    "ja": "次にあげる日本のプロ野球チームのうち、パ・リーグに所属するチームを<red>６つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>6</red> Japanese pro baseball teams in the Pacific League."
   },
   {
    "id": "qid11558/tans/0",
    "ja": "<o>ファイターズ",
-   "en": ""
+   "en": "<o>Fighters"
   },
   {
    "id": "qid11558/tans/1",
    "ja": "<o>ゴールデン<br>イーグルス",
-   "en": ""
+   "en": "<o>Golden<br>Eagles"
   },
   {
    "id": "qid11558/tans/2",
    "ja": "<o>ライオンズ",
-   "en": ""
+   "en": "<o>Lions"
   },
   {
    "id": "qid11558/tans/3",
    "ja": "<o>マリーンズ",
-   "en": ""
+   "en": "<o>Marines"
   },
   {
    "id": "qid11558/tans/4",
    "ja": "<o>バファローズ",
-   "en": ""
+   "en": "<o>Buffaloes"
   },
   {
    "id": "qid11558/tans/5",
    "ja": "<o>ホークス",
-   "en": ""
+   "en": "<o>Hawks"
   },
   {
    "id": "qid11558/tans/6",
    "ja": "<x>ジャイアンツ",
-   "en": ""
+   "en": "<x>Giants"
   },
   {
    "id": "qid11558/tans/7",
    "ja": "<x>スワローズ",
-   "en": ""
+   "en": "<x>Swallows"
   },
   {
    "id": "qid11558/tans/8",
    "ja": "<x>ベイ・スターズ",
-   "en": ""
+   "en": "<x>BayStars"
   },
   {
    "id": "qid11558/tans/9",
    "ja": "<x>ドラゴンズ",
-   "en": ""
+   "en": "<x>Dragons"
   },
   {
    "id": "qid11558/tans/10",
    "ja": "<x>タイガース",
-   "en": ""
+   "en": "<x>Tigers"
   },
   {
    "id": "qid11558/tans/11",
    "ja": "<x>カープ",
-   "en": ""
+   "en": "<x>Carp"
   },
   {
    "id": "qid11558/texp/0",
    "ja": "日本のプロ野球がセントラルリーグ(セ・リーグ)とパシフィックリーグ(パ・リーグ)の２リーグ制となったのは1949年末のことです。翌年、２リーグ制によるシーズンが開幕しました。\n2004年には、大阪近鉄バファローズとオリックスブルーウェーブの合併、東北楽天ゴールデンイーグルスの新規参入など、さまざまなできごとがあいつぎました。\nちなみに、それぞれの球団の正式名称は、西武ライオンズ、福岡ソフトバンクホークス、オリックス・バファローズ、千葉ロッテマリーンズ、北海道日本ハムファイターズ、東北楽天ゴールデンイーグルスです。",
-   "en": ""
+   "en": "Japanese pro baseball split into 2 leagues, the Central League and the Pacific League, at the end of 1949. The next year the first 2-league season began.\nIn 2004 a lot happened, such as the Osaka Kintetsu Buffaloes merging with the Orix BlueWave and the Tohoku Rakuten Golden Eagles joining.\nThe teams' official names are the Seibu Lions, Fukuoka SoftBank Hawks, Orix Buffaloes, Chiba Lotte Marines, Hokkaido Nippon-Ham Fighters, and Tohoku Rakuten Golden Eagles."
   },
   {
    "id": "qid11558/tex1/0",
    "ja": "パ・リーグは、正式にはパシフィック野球連盟といいます。",
-   "en": ""
+   "en": "The Pacific League's official name is the Pacific Baseball League."
   },
   {
    "id": "qid11558/tqs1/0",
    "ja": "日本のプロ野球のパ・リーグに所属するのはどれ？",
-   "en": ""
+   "en": "Which teams are in the Pacific League?"
   },
   {
    "id": "qid11559/data/2",
@@ -3513,42 +3513,42 @@
   {
    "id": "qid11559/tqst/0",
    "ja": "ミック=ジャガー、キース=リチャーズらのメンバーで知られるロックグループを何というか。",
-   "en": ""
+   "en": "What rock band is known for members like Mick Jagger and Keith Richards?"
   },
   {
    "id": "qid11559/tans/0",
    "ja": "ローリングストーンズ",
-   "en": ""
+   "en": "The Rolling Stones"
   },
   {
    "id": "qid11559/tans/1",
    "ja": "レッド・ツェッペリン",
-   "en": ""
+   "en": "Led Zeppelin"
   },
   {
    "id": "qid11559/tans/2",
    "ja": "ピンク・フロイド",
-   "en": ""
+   "en": "Pink Floyd"
   },
   {
    "id": "qid11559/tans/3",
    "ja": "ディープ・パープル",
-   "en": ""
+   "en": "Deep Purple"
   },
   {
    "id": "qid11559/texp/0",
    "ja": "イギリスのロックグループ、ローリングストーンズは、ミック=ジャガー、キース=リチャーズらによって1962年に結成されました。\n1965年に『サティスファクション』で世界的人気を得て、ビートルズ解散後は、長くロック界のトップに君臨しました。\n主なアルバムに、『ベガーズ・バンケット』『刺青の男』などがあります。",
-   "en": ""
+   "en": "The British rock band the Rolling Stones was formed in 1962 by Mick Jagger, Keith Richards, and others.\nThey became world famous with \"Satisfaction\" in 1965, and after the Beatles broke up, they reigned at the top of rock for years.\nTheir main albums include \"Beggars Banquet\" and \"Tattoo You.\""
   },
   {
    "id": "qid11559/tex1/0",
    "ja": "ローリングストーンズはイギリスのロックグループで、世界的な人気を誇ります。",
-   "en": ""
+   "en": "The Rolling Stones are a world-famous British rock band."
   },
   {
    "id": "qid11559/tqs1/0",
    "ja": "ミック=ジャガー、キース=リチャーズらが所属するロックグループは？",
-   "en": ""
+   "en": "What band do Mick Jagger and Keith Richards belong to?"
   },
   {
    "id": "qid11561/data/2",
@@ -3558,7 +3558,7 @@
   {
    "id": "qid11561/tqst/0",
    "ja": "『柔』『悲しい酒』などの曲で知られ、「歌謡界の女王」とよばれたのはだれか。",
-   "en": ""
+   "en": "Who, known for songs like \"Yawara\" and \"Kanashii Sake,\" was called \"the Queen of Kayokyoku\"?"
   },
   {
    "id": "qid11561/tans/0",
@@ -3573,17 +3573,17 @@
   {
    "id": "qid11561/texp/0",
    "ja": "美空ひばりはわずか９歳で舞台に立ち、天才少女歌手として注目されました。そののち、初の主演映画『悲しき口笛』の主題歌が大ヒットとなり、いちやく人気歌手となりました。\nその後も歌に映画に活躍し、たぐいまれな歌唱力で歌謡界の女王とうたわれました。\n代表曲に『リンゴ追分』『港町十三番地』『柔』『悲しい酒』などがあります。\n1989年に亡くなったあと、国民栄誉賞を贈られました。",
-   "en": ""
+   "en": "Hibari Misora took the stage at just 9 and drew attention as a child prodigy singer. The theme song of her first starring film, \"Kanashiki Kuchibue,\" was a big hit and made her a star overnight.\nShe went on to shine in songs and films, and her rare vocal skill earned her the title Queen of Kayokyoku.\nHer signature songs include \"Ringo Oiwake,\" \"Minatomachi Jusanbanchi,\" \"Yawara,\" and \"Kanashii Sake.\"\nAfter her death in 1989 she received the People's Honour Award."
   },
   {
    "id": "qid11561/tex1/0",
    "ja": "美空ひばりは、『リンゴ追分』『柔』『悲しい酒』などで知られる歌手です。",
-   "en": ""
+   "en": "Hibari Misora is the singer known for \"Ringo Oiwake,\" \"Yawara,\" and \"Kanashii Sake.\""
   },
   {
    "id": "qid11561/tqs1/0",
    "ja": "『柔』『悲しい酒』などの曲で知られるのは？",
-   "en": ""
+   "en": "Who's known for \"Yawara\" and \"Kanashii Sake\"?"
   },
   {
    "id": "qid11562/data/2",
@@ -3593,7 +3593,7 @@
   {
    "id": "qid11562/tqst/0",
    "ja": "１枚の大皿にさまざまな料理と甘味までもりあわせた「皿鉢料理」は、青森県の郷土料理である。",
-   "en": ""
+   "en": "\"Sawachi ryori,\" a big platter piled with many dishes and even sweets, is a local dish of Aomori."
   },
   {
    "id": "qid11562/tans/0",
@@ -3603,17 +3603,17 @@
   {
    "id": "qid11562/texp/0",
    "ja": "皿鉢料理とは、高知県の郷土料理です。\n１枚の大皿に刺し身、すし、揚げ物、焼き物、果物や菓子までもりあわせた豪華さで知られており、主に宴会のときなどにだされます。",
-   "en": ""
+   "en": "Sawachi ryori is a local dish of Kochi Prefecture.\nIt's known for its lavishness, with sashimi, sushi, fried and grilled dishes, and even fruit and sweets piled on one big platter, and is served mainly at banquets."
   },
   {
    "id": "qid11562/tex1/0",
    "ja": "皿鉢料理は、１枚の大皿に刺し身や焼き物をもりあわせた、高知県の郷土料理です。",
-   "en": ""
+   "en": "Sawachi ryori is Kochi's local dish of sashimi, grilled food, and more on one big platter."
   },
   {
    "id": "qid11562/tqs1/0",
    "ja": "１枚の大皿にさまざまな料理と甘味までもりあわせた「皿鉢料理」は、青森県の郷土料理である。",
-   "en": ""
+   "en": "\"Sawachi ryori,\" a big platter of dishes and sweets, is a local dish of Aomori."
   },
   {
    "id": "qid11563/data/2",
@@ -3623,7 +3623,7 @@
   {
    "id": "qid11563/tqst/0",
    "ja": "「讃岐うどん」で有名な讃岐地方は、どの県にあたるか。",
-   "en": ""
+   "en": "Sanuki, famous for \"Sanuki udon,\" is in which prefecture?"
   },
   {
    "id": "qid11563/tans/0",
@@ -3633,37 +3633,37 @@
   {
    "id": "qid11563/tans/1",
    "ja": "34.0890,133.6695,香川県",
-   "en": ""
+   "en": "34.0890,133.6695,Kagawa"
   },
   {
    "id": "qid11563/tans/2",
    "ja": "33.7608,134.2210,徳島県",
-   "en": ""
+   "en": "33.7608,134.2210,Tokushima"
   },
   {
    "id": "qid11563/tans/3",
    "ja": "33.6146,132.4159,愛媛県",
-   "en": ""
+   "en": "33.6146,132.4159,Ehime"
   },
   {
    "id": "qid11563/tans/4",
    "ja": "33.3029,133.2641,高知県",
-   "en": ""
+   "en": "33.3029,133.2641,Kochi"
   },
   {
    "id": "qid11563/texp/0",
    "ja": "讃岐うどんは、香川県の郷土料理として有名なうどんです。香川県の旧国名は讃岐です。\nこしの強いめんと、煮干しからとっただしでつくる汁が特徴です。\n讃岐平野は、かつてコムギの生産地として知られました。\nまた、讃岐産の塩や瀬戸内産のいりこ(煮干し)は味がよいことで有名です。\nこれら良質の材料にめぐまれたことから、全国でも名高い讃岐うどんが誕生しました。",
-   "en": ""
+   "en": "Sanuki udon is famous as a local dish of Kagawa Prefecture, whose old province name was Sanuki.\nIt's known for its firm, chewy noodles and a broth made from dried sardines.\nThe Sanuki Plain was once known for growing wheat.\nSanuki salt and dried sardines from the Seto Inland Sea are also famous for their good taste.\nBlessed with these fine ingredients, Sanuki udon became famous nationwide."
   },
   {
    "id": "qid11563/tex1/0",
    "ja": "全国的に名高い讃岐うどんは、香川県で誕生しました。",
-   "en": ""
+   "en": "The nationally famous Sanuki udon was born in Kagawa."
   },
   {
    "id": "qid11563/tqs1/0",
    "ja": "讃岐地方はどの県？",
-   "en": ""
+   "en": "Which prefecture is Sanuki?"
   },
   {
    "id": "qid11564/data/2",
@@ -3673,42 +3673,42 @@
   {
    "id": "qid11564/tqst/0",
    "ja": "静岡県の名物である、この食べ物を何というか。",
-   "en": ""
+   "en": "What's this food, a specialty of Shizuoka Prefecture?"
   },
   {
    "id": "qid11564/tans/0",
    "ja": "あべかわもち",
-   "en": ""
+   "en": "Abekawa mochi"
   },
   {
    "id": "qid11564/tans/1",
    "ja": "ひしもち",
-   "en": ""
+   "en": "Hishi mochi"
   },
   {
    "id": "qid11564/tans/2",
    "ja": "しんげんもち",
-   "en": ""
+   "en": "Shingen mochi"
   },
   {
    "id": "qid11564/tans/3",
    "ja": "ごへいもち",
-   "en": ""
+   "en": "Gohei mochi"
   },
   {
    "id": "qid11564/texp/0",
    "ja": "写真の食べ物はあべかわもちです。\n焼いたもちを熱湯にくぐらせ、黒蜜をからめて、きな粉をまぶして食べます。\n駿河国(現在の静岡県東部)の安倍川のほとりにあったもち屋の名物であったことから、この名がついたといわれています。\n黒蜜をつかわず、砂糖入りのきな粉をまぶすつくり方や、焼かずにゆでたもちをつかうつくり方もあります。\n現在では、砂糖入りのきな粉をまぶしたもちをあべかわもちとよび、各地で食べられています。\nまた、あんこをからめたものなどもあります。",
-   "en": ""
+   "en": "The food in the photo is abekawa mochi.\nGrilled mochi is dipped in boiling water, coated with brown sugar syrup, and dusted with kinako (roasted soybean flour).\nIt's said to be named for a mochi shop by the Abe River in Suruga Province (today's eastern Shizuoka), where it was the specialty.\nSome versions skip the syrup and use sweetened kinako, or use boiled mochi instead of grilled.\nToday mochi dusted with sweetened kinako is called abekawa mochi and eaten all over.\nThere are also versions coated with sweet bean paste."
   },
   {
    "id": "qid11564/tex1/0",
    "ja": "あべかわもちは、静岡名物のきな粉をまぶしたもちです。",
-   "en": ""
+   "en": "Abekawa mochi is Shizuoka's specialty of mochi dusted with kinako."
   },
   {
    "id": "qid11564/tqs1/0",
    "ja": "静岡名物のこの食べ物は？",
-   "en": ""
+   "en": "What's this Shizuoka specialty?"
   },
   {
    "id": "qid11565/data/2",
@@ -3718,37 +3718,37 @@
   {
    "id": "qid11565/tqst/0",
    "ja": "すし屋などでよくみる「江戸前」とは、何を意味しているか。",
-   "en": ""
+   "en": "What does \"Edomae,\" often seen at sushi shops, mean?"
   },
   {
    "id": "qid11565/tans/0",
    "ja": "江戸の前の海、つまり東京湾でとれた魚介をつかったすしのこと",
-   "en": ""
+   "en": "Sushi with seafood from the sea in front of Edo: Tokyo Bay"
   },
   {
    "id": "qid11565/tans/1",
    "ja": "江戸の前に都だった、京都から伝わったすしのこと",
-   "en": ""
+   "en": "Sushi from Kyoto, the capital before Edo"
   },
   {
    "id": "qid11565/tans/2",
    "ja": "江戸の外、つまり外国に輸出するためのすしのこと",
-   "en": ""
+   "en": "Sushi made for export, outside Edo"
   },
   {
    "id": "qid11565/texp/0",
    "ja": "江戸前とは、東京湾でとれた新鮮な魚介類をさし、このことから、生きのよい江戸風のやり方にもつかわれるようになったことばです。\n江戸時代は、浅草、深川あたりのうなぎ屋のうたい文句でしたが、今日では主に鮮度を売り物にするすし屋の看板などに書かれています。",
-   "en": ""
+   "en": "Edomae means fresh seafood caught in Tokyo Bay, and from this it came to mean the lively Edo style too.\nIn the Edo period it was the slogan of eel shops around Asakusa and Fukagawa, but today it's mainly written on signs of sushi shops that pride themselves on freshness."
   },
   {
    "id": "qid11565/tex1/0",
    "ja": "生きのよい江戸風のやり方、という意味でもつかわれることばです。",
-   "en": ""
+   "en": "It's also used to mean the lively Edo style."
   },
   {
    "id": "qid11565/tqs1/0",
    "ja": "「江戸前」が意味するのは？",
-   "en": ""
+   "en": "What does \"Edomae\" mean?"
   },
   {
    "id": "qid11566/data/2",
@@ -3758,17 +3758,17 @@
   {
    "id": "qid11566/tqst/0",
    "ja": "JR北海道函館本線の森駅で販売されている名物駅弁といえば、どんな魚介類を用いたものか。",
-   "en": ""
+   "en": "What seafood is used in the famous ekiben sold at Mori Station on JR Hokkaido's Hakodate Line?"
   },
   {
    "id": "qid11566/tans/0",
    "ja": "イカ",
-   "en": ""
+   "en": "Squid"
   },
   {
    "id": "qid11566/tans/1",
    "ja": "サンマ",
-   "en": ""
+   "en": "Saury"
   },
   {
    "id": "qid11566/tans/2",
@@ -3778,22 +3778,22 @@
   {
    "id": "qid11566/tans/3",
    "ja": "ホタテ",
-   "en": ""
+   "en": "Scallops"
   },
   {
    "id": "qid11566/texp/0",
    "ja": "JR北海道函館本線の森駅で販売されている名物弁当といえば、いかめしです。\nいかめしとは、イカの胴に米をつめ、味つけしてたきあげたものです。\n<img 1L>鉄道の駅構内で販売する弁当を「駅弁」といい、日本全国に各地の名産をくふうしたさまざまな駅弁があります。",
-   "en": ""
+   "en": "The famous boxed lunch sold at Mori Station on the Hakodate Main Line is ikameshi.\nIkameshi is squid stuffed with rice, seasoned, and simmered.\n<img 1L>Boxed lunches sold at train stations are called \"ekiben,\" and all over Japan there are many kinds featuring local specialties."
   },
   {
    "id": "qid11566/tex1/0",
    "ja": "函館本線の森駅の名物弁当といえば「いかめし」です。",
-   "en": ""
+   "en": "Mori Station's famous boxed lunch is \"ikameshi.\""
   },
   {
    "id": "qid11566/tqs1/0",
    "ja": "森駅の名物駅弁は、どんな魚介類を用いる？",
-   "en": ""
+   "en": "What seafood is in Mori Station's ekiben?"
   },
   {
    "id": "qid11568/data/2",
@@ -3803,7 +3803,7 @@
   {
    "id": "qid11568/tqst/0",
    "ja": "ニガウリともよばれる野菜「ゴーヤ」をつかった、この沖縄の代表的な家庭料理を何というか。",
-   "en": ""
+   "en": "What's this classic Okinawan home dish made with \"goya,\" also called bitter melon?"
   },
   {
    "id": "qid11568/tans/0",
@@ -3818,17 +3818,17 @@
   {
    "id": "qid11568/texp/0",
    "ja": "チャンプルーは、沖縄の代表的な家庭料理です。\n豆腐などを季節の野菜とともに油でいため、塩などで味つけします。\nチャンプルーとは、沖縄のことばで「まぜ合わせる」という意味です。\nゴーヤ(ニガウリ)をつかったゴーヤチャンプルー、ソウミン(そうめん)を用いるソウミンチャンプルーなど、いろいろな材料のチャンプルー料理があります。",
-   "en": ""
+   "en": "Champuru is a classic Okinawan home dish.\nTofu and so on is stir-fried with seasonal vegetables and seasoned with salt and the like.\nChampuru means \"mixed together\" in the Okinawan language.\nThere are champuru dishes with many ingredients, like goya champuru with bitter melon and somin champuru with somen noodles."
   },
   {
    "id": "qid11568/tex1/0",
    "ja": "チャンプルーにはゴーヤチャンプルー、ソウミンチャンプルーなどがあります。",
-   "en": ""
+   "en": "Champuru includes goya champuru, somin champuru, and more."
   },
   {
    "id": "qid11568/tqs1/0",
    "ja": "「ゴーヤ」をつかった、この料理の名前は？",
-   "en": ""
+   "en": "What's this dish made with \"goya\"?"
   },
   {
    "id": "qid11571/data/2",
@@ -3838,7 +3838,7 @@
   {
    "id": "qid11571/tqst/0",
    "ja": "毎年２月に、巨大な雪像を展示する「雪まつり」がおこなわれる都市は、札幌である。",
-   "en": ""
+   "en": "The city that holds a \"Snow Festival\" every February with huge snow sculptures is Sapporo."
   },
   {
    "id": "qid11571/tans/0",
@@ -3848,17 +3848,17 @@
   {
    "id": "qid11571/texp/0",
    "ja": "毎年２月上旬に、巨大な雪像を展示し、多くの観光客を集めることで知られるのは、北海道札幌市のさっぽろ雪まつりです。",
-   "en": ""
+   "en": "The Sapporo Snow Festival in Sapporo, Hokkaido, is known for displaying huge snow sculptures every early February and drawing many tourists."
   },
   {
    "id": "qid11571/tex1/0",
    "ja": "北海道札幌市のさっぽろ雪まつりでは巨大な雪像が数多く展示されます。",
-   "en": ""
+   "en": "The Sapporo Snow Festival in Hokkaido displays many huge snow sculptures."
   },
   {
    "id": "qid11571/tqs1/0",
    "ja": "毎年２月に、巨大な雪像を展示する「雪まつり」がおこなわれる都市は、札幌である。",
-   "en": ""
+   "en": "The city with a February \"Snow Festival\" of huge snow sculptures is Sapporo."
   },
   {
    "id": "qid11572/data/2",
@@ -3868,42 +3868,42 @@
   {
    "id": "qid11572/tqst/0",
    "ja": "東京にある浅草神社の有名な祭りを何とよんでいるか。",
-   "en": ""
+   "en": "What's the famous festival of Asakusa Shrine in Tokyo called?"
   },
   {
    "id": "qid11572/tans/0",
    "ja": "三社祭",
-   "en": ""
+   "en": "Sanja Matsuri"
   },
   {
    "id": "qid11572/tans/1",
    "ja": "祇園祭",
-   "en": ""
+   "en": "Gion Matsuri"
   },
   {
    "id": "qid11572/tans/2",
    "ja": "ねぶた祭",
-   "en": ""
+   "en": "Nebuta Matsuri"
   },
   {
    "id": "qid11572/tans/3",
    "ja": "岸和田だんじり祭",
-   "en": ""
+   "en": "Kishiwada Danjiri"
   },
   {
    "id": "qid11572/texp/0",
    "ja": "三社祭は、東京三大祭りの１つとされ、毎年５月の第３日曜日が最後になる３日間におこなわれます。\n<img 1L>浅草神社が古くは三社権現社ともよばれたことから、三社祭とよばれています。\n大みこしが町内をねり歩き、古くから伝わる拍板舞が奉納されます。",
-   "en": ""
+   "en": "The Sanja Matsuri, one of Tokyo's three great festivals, is held over 3 days ending on the 3rd Sunday of May every year.\n<img 1L>It's called the Sanja Matsuri because Asakusa Shrine was long ago also called Sanja Gongen-sha.\nLarge portable shrines parade through the town, and an ancient dance called the binzasara-mai is offered."
   },
   {
    "id": "qid11572/tex1/0",
    "ja": "三社祭は毎年５月におこなわれる浅草神社の祭りです。",
-   "en": ""
+   "en": "The Sanja Matsuri is Asakusa Shrine's festival, held every May."
   },
   {
    "id": "qid11572/tqs1/0",
    "ja": "この映像の祭りを何という？",
-   "en": ""
+   "en": "What's the festival in this video called?"
   },
   {
    "id": "qid11573/data/2",
@@ -3913,42 +3913,42 @@
   {
    "id": "qid11573/tqst/0",
    "ja": "山から16本のモミの巨木を切りだし、柱を建てる「御柱祭」で有名な神社はどれか。",
-   "en": ""
+   "en": "Which shrine is famous for the \"Onbashira Festival,\" where 16 huge fir trees are cut from the mountains and raised as pillars?"
   },
   {
    "id": "qid11573/tans/0",
    "ja": "諏訪大社",
-   "en": ""
+   "en": "Suwa Taisha"
   },
   {
    "id": "qid11573/tans/1",
    "ja": "出雲大社",
-   "en": ""
+   "en": "Izumo Taisha"
   },
   {
    "id": "qid11573/tans/2",
    "ja": "春日大社",
-   "en": ""
+   "en": "Kasuga Taisha"
   },
   {
    "id": "qid11573/tans/3",
    "ja": "伏見稲荷大社",
-   "en": ""
+   "en": "Fushimi Inari Taisha"
   },
   {
    "id": "qid11573/texp/0",
    "ja": "「御柱祭」で知られる神社は、長野県の諏訪大社です。\n御柱祭は、７年目ごと(寅年と申年)に、山から16本のモミの巨木を切り、柱を建てる祭りです。",
-   "en": ""
+   "en": "The shrine known for the Onbashira Festival is Suwa Taisha in Nagano Prefecture.\nIn the Onbashira Festival, held every 6 years (in Tiger and Monkey years), 16 huge fir trees are cut from the mountains and raised as pillars."
   },
   {
    "id": "qid11573/tex1/0",
    "ja": "御柱祭は、７年目ごとにモミの巨木を切り、柱を建てる祭りです。",
-   "en": ""
+   "en": "In the Onbashira Festival, held every 6 years, huge fir trees are cut and raised as pillars."
   },
   {
    "id": "qid11573/tqs1/0",
    "ja": "「御柱祭」で有名な神社は？",
-   "en": ""
+   "en": "Which shrine is famous for the \"Onbashira Festival\"?"
   },
   {
    "id": "qid11574/data/2",
@@ -3958,42 +3958,42 @@
   {
    "id": "qid11574/tqst/0",
    "ja": "どんど焼きともよばれる行事「左義長」の説明として、正しいものはどれか。",
-   "en": ""
+   "en": "Which is true of \"Sagicho,\" the event also called \"Dondo-yaki\"?"
   },
   {
    "id": "qid11574/tans/0",
    "ja": "門松や書き初めなどを燃やす",
-   "en": ""
+   "en": "New Year pine decorations and the like are burned"
   },
   {
    "id": "qid11574/tans/1",
    "ja": "裁縫につかった針を供養する",
-   "en": ""
+   "en": "Used sewing needles are given a memorial"
   },
   {
    "id": "qid11574/tans/2",
    "ja": "長年愛用した人形を燃やす",
-   "en": ""
+   "en": "Long-loved dolls are burned"
   },
   {
    "id": "qid11574/tans/3",
    "ja": "お釈迦様の像に甘茶をかける",
-   "en": ""
+   "en": "Sweet tea is poured on a Buddha statue"
   },
   {
    "id": "qid11574/texp/0",
    "ja": "左義長とは、ふつう１月14日か15日におこなわれる火祭りの行事です。\nどんど焼き、とんど、さいと焼きなどともよばれます。\n<img 1L>門松やしめ縄、書き初めなどを１か所に集めて焼き、その火でもちを焼いて食べると病気をしない、火に書き初めをかざして、それが高く舞うと習字がじょうずになる、などといわれています。",
-   "en": ""
+   "en": "Sagicho is a fire festival usually held on January 14 or 15.\nIt's also called dondo-yaki, tondo, or saito-yaki.\n<img 1L>New Year pine decorations, sacred straw ropes, first calligraphy of the year, and so on are gathered and burned. It's said that eating mochi grilled on the fire keeps you from getting sick, and that if your calligraphy flies high when held over the fire, your handwriting will improve."
   },
   {
    "id": "qid11574/tex1/0",
    "ja": "門松やしめ縄、書き初めなどを１か所に集めて焼くことを左義長といいます。",
-   "en": ""
+   "en": "Gathering and burning New Year decorations and first calligraphy is called Sagicho."
   },
   {
    "id": "qid11574/tqs1/0",
    "ja": "「左義長」について正しいのは？",
-   "en": ""
+   "en": "Which is true of \"Sagicho\"?"
   },
   {
    "id": "qid11575/data/2",
@@ -4003,42 +4003,42 @@
   {
    "id": "qid11575/tqst/0",
    "ja": "次のうち、「阿波踊り」はどれか。",
-   "en": ""
+   "en": "Which of these is the \"Awa Odori\"?"
   },
   {
    "id": "qid11575/tans/0",
    "ja": "(阿波踊り)",
-   "en": ""
+   "en": "(Awa Odori)"
   },
   {
    "id": "qid11575/tans/1",
    "ja": "(裸祭)",
-   "en": ""
+   "en": "(Naked festival)"
   },
   {
    "id": "qid11575/tans/2",
    "ja": "(トンテントン祭り)",
-   "en": ""
+   "en": "(Tonten-ton festival)"
   },
   {
    "id": "qid11575/tans/3",
    "ja": "(けんか祭り)",
-   "en": ""
+   "en": "(Fighting festival)"
   },
   {
    "id": "qid11575/texp/0",
    "ja": "阿波踊りは、徳島市などでおこなわれる盆踊りです。\n<img 1L>阿波は徳島県の昔の国名で、城の新築祝いにおどったのがもとになっているなど、諸説いわれがあります。\n数十人の連ごとに、「踊るあほうにみるあほう、同じあほうなら踊らにゃ損々」と歌いながら、三味線やかね、太鼓、笛などにあわせて、行列をつくって陽気におどります。\n踊りのスタイルはさまざまですが、両手を上にあげて、からだをくねらせながらおどるのが共通した特徴です。",
-   "en": ""
+   "en": "The Awa Odori is a Bon dance held in Tokushima City and elsewhere.\n<img 1L>Awa is Tokushima's old province name, and there are various theories on its origin, such as dancing to celebrate a new castle.\nGroups of dozens of people dance cheerfully in procession to shamisen, bells, drums, and flutes, singing \"The dancers are fools, the watchers are fools; if we're all fools, why not dance?\"\nDance styles vary, but a common feature is dancing with both hands raised, swaying the body."
   },
   {
    "id": "qid11575/tex1/0",
    "ja": "阿波踊りは、からだをくねらせながらおどるのが特徴的な盆踊りです。",
-   "en": ""
+   "en": "The Awa Odori is a Bon dance known for swaying the body as you dance."
   },
   {
    "id": "qid11575/tqs1/0",
    "ja": "「阿波踊り」はどれ？",
-   "en": ""
+   "en": "Which is the \"Awa Odori\"?"
   },
   {
    "id": "qid11577/data/2",
@@ -4048,42 +4048,42 @@
   {
    "id": "qid11577/tqst/0",
    "ja": "旧暦の７月15日の晩に、念仏歌や民謡を歌いおどりながら各家をめぐり歩く、沖縄の盆踊りを何というか。",
-   "en": ""
+   "en": "What's the Okinawan Bon dance where people go from house to house on the night of the 15th of the 7th lunar month, singing and dancing to Buddhist chants and folk songs?"
   },
   {
    "id": "qid11577/tans/0",
    "ja": "エイサー",
-   "en": ""
+   "en": "Eisa"
   },
   {
    "id": "qid11577/tans/1",
    "ja": "シーサー",
-   "en": ""
+   "en": "Shisa"
   },
   {
    "id": "qid11577/tans/2",
    "ja": "キジムナー",
-   "en": ""
+   "en": "Kijimuna"
   },
   {
    "id": "qid11577/tans/3",
    "ja": "チャンプルー",
-   "en": ""
+   "en": "Champuru"
   },
   {
    "id": "qid11577/texp/0",
    "ja": "旧暦の７月15日の晩に、沖縄本島とその周辺でおこなわれる盆踊りを、エイサーといいます。\n<img 1L>精霊送り(ウークイ)をすませた男女の一団が、三線や太鼓などのはやしとともに、念仏歌や民謡を歌いおどりながら、各家をめぐり歩きます。",
-   "en": ""
+   "en": "The Bon dance held on the night of the 15th of the 7th lunar month on Okinawa Island and nearby is called Eisa.\n<img 1L>After sending off the ancestors' spirits (ukui), groups of men and women go from house to house, singing and dancing to Buddhist chants and folk songs with sanshin and drums."
   },
   {
    "id": "qid11577/tex1/0",
    "ja": "エイサーでは、精霊送りをすませた一団が、歌いおどりながら各家をめぐり歩きます。",
-   "en": ""
+   "en": "In Eisa, after sending off the spirits, groups go from house to house singing and dancing."
   },
   {
    "id": "qid11577/tqs1/0",
    "ja": "旧暦の７月15日におこなわれる、沖縄の盆踊りは？",
-   "en": ""
+   "en": "What's Okinawa's Bon dance on the 15th of the 7th lunar month?"
   },
   {
    "id": "qid11580/data/2",
@@ -4093,7 +4093,7 @@
   {
    "id": "qid11580/tqst/0",
    "ja": "企業が株主に対して、配当できる利益が上がっていないのに、無理に配当することを「タコ配当」という。",
-   "en": ""
+   "en": "A company paying dividends to shareholders without the profits to cover them is called an \"octopus dividend.\""
   },
   {
    "id": "qid11580/tans/0",
@@ -4103,17 +4103,17 @@
   {
    "id": "qid11580/texp/0",
    "ja": "配当を可能にする利益がない会社が、株主に利益配当をすることを、タコ配当といいます。\n俗に、タコは空腹になると自分の足を食べるといわれるところから、こう呼ばれるようになりました。",
-   "en": ""
+   "en": "A company with no profits to pay dividends from paying them to shareholders anyway is called an \"octopus dividend\" (tako haito).\nIt got this name because octopuses are popularly said to eat their own legs when hungry."
   },
   {
    "id": "qid11580/tex1/0",
    "ja": "「タコは空腹になると自分の足を食べる」といわれるところから、こう呼ばれます。",
-   "en": ""
+   "en": "It's named for the saying that \"octopuses eat their own legs when hungry.\""
   },
   {
    "id": "qid11580/tqs1/0",
    "ja": "企業が株主に対して、配当できる利益が上がっていないのに、無理に配当することを「タコ配当」という。",
-   "en": ""
+   "en": "Paying dividends without the profits to cover them is an \"octopus dividend.\""
   },
   {
    "id": "qid11581/data/2",
@@ -4123,37 +4123,37 @@
   {
    "id": "qid11581/tqst/0",
    "ja": "「ディスクロージャー」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "Which is true of \"disclosure\"?"
   },
   {
    "id": "qid11581/tans/0",
    "ja": "企業が株主などに対し、経営内容を公開すること",
-   "en": ""
+   "en": "A company making its business information public to shareholders"
   },
   {
    "id": "qid11581/tans/1",
    "ja": "違法に得た収益を、正当に得た資金に見せかけること",
-   "en": ""
+   "en": "Making illegal earnings look like legitimate funds"
   },
   {
    "id": "qid11581/tans/2",
    "ja": "企業が発行する、短期の約束手形のこと",
-   "en": ""
+   "en": "Short-term promissory notes issued by companies"
   },
   {
    "id": "qid11581/texp/0",
    "ja": "ディスクロージャーとは、企業が投資家や取引先などに対し、経営内容に関する情報を公開することです。\n投資家や債権者を保護するために行われるもので、金融商品取引法および会社法によって実施が義務づけられています。",
-   "en": ""
+   "en": "Disclosure is when a company makes information about its business public to investors, business partners, and so on.\nIt's done to protect investors and creditors, and is required by the Financial Instruments and Exchange Act and the Companies Act."
   },
   {
    "id": "qid11581/tex1/0",
    "ja": "ディスクロージャーは「企業内容開示」という意味で使われます。",
-   "en": ""
+   "en": "Disclosure is used to mean \"corporate information disclosure.\""
   },
   {
    "id": "qid11581/tqs1/0",
    "ja": "「ディスクロージャー」について正しいのは？",
-   "en": ""
+   "en": "Which is true of \"disclosure\"?"
   },
   {
    "id": "qid11582/data/2",
@@ -4163,17 +4163,17 @@
   {
    "id": "qid11582/tqst/0",
    "ja": "債券や株式といった、本来の金融商品から派生した「金融派生商品」のことを何というか。",
-   "en": ""
+   "en": "What are \"financial derivatives,\" products derived from basic financial products like bonds and stocks, also called?"
   },
   {
    "id": "qid11582/tans/0",
    "ja": "デリバティブ",
-   "en": ""
+   "en": "Derivatives"
   },
   {
    "id": "qid11582/tans/1",
    "ja": "ワラント債",
-   "en": ""
+   "en": "Warrant bonds"
   },
   {
    "id": "qid11582/tans/2",
@@ -4183,22 +4183,22 @@
   {
    "id": "qid11582/tans/3",
    "ja": "オンライントレード",
-   "en": ""
+   "en": "Online trading"
   },
   {
    "id": "qid11582/texp/0",
    "ja": "債券、株式など、本来の金融商品から派生した金融取引のことを、デリバティブといいます。\n先物取引、オプション取引、スワップ取引などによるものがあり、価格変動リスクの回避、低コストの資金調達、高利回りなどの特徴があります。",
-   "en": ""
+   "en": "Financial deals derived from basic financial products like bonds and stocks are called derivatives.\nThey include futures, options, and swaps, and features include hedging price risk, low-cost fundraising, and high yields."
   },
   {
    "id": "qid11582/tex1/0",
    "ja": "デリバティブには、価格変動リスクの回避、高利回りなどの特徴があります。",
-   "en": ""
+   "en": "Derivatives feature hedging price risk, high yields, and so on."
   },
   {
    "id": "qid11582/tqs1/0",
    "ja": "「金融派生商品」を何という？",
-   "en": ""
+   "en": "What are \"financial derivatives\" called?"
   },
   {
    "id": "qid11584/data/2",
@@ -4208,7 +4208,7 @@
   {
    "id": "qid11584/tqst/0",
    "ja": "憲法記念日は、日本国憲法の「公布」を記念する日である。",
-   "en": ""
+   "en": "Constitution Memorial Day marks the \"promulgation\" of Japan's Constitution."
   },
   {
    "id": "qid11584/tans/0",
@@ -4218,17 +4218,17 @@
   {
    "id": "qid11584/texp/0",
    "ja": "「国民の祝日」の一つである憲法記念日は、1947年(昭和22年)５月３日に日本国憲法が「施行」されたことを記念する日です。\n日本国憲法が「公布」されたのは、1946年(昭和21年)11月３日で、この日は「文化の日」にあたります。\nちなみに公布とは、成立した法令・条約などを公表し、国民一般に知らせることで、施行とは、公布された法令の効力を発生させることです。",
-   "en": ""
+   "en": "Constitution Memorial Day, a national holiday, marks the Constitution of Japan \"coming into effect\" on May 3, 1947.\nThe Constitution was \"promulgated\" on November 3, 1946, which is now Culture Day.\nPromulgation means announcing an enacted law or treaty to the public; coming into effect means the promulgated law taking force."
   },
   {
    "id": "qid11584/tex1/0",
    "ja": "憲法記念日は、日本国憲法の「施行」を記念する日です。",
-   "en": ""
+   "en": "Constitution Memorial Day marks the Constitution \"coming into effect.\""
   },
   {
    "id": "qid11584/tqs1/0",
    "ja": "憲法記念日は、日本国憲法の「公布」を記念する日である。",
-   "en": ""
+   "en": "Constitution Memorial Day marks the Constitution's \"promulgation.\""
   },
   {
    "id": "qid11585/data/2",
@@ -4238,37 +4238,37 @@
   {
    "id": "qid11585/tqst/0",
    "ja": "秋分の日は、国民の祝日に関する法律によって、どのように定められているか。",
-   "en": ""
+   "en": "How does the National Holidays Act define Autumnal Equinox Day?"
   },
   {
    "id": "qid11585/tans/0",
    "ja": "祖先をうやまい、なくなった人々をしのぶ",
-   "en": ""
+   "en": "To honor ancestors and remember the dead"
   },
   {
    "id": "qid11585/tans/1",
    "ja": "自然をたたえ、生物をいつくしむ",
-   "en": ""
+   "en": "To praise nature and cherish living things"
   },
   {
    "id": "qid11585/tans/2",
    "ja": "勤労をたっとび、生産を祝い、国民が互いに感謝しあう",
-   "en": ""
+   "en": "To honor labor, celebrate production, and thank each other"
   },
   {
    "id": "qid11585/texp/0",
    "ja": "秋分の日は、秋分にあたる９月23日ごろに定められる国民の祝日で、「祖先をうやまい、なくなった人々をしのぶ」と定められています。また、ちょうどこの日は、彼岸の中日にあたります。\n「自然をたたえ、生物をいつくしむ」と定められているのは春分の日です。\n「勤労をたっとび、生産を祝い、国民が互いに感謝しあう」は勤労感謝の日をさします。",
-   "en": ""
+   "en": "Autumnal Equinox Day is a national holiday set around September 23, the autumn equinox, defined as a day \"to honor ancestors and remember the dead.\" It also falls in the middle of the Higan week.\n\"To praise nature and cherish living things\" is Vernal Equinox Day.\n\"To honor labor, celebrate production, and thank each other\" is Labor Thanksgiving Day."
   },
   {
    "id": "qid11585/tex1/0",
    "ja": "秋分の日は、「祖先をうやまい、なくなった人々をしのぶ」と定められています。",
-   "en": ""
+   "en": "Autumnal Equinox Day is defined as a day \"to honor ancestors and remember the dead.\""
   },
   {
    "id": "qid11585/tqs1/0",
    "ja": "秋分の日は、どのような祝日と定められている？",
-   "en": ""
+   "en": "How is Autumnal Equinox Day defined?"
   },
   {
    "id": "qid11586/data/2",
@@ -4278,42 +4278,42 @@
   {
    "id": "qid11586/tqst/0",
    "ja": "「体育の日」は、もともとある行事の開催を記念して制定されたが、それは何か。",
-   "en": ""
+   "en": "\"Health and Sports Day\" was created to commemorate what event?"
   },
   {
    "id": "qid11586/tans/0",
    "ja": "東京オリンピック",
-   "en": ""
+   "en": "The Tokyo Olympics"
   },
   {
    "id": "qid11586/tans/1",
    "ja": "サッカーワールドカップ",
-   "en": ""
+   "en": "The FIFA World Cup"
   },
   {
    "id": "qid11586/tans/2",
    "ja": "箱根駅伝",
-   "en": ""
+   "en": "The Hakone Ekiden"
   },
   {
    "id": "qid11586/tans/3",
    "ja": "世界陸上",
-   "en": ""
+   "en": "The World Athletics Championships"
   },
   {
    "id": "qid11586/texp/0",
    "ja": "「スポーツに親しみ、健康な心身を培う」と定義されている体育の日は、1964年(昭和39年)のオリンピック東京大会開会式の日にちなんで、1966年(昭和41年)に制定されました。\n当初は10月10日に定められていましたが、2000年(平成12年)より10月第２月曜日に変更されました。",
-   "en": ""
+   "en": "Health and Sports Day, defined as a day \"to enjoy sports and build a healthy mind and body,\" was created in 1966 after the opening day of the 1964 Tokyo Olympics.\nIt was first set on October 10, but since 2000 it's been the 2nd Monday of October."
   },
   {
    "id": "qid11586/tex1/0",
    "ja": "体育の日は、オリンピック東京大会の開会式の日にちなんで制定されました。",
-   "en": ""
+   "en": "Health and Sports Day marks the opening day of the Tokyo Olympics."
   },
   {
    "id": "qid11586/tqs1/0",
    "ja": "「体育の日」は、何を記念して制定された？",
-   "en": ""
+   "en": "What does \"Health and Sports Day\" commemorate?"
   },
   {
    "id": "qid11587/data/2",
@@ -4323,82 +4323,82 @@
   {
    "id": "qid11587/tqst/0",
    "ja": "次にあげる国民の祝日のうち、「ハッピーマンデー」の対象となっているものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> national holidays covered by the \"Happy Monday\" system."
   },
   {
    "id": "qid11587/tans/0",
    "ja": "<o>成人の日",
-   "en": ""
+   "en": "<o>Coming of Age Day"
   },
   {
    "id": "qid11587/tans/1",
    "ja": "<o>海の日",
-   "en": ""
+   "en": "<o>Marine Day"
   },
   {
    "id": "qid11587/tans/2",
    "ja": "<o>体育の日",
-   "en": ""
+   "en": "<o>Health-Sports Day"
   },
   {
    "id": "qid11587/tans/3",
    "ja": "<x>昭和の日",
-   "en": ""
+   "en": "<x>Showa Day"
   },
   {
    "id": "qid11587/tans/4",
    "ja": "<x>元日",
-   "en": ""
+   "en": "<x>New Year's Day"
   },
   {
    "id": "qid11587/tans/5",
    "ja": "<x>建国記念の日",
-   "en": ""
+   "en": "<x>Foundation Day"
   },
   {
    "id": "qid11587/tans/6",
    "ja": "<x>春分の日",
-   "en": ""
+   "en": "<x>Vernal Equinox"
   },
   {
    "id": "qid11587/tans/7",
    "ja": "<x>憲法記念日",
-   "en": ""
+   "en": "<x>Constitution Day"
   },
   {
    "id": "qid11587/tans/8",
    "ja": "<x>こどもの日",
-   "en": ""
+   "en": "<x>Children's Day"
   },
   {
    "id": "qid11587/tans/9",
    "ja": "<x>秋分の日",
-   "en": ""
+   "en": "<x>Autumnal Equinox"
   },
   {
    "id": "qid11587/tans/10",
    "ja": "<x>文化の日",
-   "en": ""
+   "en": "<x>Culture Day"
   },
   {
    "id": "qid11587/tans/11",
    "ja": "<x>勤労感謝の日",
-   "en": ""
+   "en": "<x>Labor Thanksgiving"
   },
   {
    "id": "qid11587/texp/0",
    "ja": "ハッピーマンデーとは、2000年(平成12年)から導入された、国民の祝日の一部を月曜日に移し、土曜日・日曜日と合わせ３連休にする制度です。\n現在、成人の日(１月第２月曜日)、海の日(７月第３月曜日)、敬老の日(９月第３月曜日)、体育の日(10月第２月曜日)が、ハッピーマンデーの対象となっています。",
-   "en": ""
+   "en": "Happy Monday is a system introduced in 2000 that moves some national holidays to Mondays, making 3-day weekends with Saturday and Sunday.\nIt currently covers Coming of Age Day (2nd Monday of January), Marine Day (3rd Monday of July), Respect for the Aged Day (3rd Monday of September), and Health and Sports Day (2nd Monday of October)."
   },
   {
    "id": "qid11587/tex1/0",
    "ja": "ハッピーマンデーの対象となっているのは、成人の日、海の日などです。",
-   "en": ""
+   "en": "Happy Monday covers Coming of Age Day, Marine Day, and others."
   },
   {
    "id": "qid11587/tqs1/0",
    "ja": "「ハッピーマンデー」の対象になっているのはどれ？",
-   "en": ""
+   "en": "Which holidays are \"Happy Mondays\"?"
   },
   {
    "id": "qid11588/data/2",
@@ -4408,42 +4408,42 @@
   {
    "id": "qid11588/tqst/0",
    "ja": "盗難防止のために「イモビライザー」を用いるものはどれか。",
-   "en": ""
+   "en": "What uses an \"immobilizer\" to prevent theft?"
   },
   {
    "id": "qid11588/tans/0",
    "ja": "自動車",
-   "en": ""
+   "en": "Cars"
   },
   {
    "id": "qid11588/tans/1",
    "ja": "現金",
-   "en": ""
+   "en": "Cash"
   },
   {
    "id": "qid11588/tans/2",
    "ja": "預金",
-   "en": ""
+   "en": "Bank deposits"
   },
   {
    "id": "qid11588/tans/3",
    "ja": "ノートパソコン",
-   "en": ""
+   "en": "Laptops"
   },
   {
    "id": "qid11588/texp/0",
    "ja": "イモビライザーとは、自動車の盗難防止装置の一つで、エンジンキーをシリンダーに挿入した際、両者の電子的な照合を行い、合致しないとエンジンを始動させない仕組みです。\nこれにより、合鍵や不正侵入によるエンジン始動を防止することができます。",
-   "en": ""
+   "en": "An immobilizer is a car anti-theft device: when the key is put in the ignition, the two are checked electronically, and the engine won't start unless they match.\nThis prevents the engine being started with a copied key or by a break-in."
   },
   {
    "id": "qid11588/tex1/0",
    "ja": "イモビライザーは、合鍵や不正侵入による、自動車のエンジン始動を防止します。",
-   "en": ""
+   "en": "An immobilizer stops a car being started with a copied key or by a break-in."
   },
   {
    "id": "qid11588/tqs1/0",
    "ja": "「イモビライザー」は何の盗難防止装置？",
-   "en": ""
+   "en": "What does an \"immobilizer\" protect from theft?"
   },
   {
    "id": "qid11589/data/2",
@@ -4453,37 +4453,37 @@
   {
    "id": "qid11589/tqst/0",
    "ja": "「フィッシング詐欺」の説明として、正しいものはどれか。",
-   "en": ""
+   "en": "Which is true of \"phishing scams\"?"
   },
   {
    "id": "qid11589/tans/0",
    "ja": "企業などを装って、インターネット上で不正に個人情報を入手して行う詐欺",
-   "en": ""
+   "en": "Posing as a company to steal personal info online"
   },
   {
    "id": "qid11589/tans/1",
    "ja": "「あなたの息子が事故を起こした」などと偽って、口座に金を振り込ませる詐欺",
-   "en": ""
+   "en": "Claiming \"your son had an accident\" to get money wired"
   },
   {
    "id": "qid11589/tans/2",
    "ja": "情報サイトで、クリック１回だけで登録完了と見なし利用料金を請求する詐欺",
-   "en": ""
+   "en": "Billing you for \"signing up\" after a single click"
   },
   {
    "id": "qid11589/texp/0",
    "ja": "フィッシング詐欺とは、有名企業などを装い、インターネット上で不正に個人情報を入手する詐欺手法のことです。\n主な手口は、クレジットカードの継続手続きなどを装ったスパムメールをばらまき、ウェブページ上でカード番号などの個人情報を入力させるものです。\n2003年ごろからアメリカで急増し、日本にも広まりました。\n振り込め詐欺は、名目を偽り、指定口座に金を振り込ませる詐欺の総称です。\nまたクリック１回で登録完了と見なし利用料を請求するのは、ワンクリック詐欺といいます。",
-   "en": ""
+   "en": "Phishing is a scam that poses as a well-known company or the like to illegally obtain personal information online.\nA common trick is to send spam pretending to be about renewing a credit card, getting people to enter card numbers and other info on a web page.\nIt surged in the US around 2003 and spread to Japan too.\nFurikome scams are scams that use false pretexts to get money wired to an account.\nBilling for a \"completed sign-up\" after a single click is called a one-click scam."
   },
   {
    "id": "qid11589/tex1/0",
    "ja": "ネット上で不正に個人情報を入手する詐欺を、フィッシング詐欺といいます。",
-   "en": ""
+   "en": "Scams stealing personal info online are called phishing."
   },
   {
    "id": "qid11589/tqs1/0",
    "ja": "「フィッシング詐欺」について正しいのは？",
-   "en": ""
+   "en": "Which is true of \"phishing scams\"?"
   },
   {
    "id": "qid11590/data/2",
@@ -4493,42 +4493,42 @@
   {
    "id": "qid11590/tqst/0",
    "ja": "次のうち、「バイオメトリックス」に用いられるのはどれか。",
-   "en": ""
+   "en": "Which of these is used in \"biometrics\"?"
   },
   {
    "id": "qid11590/tans/0",
    "ja": "指紋",
-   "en": ""
+   "en": "Fingerprints"
   },
   {
    "id": "qid11590/tans/1",
    "ja": "南京錠",
-   "en": ""
+   "en": "Padlocks"
   },
   {
    "id": "qid11590/tans/2",
    "ja": "カードキー",
-   "en": ""
+   "en": "Key cards"
   },
   {
    "id": "qid11590/tans/3",
    "ja": "パスワード",
-   "en": ""
+   "en": "Passwords"
   },
   {
    "id": "qid11590/texp/0",
    "ja": "バイオメトリックスとは、指紋、声紋、網膜の血管パターンなど、人間の肉体の特徴を読み取り、登録してあるものと照合するシステムです。\n生体認証とも呼ばれ、防犯システムなどに応用されています。",
-   "en": ""
+   "en": "Biometrics is a system that reads features of the human body, like fingerprints, voiceprints, or retinal blood vessel patterns, and matches them against registered ones.\nAlso called biometric authentication, it's used in security systems and more."
   },
   {
    "id": "qid11590/tex1/0",
    "ja": "バイオメトリックスは生体認証ともいい、防犯システムなどに応用されています。",
-   "en": ""
+   "en": "Biometrics, or biometric authentication, is used in security systems."
   },
   {
    "id": "qid11590/tqs1/0",
    "ja": "「バイオメトリックス」に用いられるのは？",
-   "en": ""
+   "en": "What's used in \"biometrics\"?"
   },
   {
    "id": "qid11591/data/2",
@@ -4578,7 +4578,7 @@
   {
    "id": "qid11593/tqst/0",
    "ja": "2000年(平成12年)４月から５年間にわたる、高齢者保健福祉計画を「シルバープラン21」という。",
-   "en": ""
+   "en": "Japan's 5-year plan for elderly health and welfare from April 2000 is called \"Silver Plan 21.\""
   },
   {
    "id": "qid11593/tans/0",
@@ -4588,17 +4588,17 @@
   {
    "id": "qid11593/texp/0",
    "ja": "介護保険制度が始まった2000年(平成12年)４月から５年間にわたる、介護サービス基盤整備などを盛り込んだ高齢者保健福祉計画を「ゴールドプラン21」といいます。\n1999年度で終了した新ゴールドプランを引き継ぐもので、ホームヘルプサービスの倍増など、在宅介護に重点を置くほか、グループホームも計画に組み込まれました。",
-   "en": ""
+   "en": "The 5-year elderly health and welfare plan from April 2000, when long-term care insurance began, including building up care services, is called \"Gold Plan 21.\"\nIt followed the New Gold Plan that ended in FY1999, focusing on home care, such as doubling home help services, and also including group homes."
   },
   {
    "id": "qid11593/tex1/0",
    "ja": "高齢者保健福祉計画は「ゴールドプラン21」といいます。",
-   "en": ""
+   "en": "The elderly health and welfare plan is called \"Gold Plan 21.\""
   },
   {
    "id": "qid11593/tqs1/0",
    "ja": "2000年(平成12年)４月から５年間にわたる、高齢者保健福祉計画を「シルバープラン21」という。",
-   "en": ""
+   "en": "The 5-year elderly welfare plan from April 2000 is \"Silver Plan 21.\""
   },
   {
    "id": "qid11595/data/2",
@@ -4608,42 +4608,42 @@
   {
    "id": "qid11595/tqst/0",
    "ja": "次のうち、高齢者の生活に配慮した構造や設備をもつ集合住宅はどれか。",
-   "en": ""
+   "en": "Which is a housing complex with design and facilities suited to elderly life?"
   },
   {
    "id": "qid11595/tans/0",
    "ja": "ケアハウス",
-   "en": ""
+   "en": "Care house"
   },
   {
    "id": "qid11595/tans/1",
    "ja": "オープンハウス",
-   "en": ""
+   "en": "Open house"
   },
   {
    "id": "qid11595/tans/2",
    "ja": "トレーラーハウス",
-   "en": ""
+   "en": "Trailer house"
   },
   {
    "id": "qid11595/tans/3",
    "ja": "コレクティブハウス",
-   "en": ""
+   "en": "Collective house"
   },
   {
    "id": "qid11595/texp/0",
    "ja": "高齢者の生活に配慮した構造や設備をもつ集合住宅を、ケアハウスといいます。\n入浴、食事などのサービスが提供されます。\nオープンハウスは、販売のために、見本用・紹介用として内部が公開された建売住宅のことです。\nトレーラーハウスは、車輪つきで牽引可能な低価格住宅です。\nコレクティブハウスは、共用空間を設けることで、居住者同士が食事や育児を一緒にできるようにした集合住宅のことです。",
-   "en": ""
+   "en": "A housing complex with design and facilities suited to elderly life is called a care house.\nServices like bathing and meals are provided.\nAn open house is a ready-built home opened to view as a sample for sale.\nA trailer house is low-cost housing on wheels that can be towed.\nA collective house is a housing complex with shared spaces so residents can eat and raise children together."
   },
   {
    "id": "qid11595/tex1/0",
    "ja": "高齢者の生活に配慮した構造や設備をもつ集合住宅を、ケアハウスといいます。",
-   "en": ""
+   "en": "Housing with design and facilities suited to elderly life is called a care house."
   },
   {
    "id": "qid11595/tqs1/0",
    "ja": "高齢者に配慮した設備をもつ集合住宅は？",
-   "en": ""
+   "en": "What housing has facilities for the elderly?"
   }
  ]
 }

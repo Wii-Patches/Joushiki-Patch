@@ -2188,7 +2188,7 @@
   {
    "id": "qid11789/tans/0",
    "ja": "<o>所得税",
-   "en": ""
+   "en": "<o>Income tax"
   },
   {
    "id": "qid11789/tans/1",
@@ -2203,7 +2203,7 @@
   {
    "id": "qid11789/tans/3",
    "ja": "<x>固定資産税",
-   "en": ""
+   "en": "<x>Property tax"
   },
   {
    "id": "qid11789/tans/4",
@@ -2223,7 +2223,7 @@
   {
    "id": "qid11789/tans/7",
    "ja": "<x>印紙税",
-   "en": ""
+   "en": "<x>Stamp duty"
   },
   {
    "id": "qid11789/tans/8",
@@ -2308,12 +2308,12 @@
   {
    "id": "qid11791/tans/1",
    "ja": "洪水",
-   "en": ""
+   "en": "Floods"
   },
   {
    "id": "qid11791/tans/2",
    "ja": "雷",
-   "en": ""
+   "en": "Lightning"
   },
   {
    "id": "qid11791/tans/3",
@@ -3003,7 +3003,7 @@
   {
    "id": "qid11813/tans/5",
    "ja": "<x>ビール",
-   "en": ""
+   "en": "<x>Beer"
   },
   {
    "id": "qid11813/tans/6",
