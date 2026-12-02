@@ -868,7 +868,7 @@
   {
    "id": "qid20015/tans/0",
    "ja": "<x>天皇賞(春)",
-   "en": ""
+   "en": "<x>Tenno Sho (Spring)"
   },
   {
    "id": "qid20015/tans/1",
@@ -878,7 +878,7 @@
   {
    "id": "qid20015/tans/2",
    "ja": "<x>天皇賞(秋)",
-   "en": ""
+   "en": "<x>Tenno Sho (Autumn)"
   },
   {
    "id": "qid20015/texp/0",
@@ -978,12 +978,12 @@
   {
    "id": "qid20025/tans/0",
    "ja": "check",
-   "en": ""
+   "en": "check"
   },
   {
    "id": "qid20025/tans/1",
    "ja": "chaser",
-   "en": ""
+   "en": "chaser"
   },
   {
    "id": "qid20025/tans/2",
@@ -1023,7 +1023,7 @@
   {
    "id": "qid20028/tans/1",
    "ja": "ナス",
-   "en": ""
+   "en": "Eggplant"
   },
   {
    "id": "qid20028/tans/2",
@@ -2393,7 +2393,7 @@
   {
    "id": "qid20085/tans/2",
    "ja": "Give me your paw.",
-   "en": ""
+   "en": "Give me your paw."
   },
   {
    "id": "qid20085/texp/0",
@@ -3303,7 +3303,7 @@
   {
    "id": "qid20119/tans/0",
    "ja": "Pleased to meet you.",
-   "en": ""
+   "en": "Pleased to meet you."
   },
   {
    "id": "qid20119/tans/1",
@@ -3313,7 +3313,7 @@
   {
    "id": "qid20119/tans/2",
    "ja": "Nice to see you.",
-   "en": ""
+   "en": "Nice to see you."
   },
   {
    "id": "qid20119/texp/0",
@@ -3343,17 +3343,17 @@
   {
    "id": "qid20120/tans/0",
    "ja": "dark eyes",
-   "en": ""
+   "en": "dark eyes"
   },
   {
    "id": "qid20120/tans/1",
    "ja": "a black eye",
-   "en": ""
+   "en": "a black eye"
   },
   {
    "id": "qid20120/tans/2",
    "ja": "bronze eyes",
-   "en": ""
+   "en": "bronze eyes"
   },
   {
    "id": "qid20120/texp/0",
@@ -3383,7 +3383,7 @@
   {
    "id": "qid20121/tans/0",
    "ja": "36.4,138,0,1520",
-   "en": ""
+   "en": "36.4,138,0,1520"
   },
   {
    "id": "qid20121/tans/1",

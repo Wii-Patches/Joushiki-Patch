@@ -8,82 +8,82 @@
   {
    "id": "qid11466/tqst/0",
    "ja": "アメリカ合衆国の首都、ワシントンD.C.にある建物はどれか。\n次の中から、<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Which buildings are in Washington, D.C., the U.S. capital?\nChoose <red>3</red>."
   },
   {
    "id": "qid11466/tans/0",
    "ja": "<o>連邦議会<br>議事堂",
-   "en": ""
+   "en": "<o>U.S. Capitol"
   },
   {
    "id": "qid11466/tans/1",
    "ja": "<o>ホワイト<br>ハウス",
-   "en": ""
+   "en": "<o>White<br>House"
   },
   {
    "id": "qid11466/tans/2",
    "ja": "<o>スミソニアン<br>博物館",
-   "en": ""
+   "en": "<o>Smithsonian"
   },
   {
    "id": "qid11466/tans/3",
    "ja": "<x>自由の女神像",
-   "en": ""
+   "en": "<x>Statue of Liberty"
   },
   {
    "id": "qid11466/tans/4",
    "ja": "<x>ブロードウェー",
-   "en": ""
+   "en": "<x>Broadway"
   },
   {
    "id": "qid11466/tans/5",
    "ja": "<x>すばる<br>天文台",
-   "en": ""
+   "en": "<x>Subaru<br>Telescope"
   },
   {
    "id": "qid11466/tans/6",
    "ja": "<x>カーネギー<br>ホール",
-   "en": ""
+   "en": "<x>Carnegie<br>Hall"
   },
   {
    "id": "qid11466/tans/7",
    "ja": "<x>タイムズ<br>スクエア",
-   "en": ""
+   "en": "<x>Times<br>Square"
   },
   {
    "id": "qid11466/tans/8",
    "ja": "<x>ケネディ<br>宇宙センター",
-   "en": ""
+   "en": "<x>Kennedy<br>Space Center"
   },
   {
    "id": "qid11466/tans/9",
    "ja": "<x>フェンウェイ<br>パーク",
-   "en": ""
+   "en": "<x>Fenway<br>Park"
   },
   {
    "id": "qid11466/tans/10",
    "ja": "<x>ハーバード<br>大学",
-   "en": ""
+   "en": "<x>Harvard<br>University"
   },
   {
    "id": "qid11466/tans/11",
    "ja": "<x>メトロポリタン歌劇場",
-   "en": ""
+   "en": "<x>Metropolitan Opera"
   },
   {
    "id": "qid11466/texp/0",
    "ja": "アメリカ合衆国の首都ワシントンD.C.は、大西洋岸のポトマック川沿いにある政治都市です。\nアメリカ50州のどの州にも属さず、連邦議会が直接管理しています。\n<img 1L>都市は格子状と放射状を組み合わせた道路網からなり、連邦議会議事堂、大統領官邸であるホワイトハウスなど政府関係の建物のほか、リンカーン記念堂、ワシントン記念碑、スミソニアン博物館などがあります。\n日本から贈られたサクラは、ポトマック川沿いの並木として名所になっています。",
-   "en": ""
+   "en": "Washington, D.C., the U.S. capital, is a political city on the Potomac River near the Atlantic coast.\nIt belongs to none of the 50 states and is administered directly by Congress.\n<img 1L>Its streets combine a grid and radiating avenues, with government buildings like the U.S. Capitol and the White House, plus the Lincoln Memorial, Washington Monument, and Smithsonian museums.\nCherry trees given by Japan line the Potomac and are a famous sight."
   },
   {
    "id": "qid11466/tex1/0",
    "ja": "アメリカの首都ワシントンD.C.は、どの州にも属さない政治都市です。",
-   "en": ""
+   "en": "Washington, D.C., is a political city belonging to no state."
   },
   {
    "id": "qid11466/tqs1/0",
    "ja": "ワシントンD.C.にある建物はどれ？",
-   "en": ""
+   "en": "Which buildings are in Washington, D.C.?"
   },
   {
    "id": "qid11473/data/2",
@@ -93,7 +93,7 @@
   {
    "id": "qid11473/tqst/0",
    "ja": "中国料理にもよくつかわれる食材「キクラゲ」は、海にすむクラゲの一種である。",
-   "en": ""
+   "en": "\"Kikurage,\" an ingredient often used in Chinese food, is a kind of jellyfish that lives in the sea."
   },
   {
    "id": "qid11473/tans/0",
@@ -103,17 +103,17 @@
   {
    "id": "qid11473/texp/0",
    "ja": "キクラゲとは、キクラゲ科キクラゲ属のキノコです。\n<img 1L>食用キノコで、かんだときの感触がクラゲに似ているので、この名がついたといわれます。\n乾燥するとかたくなりますが、水分を吸収すればふたたびやわらかくなり、中国料理でよく利用されます。",
-   "en": ""
+   "en": "Kikurage (wood ear) is a mushroom of the genus Auricularia.\n<img 1L>It's edible, and its Japanese name, \"tree jellyfish,\" is said to come from its jellyfish-like chew.\nIt goes hard when dried but softens again when soaked, and is often used in Chinese food."
   },
   {
    "id": "qid11473/tex1/0",
    "ja": "キクラゲは、キクラゲ科キクラゲ属のキノコです。",
-   "en": ""
+   "en": "Kikurage is a mushroom of the genus Auricularia."
   },
   {
    "id": "qid11473/tqs1/0",
    "ja": "中国料理にもよくつかわれる食材「キクラゲ」は、海にすむクラゲの一種である。",
-   "en": ""
+   "en": "\"Kikurage,\" used in Chinese food, is a kind of jellyfish."
   },
   {
    "id": "qid11474/data/2",
@@ -123,42 +123,42 @@
   {
    "id": "qid11474/tqst/0",
    "ja": "中国の甘味噌「甜麺醤」の原料はどれか。",
-   "en": ""
+   "en": "What is the Chinese sweet bean sauce \"tianmianjiang\" made from?"
   },
   {
    "id": "qid11474/tans/0",
    "ja": "小麦粉",
-   "en": ""
+   "en": "Wheat flour"
   },
   {
    "id": "qid11474/tans/1",
    "ja": "そば粉",
-   "en": ""
+   "en": "Buckwheat flour"
   },
   {
    "id": "qid11474/tans/2",
    "ja": "きな粉",
-   "en": ""
+   "en": "Roasted soy flour"
   },
   {
    "id": "qid11474/tans/3",
    "ja": "片栗粉",
-   "en": ""
+   "en": "Potato starch"
   },
   {
    "id": "qid11474/texp/0",
    "ja": "甜麺醤とは、小麦粉からつくる中国の甘味噌のことです。\n豚肉と野菜を炒めた回鍋肉の味つけや、北京ダックを食べるときなどに用いられます。",
-   "en": ""
+   "en": "Tianmianjiang is a sweet Chinese sauce made from wheat flour.\nIt's used to season twice-cooked pork (stir-fried pork and vegetables) and when eating Peking duck."
   },
   {
    "id": "qid11474/tex1/0",
    "ja": "甜麺醤は、小麦粉からつくられます。",
-   "en": ""
+   "en": "Tianmianjiang is made from wheat flour."
   },
   {
    "id": "qid11474/tqs1/0",
    "ja": "「甜麺醤」の原料は？",
-   "en": ""
+   "en": "What is \"tianmianjiang\" made from?"
   },
   {
    "id": "qid11475/data/2",
@@ -213,37 +213,37 @@
   {
    "id": "qid11476/tqst/0",
    "ja": "中国で古くから使われることば「医食同源」の意味として、正しいものはどれか。",
-   "en": ""
+   "en": "What does the old Chinese phrase \"ishoku dogen\" (medicine and food share one source) mean?"
   },
   {
    "id": "qid11476/tans/0",
    "ja": "病気の治療も食事も、源は同じである",
-   "en": ""
+   "en": "Treating illness and eating come from the same source."
   },
   {
    "id": "qid11476/tans/1",
    "ja": "食べすぎて医者にかかることはおろかである",
-   "en": ""
+   "en": "Overeating and seeing a doctor is foolish."
   },
   {
    "id": "qid11476/tans/2",
    "ja": "どんな食材でも料理にすることができる",
-   "en": ""
+   "en": "Any ingredient can be cooked."
   },
   {
    "id": "qid11476/texp/0",
    "ja": "「医食同源」とは、病気の治療も普段の食事も、ともに人間の生命を養い健康を維持するためのもので、その源は同じであるとする考え方です。\n中国において古くから伝えられることばで、生薬や漢方薬を食事に取り入れる「薬膳」も、この考え方から生まれました。",
-   "en": ""
+   "en": "\"Ishoku dogen\" is the idea that treating illness and everyday eating both nourish life and keep us healthy, so they share the same source.\nIt's an old Chinese saying, and \"yakuzen,\" cooking with herbal and Chinese medicines, grew from this idea."
   },
   {
    "id": "qid11476/tex1/0",
    "ja": "「病気の治療も普段の食事も、源は同じ」とする考え方を「医食同源」といいます。",
-   "en": ""
+   "en": "The idea that treating illness and daily food share one source is \"ishoku dogen.\""
   },
   {
    "id": "qid11476/tqs1/0",
    "ja": "「医食同源」の意味として、正しいのは？",
-   "en": ""
+   "en": "What does \"ishoku dogen\" mean?"
   },
   {
    "id": "qid11477/data/2",
@@ -253,42 +253,42 @@
   {
    "id": "qid11477/tqst/0",
    "ja": "中国料理の１つ「ピータン」の材料となる卵は、どの生き物の卵か。",
-   "en": ""
+   "en": "\"Century egg\" (pidan), a Chinese dish, is made from which bird's egg?"
   },
   {
    "id": "qid11477/tans/0",
    "ja": "アヒル",
-   "en": ""
+   "en": "Duck"
   },
   {
    "id": "qid11477/tans/1",
    "ja": "ニワトリ",
-   "en": ""
+   "en": "Chicken"
   },
   {
    "id": "qid11477/tans/2",
    "ja": "ダチョウ",
-   "en": ""
+   "en": "Ostrich"
   },
   {
    "id": "qid11477/tans/3",
    "ja": "ガチョウ",
-   "en": ""
+   "en": "Goose"
   },
   {
    "id": "qid11477/texp/0",
    "ja": "ピータンとは、アヒルの卵を加工した中国の食べ物です。\n卵を殻のまま、塩や石灰などをふくむ泥と、もみがらにくるみ、冷暗所でかめにつめてつくります。\n黄身は黒く、白身は茶色のゼリー状になります。\n中国料理では前菜として用いられます。",
-   "en": ""
+   "en": "Century egg is a Chinese food made by processing duck eggs.\nThe eggs, still in their shells, are coated in mud with salt and lime, wrapped in rice husks, and packed in jars in a cool, dark place.\nThe yolk turns black and the white turns into a brown jelly.\nIt's served as an appetizer in Chinese cuisine."
   },
   {
    "id": "qid11477/tex1/0",
    "ja": "アヒルの卵を加工した中国の食べ物ピータンは、前菜として用いられます。",
-   "en": ""
+   "en": "Century egg, processed duck egg, is served as an appetizer."
   },
   {
    "id": "qid11477/tqs1/0",
    "ja": "「ピータン」の材料は、どの生き物の卵？",
-   "en": ""
+   "en": "What bird's egg is \"century egg\" made from?"
   },
   {
    "id": "qid11478/data/2",
@@ -298,42 +298,42 @@
   {
    "id": "qid11478/tqst/0",
    "ja": "中国料理の食材として有名な「ふかひれ」とは、どんな魚のひれのことか。",
-   "en": ""
+   "en": "\"Fukahire,\" famous as a Chinese ingredient, is the fin of which fish?"
   },
   {
    "id": "qid11478/tans/0",
    "ja": "サメ",
-   "en": ""
+   "en": "Shark"
   },
   {
    "id": "qid11478/tans/1",
    "ja": "マグロ",
-   "en": ""
+   "en": "Tuna"
   },
   {
    "id": "qid11478/tans/2",
    "ja": "カツオ",
-   "en": ""
+   "en": "Bonito"
   },
   {
    "id": "qid11478/tans/3",
    "ja": "サケ",
-   "en": ""
+   "en": "Salmon"
   },
   {
    "id": "qid11478/texp/0",
    "ja": "フカとは、大型のサメ類の俗称です。\nふかひれは、フカのひれを日干しにしたもので、中国料理の食材に用いられます。\n<img 1L>宮城県気仙沼市は、水産加工業がさかんで、ふかひれの日本一の産地として知られています。",
-   "en": ""
+   "en": "\"Fuka\" is a common name for large sharks.\nFukahire is sun-dried shark fin, used in Chinese cooking.\n<img 1L>Kesennuma in Miyagi, a seafood processing center, is known as Japan's top producer of shark fin."
   },
   {
    "id": "qid11478/tex1/0",
    "ja": "大型のサメ類を、俗称でフカといいます。",
-   "en": ""
+   "en": "Large sharks are commonly called \"fuka.\""
   },
   {
    "id": "qid11478/tqs1/0",
    "ja": "「ふかひれ」はどんな魚のひれ？",
-   "en": ""
+   "en": "\"Fukahire\" is the fin of which fish?"
   },
   {
    "id": "qid11479/data/2",
@@ -343,7 +343,7 @@
   {
    "id": "qid11479/tqst/0",
    "ja": "中国料理において、２～３日にわたって食べることで知られる、山海の珍味を集めた料理を何というか。",
-   "en": ""
+   "en": "What's the Chinese feast of rare delicacies from land and sea, known for being eaten over 2 or 3 days?"
   },
   {
    "id": "qid11479/tans/0",
@@ -358,17 +358,17 @@
   {
    "id": "qid11479/texp/0",
    "ja": "２～３日かけて食べる、山海の珍味を集めた中国料理を、満漢全席といいます。\n満族と漢族の料理の集大成、という意味で、ツバメの巣、ふかひれなどの高級材料が用いられます。",
-   "en": ""
+   "en": "The Chinese feast of rare delicacies from mountains and sea, eaten over 2 or 3 days, is the Manchu Han Imperial Feast.\nIt means the culmination of Manchu and Han cuisine, using luxury ingredients like bird's nest and shark fin."
   },
   {
    "id": "qid11479/tex1/0",
    "ja": "満族と漢族の料理の集大成、という意味です。",
-   "en": ""
+   "en": "It means the culmination of Manchu and Han cuisine."
   },
   {
    "id": "qid11479/tqs1/0",
    "ja": "山海の珍味を集めた中国料理を何という？",
-   "en": ""
+   "en": "What's the Chinese feast of rare delicacies?"
   },
   {
    "id": "qid11480/data/2",
@@ -378,7 +378,7 @@
   {
    "id": "qid11480/tqst/0",
    "ja": "このひき肉と豆腐をつかった中国の四川料理を何というか。",
-   "en": ""
+   "en": "What's this Sichuan dish of ground meat and tofu?"
   },
   {
    "id": "qid11480/tans/0",
@@ -393,17 +393,17 @@
   {
    "id": "qid11480/texp/0",
    "ja": "この料理は麻婆豆腐といい、いためたひき肉に豆腐をまぜ、トウバンジャンなどで味つけをした料理です。\n日本でもよく知られている中国料理の１つで、四川料理の代表的なものです。",
-   "en": ""
+   "en": "This dish is mapo tofu: fried ground meat mixed with tofu, seasoned with doubanjiang and more.\nIt's one of the best-known Chinese dishes in Japan and a classic of Sichuan cuisine."
   },
   {
    "id": "qid11480/tex1/0",
    "ja": "麻婆豆腐は四川料理の代表的なものの１つです。",
-   "en": ""
+   "en": "Mapo tofu is a classic of Sichuan cuisine."
   },
   {
    "id": "qid11480/tqs1/0",
    "ja": "写真の豆腐料理は？",
-   "en": ""
+   "en": "What's the tofu dish in the photo?"
   },
   {
    "id": "qid11481/data/2",
@@ -413,47 +413,47 @@
   {
    "id": "qid11481/tqst/0",
    "ja": "中国料理の１つ「広東料理」で知られる広東省があるのはどこか。",
-   "en": ""
+   "en": "Where is Guangdong Province, known for Cantonese cuisine?"
   },
   {
    "id": "qid11481/tans/0",
    "ja": "31,111,-11,320",
-   "en": ""
+   "en": "31,111,-11,320"
   },
   {
    "id": "qid11481/tans/1",
    "ja": "24,113,(広東省)",
-   "en": ""
+   "en": "24,113,(Guangdong)"
   },
   {
    "id": "qid11481/tans/2",
    "ja": "30,101,(四川省)",
-   "en": ""
+   "en": "30,101,(Sichuan)"
   },
   {
    "id": "qid11481/tans/3",
    "ja": "26,117,(福建省)",
-   "en": ""
+   "en": "26,117,(Fujian)"
   },
   {
    "id": "qid11481/tans/4",
    "ja": "38,115,(河北省)",
-   "en": ""
+   "en": "38,115,(Hebei)"
   },
   {
    "id": "qid11481/texp/0",
    "ja": "広東省は中国南部の省で、省都は広州です。\n食文化が豊かなことから「食は広州にあり」ともいわれ、日本でも広東料理として知られています。\n代表的な広東料理には、子ブタの丸焼きやツバメの巣のスープ、ふかひれの姿煮などがあります。",
-   "en": ""
+   "en": "Guangdong is a province in southern China; its capital is Guangzhou.\nIts rich food culture gave rise to the saying \"for food, go to Guangzhou,\" and it's known in Japan as Cantonese cuisine.\nClassic Cantonese dishes include roast suckling pig, bird's nest soup, and braised whole shark fin."
   },
   {
    "id": "qid11481/tex1/0",
    "ja": "広東省は中国南部の省で、食文化が豊かなことで知られています。",
-   "en": ""
+   "en": "Guangdong, in southern China, is known for its rich food culture."
   },
   {
    "id": "qid11481/tqs1/0",
    "ja": "中国の広東省はどこ？",
-   "en": ""
+   "en": "Where is Guangdong Province?"
   },
   {
    "id": "qid11482/data/2",
@@ -463,82 +463,82 @@
   {
    "id": "qid11482/tqst/0",
    "ja": "次の中から、中国料理において「点心」としてだされるものを<red>６つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>6</red> items served as \"dim sum\" in Chinese cuisine."
   },
   {
    "id": "qid11482/tans/0",
    "ja": "<o>中華まん",
-   "en": ""
+   "en": "<o>Steamed buns"
   },
   {
    "id": "qid11482/tans/1",
    "ja": "<o>春巻き",
-   "en": ""
+   "en": "<o>Spring rolls"
   },
   {
    "id": "qid11482/tans/2",
    "ja": "<o>ギョーザ",
-   "en": ""
+   "en": "<o>Dumplings"
   },
   {
    "id": "qid11482/tans/3",
    "ja": "<o>杏仁豆腐",
-   "en": ""
+   "en": "<o>Almond jelly"
   },
   {
    "id": "qid11482/tans/4",
    "ja": "<o>ゴマだんご",
-   "en": ""
+   "en": "<o>Sesame balls"
   },
   {
    "id": "qid11482/tans/5",
    "ja": "<o>ちまき",
-   "en": ""
+   "en": "<o>Zongzi"
   },
   {
    "id": "qid11482/tans/6",
    "ja": "<x>北京ダック",
-   "en": ""
+   "en": "<x>Peking duck"
   },
   {
    "id": "qid11482/tans/7",
    "ja": "<x>豚肉の角煮",
-   "en": ""
+   "en": "<x>Braised pork belly"
   },
   {
    "id": "qid11482/tans/8",
    "ja": "<x>子ブタの<br>丸焼き",
-   "en": ""
+   "en": "<x>Roast<br>suckling pig"
   },
   {
    "id": "qid11482/tans/9",
    "ja": "<x>麻婆豆腐",
-   "en": ""
+   "en": "<x>Mapo tofu"
   },
   {
    "id": "qid11482/tans/10",
    "ja": "<x>ふかひれの<br>姿煮",
-   "en": ""
+   "en": "<x>Braised<br>shark fin"
   },
   {
    "id": "qid11482/tans/11",
    "ja": "<x>ツバメの巣のスープ",
-   "en": ""
+   "en": "<x>Bird's nest soup"
   },
   {
    "id": "qid11482/texp/0",
    "ja": "点心とは、中国料理における軽食のことで、昼食や菓子をさすこともあります。\n<img 1L>大きく分けて、饅頭類、めん類、ご飯もの、ギョーザなどや、杏仁豆腐やゴマだんごなどのあまい菓子のような点心があります。\n中国には、お茶を飲みながら点心を食べる「飲茶」という習慣があります。",
-   "en": ""
+   "en": "Dim sum are light meals in Chinese cuisine, sometimes meaning lunch or sweets.\n<img 1L>Broadly, there are buns, noodles, rice dishes, dumplings, and sweet ones like almond jelly and sesame balls.\nIn China there's a custom called \"yum cha,\" eating dim sum while drinking tea."
   },
   {
    "id": "qid11482/tex1/0",
    "ja": "中国料理の軽食「点心」には、あまい菓子やめん類などがだされます。",
-   "en": ""
+   "en": "Dim sum, Chinese light meals, include sweets and noodles."
   },
   {
    "id": "qid11482/tqs1/0",
    "ja": "中国料理の「点心」としてだされるのはどれ？",
-   "en": ""
+   "en": "Which are served as \"dim sum\"?"
   },
   {
    "id": "qid11483/data/2",
@@ -548,7 +548,7 @@
   {
    "id": "qid11483/tqst/0",
    "ja": "写真のような蒸し料理のことを何というか。",
-   "en": ""
+   "en": "What's the steamed dish in the photo called?"
   },
   {
    "id": "qid11483/tans/0",
@@ -563,17 +563,17 @@
   {
    "id": "qid11483/texp/0",
    "ja": "写真のような料理を、土びん蒸しといいます。\n代表的なものに、マツタケの土びん蒸しがあります。\nマツタケの土びん蒸しは、うすく切ったマツタケに、白身の魚・とり肉・ぎんなん・ミツバなどをとりあわせて土びんに入れ、調味しただし汁をそそぎ、蒸し器に入れるか、直接火にかけます。\n煮たったら火からおろし、スダチやユズをしぼって、具を食べ、汁を飲みます。",
-   "en": ""
+   "en": "The dish in the photo is dobin-mushi (teapot steaming).\nA classic is matsutake dobin-mushi.\nSliced matsutake is put in an earthenware teapot with white fish, chicken, ginkgo nuts, mitsuba, and so on, seasoned broth is poured in, and it's steamed or set directly on the fire.\nWhen it boils, take it off, squeeze in sudachi or yuzu, eat the fillings, and drink the broth."
   },
   {
    "id": "qid11483/tex1/0",
    "ja": "写真の料理は「土びん蒸し」といい、マツタケの土びん蒸しがよく知られています。",
-   "en": ""
+   "en": "The dish in the photo is \"dobin-mushi\"; matsutake dobin-mushi is well known."
   },
   {
    "id": "qid11483/tqs1/0",
    "ja": "写真の蒸し料理は？",
-   "en": ""
+   "en": "What's the steamed dish in the photo?"
   },
   {
    "id": "qid11484/data/2",
@@ -583,42 +583,42 @@
   {
    "id": "qid11484/tqst/0",
    "ja": "基本的に塩だけで味をつけた魚や貝の吸い物のことを何というか。",
-   "en": ""
+   "en": "What's a clear soup of fish or shellfish seasoned basically with only salt?"
   },
   {
    "id": "qid11484/tans/0",
    "ja": "うしお汁",
-   "en": ""
+   "en": "Ushio-jiru"
   },
   {
    "id": "qid11484/tans/1",
    "ja": "青汁",
-   "en": ""
+   "en": "Aojiru"
   },
   {
    "id": "qid11484/tans/2",
    "ja": "粕汁",
-   "en": ""
+   "en": "Kasu-jiru"
   },
   {
    "id": "qid11484/tans/3",
    "ja": "三平汁",
-   "en": ""
+   "en": "Sanpei-jiru"
   },
   {
    "id": "qid11484/texp/0",
    "ja": "基本的に塩だけで味をつけた魚や貝の吸い物を、うしお汁といいます。\nうしおとは海水という意味で、歴史は古く、漁師がとれたての魚などを海水で吸い物にしたのがはじまりです。\n白身魚を骨つきのままぶつ切りにしたものや貝を具として、塩と酒で味をととのえ、サンショウの葉、ミツバ、ミョウガなどをそえて食べます。\n現在では、コンブなどでだしをとっただし汁をつかうこともあります。",
-   "en": ""
+   "en": "A clear soup of fish or shellfish seasoned basically with only salt is ushio-jiru.\n\"Ushio\" means seawater; it's an old dish that began with fishermen making soup of fresh catch in seawater.\nBone-in chunks of white fish or shellfish are seasoned with salt and sake and served with sansho leaves, mitsuba, or myoga.\nToday it's sometimes made with stock from kelp and the like."
   },
   {
    "id": "qid11484/tex1/0",
    "ja": "うしおとは、海水を意味することばです。",
-   "en": ""
+   "en": "\"Ushio\" means seawater."
   },
   {
    "id": "qid11484/tqs1/0",
    "ja": "塩だけで味つけした魚や貝の吸い物は？",
-   "en": ""
+   "en": "What's a salt-only fish or shellfish soup?"
   },
   {
    "id": "qid11485/data/2",
@@ -673,37 +673,37 @@
   {
    "id": "qid11486/tqst/0",
    "ja": "魚を刺身にするときに行われる「あらいにする」とは、どのようにすることか。",
-   "en": ""
+   "en": "When making sashimi, what does \"arai ni suru\" mean?"
   },
   {
    "id": "qid11486/tans/0",
    "ja": "冷水にさらして身をしめること",
-   "en": ""
+   "en": "Firming the flesh in cold water"
   },
   {
    "id": "qid11486/tans/1",
    "ja": "天日で干して乾燥させること",
-   "en": ""
+   "en": "Drying it in the sun"
   },
   {
    "id": "qid11486/tans/2",
    "ja": "お湯でもみ洗いしてくさみをとること",
-   "en": ""
+   "en": "Rubbing it in hot water to remove odor"
   },
   {
    "id": "qid11486/texp/0",
    "ja": "「あらいにする」とは、新鮮な魚肉を薄く切り、冷水や氷にさらして身をしめることをいいます。\nコイ、スズキ、コチなどを刺身にするときなどに行われます。",
-   "en": ""
+   "en": "\"Arai ni suru\" means slicing fresh fish thin and plunging it in cold water or ice to firm the flesh.\nIt's done when making sashimi of carp, sea bass, flathead, and so on."
   },
   {
    "id": "qid11486/tex1/0",
    "ja": "刺身を冷水にさらし、身をしめることを「あらいにする」といいます。",
-   "en": ""
+   "en": "Firming sashimi in cold water is \"arai ni suru.\""
   },
   {
    "id": "qid11486/tqs1/0",
    "ja": "「あらいにする」とは、何をすること？",
-   "en": ""
+   "en": "What does \"arai ni suru\" mean?"
   },
   {
    "id": "qid11487/data/2",
@@ -713,12 +713,12 @@
   {
    "id": "qid11487/tqst/0",
    "ja": "「バッテラ」とは、どんな魚をつかった押しずしか。",
-   "en": ""
+   "en": "\"Battera\" is pressed sushi made with which fish?"
   },
   {
    "id": "qid11487/tans/0",
    "ja": "サバ",
-   "en": ""
+   "en": "Mackerel"
   },
   {
    "id": "qid11487/tans/1",
@@ -728,27 +728,27 @@
   {
    "id": "qid11487/tans/2",
    "ja": "マグロ",
-   "en": ""
+   "en": "Tuna"
   },
   {
    "id": "qid11487/tans/3",
    "ja": "イワシ",
-   "en": ""
+   "en": "Sardine"
   },
   {
    "id": "qid11487/texp/0",
    "ja": "バッテラとは、サバをつかった押しずしです。押しずしとは、四角い箱に酢飯を入れ、上に具をならべてから、おしてつくるすしのことをいいます。",
-   "en": ""
+   "en": "Battera is pressed sushi made with mackerel. Pressed sushi is made by putting vinegared rice in a square box, laying toppings on it, and pressing."
   },
   {
    "id": "qid11487/tex1/0",
    "ja": "サバをつかった押しずしであるバッテラは、大阪ではなじみ深いすしです。",
-   "en": ""
+   "en": "Battera, mackerel pressed sushi, is a familiar sushi in Osaka."
   },
   {
    "id": "qid11487/tqs1/0",
    "ja": "「バッテラ」につかう魚は？",
-   "en": ""
+   "en": "What fish is used in \"battera\"?"
   },
   {
    "id": "qid11488/data/2",
@@ -758,42 +758,42 @@
   {
    "id": "qid11488/tqst/0",
    "ja": "「鴫焼き」とは、どんな野菜を使った料理か。",
-   "en": ""
+   "en": "\"Shigi-yaki\" is a dish made with which vegetable?"
   },
   {
    "id": "qid11488/tans/0",
    "ja": "ナス",
-   "en": ""
+   "en": "Eggplant"
   },
   {
    "id": "qid11488/tans/1",
    "ja": "ゴボウ",
-   "en": ""
+   "en": "Burdock"
   },
   {
    "id": "qid11488/tans/2",
    "ja": "ダイコン",
-   "en": ""
+   "en": "Daikon"
   },
   {
    "id": "qid11488/tans/3",
    "ja": "ニンジン",
-   "en": ""
+   "en": "Carrot"
   },
   {
    "id": "qid11488/texp/0",
    "ja": "鴫焼きとは、ナスに油を塗って焼き、練り味噌をつけた料理のことです。\nこれは、「鴫壺焼」という、ナスをくりぬいて、そこに鴫の肉を詰めてつくる料理が元といわれています。\n現在では鴫を食べる習慣はなくなりましたが、「鴫」という名前だけが残っています。",
-   "en": ""
+   "en": "Shigi-yaki is eggplant brushed with oil, grilled, and topped with sweet miso.\nIt's said to come from \"shigi-tsuboyaki,\" eggplant hollowed out and stuffed with snipe (shigi) meat.\nPeople no longer eat snipe, but the name \"shigi\" remains."
   },
   {
    "id": "qid11488/tex1/0",
    "ja": "鴫焼きとは、ナスに油を塗って焼き、練り味噌をつけた料理のことです。",
-   "en": ""
+   "en": "Shigi-yaki is grilled eggplant topped with sweet miso."
   },
   {
    "id": "qid11488/tqs1/0",
    "ja": "「鴫焼き」は、どんな野菜を使った料理？",
-   "en": ""
+   "en": "What vegetable is \"shigi-yaki\" made with?"
   },
   {
    "id": "qid11489/data/2",
@@ -803,7 +803,7 @@
   {
    "id": "qid11489/tqst/0",
    "ja": "テングサからつくり、「心太」と書く、この食品を何というか。",
-   "en": ""
+   "en": "What's this food made from tengusa seaweed?"
   },
   {
    "id": "qid11489/tans/0",
@@ -818,17 +818,17 @@
   {
    "id": "qid11489/texp/0",
    "ja": "写真の食品は、ところてんです。\nところてんは、テングサ、オゴノリなどの海藻を煮てとかし、こした汁を型に流してかためた食べ物です。\nそのかたまりを、ところてんつきという道具でめんのような形につきだし、酢じょうゆ、からしなどをかけて食べます。\nまた関西では、黒みつをかけて食べることが多いです。",
-   "en": ""
+   "en": "The food in the photo is tokoroten.\nIt's made by boiling seaweed like tengusa or ogonori until it dissolves, straining it, and setting it in a mold.\nThe block is pushed through a tool called a tokoroten-tsuki into noodle shapes and eaten with vinegar soy sauce, mustard, and so on.\nIn the Kansai region, it's often eaten with brown sugar syrup."
   },
   {
    "id": "qid11489/tex1/0",
    "ja": "ところてんは、テングサ、オゴノリなどの海藻からつくられます。",
-   "en": ""
+   "en": "Tokoroten is made from seaweed like tengusa and ogonori."
   },
   {
    "id": "qid11489/tqs1/0",
    "ja": "「心太」と書くこの食品は？",
-   "en": ""
+   "en": "What's this food made from seaweed?"
   },
   {
    "id": "qid11491/data/2",
@@ -838,82 +838,82 @@
   {
    "id": "qid11491/tqst/0",
    "ja": "次の寿司ネタのうち、「ひかりもの」と呼ばれるものを<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Which <red>3</red> sushi toppings are called \"hikarimono\" (shiny fish)?"
   },
   {
    "id": "qid11491/tans/0",
    "ja": "<o>コハダ",
-   "en": ""
+   "en": "<o>Gizzard shad"
   },
   {
    "id": "qid11491/tans/1",
    "ja": "<o>サバ",
-   "en": ""
+   "en": "<o>Mackerel"
   },
   {
    "id": "qid11491/tans/2",
    "ja": "<o>アジ",
-   "en": ""
+   "en": "<o>Horse mackerel"
   },
   {
    "id": "qid11491/tans/3",
    "ja": "<x>マグロ",
-   "en": ""
+   "en": "<x>Tuna"
   },
   {
    "id": "qid11491/tans/4",
    "ja": "<x>イカ",
-   "en": ""
+   "en": "<x>Squid"
   },
   {
    "id": "qid11491/tans/5",
    "ja": "<x>エビ",
-   "en": ""
+   "en": "<x>Shrimp"
   },
   {
    "id": "qid11491/tans/6",
    "ja": "<x>サケ",
-   "en": ""
+   "en": "<x>Salmon"
   },
   {
    "id": "qid11491/tans/7",
    "ja": "<x>アナゴ",
-   "en": ""
+   "en": "<x>Conger eel"
   },
   {
    "id": "qid11491/tans/8",
    "ja": "<x>ハマチ",
-   "en": ""
+   "en": "<x>Yellowtail"
   },
   {
    "id": "qid11491/tans/9",
    "ja": "<x>イクラ",
-   "en": ""
+   "en": "<x>Salmon roe"
   },
   {
    "id": "qid11491/tans/10",
    "ja": "<x>ウニ",
-   "en": ""
+   "en": "<x>Sea urchin"
   },
   {
    "id": "qid11491/tans/11",
    "ja": "<x>タマゴ",
-   "en": ""
+   "en": "<x>Egg"
   },
   {
    "id": "qid11491/texp/0",
    "ja": "ひかりものとは、背が青みを帯び、腹が銀白色に光って見える魚のことです。\n寿司ネタにおいてはコハダ(コノシロ)、アジ、サバなどのことをさします。",
-   "en": ""
+   "en": "Hikarimono are fish with bluish backs and shiny silver-white bellies.\nAs sushi toppings, they mean kohada (gizzard shad), aji (horse mackerel), saba (mackerel), and the like."
   },
   {
    "id": "qid11491/tex1/0",
    "ja": "ひかりものとは、背が青みを帯び、腹が銀白色に光って見える魚のことです。",
-   "en": ""
+   "en": "Hikarimono are fish with bluish backs and shiny silver bellies."
   },
   {
    "id": "qid11491/tqs1/0",
    "ja": "「ひかりもの」と呼ばれる寿司ネタはどれ？",
-   "en": ""
+   "en": "Which sushi toppings are \"hikarimono\"?"
   },
   {
    "id": "qid11492/data/2",
@@ -923,82 +923,82 @@
   {
    "id": "qid11492/tqst/0",
    "ja": "次の中で、精進料理には<red>用いられない</red>食材を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> ingredients <red>not used</red> in shojin (Buddhist vegetarian) cooking."
   },
   {
    "id": "qid11492/tans/0",
    "ja": "<o>豚肉",
-   "en": ""
+   "en": "<o>Pork"
   },
   {
    "id": "qid11492/tans/1",
    "ja": "<o>ホタテ貝",
-   "en": ""
+   "en": "<o>Scallops"
   },
   {
    "id": "qid11492/tans/2",
    "ja": "<o>サンマ",
-   "en": ""
+   "en": "<o>Saury"
   },
   {
    "id": "qid11492/tans/3",
    "ja": "<x>ゴマ",
-   "en": ""
+   "en": "<x>Sesame"
   },
   {
    "id": "qid11492/tans/4",
    "ja": "<x>こんにゃく",
-   "en": ""
+   "en": "<x>Konjac"
   },
   {
    "id": "qid11492/tans/5",
    "ja": "<x>シイタケ",
-   "en": ""
+   "en": "<x>Shiitake"
   },
   {
    "id": "qid11492/tans/6",
    "ja": "<x>ゴボウ",
-   "en": ""
+   "en": "<x>Burdock"
   },
   {
    "id": "qid11492/tans/7",
    "ja": "<x>ダイコン",
-   "en": ""
+   "en": "<x>Daikon"
   },
   {
    "id": "qid11492/tans/8",
    "ja": "<x>ホウレンソウ",
-   "en": ""
+   "en": "<x>Spinach"
   },
   {
    "id": "qid11492/tans/9",
    "ja": "<x>ダイズ",
-   "en": ""
+   "en": "<x>Soybeans"
   },
   {
    "id": "qid11492/tans/10",
    "ja": "<x>豆腐",
-   "en": ""
+   "en": "<x>Tofu"
   },
   {
    "id": "qid11492/tans/11",
    "ja": "<x>ワカメ",
-   "en": ""
+   "en": "<x>Wakame"
   },
   {
    "id": "qid11492/texp/0",
    "ja": "精進料理とは、野菜や海藻、豆など、植物性の材料だけでつくられた料理のことです。\n平安時代からありましたが、鎌倉時代以降、肉類や魚介類を食べることをいましめた禅宗などの仏教の寺院で、修行中の僧が食べる料理として発達しました。\n寺を中心に発展し、一汁三菜や三汁七菜などの本膳料理として完成しました。",
-   "en": ""
+   "en": "Shojin cooking uses only plant ingredients like vegetables, seaweed, and beans.\nIt existed in the Heian period, but from the Kamakura period it developed as food for monks in training at Zen and other Buddhist temples that forbade eating meat and seafood.\nCentered on temples, it was perfected as formal honzen meals like one soup and three dishes, or three soups and seven dishes."
   },
   {
    "id": "qid11492/tex1/0",
    "ja": "精進料理とは、野菜や海藻、豆など、植物性の材料だけでつくられた料理です。",
-   "en": ""
+   "en": "Shojin cooking uses only plant ingredients like vegetables, seaweed, and beans."
   },
   {
    "id": "qid11492/tqs1/0",
    "ja": "精進料理に<red>用いられない</red>食材はどれ？",
-   "en": ""
+   "en": "Which aren't used in shojin cooking?"
   },
   {
    "id": "qid11493/data/2",
@@ -1008,7 +1008,7 @@
   {
    "id": "qid11493/tqst/0",
    "ja": "世界一長い鉄道トンネルは、フランスとイギリスをむすぶ海底トンネル「ユーロトンネル」である。",
-   "en": ""
+   "en": "The world's longest railway tunnel is the \"Channel Tunnel\" under the sea between France and Britain."
   },
   {
    "id": "qid11493/tans/0",
@@ -1018,17 +1018,17 @@
   {
    "id": "qid11493/texp/0",
    "ja": "世界でもっとも長い鉄道トンネルは、津軽海峡の下を貫いて、本州と北海道をむすぶ海底鉄道トンネルである、青函トンネルです。\n<img 1L>1971年(昭和46年)に着工し、難工事の末、1988年に開通しました。その長さは53.85kmです。\n青函連絡船にかわって、本州と北海道をむすぶ大動脈としてJR津軽海峡線が通っています。\nトンネル内には、緊急避難用につくられた海底駅の竜飛海底駅、吉岡海底駅があります。\nユーロトンネルは長さ50.5kmです。",
-   "en": ""
+   "en": "The world's longest railway tunnel is the Seikan Tunnel, an undersea rail tunnel under the Tsugaru Strait linking Honshu and Hokkaido.\n<img 1L>Work began in 1971, and after difficult construction it opened in 1988. It's 53.85 km long.\nReplacing the Seikan ferry, the JR Kaikyo Line runs through it as the main artery between Honshu and Hokkaido.\nInside are undersea stations for emergency evacuation, Tappi-Kaitei and Yoshioka-Kaitei.\nThe Channel Tunnel is 50.5 km long."
   },
   {
    "id": "qid11493/tex1/0",
    "ja": "世界一長い鉄道トンネルは、日本の青函トンネルです。",
-   "en": ""
+   "en": "The world's longest railway tunnel is Japan's Seikan Tunnel."
   },
   {
    "id": "qid11493/tqs1/0",
    "ja": "世界一長い鉄道トンネルは、フランスとイギリスをむすぶ海底トンネル「ユーロトンネル」である。",
-   "en": ""
+   "en": "The world's longest railway tunnel is the \"Channel Tunnel.\""
   },
   {
    "id": "qid11494/data/2",
@@ -1038,42 +1038,42 @@
   {
    "id": "qid11494/tqst/0",
    "ja": "世界最大の島とされているのはどこか。",
-   "en": ""
+   "en": "Which is considered the world's largest island?"
   },
   {
    "id": "qid11494/tans/0",
    "ja": "グリーンランド",
-   "en": ""
+   "en": "Greenland"
   },
   {
    "id": "qid11494/tans/1",
    "ja": "ポートアイランド",
-   "en": ""
+   "en": "Port Island"
   },
   {
    "id": "qid11494/tans/2",
    "ja": "スマトラ島",
-   "en": ""
+   "en": "Sumatra"
   },
   {
    "id": "qid11494/tans/3",
    "ja": "クレタ島",
-   "en": ""
+   "en": "Crete"
   },
   {
    "id": "qid11494/texp/0",
    "ja": "北アメリカ大陸の北東にある世界最大の島、それがグリーンランドです。\n面積は217万5600km<sup>2</sup>。その大部分が北極圏内にあり、全面積の約80％が氷河と万年雪におおわれています。\nデンマーク領ですが、1953年に自治権を獲得し、1979年に自治領となりました。",
-   "en": ""
+   "en": "Greenland, northeast of North America, is the world's largest island.\nIts area is 2,175,600 km<sup>2</sup>. Most of it lies within the Arctic Circle, and about 80% is covered by glaciers and permanent snow.\nIt belongs to Denmark but gained home rule in 1953 and became an autonomous territory in 1979."
   },
   {
    "id": "qid11494/tex1/0",
    "ja": "グリーンランドは北アメリカ大陸の北東にある世界最大の島です。",
-   "en": ""
+   "en": "Greenland, northeast of North America, is the world's largest island."
   },
   {
    "id": "qid11494/tqs1/0",
    "ja": "世界最大の島は？",
-   "en": ""
+   "en": "What's the world's largest island?"
   },
   {
    "id": "qid11495/data/2",
@@ -1083,42 +1083,42 @@
   {
    "id": "qid11495/tqst/0",
    "ja": "オーストラリアの「グレートバリアリーフ」は、世界最大の( ？ )である。\n( ？ )に当てはまるものはどれか。",
-   "en": ""
+   "en": "Australia's \"Great Barrier Reef\" is the world's largest ( ? ).\nWhat fills the ( ? )?"
   },
   {
    "id": "qid11495/tans/0",
    "ja": "サンゴ礁",
-   "en": ""
+   "en": "Coral reef"
   },
   {
    "id": "qid11495/tans/1",
    "ja": "砂漠",
-   "en": ""
+   "en": "Deserts"
   },
   {
    "id": "qid11495/tans/2",
    "ja": "一枚岩",
-   "en": ""
+   "en": "Monolith"
   },
   {
    "id": "qid11495/tans/3",
    "ja": "建造物",
-   "en": ""
+   "en": "Structure"
   },
   {
    "id": "qid11495/texp/0",
    "ja": "グレートバリアリーフは、オーストラリア大陸北東海岸にそって、南北約2000kmつづく世界最大のサンゴ礁です。\n<img 1L>生息するサンゴは300種以上ともいわれ、世界最大の貝であるシャコガイをはじめ、さまざまな海の生物が生息しています。\nオーストラリアを代表する観光地で、また世界遺産でもあります。",
-   "en": ""
+   "en": "The Great Barrier Reef is the world's largest coral reef, running about 2,000 km along Australia's northeast coast.\n<img 1L>It's said to have over 300 kinds of coral and many sea creatures, including the giant clam, the world's largest shellfish.\nIt's one of Australia's top tourist spots and a World Heritage Site."
   },
   {
    "id": "qid11495/tex1/0",
    "ja": "グレートバリアリーフは、南北約2000kmつづく世界最大のサンゴ礁です。",
-   "en": ""
+   "en": "The Great Barrier Reef is the world's largest coral reef, about 2,000 km long."
   },
   {
    "id": "qid11495/tqs1/0",
    "ja": "「グレートバリアリーフ」は世界最大の( ？ )。",
-   "en": ""
+   "en": "The \"Great Barrier Reef\" is the world's largest ( ? )."
   },
   {
    "id": "qid11496/data/2",
@@ -1128,42 +1128,42 @@
   {
    "id": "qid11496/tqst/0",
    "ja": "世界の陸地でもっとも低い地点にあるのは、何という湖か。",
-   "en": ""
+   "en": "Which lake lies at the lowest point on land in the world?"
   },
   {
    "id": "qid11496/tans/0",
    "ja": "死海",
-   "en": ""
+   "en": "Dead Sea"
   },
   {
    "id": "qid11496/tans/1",
    "ja": "ネス湖",
-   "en": ""
+   "en": "Loch Ness"
   },
   {
    "id": "qid11496/tans/2",
    "ja": "コモ湖",
-   "en": ""
+   "en": "Lake Como"
   },
   {
    "id": "qid11496/tans/3",
    "ja": "グレートソルト湖",
-   "en": ""
+   "en": "Great Salt Lake"
   },
   {
    "id": "qid11496/texp/0",
    "ja": "西アジアのヨルダンとイスラエルの国境にある死海は、細長い塩湖です。\n<img 1L>ヨルダン地溝帯にあるため、湖面の高さは海面下400ｍと、世界の陸地でもっとも低い地点に位置します。\n流出する河川がなく、乾燥気候で水分の蒸発がはげしいため、塩分濃度が高く、人のからだがかんたんに浮くことで有名です。",
-   "en": ""
+   "en": "The Dead Sea, on the border of Jordan and Israel in West Asia, is a long, narrow salt lake.\n<img 1L>It sits in the Jordan Rift Valley, its surface 400 m below sea level, the lowest point on land.\nNo rivers flow out, and the dry climate evaporates water fast, so it's very salty; it's famous for how easily people float in it."
   },
   {
    "id": "qid11496/tex1/0",
    "ja": "死海は、湖面の高さが海面下400ｍと、陸地でもっとも低い地点にあります。",
-   "en": ""
+   "en": "The Dead Sea's surface is 400 m below sea level, the lowest point on land."
   },
   {
    "id": "qid11496/tqs1/0",
    "ja": "陸地でもっとも低い地点にある湖は？",
-   "en": ""
+   "en": "Which lake is at the lowest point on land?"
   },
   {
    "id": "qid11497/data/2",
@@ -1173,42 +1173,42 @@
   {
    "id": "qid11497/tqst/0",
    "ja": "陸上動物の中で、走る速度がもっとも速いといわれる動物はどれか。",
-   "en": ""
+   "en": "Which land animal is said to be the fastest runner?"
   },
   {
    "id": "qid11497/tans/0",
    "ja": "チーター",
-   "en": ""
+   "en": "Cheetah"
   },
   {
    "id": "qid11497/tans/1",
    "ja": "クロヒョウ",
-   "en": ""
+   "en": "Black panther"
   },
   {
    "id": "qid11497/tans/2",
    "ja": "ライオン",
-   "en": ""
+   "en": "Lion"
   },
   {
    "id": "qid11497/tans/3",
    "ja": "ベンガルトラ",
-   "en": ""
+   "en": "Bengal tiger"
   },
   {
    "id": "qid11497/texp/0",
    "ja": "陸上動物の中で、もっとも速く走ることができるといわれるのは、チーターです。\n<img 1L>チーターは、主にアフリカの草原に生息し、その速さは時速約100kmにも達するといわれます。",
-   "en": ""
+   "en": "The land animal said to run fastest is the cheetah.\n<img 1L>It lives mainly on the African grasslands and is said to reach about 100 km/h."
   },
   {
    "id": "qid11497/tex1/0",
    "ja": "チーターの走る速度は、時速約100kmにも達するといわれます。",
-   "en": ""
+   "en": "The cheetah is said to reach about 100 km/h."
   },
   {
    "id": "qid11497/tqs1/0",
    "ja": "走る速度がもっとも速い動物は？",
-   "en": ""
+   "en": "What's the fastest running animal?"
   },
   {
    "id": "qid11498/data/2",
@@ -1218,37 +1218,37 @@
   {
    "id": "qid11498/tqst/0",
    "ja": "世界最大の砂漠「サハラ砂漠」の説明として、<red>まちがっている</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about the Sahara, the world's largest desert?"
   },
   {
    "id": "qid11498/tans/0",
    "ja": "近年、総面積が縮小傾向にある",
-   "en": ""
+   "en": "It has been shrinking in recent years."
   },
   {
    "id": "qid11498/tans/1",
    "ja": "アフリカ大陸の約<f １/３>を占める",
-   "en": ""
+   "en": "It covers about <f １/３> of Africa."
   },
   {
    "id": "qid11498/tans/2",
    "ja": "年間降水量は100mm以下である",
-   "en": ""
+   "en": "It gets 100 mm or less of rain a year."
   },
   {
    "id": "qid11498/texp/0",
    "ja": "サハラ砂漠は、アフリカ大陸北部にある世界最大の砂漠です。面積は約900万km<sup>2</sup>と、アフリカ大陸の約<f １/３>を占めています。\n年間降水量は100mm以下で、日中の地表面温度は、70度にも達します。\n<img 1L>地下水をくみ上げた人工のオアシスには、ガゼルやハイエナなどの動物も生息し、ナツメヤシなどがしげっています。\nアフリカ大陸の砂漠化ははげしく、サハラ砂漠も拡大しつづけています。",
-   "en": ""
+   "en": "The Sahara is the world's largest desert, in northern Africa. At about 9 million km<sup>2</sup>, it covers about <f １/３> of Africa.\nIt gets 100 mm or less of rain a year, and the ground can reach 70°C in the day.\n<img 1L>Artificial oases fed by groundwater have animals like gazelles and hyenas and date palms.\nDesertification in Africa is severe, and the Sahara keeps growing."
   },
   {
    "id": "qid11498/tex1/0",
    "ja": "アフリカ大陸の砂漠化ははげしく、サハラ砂漠も拡大しつづけています。",
-   "en": ""
+   "en": "Desertification in Africa is severe, and the Sahara keeps growing."
   },
   {
    "id": "qid11498/tqs1/0",
    "ja": "「サハラ砂漠」について<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about the Sahara?"
   },
   {
    "id": "qid11500/data/2",
@@ -1348,7 +1348,7 @@
   {
    "id": "qid11501/tans/0",
    "ja": "-19.5,-70,5,120",
-   "en": ""
+   "en": "-19.5,-70,5,120"
   },
   {
    "id": "qid11501/tans/1",
@@ -2053,7 +2053,7 @@
   {
    "id": "qid11524/tans/0",
    "ja": "51,15,0,240",
-   "en": ""
+   "en": "51,15,0,240"
   },
   {
    "id": "qid11524/tans/1",
@@ -2348,7 +2348,7 @@
   {
    "id": "qid11530/tans/0",
    "ja": "47,7,-7,320",
-   "en": ""
+   "en": "47,7,-7,320"
   },
   {
    "id": "qid11530/tans/1",
@@ -2443,7 +2443,7 @@
   {
    "id": "qid11532/tans/1",
    "ja": "ジャガイモ",
-   "en": ""
+   "en": "Potatoes"
   },
   {
    "id": "qid11532/tans/2",
@@ -2563,7 +2563,7 @@
   {
    "id": "qid11535/tans/8",
    "ja": "<x>日本酒",
-   "en": ""
+   "en": "<x>Sake"
   },
   {
    "id": "qid11535/tans/9",
@@ -2623,7 +2623,7 @@
   {
    "id": "qid11536/tans/3",
    "ja": "<x>マンハッタン",
-   "en": ""
+   "en": "<x>Manhattan"
   },
   {
    "id": "qid11536/tans/4",
@@ -2738,7 +2738,7 @@
   {
    "id": "qid11538/tans/3",
    "ja": "プリン",
-   "en": ""
+   "en": "Pudding"
   },
   {
    "id": "qid11538/texp/0",
@@ -2773,7 +2773,7 @@
   {
    "id": "qid11539/tans/1",
    "ja": "スフレ",
-   "en": ""
+   "en": "Souffle"
   },
   {
    "id": "qid11539/tans/2",
@@ -2783,7 +2783,7 @@
   {
    "id": "qid11539/tans/3",
    "ja": "タルト",
-   "en": ""
+   "en": "Tart"
   },
   {
    "id": "qid11539/texp/0",
@@ -3628,7 +3628,7 @@
   {
    "id": "qid11563/tans/0",
    "ja": "33.5,133.3,0,2860",
-   "en": ""
+   "en": "33.5,133.3,0,2860"
   },
   {
    "id": "qid11563/tans/1",

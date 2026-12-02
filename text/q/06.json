@@ -8,7 +8,7 @@
   {
    "id": "qid11329/tqst/0",
    "ja": "同じ田や畑で、１年に２回同じ作物をつくることを「二毛作」という。",
-   "en": ""
+   "en": "Growing the same crop twice a year in the same field is called \"double cropping\" (nimosaku)."
   },
   {
    "id": "qid11329/tans/0",
@@ -18,17 +18,17 @@
   {
    "id": "qid11329/texp/0",
    "ja": "同じ田や畑で、１年に２回同じ作物をつくることを、二期作といいます。\n二毛作は、同じ田や畑に、夏にイネ、冬にムギのように１年に２回ことなる作物をつくることです。\nかつては、四国や九州の一部でイネの二期作がおこなわれていました。\n九州の一部では、ジャガイモの二期作が春と秋におこなわれています。",
-   "en": ""
+   "en": "Growing the same crop twice a year in the same field is called \"nikisaku.\"\n\"Nimosaku\" is growing two different crops a year in the same field, like rice in summer and wheat in winter.\nRice used to be grown twice a year in parts of Shikoku and Kyushu.\nIn parts of Kyushu, potatoes are grown twice, in spring and fall."
   },
   {
    "id": "qid11329/tex1/0",
    "ja": "同じ田や畑で、１年に２回同じ作物をつくることを、二期作といいます。",
-   "en": ""
+   "en": "Growing the same crop twice a year in one field is \"nikisaku.\""
   },
   {
    "id": "qid11329/tqs1/0",
    "ja": "同じ田や畑で、１年に２回同じ作物をつくることを「二毛作」という。",
-   "en": ""
+   "en": "Growing the same crop twice a year is \"nimosaku.\""
   },
   {
    "id": "qid11330/data/2",
@@ -38,82 +38,82 @@
   {
    "id": "qid11330/tqst/0",
    "ja": "「発酵食品」とよばれるのはどれか。\n次の中から、<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Which are \"fermented foods\"?\nChoose <red>3</red>."
   },
   {
    "id": "qid11330/tans/0",
    "ja": "<o>かつお節",
-   "en": ""
+   "en": "<o>Bonito flakes"
   },
   {
    "id": "qid11330/tans/1",
    "ja": "<o>納豆",
-   "en": ""
+   "en": "<o>Natto"
   },
   {
    "id": "qid11330/tans/2",
    "ja": "<o>チーズ",
-   "en": ""
+   "en": "<o>Cheese"
   },
   {
    "id": "qid11330/tans/3",
    "ja": "<x>ピーナッツ",
-   "en": ""
+   "en": "<x>Peanuts"
   },
   {
    "id": "qid11330/tans/4",
    "ja": "<x>枝豆",
-   "en": ""
+   "en": "<x>Edamame"
   },
   {
    "id": "qid11330/tans/5",
    "ja": "<x>手打ちうどん",
-   "en": ""
+   "en": "<x>Handmade udon"
   },
   {
    "id": "qid11330/tans/6",
    "ja": "<x>豆腐",
-   "en": ""
+   "en": "<x>Tofu"
   },
   {
    "id": "qid11330/tans/7",
    "ja": "<x>寒天",
-   "en": ""
+   "en": "<x>Agar"
   },
   {
    "id": "qid11330/tans/8",
    "ja": "<x>卵焼き",
-   "en": ""
+   "en": "<x>Rolled omelet"
   },
   {
    "id": "qid11330/tans/9",
    "ja": "<x>こんにゃく",
-   "en": ""
+   "en": "<x>Konjac"
   },
   {
    "id": "qid11330/tans/10",
    "ja": "<x>ジャム",
-   "en": ""
+   "en": "<x>Jam"
   },
   {
    "id": "qid11330/tans/11",
    "ja": "<x>スパゲティ",
-   "en": ""
+   "en": "<x>Spaghetti"
   },
   {
    "id": "qid11330/texp/0",
    "ja": "発酵食品とは、微生物がおこなう、分解、酸化還元、合成などのはたらきを利用してつくる食品のことをいいます。\n主な食品に、酵母をつかうビールやブドウ酒やパンなど、カビを利用するかつお節など、細菌を利用する納豆やヨーグルトやチーズなどがあります。\n焼酎は、カビと酵母の両方を、みそやしょうゆや日本酒は、カビと酵母と細菌の３つを利用し、発酵させたのちに熟成させます。\nこのような製法を醸造といいます。\n発酵食品は、もとの材料より風味がよくなり、長期の保存ができるといった利点があります。",
-   "en": ""
+   "en": "Fermented foods are made using the work of microbes, such as breaking down, oxidizing and reducing, and building up substances.\nThey include beer, wine, and bread made with yeast; bonito flakes made with mold; and natto, yogurt, and cheese made with bacteria.\nShochu uses mold and yeast, and miso, soy sauce, and sake use mold, yeast, and bacteria, fermented and then aged.\nThis method is called brewing.\nFermented foods taste better than their raw materials and keep for a long time."
   },
   {
    "id": "qid11330/tex1/0",
    "ja": "発酵食品には、主な食品としてかつお節、納豆、チーズなどがあります。",
-   "en": ""
+   "en": "Main fermented foods include bonito flakes, natto, and cheese."
   },
   {
    "id": "qid11330/tqs1/0",
    "ja": "「発酵食品」はどれ？",
-   "en": ""
+   "en": "Which are \"fermented foods\"?"
   },
   {
    "id": "qid11331/data/2",
@@ -123,7 +123,7 @@
   {
    "id": "qid11331/tqst/0",
    "ja": "化学肥料や農薬をつかわず、安全な農産物をつくろうとする農業を何というか。",
-   "en": ""
+   "en": "What's farming that grows safe produce without chemical fertilizers or pesticides called?"
   },
   {
    "id": "qid11331/tans/0",
@@ -138,17 +138,17 @@
   {
    "id": "qid11331/texp/0",
    "ja": "化学肥料や農薬をつかわずに土地の地力を高め、人体に安全な農産物をつくろうとする農業を有機農業といいます。\nたい肥などの有機肥料をつかい、自然環境を守りながら土づくりをおこないます。\n化学肥料や農薬をたくさんつかう近代農業への批判から生まれ、生産者と消費者が協力して、健康で安全な食生活をとりもどす運動として展開されています。",
-   "en": ""
+   "en": "Farming that builds up the soil and grows produce safe for people without chemical fertilizers or pesticides is organic farming.\nIt uses organic fertilizers like compost and builds soil while protecting nature.\nIt grew out of criticism of modern farming's heavy use of chemicals, as a movement of producers and consumers working together for healthy, safe food."
   },
   {
    "id": "qid11331/tex1/0",
    "ja": "有機農業とは、化学肥料や農薬をつかわずに、安全な農産物をつくる農業です。",
-   "en": ""
+   "en": "Organic farming grows safe produce without chemical fertilizers or pesticides."
   },
   {
    "id": "qid11331/tqs1/0",
    "ja": "化学肥料や農薬をつかわない農業を何という？",
-   "en": ""
+   "en": "What's farming without chemicals called?"
   },
   {
    "id": "qid11332/data/2",
@@ -158,42 +158,42 @@
   {
    "id": "qid11332/tqst/0",
    "ja": "日本海流ともいう、日本列島の太平洋岸を南西から北東にむかって流れる海流を何というか。",
-   "en": ""
+   "en": "What's the current, also called the Japan Current, that flows southwest to northeast along Japan's Pacific coast?"
   },
   {
    "id": "qid11332/tans/0",
    "ja": "黒潮",
-   "en": ""
+   "en": "Kuroshio"
   },
   {
    "id": "qid11332/tans/1",
    "ja": "親潮",
-   "en": ""
+   "en": "Oyashio"
   },
   {
    "id": "qid11332/tans/2",
    "ja": "リマン海流",
-   "en": ""
+   "en": "Liman Current"
   },
   {
    "id": "qid11332/tans/3",
    "ja": "対馬海流",
-   "en": ""
+   "en": "Tsushima Current"
   },
   {
    "id": "qid11332/texp/0",
    "ja": "日本列島の太平洋岸を南西から北東にむかって流れる海流を、黒潮といいます。\n<img 1L>日本海流ともよばれ、北大西洋のメキシコ湾流とならび、世界の２大海流に数えられる暖流です。\n日本にカツオ、マグロなどの暖水系の魚をはこんでくるほか、かつて南方の文明も、黒潮に乗って日本に渡来したと考えられています。\nまた、日本に高温多湿な夏をもたらすなど、気候にも影響をおよぼします。",
-   "en": ""
+   "en": "The current flowing southwest to northeast along Japan's Pacific coast is the Kuroshio.\n<img 1L>Also called the Japan Current, it's a warm current counted with the Gulf Stream in the North Atlantic as one of the world's two great currents.\nIt brings warm-water fish like bonito and tuna to Japan, and it's thought that southern cultures once reached Japan on it.\nIt also affects the climate, bringing Japan hot, humid summers."
   },
   {
    "id": "qid11332/tex1/0",
    "ja": "黒潮は、世界２大海流に数えられる暖流です。",
-   "en": ""
+   "en": "The Kuroshio is a warm current, one of the world's two great currents."
   },
   {
    "id": "qid11332/tqs1/0",
    "ja": "日本海流ともいう、太平洋岸を流れる海流は？",
-   "en": ""
+   "en": "What's the Pacific current also called the Japan Current?"
   },
   {
    "id": "qid11333/data/2",
@@ -203,42 +203,42 @@
   {
    "id": "qid11333/tqst/0",
    "ja": "西日本でチヌとよばれているタイは、次のうちどれか。",
-   "en": ""
+   "en": "Which sea bream is called \"chinu\" in western Japan?"
   },
   {
    "id": "qid11333/tans/0",
    "ja": "(クロダイ)",
-   "en": ""
+   "en": "(Black sea bream)"
   },
   {
    "id": "qid11333/tans/1",
    "ja": "(マダイ)",
-   "en": ""
+   "en": "(Red sea bream)"
   },
   {
    "id": "qid11333/tans/2",
    "ja": "(フエダイ)",
-   "en": ""
+   "en": "(Snapper)"
   },
   {
    "id": "qid11333/tans/3",
    "ja": "(ブダイ)",
-   "en": ""
+   "en": "(Parrotfish)"
   },
   {
    "id": "qid11333/texp/0",
    "ja": "西日本でチヌとよばれるタイは、クロダイです。\n<img 1L>クロダイはスズキ目タイ科の魚類で、北海道以南の日本沿岸から朝鮮半島南部、台湾などに分布します。\n浅い海の内湾や河口にすみ、ゴカイや甲殻類を食べます。\n若魚のうちは雌雄同体ですが、全長が25cm以上になるとほとんどの魚が雌にかわります。\n瀬戸内海や九州での漁獲量が多く、釣り魚としても人気があります。",
-   "en": ""
+   "en": "The sea bream called chinu in western Japan is the black sea bream.\n<img 1L>It's a perciform fish of the bream family, found on Japan's coasts from Hokkaido south, southern Korea, Taiwan, and nearby.\nIt lives in shallow bays and river mouths, eating worms and crustaceans.\nYoung fish are hermaphrodites, but once over 25 cm, almost all become female.\nIt's caught a lot in the Seto Inland Sea and Kyushu and is popular with anglers."
   },
   {
    "id": "qid11333/tex1/0",
    "ja": "チヌ(クロダイ)は、瀬戸内海や九州での漁獲量が多く、釣り魚としても人気です。",
-   "en": ""
+   "en": "Chinu (black sea bream) is caught a lot in the Seto Inland Sea and Kyushu and is popular with anglers."
   },
   {
    "id": "qid11333/tqs1/0",
    "ja": "西日本でチヌとよばれるタイは？",
-   "en": ""
+   "en": "Which bream is called chinu in western Japan?"
   },
   {
    "id": "qid11335/data/2",
@@ -248,82 +248,82 @@
   {
    "id": "qid11335/tqst/0",
    "ja": "いわゆる「練り製品」はどれか。\n次の中から、<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Which are \"nerimono\" (fish paste products)?\nChoose <red>3</red>."
   },
   {
    "id": "qid11335/tans/0",
    "ja": "<o>かまぼこ",
-   "en": ""
+   "en": "<o>Kamaboko"
   },
   {
    "id": "qid11335/tans/1",
    "ja": "<o>はんぺん",
-   "en": ""
+   "en": "<o>Hanpen"
   },
   {
    "id": "qid11335/tans/2",
    "ja": "<o>魚肉<br>ソーセージ",
-   "en": ""
+   "en": "<o>Fish<br>sausage"
   },
   {
    "id": "qid11335/tans/3",
    "ja": "<x>このわた",
-   "en": ""
+   "en": "<x>Konowata"
   },
   {
    "id": "qid11335/tans/4",
    "ja": "<x>フォアグラ",
-   "en": ""
+   "en": "<x>Foie gras"
   },
   {
    "id": "qid11335/tans/5",
    "ja": "<x>ふかひれ",
-   "en": ""
+   "en": "<x>Shark fin"
   },
   {
    "id": "qid11335/tans/6",
    "ja": "<x>かずのこ",
-   "en": ""
+   "en": "<x>Herring roe"
   },
   {
    "id": "qid11335/tans/7",
    "ja": "<x>身欠きにしん",
-   "en": ""
+   "en": "<x>Dried herring"
   },
   {
    "id": "qid11335/tans/8",
    "ja": "<x>キャビア",
-   "en": ""
+   "en": "<x>Caviar"
   },
   {
    "id": "qid11335/tans/9",
    "ja": "<x>アンチョビ",
-   "en": ""
+   "en": "<x>Anchovy"
   },
   {
    "id": "qid11335/tans/10",
    "ja": "<x>するめ",
-   "en": ""
+   "en": "<x>Dried squid"
   },
   {
    "id": "qid11335/tans/11",
    "ja": "<x>のり",
-   "en": ""
+   "en": "<x>Nori"
   },
   {
    "id": "qid11335/texp/0",
    "ja": "練り製品とは、魚肉をすりつぶし、塩、デンプン、卵白などを加え、むしたり、あげたりした加工食品です。\n魚肉に適量の塩をまぜると、ねばりがでる性質を利用して製造します。\n主な練り製品には、かまぼこ、ちくわ、はんぺん、つみれ、薩摩揚げ、魚肉ソーセージなどがあり、材料にはスケトウダラのすり身を用いることが多いです。",
-   "en": ""
+   "en": "Nerimono are processed foods of ground fish mixed with salt, starch, egg white, and so on, then steamed or fried.\nThey're made using the fact that fish meat gets sticky when mixed with the right amount of salt.\nMain nerimono include kamaboko, chikuwa, hanpen, tsumire, satsuma-age, and fish sausage, often made from pollock paste."
   },
   {
    "id": "qid11335/tex1/0",
    "ja": "主な練り製品として、かまぼこ、ちくわ、はんぺんなどがあります。",
-   "en": ""
+   "en": "Main nerimono include kamaboko, chikuwa, and hanpen."
   },
   {
    "id": "qid11335/tqs1/0",
    "ja": "「練り製品」はどれ？",
-   "en": ""
+   "en": "Which are \"nerimono\"?"
   },
   {
    "id": "qid11336/data/2",
@@ -333,7 +333,7 @@
   {
    "id": "qid11336/tqst/0",
    "ja": "真珠養殖において、主につかわれる貝は何か。",
-   "en": ""
+   "en": "Which shellfish is mainly used to farm pearls?"
   },
   {
    "id": "qid11336/tans/0",
@@ -353,17 +353,17 @@
   {
    "id": "qid11336/texp/0",
    "ja": "天然真珠が採れたり、真珠養殖の母貝になるので、真珠貝ともよばれるのはアコヤガイです。\nアコヤガイはウグイスガイ目ウグイスガイ科の二枚貝で、分布域は、房総半島から九州の太平洋沿岸、山形県以南の日本海沿岸です。\n真珠の養殖は日本ではじまり、三重県などでさかんにおこなわれています。\n阿古屋の浦(愛知県半田市付近の古い地名)が有名な産地であったことから、この名がついたといわれます。",
-   "en": ""
+   "en": "The akoya oyster, which yields natural pearls and serves as the mother shell for pearl farming, is also called the pearl oyster.\nIt's a bivalve of the pearl oyster family, found along the Pacific coast from the Boso Peninsula to Kyushu and the Sea of Japan coast from Yamagata south.\nPearl farming began in Japan and thrives in places like Mie Prefecture.\nIts name is said to come from Akoya Bay (an old place name near Handa, Aichi), a famous source."
   },
   {
    "id": "qid11336/tex1/0",
    "ja": "アコヤガイは、別名を真珠貝ともいいます。",
-   "en": ""
+   "en": "The akoya oyster is also called the pearl oyster."
   },
   {
    "id": "qid11336/tqs1/0",
    "ja": "真珠養殖につかわれる貝は？",
-   "en": ""
+   "en": "Which shellfish is used to farm pearls?"
   },
   {
    "id": "qid11337/data/2",
@@ -373,42 +373,42 @@
   {
    "id": "qid11337/tqst/0",
    "ja": "小売店と本部がコンピュータシステムでオンライン化され、小売店の販売情報をもとに、本部が商品管理をおこなうシステムを何というか。",
-   "en": ""
+   "en": "What's the system where stores and headquarters are linked online and HQ manages stock based on store sales data?"
   },
   {
    "id": "qid11337/tans/0",
    "ja": "POS",
-   "en": ""
+   "en": "POS"
   },
   {
    "id": "qid11337/tans/1",
    "ja": "PCM",
-   "en": ""
+   "en": "PCM"
   },
   {
    "id": "qid11337/tans/2",
    "ja": "PDA",
-   "en": ""
+   "en": "PDA"
   },
   {
    "id": "qid11337/tans/3",
    "ja": "PET",
-   "en": ""
+   "en": "PET"
   },
   {
    "id": "qid11337/texp/0",
    "ja": "小売店が商品を販売した時点の情報をもとに、本部のコンピュータが商品の仕入れなどを調整・管理するシステムを、POSシステムといいます。\nPOSとは、英語の「point of sales」の略称で、「販売時点」という意味があります。\nレジのスキャナーで商品についているバーコードから商品名、値段などの情報を読みとり、あわせて日時などの情報も入力すると、オンラインで本部にも情報が伝えられるしくみになっています。\n現在では、ほとんどのコンビニエンスストアやスーパーマーケットのチェーンに導入されています。",
-   "en": ""
+   "en": "The system where HQ's computer adjusts and manages ordering based on data from the moment a store sells an item is the POS system.\nPOS stands for \"point of sale.\"\nThe register scanner reads the product name, price, and so on from the barcode, adds the date and time, and sends it online to HQ.\nToday nearly every convenience store and supermarket chain uses it."
   },
   {
    "id": "qid11337/tex1/0",
    "ja": "POSは、コンビニエンスストアなど多くの店舗に導入されています。",
-   "en": ""
+   "en": "POS is used in many stores, such as convenience stores."
   },
   {
    "id": "qid11337/tqs1/0",
    "ja": "オンライン化された商品管理システムは？",
-   "en": ""
+   "en": "What's the online stock management system?"
   },
   {
    "id": "qid11338/data/2",
@@ -418,42 +418,42 @@
   {
    "id": "qid11338/tqst/0",
    "ja": "不用になった生活雑貨や家電製品などを仕入れて販売する店を何というか。",
-   "en": ""
+   "en": "What's a shop that buys and sells unwanted household goods and appliances called?"
   },
   {
    "id": "qid11338/tans/0",
    "ja": "リサイクルショップ",
-   "en": ""
+   "en": "Recycle shop"
   },
   {
    "id": "qid11338/tans/1",
    "ja": "ディスカウントストア",
-   "en": ""
+   "en": "Discount store"
   },
   {
    "id": "qid11338/tans/2",
    "ja": "アウトレット",
-   "en": ""
+   "en": "Outlet"
   },
   {
    "id": "qid11338/tans/3",
    "ja": "フランチャイズストア",
-   "en": ""
+   "en": "Franchise store"
   },
   {
    "id": "qid11338/texp/0",
    "ja": "不用になった洋服、生活雑貨、家電製品、家具などを仕入れたり、あずかったりして、必要とする人に販売する店をリサイクルショップといいます。\n家具や家電製品などは、修理や調整、清掃などをしてから販売することもあります。\nリサイクルは「ふたたび資源として利用する」という意味なので、本来はリユースということばが適当なのですが、リサイクルショップという名称が定着しています。",
-   "en": ""
+   "en": "A shop that buys or takes in unwanted clothes, household goods, appliances, and furniture and sells them to people who need them is a recycle shop (secondhand shop).\nFurniture and appliances are sometimes repaired, adjusted, or cleaned before sale.\n\"Recycle\" means using as a resource again, so \"reuse\" would be more accurate, but \"recycle shop\" has stuck."
   },
   {
    "id": "qid11338/tex1/0",
    "ja": "リサイクルショップは、不用になった雑貨や家具などを仕入れて、販売する店です。",
-   "en": ""
+   "en": "A recycle shop buys and sells unwanted goods and furniture."
   },
   {
    "id": "qid11338/tqs1/0",
    "ja": "不用品を仕入れて販売する店は？",
-   "en": ""
+   "en": "What's a shop selling unwanted goods?"
   },
   {
    "id": "qid11339/data/2",
@@ -463,7 +463,7 @@
   {
    "id": "qid11339/tqst/0",
    "ja": "デパートなどで上の階に催事場など人気のある売り場を置き、帰り道になる下の階の売り上げを伸ばそうとする考え方を「シャワー効果」と呼ぶ。",
-   "en": ""
+   "en": "Putting popular sections like event halls on a store's top floor to boost sales on the floors below as shoppers head down is called the \"shower effect.\""
   },
   {
    "id": "qid11339/tans/0",
@@ -473,17 +473,17 @@
   {
    "id": "qid11339/texp/0",
    "ja": "デパートなどで、集客力のある売り場を上階に置き、下階へ集客効果を与えようという考え方をシャワー効果といいます。\n逆に、食品売り場など地下売り場で購買客を集め、上階にもその集客効果を与えようという考え方を噴水効果といいます。",
-   "en": ""
+   "en": "Putting crowd-drawing sections on upper floors so shoppers flow down through lower floors is called the shower effect.\nThe opposite, drawing shoppers to basement food halls and sending them upward, is called the fountain effect."
   },
   {
    "id": "qid11339/tex1/0",
    "ja": "上階での集客効果を下階に与える、という考え方を「シャワー効果」といいます。",
-   "en": ""
+   "en": "Drawing crowds upstairs to benefit the floors below is the \"shower effect.\""
   },
   {
    "id": "qid11339/tqs1/0",
    "ja": "デパートなどで上の階に催事場など人気のある売り場を置き、帰り道になる下の階の売り上げを伸ばそうとする考え方を「シャワー効果」と呼ぶ。",
-   "en": ""
+   "en": "Popular top-floor sections boosting lower floors is the \"shower effect.\""
   },
   {
    "id": "qid11340/data/2",
@@ -493,82 +493,82 @@
   {
    "id": "qid11340/tqst/0",
    "ja": "現在、メーカーが決めた販売価格を小売業者が守る「再販制度」が適用されている品目を、次の中から<red>４つ</red>えらべ。",
-   "en": ""
+   "en": "Which <red>4</red> items now fall under the \"resale price system,\" where stores keep to the maker's price?"
   },
   {
    "id": "qid11340/tans/0",
    "ja": "<o>書籍",
-   "en": ""
+   "en": "<o>Books"
   },
   {
    "id": "qid11340/tans/1",
    "ja": "<o>雑誌",
-   "en": ""
+   "en": "<o>Magazines"
   },
   {
    "id": "qid11340/tans/2",
    "ja": "<o>新聞",
-   "en": ""
+   "en": "<o>Newspapers"
   },
   {
    "id": "qid11340/tans/3",
    "ja": "<o>音楽CD",
-   "en": ""
+   "en": "<o>Music CDs"
   },
   {
    "id": "qid11340/tans/4",
    "ja": "<x>菓子",
-   "en": ""
+   "en": "<x>Sweets"
   },
   {
    "id": "qid11340/tans/5",
    "ja": "<x>玩具",
-   "en": ""
+   "en": "<x>Toys"
   },
   {
    "id": "qid11340/tans/6",
    "ja": "<x>化粧品",
-   "en": ""
+   "en": "<x>Cosmetics"
   },
   {
    "id": "qid11340/tans/7",
    "ja": "<x>日本酒",
-   "en": ""
+   "en": "<x>Sake"
   },
   {
    "id": "qid11340/tans/8",
    "ja": "<x>洗剤",
-   "en": ""
+   "en": "<x>Detergent"
   },
   {
    "id": "qid11340/tans/9",
    "ja": "<x>医薬品",
-   "en": ""
+   "en": "<x>Medicine"
   },
   {
    "id": "qid11340/tans/10",
    "ja": "<x>映画DVD",
-   "en": ""
+   "en": "<x>Movie DVDs"
   },
   {
    "id": "qid11340/tans/11",
    "ja": "<x>ゲームソフト",
-   "en": ""
+   "en": "<x>Video games"
   },
   {
    "id": "qid11340/texp/0",
    "ja": "再販制度は、正式には再販売価格維持制度といい、メーカーが決めた販売価格を卸売業者や小売業者が守る行為を例外的にみとめる制度です。\nメーカーが売値を強制することは不公正な取り引き方法として独占禁止法で禁じられているのですが、安売り競争による品質の低下などが心配された化粧品や医薬品など９品目と著作物には、再販制度が適用されていました。\nしかし、これらの再販品目も1997年(平成９年)までに撤廃されて、現在は著作物(書籍、雑誌、新聞、レコード、音楽テープ、音楽CD)だけが例外的にみとめられています。",
-   "en": ""
+   "en": "The resale price maintenance system is an exception that lets makers require wholesalers and retailers to keep to set prices.\nMakers forcing prices is banned under the Antimonopoly Act as unfair trading, but it was allowed for nine items like cosmetics and medicine, where price wars might hurt quality, and for copyrighted works.\nThose items were removed by 1997, and now only copyrighted works (books, magazines, newspapers, records, music tapes, and music CDs) are exceptions."
   },
   {
    "id": "qid11340/tex1/0",
    "ja": "現在、再販制度は、書籍、音楽CDなどの著作物にのみ適用されています。",
-   "en": ""
+   "en": "Today, the resale price system covers only works like books and music CDs."
   },
   {
    "id": "qid11340/tqs1/0",
    "ja": "「再販制度」が適用されているのはどれ？",
-   "en": ""
+   "en": "Which fall under the \"resale price system\"?"
   },
   {
    "id": "qid11341/data/2",
@@ -578,7 +578,7 @@
   {
    "id": "qid11341/tqst/0",
    "ja": "高齢者向けの商品、サービスを提供する産業を何というか。",
-   "en": ""
+   "en": "What's the industry that provides products and services for older people called?"
   },
   {
    "id": "qid11341/tans/0",
@@ -593,17 +593,17 @@
   {
    "id": "qid11341/texp/0",
    "ja": "高齢者向けの商品やサービスを提供する産業を、シルバー産業といいます。\n65歳以上の高齢者人口の割合が急速にふえていること、定年退職後の高齢者には経済的にも時間的にもゆとりのある層が多いことから、さまざまな事業分野がこの年齢層を対象にして参入しています。\n福祉機器や介護などのケア産業、バリアフリーの住宅、高齢者にもつかいやすい家庭電化製品、旅行やスポーツをはじめ余暇のすごし方を提案するビジネスなど、その種類はさまざまです。",
-   "en": ""
+   "en": "The industry providing products and services for older people is called the silver industry.\nThe share of people 65 and over is rising fast, and many retirees have both money and time, so many businesses target this age group.\nIt includes care businesses like welfare equipment and nursing care, barrier-free housing, easy-to-use appliances, and businesses offering leisure like travel and sports."
   },
   {
    "id": "qid11341/tex1/0",
    "ja": "近年、シルバー産業にはさまざまな事業分野が参入しています。",
-   "en": ""
+   "en": "Many kinds of businesses have entered the silver industry in recent years."
   },
   {
    "id": "qid11341/tqs1/0",
    "ja": "高齢者向けの商品を提供する産業を何という？",
-   "en": ""
+   "en": "What's the industry serving older people called?"
   },
   {
    "id": "qid11342/data/2",
@@ -613,7 +613,7 @@
   {
    "id": "qid11342/tqst/0",
    "ja": "「シンフォニー」は協奏曲のことである。",
-   "en": ""
+   "en": "A \"symphony\" is a concerto."
   },
   {
    "id": "qid11342/tans/0",
@@ -623,17 +623,17 @@
   {
    "id": "qid11342/texp/0",
    "ja": "シンフォニーとはオーケストラ(管弦楽)で演奏される、多楽章構成の楽曲で、日本語では交響曲といいます。\n18世紀なかばからの古典派の時代にオペラから独立し、ハイドンが多くの作曲をする中で、完成されていきました。\n日本語で協奏曲といわれるのはコンチェルトのことで、主にピアノやバイオリンなどの独奏楽器とオーケストラの合奏のためにつくられた曲のことです。",
-   "en": ""
+   "en": "A symphony is a multi-movement piece played by an orchestra; in Japanese it's called \"kokyokyoku.\"\nIt became independent from opera in the classical era from the mid-1700s and was perfected as Haydn composed many.\nThe Japanese \"kyosokyoku\" is the concerto, a piece mainly for a solo instrument like piano or violin with orchestra."
   },
   {
    "id": "qid11342/tex1/0",
    "ja": "シンフォニーはオーケストラで演奏される多楽章構成の楽曲で「交響曲」のことです。",
-   "en": ""
+   "en": "A symphony is a multi-movement piece for orchestra."
   },
   {
    "id": "qid11342/tqs1/0",
    "ja": "「シンフォニー」は協奏曲のことである。",
-   "en": ""
+   "en": "A \"symphony\" is a concerto."
   },
   {
    "id": "qid11343/data/2",
@@ -643,7 +643,7 @@
   {
    "id": "qid11343/tqst/0",
    "ja": "音楽のテンポを正確に示す、この器具を何というか。",
-   "en": ""
+   "en": "What's this device that marks a musical tempo precisely?"
   },
   {
    "id": "qid11343/tans/0",
@@ -663,17 +663,17 @@
   {
    "id": "qid11343/texp/0",
    "ja": "この音楽器具は、\nメトロノームです。\n音楽のテンポを客観的に示す器具で、振子の原理を応用し、演奏の速度や拍子を示します。",
-   "en": ""
+   "en": "This music device is\na metronome.\nIt shows tempo objectively, using the principle of the pendulum to mark the speed and beat."
   },
   {
    "id": "qid11343/tex1/0",
    "ja": "メトロノームは、音楽のテンポを客観的に示します。",
-   "en": ""
+   "en": "A metronome shows a musical tempo objectively."
   },
   {
    "id": "qid11343/tqs1/0",
    "ja": "この器具を何という？",
-   "en": ""
+   "en": "What's this device called?"
   },
   {
    "id": "qid11344/data/2",
@@ -683,37 +683,37 @@
   {
    "id": "qid11344/tqst/0",
    "ja": "「ゴスペル」の説明で、正しいのはどれか。",
-   "en": ""
+   "en": "Which correctly describes \"gospel\" music?"
   },
   {
    "id": "qid11344/tans/0",
    "ja": "アフリカ系アメリカ人の宗教歌謡",
-   "en": ""
+   "en": "African American religious songs"
   },
   {
    "id": "qid11344/tans/1",
    "ja": "ジャマイカ発祥のポピュラー音楽",
-   "en": ""
+   "en": "Popular music born in Jamaica"
   },
   {
    "id": "qid11344/tans/2",
    "ja": "サンバにモダンジャズの要素を加えた曲",
-   "en": ""
+   "en": "Samba with modern jazz added"
   },
   {
    "id": "qid11344/texp/0",
    "ja": "ゴスペルとは、アフリカ系アメリカ人の宗教歌謡です。\n<img 1L>黒人霊歌が、キリスト教の『旧約聖書』の題材にもとづいているものが多いのに対して、ゴスペルは『新約聖書』にもとづく内容で、20世紀前半にはじまった現代的な宗教歌謡です。\nはじめは、黒人教会で歌われていましたが、即興的なかけあいなどが音楽的にすぐれていたため、のちに教会以外でも歌われるようになりました。\n1940年代以降は、コンサートやレコードを通じて一般にも広まり、近年では信者でない人々にもブームになりました。",
-   "en": ""
+   "en": "Gospel is the religious song of African Americans.\n<img 1L>While spirituals mostly draw on the Christian Old Testament, gospel draws on the New Testament and is a modern religious song style that began in the early 1900s.\nAt first it was sung in Black churches, but its improvised call and response was so musically strong that it came to be sung outside church too.\nFrom the 1940s it spread through concerts and records, and recently it has become a craze even among non-believers."
   },
   {
    "id": "qid11344/tex1/0",
    "ja": "アフリカ系アメリカ人が歌うゴスペルは、現代的な宗教歌謡です。",
-   "en": ""
+   "en": "Gospel, sung by African Americans, is modern religious song."
   },
   {
    "id": "qid11344/tqs1/0",
    "ja": "「ゴスペル」について、正しいのは？",
-   "en": ""
+   "en": "What's true about \"gospel\"?"
   },
   {
    "id": "qid11345/data/2",
@@ -723,42 +723,42 @@
   {
    "id": "qid11345/tqst/0",
    "ja": "次のうち「ウクレレ」はどれか。",
-   "en": ""
+   "en": "Which is the \"ukulele\"?"
   },
   {
    "id": "qid11345/tans/0",
    "ja": "(ウクレレ)",
-   "en": ""
+   "en": "(Ukulele)"
   },
   {
    "id": "qid11345/tans/1",
    "ja": "(胡弓)",
-   "en": ""
+   "en": "(Kokyu)"
   },
   {
    "id": "qid11345/tans/2",
    "ja": "(シタール)",
-   "en": ""
+   "en": "(Sitar)"
   },
   {
    "id": "qid11345/tans/3",
    "ja": "(バラライカ)",
-   "en": ""
+   "en": "(Balalaika)"
   },
   {
    "id": "qid11345/texp/0",
    "ja": "ウクレレは、ハワイをはじめとするポリネシアの島々で広くつかわれている、４弦の小型弦楽器です。\n<img 1L>1870年代に、ポルトガルからの移民がハワイにもちこんだ楽器を改良したもので、ハワイアン音楽やポリネシア音楽でつかわれます。\nウクレレとはポリネシア語で、「はねるノミ」という意味があります。",
-   "en": ""
+   "en": "The ukulele is a small four-string instrument widely used in Hawaii and other Polynesian islands.\n<img 1L>It was adapted from an instrument brought to Hawaii by Portuguese immigrants in the 1870s, and is used in Hawaiian and Polynesian music.\n\"Ukulele\" is Polynesian for \"jumping flea.\""
   },
   {
    "id": "qid11345/tex1/0",
    "ja": "ウクレレは、ハワイをはじめポリネシアの島々でつかわれている弦楽器です。",
-   "en": ""
+   "en": "The ukulele is a string instrument used in Hawaii and other Polynesian islands."
   },
   {
    "id": "qid11345/tqs1/0",
    "ja": "「ウクレレ」はどれ？",
-   "en": ""
+   "en": "Which is the \"ukulele\"?"
   },
   {
    "id": "qid11346/data/2",
@@ -768,42 +768,42 @@
   {
    "id": "qid11346/tqst/0",
    "ja": "「歌うように」という意味がある音楽の発想標語はどれか。",
-   "en": ""
+   "en": "Which musical expression mark means \"in a singing style\"?"
   },
   {
    "id": "qid11346/tans/0",
    "ja": "カンタービレ",
-   "en": ""
+   "en": "Cantabile"
   },
   {
    "id": "qid11346/tans/1",
    "ja": "コンブリオ",
-   "en": ""
+   "en": "Con brio"
   },
   {
    "id": "qid11346/tans/2",
    "ja": "ドルチェ",
-   "en": ""
+   "en": "Dolce"
   },
   {
    "id": "qid11346/tans/3",
    "ja": "アニマート",
-   "en": ""
+   "en": "Animato"
   },
   {
    "id": "qid11346/texp/0",
    "ja": "楽曲全体、または一部の表情や表現法を指示する標語を、発想標語といいます。\nその中で「歌うように」を意味するのは「カンタービレ」です。\nほかに、「ドルチェ(甘美に)」「コンブリオ(快活に)」「アニマート(いきいきと)」などがあります。",
-   "en": ""
+   "en": "Marks that indicate the expression of a whole piece or a passage are called expression marks.\nThe one meaning \"in a singing style\" is \"cantabile.\"\nOthers include \"dolce\" (sweetly), \"con brio\" (with vigor), and \"animato\" (lively)."
   },
   {
    "id": "qid11346/tex1/0",
    "ja": "発想標語とは、楽曲全体、または一部の表情や表現法を指示する標語のことです。",
-   "en": ""
+   "en": "Expression marks indicate the expression of a whole piece or a passage."
   },
   {
    "id": "qid11346/tqs1/0",
    "ja": "「歌うように」を意味する音楽の発想標語は？",
-   "en": ""
+   "en": "Which expression mark means \"singing\"?"
   },
   {
    "id": "qid11349/data/2",
@@ -813,42 +813,42 @@
   {
    "id": "qid11349/tqst/0",
    "ja": "海外旅行者用の小切手を何というか。",
-   "en": ""
+   "en": "What's the check for people traveling abroad called?"
   },
   {
    "id": "qid11349/tans/0",
    "ja": "トラベラーズチェック",
-   "en": ""
+   "en": "Traveler's check"
   },
   {
    "id": "qid11349/tans/1",
    "ja": "スポットチェック",
-   "en": ""
+   "en": "Spot check"
   },
   {
    "id": "qid11349/tans/2",
    "ja": "パリティーチェック",
-   "en": ""
+   "en": "Parity check"
   },
   {
    "id": "qid11349/tans/3",
    "ja": "ドープチェック",
-   "en": ""
+   "en": "Dope check"
   },
   {
    "id": "qid11349/texp/0",
    "ja": "海外旅行者用の小切手のことを、トラベラーズチェック(略してT/Cとも)といいます。\nあらかじめ、旅行者本人が１か所にサインしておき、使用するときに同じサインを別の場所にして本人であることを確認する仕組みのため、盗難や紛失の場合にも安全です。\n旅行者がたくさんの現金をもたなくても、旅行中の支払いができ、万一盗難にあっても、再発行できるので、さかんに利用されています。",
-   "en": ""
+   "en": "A check for overseas travelers is a traveler's check (T/C).\nThe traveler signs in one place beforehand and signs again elsewhere when using it to prove identity, so it's safe even if stolen or lost.\nTravelers can pay without carrying lots of cash, and stolen checks can be reissued, so they're widely used."
   },
   {
    "id": "qid11349/tex1/0",
    "ja": "トラベラーズチェックは、盗難や紛失の場合にも安全です。",
-   "en": ""
+   "en": "Traveler's checks are safe even if stolen or lost."
   },
   {
    "id": "qid11349/tqs1/0",
    "ja": "海外旅行者用の小切手は？",
-   "en": ""
+   "en": "What's a check for travelers abroad called?"
   },
   {
    "id": "qid11350/data/2",
@@ -858,37 +858,37 @@
   {
    "id": "qid11350/tqst/0",
    "ja": "「ユースホステル」の説明で、<red>まちがっている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about \"youth hostels\"?"
   },
   {
    "id": "qid11350/tans/0",
    "ja": "日本にはまだ開設されていない",
-   "en": ""
+   "en": "There are none in Japan yet."
   },
   {
    "id": "qid11350/tans/1",
    "ja": "青少年のための安価な宿泊施設",
-   "en": ""
+   "en": "They're cheap lodgings for young people."
   },
   {
    "id": "qid11350/tans/2",
    "ja": "配膳やベッドメーキングはセルフサービス",
-   "en": ""
+   "en": "Serving meals and making beds is self-service."
   },
   {
    "id": "qid11350/texp/0",
    "ja": "ユースホステルとは、旅行によって青少年の健全な育成をはかるためにつくられた、安価に宿泊できる施設です。\n19世紀末にはじまったドイツのワンダーフォーゲル運動を背景として生まれ、1909年に最初の宿泊施設がドイツにつくられました。\n現在、世界中にたくさんのユースホステルがあり、日本にも公営と民営をあわせて数百軒の施設が開設されています。\nユースホステルでは、食事の配膳やベッドメーキングなど、宿舎内での生活は基本的にセルフサービスで、ほとんどの施設は男女別室、禁酒、消灯時間厳守などの規則をもうけています。",
-   "en": ""
+   "en": "Youth hostels are cheap lodgings created to help young people grow through travel.\nThey grew out of Germany's Wandervogel movement of the late 1800s, and the first one opened in Germany in 1909.\nToday there are many worldwide, and Japan has several hundred, public and private.\nLife inside is basically self-service, like serving meals and making beds, and most have rules like separate rooms for men and women, no alcohol, and strict lights-out."
   },
   {
    "id": "qid11350/tex1/0",
    "ja": "ユースホステルは、日本にも数百軒の施設が開設されています。",
-   "en": ""
+   "en": "Japan has several hundred youth hostels."
   },
   {
    "id": "qid11350/tqs1/0",
    "ja": "「ユースホステル」について、<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about \"youth hostels\"?"
   },
   {
    "id": "qid11352/data/2",
@@ -898,7 +898,7 @@
   {
    "id": "qid11352/tqst/0",
    "ja": "学生などが、外国の一般家庭に滞在し、その国のことばや文化を学ぶことを何というか。",
-   "en": ""
+   "en": "What's it called when students stay with an ordinary family abroad to learn the language and culture?"
   },
   {
    "id": "qid11352/tans/0",
@@ -918,17 +918,17 @@
   {
    "id": "qid11352/texp/0",
    "ja": "ホームステイは、海外留学などにおける、滞在形態の１つで、主に学生などが、外国の一般家庭に一定期間滞在し、その国のことばや文化、歴史などを学ぶことをさします。\n宿泊を受け入れる家庭を「ホストファミリー」といい、学生は滞在中、家族同様にあつかわれます。\n生活をともにすることから、ものの考え方や文化、生活習慣のちがいなどに直接ふれることができると同時に、生きた語学力や国際感覚の向上をはかることが可能となります。",
-   "en": ""
+   "en": "A homestay is one way of staying abroad when studying overseas: mainly students live with an ordinary foreign family for a time and learn the country's language, culture, and history.\nThe family taking them in is the \"host family,\" and the student is treated like one of the family.\nLiving together, they experience differences in thinking, culture, and customs firsthand, and improve their real language skills and international outlook."
   },
   {
    "id": "qid11352/tex1/0",
    "ja": "ホームステイでは、語学力や国際感覚の向上をはかることができます。",
-   "en": ""
+   "en": "A homestay improves your language skills and international outlook."
   },
   {
    "id": "qid11352/tqs1/0",
    "ja": "外国の一般家庭に滞在し、ことばや文化を学ぶことは？",
-   "en": ""
+   "en": "What's living with a family abroad to learn the language called?"
   },
   {
    "id": "qid11353/data/2",
@@ -938,82 +938,82 @@
   {
    "id": "qid11353/tqst/0",
    "ja": "日本との時差が１時間である国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> countries 1 hour off from Japan's time."
   },
   {
    "id": "qid11353/tans/0",
    "ja": "<o>シンガポール",
-   "en": ""
+   "en": "<o>Singapore"
   },
   {
    "id": "qid11353/tans/1",
    "ja": "<o>フィリピン",
-   "en": ""
+   "en": "<o>Philippines"
   },
   {
    "id": "qid11353/tans/2",
    "ja": "<o>モンゴル",
-   "en": ""
+   "en": "<o>Mongolia"
   },
   {
    "id": "qid11353/tans/3",
    "ja": "<x>カザフスタン",
-   "en": ""
+   "en": "<x>Kazakhstan"
   },
   {
    "id": "qid11353/tans/4",
    "ja": "<x><size 85%>ニュージーランド</size>",
-   "en": ""
+   "en": "<x><size 85%>New Zealand</size>"
   },
   {
    "id": "qid11353/tans/5",
    "ja": "<x>トルコ",
-   "en": ""
+   "en": "<x>Turkey"
   },
   {
    "id": "qid11353/tans/6",
    "ja": "<x>ブラジル",
-   "en": ""
+   "en": "<x>Brazil"
   },
   {
    "id": "qid11353/tans/7",
    "ja": "<x>スリランカ",
-   "en": ""
+   "en": "<x>Sri Lanka"
   },
   {
    "id": "qid11353/tans/8",
    "ja": "<x>カンボジア",
-   "en": ""
+   "en": "<x>Cambodia"
   },
   {
    "id": "qid11353/tans/9",
    "ja": "<x><size 85%>バングラデシュ</size>",
-   "en": ""
+   "en": "<x><size 85%>Bangladesh</size>"
   },
   {
    "id": "qid11353/tans/10",
    "ja": "<x>スペイン",
-   "en": ""
+   "en": "<x>Spain"
   },
   {
    "id": "qid11353/tans/11",
    "ja": "<x>ノルウェー",
-   "en": ""
+   "en": "<x>Norway"
   },
   {
    "id": "qid11353/texp/0",
    "ja": "日本との時差が１時間である国・地域のうち、時差－１時間(日本時間が午前10時のとき、午前９時)なのは、シンガポール、台湾、中国、フィリピン、ブルネイ、マレーシア、モンゴルなどです。\n逆に、時差＋１時間(日本時間が午前10時のとき、午前11時)なのは、北マリアナ諸島やグアム島、パプアニューギニアなどです。\nロシアやオーストラリア、インドネシアなどは国土が広いため、地域によって、日本との時差がことなります。",
-   "en": ""
+   "en": "Places 1 hour behind Japan (9 a.m. when it's 10 a.m. in Japan) include Singapore, Taiwan, China, the Philippines, Brunei, Malaysia, and Mongolia.\nPlaces 1 hour ahead (11 a.m. when it's 10 a.m. in Japan) include the Northern Mariana Islands, Guam, and Papua New Guinea.\nRussia, Australia, Indonesia, and other large countries have different time differences by region."
   },
   {
    "id": "qid11353/tex1/0",
    "ja": "日本との時差が１時間なのは、シンガポール、モンゴル、フィリピンなどです。",
-   "en": ""
+   "en": "Singapore, Mongolia, and the Philippines are 1 hour off from Japan."
   },
   {
    "id": "qid11353/tqs1/0",
    "ja": "日本との時差が１時間の国は？",
-   "en": ""
+   "en": "Which countries are 1 hour off from Japan?"
   },
   {
    "id": "qid11354/data/2",
@@ -1023,7 +1023,7 @@
   {
    "id": "qid11354/tqst/0",
    "ja": "国際連合の研究、研修機関である「国連大学」の本部は日本にある。",
-   "en": ""
+   "en": "The headquarters of the \"United Nations University,\" the UN's research and training body, is in Japan."
   },
   {
    "id": "qid11354/tans/0",
@@ -1033,17 +1033,17 @@
   {
    "id": "qid11354/texp/0",
    "ja": "国連大学は、国際連合の研究、研修機関で、英語ではUnited Nations University(略称はUNU)といいます。\n1969年の国連総会でウ=タント事務総長(当時)がよびかけ、1973年の総会で国連大学憲章が採択され、1975年(昭和50年)東京に本部が開設され活動を開始しました。\n人類が生きる道や、地球の今後といった世界的に重要な問題を研究したり、開発途上国の研究の強化を目的としてつくられました。\n世界各国の大学や研究機関などとのネットワークを通じて活動しています。",
-   "en": ""
+   "en": "The United Nations University (UNU) is the UN's research and training body.\nSecretary-General U Thant proposed it at the 1969 General Assembly, its charter was adopted in 1973, and its headquarters opened in Tokyo in 1975.\nIt was created to study globally important issues, like humanity's survival and the earth's future, and to strengthen research in developing countries.\nIt works through a network of universities and research institutes worldwide."
   },
   {
    "id": "qid11354/tex1/0",
    "ja": "国連大学の本部は、東京都渋谷区にあります。",
-   "en": ""
+   "en": "The UN University's headquarters is in Shibuya, Tokyo."
   },
   {
    "id": "qid11354/tqs1/0",
    "ja": "国際連合の研究、研修機関である「国連大学」の本部は日本にある。",
-   "en": ""
+   "en": "The \"United Nations University\" is headquartered in Japan."
   },
   {
    "id": "qid11355/data/2",
@@ -1053,42 +1053,42 @@
   {
    "id": "qid11355/tqst/0",
    "ja": "「独立国家共同体」という組織の英語の略称はどれか。",
-   "en": ""
+   "en": "What's the English abbreviation for the \"Commonwealth of Independent States\"?"
   },
   {
    "id": "qid11355/tans/0",
    "ja": "CIS",
-   "en": ""
+   "en": "CIS"
   },
   {
    "id": "qid11355/tans/1",
    "ja": "PLO",
-   "en": ""
+   "en": "PLO"
   },
   {
    "id": "qid11355/tans/2",
    "ja": "ALADI",
-   "en": ""
+   "en": "ALADI"
   },
   {
    "id": "qid11355/tans/3",
    "ja": "EU",
-   "en": ""
+   "en": "EU"
   },
   {
    "id": "qid11355/texp/0",
    "ja": "独立国家共同体とは、ソビエト連邦を構成していた15共和国のうち、バルト３国(エストニア、ラトビア、リトアニア)をのぞく12共和国によりつくられている国家連合です(トルクメニスタンは準加盟国)。\nその略称はCISです。\n1991年12月、ロシア、ウクライナ、ベラルーシの３か国でスタートし、1993年までにグルジアもふくめ12か国によって、独立国家共同体がつくられました。",
-   "en": ""
+   "en": "The Commonwealth of Independent States is a union of 12 of the 15 former Soviet republics, excluding the three Baltic states (Estonia, Latvia, Lithuania) (Turkmenistan is an associate member).\nIts abbreviation is CIS.\nIt started in December 1991 with Russia, Ukraine, and Belarus, and by 1993 had 12 members including Georgia."
   },
   {
    "id": "qid11355/tex1/0",
    "ja": "CISこと独立国家共同体は、12の共和国で構成される国家連合です。",
-   "en": ""
+   "en": "The CIS is a union of 12 republics."
   },
   {
    "id": "qid11355/tqs1/0",
    "ja": "「独立国家共同体」の略称は？",
-   "en": ""
+   "en": "What's the abbreviation for the \"Commonwealth of Independent States\"?"
   },
   {
    "id": "qid11356/data/2",
@@ -1098,37 +1098,37 @@
   {
    "id": "qid11356/tqst/0",
    "ja": "次のうち、現在日本が<red>加盟していない</red>ものはどれか。",
-   "en": ""
+   "en": "Which does Japan currently <red>not belong to</red>?"
   },
   {
    "id": "qid11356/tans/0",
    "ja": "東南アジア諸国連合(ASEAN)",
-   "en": ""
+   "en": "ASEAN"
   },
   {
    "id": "qid11356/tans/1",
    "ja": "経済協力開発機構(OECD)",
-   "en": ""
+   "en": "OECD"
   },
   {
    "id": "qid11356/tans/2",
    "ja": "アジア太平洋経済協力会議(APEC)",
-   "en": ""
+   "en": "APEC"
   },
   {
    "id": "qid11356/texp/0",
    "ja": "日本が加盟していないのは東南アジア諸国連合です。\n東南アジア諸国連合は、1967年に東南アジア地域の経済発展、社会の進歩、文化の発展と政治分野での地域的協力、地域内の安定確保などを目的として結成された地域協力機構です。\n英語ではAssociation of South East Asian Nationsとあらわし、略称はASEANです。\nインドネシア、マレーシア、フィリピン、シンガポール、タイの５か国で設立され、1984年ブルネイ、1995年ベトナム、1997年ラオス、ミャンマーが加入、1999年４月からはカンボジアをふくめASEAN10か国体制となりました。",
-   "en": ""
+   "en": "Japan doesn't belong to the Association of Southeast Asian Nations.\nASEAN is a regional cooperation body formed in 1967 for economic growth, social progress, cultural development, political cooperation, and stability in Southeast Asia.\nIts English name is the Association of South East Asian Nations, or ASEAN.\nIt was founded by Indonesia, Malaysia, the Philippines, Singapore, and Thailand; Brunei joined in 1984, Vietnam in 1995, Laos and Myanmar in 1997, and with Cambodia from April 1999 it became ASEAN 10."
   },
   {
    "id": "qid11356/tex1/0",
    "ja": "東南アジア諸国連合は、1967年に結成された地域協力機構です。",
-   "en": ""
+   "en": "ASEAN is a regional cooperation body formed in 1967."
   },
   {
    "id": "qid11356/tqs1/0",
    "ja": "現在日本が<red>加盟していない</red>のは？",
-   "en": ""
+   "en": "Which doesn't Japan belong to?"
   },
   {
    "id": "qid11357/data/2",
@@ -1138,42 +1138,42 @@
   {
    "id": "qid11357/tqst/0",
    "ja": "ウィーンに本部をおく国際機関、IAEAが研究対象としているのはどれか。",
-   "en": ""
+   "en": "What does the IAEA, an international body headquartered in Vienna, deal with?"
   },
   {
    "id": "qid11357/tans/0",
    "ja": "原子力",
-   "en": ""
+   "en": "Nuclear energy"
   },
   {
    "id": "qid11357/tans/1",
    "ja": "絶滅危惧種",
-   "en": ""
+   "en": "Endangered species"
   },
   {
    "id": "qid11357/tans/2",
    "ja": "湿原",
-   "en": ""
+   "en": "Wetlands"
   },
   {
    "id": "qid11357/tans/3",
    "ja": "気象",
-   "en": ""
+   "en": "Weather"
   },
   {
    "id": "qid11357/texp/0",
    "ja": "IAEAとはInternational Atomic Energy Agencyの略称で、日本語では国際原子力機関といいます。\n国際原子力機関は、原子力の平和利用を進める一方で、その技術と核物質が軍事目的に利用されないよう監視する国際機関です。\n1957年に発足し、2007年３月現在144か国が加盟しています。\n核不拡散をめざす活動が評価され、機関と事務局長のモハメド=エルバラダイがともに2005年のノーベル平和賞を受賞しました。",
-   "en": ""
+   "en": "IAEA stands for International Atomic Energy Agency.\nIt promotes peaceful use of nuclear energy while watching that its technology and nuclear materials aren't used for military purposes.\nFounded in 1957, it had 144 member countries as of March 2007.\nFor its work against nuclear proliferation, the agency and its director general, Mohamed ElBaradei, shared the 2005 Nobel Peace Prize."
   },
   {
    "id": "qid11357/tex1/0",
    "ja": "IAEAは、原子力の平和利用を進める国際機関です。",
-   "en": ""
+   "en": "The IAEA promotes peaceful use of nuclear energy."
   },
   {
    "id": "qid11357/tqs1/0",
    "ja": "国際機関、IAEAは何を研究している？",
-   "en": ""
+   "en": "What does the IAEA deal with?"
   },
   {
    "id": "qid11358/data/2",
@@ -1183,7 +1183,7 @@
   {
    "id": "qid11358/tqst/0",
    "ja": "「国連児童基金」のことを何というか。",
-   "en": ""
+   "en": "What's the \"United Nations Children's Fund\" called?"
   },
   {
    "id": "qid11358/tans/0",
@@ -1198,17 +1198,17 @@
   {
    "id": "qid11358/texp/0",
    "ja": "ユニセフ(UNICEF)とは国連児童基金(United Nations Children's Fund)の略称です。\n貧しい開発途上国のこどもや、自然災害や戦争などによって被害を受けた地域の母子に対して、教育・医療などの援助活動をおこなう国際連合の機関です。\n第２次世界大戦で被害を受けた国のこどもたちを救うため、1946年に「国連国際児童緊急基金」が設立され、1953年に現在の名称にかわりました。\n本部はニューヨークにあります。",
-   "en": ""
+   "en": "UNICEF is short for the United Nations Children's Fund.\nIt's a UN agency that provides education, medical care, and other aid to children in poor developing countries and to mothers and children hurt by natural disasters or war.\nIt was founded in 1946 as the \"United Nations International Children's Emergency Fund\" to help children in countries hurt by World War II, and took its current name in 1953.\nIts headquarters is in New York."
   },
   {
    "id": "qid11358/tex1/0",
    "ja": "ユニセフの本部はニューヨークにあります。",
-   "en": ""
+   "en": "UNICEF's headquarters is in New York."
   },
   {
    "id": "qid11358/tqs1/0",
    "ja": "「国連児童基金」のことを何という？",
-   "en": ""
+   "en": "What's the \"United Nations Children's Fund\" called?"
   },
   {
    "id": "qid11366/data/2",
@@ -1218,7 +1218,7 @@
   {
    "id": "qid11366/tqst/0",
    "ja": "次のうち「憲法の番人」といわれるのはどれか。",
-   "en": ""
+   "en": "Which is called the \"guardian of the Constitution\"?"
   },
   {
    "id": "qid11366/tans/0",
@@ -1228,32 +1228,32 @@
   {
    "id": "qid11366/tans/1",
    "ja": "内閣",
-   "en": ""
+   "en": "The Cabinet"
   },
   {
    "id": "qid11366/tans/2",
    "ja": "国会",
-   "en": ""
+   "en": "The Diet"
   },
   {
    "id": "qid11366/tans/3",
    "ja": "総理大臣",
-   "en": ""
+   "en": "The Prime Minister"
   },
   {
    "id": "qid11366/texp/0",
    "ja": "憲法の番人とは、最高裁判所の役割をあらわした象徴的ないい方です。\n<img 1L>日本では、日本国憲法で定められているとおり、裁判する権限(司法権)を裁判所がもち、その最高機関として最高裁判所があります。\n最高裁判所は、国会の定めた法律や行政による命令、規則、処分などが憲法に違反していないかを判断する違憲立法審査権をもっています。\n法令審査権ともよばれるこの権限をもち、憲法が保障する個人の権利を守る機関であることから、最高裁判所は憲法の番人といわれるのです。",
-   "en": ""
+   "en": "\"Guardian of the Constitution\" is a symbolic way of describing the Supreme Court's role.\n<img 1L>In Japan, as set by the Constitution, the courts hold judicial power, with the Supreme Court at the top.\nIt has the power of judicial review, judging whether laws passed by the Diet and the government's orders, rules, and actions violate the Constitution.\nBecause it holds this power and protects the individual rights the Constitution guarantees, the Supreme Court is called the guardian of the Constitution."
   },
   {
    "id": "qid11366/tex1/0",
    "ja": "最高裁判所は、「違憲立法審査権」をもっています。",
-   "en": ""
+   "en": "The Supreme Court holds the power of judicial review."
   },
   {
    "id": "qid11366/tqs1/0",
    "ja": "「憲法の番人」といわれるのは？",
-   "en": ""
+   "en": "Which is the \"guardian of the Constitution\"?"
   },
   {
    "id": "qid11367/data/2",
@@ -1263,22 +1263,22 @@
   {
    "id": "qid11367/tqst/0",
    "ja": "皇室関係にまつわるさまざまな事務を担当する行政機関は何か。",
-   "en": ""
+   "en": "Which government agency handles affairs related to the Imperial family?"
   },
   {
    "id": "qid11367/tans/0",
    "ja": "宮内庁",
-   "en": ""
+   "en": "Imperial Household Agency"
   },
   {
    "id": "qid11367/tans/1",
    "ja": "警察庁",
-   "en": ""
+   "en": "National Police Agency"
   },
   {
    "id": "qid11367/tans/2",
    "ja": "文化庁",
-   "en": ""
+   "en": "Agency for Cultural Affairs"
   },
   {
    "id": "qid11367/tans/3",
@@ -1288,17 +1288,17 @@
   {
    "id": "qid11367/texp/0",
    "ja": "皇室関係の国家的事務と、天皇がおこなう公的な行事についての事務を担当する行政機関を宮内庁といい、内閣府に属します。\n長官のほか、天皇の印鑑(御璽)や日本国の印鑑(国璽)の保管などを担当する侍従職、儀式や雅楽などを担当する式部職、天皇の墓、図書・記録の保管を担当する書陵部などからなります。\nまた、付属機関として、正倉院の宝物の保存・管理を担当する正倉院事務所などがあります。",
-   "en": ""
+   "en": "The agency handling state affairs related to the Imperial family and the Emperor's official events is the Imperial Household Agency, part of the Cabinet Office.\nBesides its head, it includes the Board of Chamberlains, which keeps the Emperor's seal and the state seal; the Board of Ceremonies, for rites and gagaku; and the Archives and Mausolea Department, for imperial tombs, books, and records.\nIt also has attached offices, like the Shosoin Office, which preserves and manages the Shosoin treasures."
   },
   {
    "id": "qid11367/tex1/0",
    "ja": "宮内庁は、内閣府に属し、皇室関係の国家的事務などを担当します。",
-   "en": ""
+   "en": "The Imperial Household Agency, part of the Cabinet Office, handles Imperial family affairs."
   },
   {
    "id": "qid11367/tqs1/0",
    "ja": "皇室関係の事務を担当するのは？",
-   "en": ""
+   "en": "Who handles Imperial family affairs?"
   },
   {
    "id": "qid11368/data/2",
@@ -1308,37 +1308,37 @@
   {
    "id": "qid11368/tqst/0",
    "ja": "「55年体制」の説明として<red>正しくない</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>not true</red> about the \"1955 System\"?"
   },
   {
    "id": "qid11368/tans/0",
    "ja": "<x>自由民主党と日本社会党による二大政党の体制",
-   "en": ""
+   "en": "<x>A two-party system of the LDP and Japan Socialist Party"
   },
   {
    "id": "qid11368/tans/1",
    "ja": "<o>二大政党が交互に政権をにぎる体制がつづいた",
-   "en": ""
+   "en": "<o>The two parties took turns holding power."
   },
   {
    "id": "qid11368/tans/2",
    "ja": "<x>非自民の細川連立政権の誕生により崩壊",
-   "en": ""
+   "en": "<x>It collapsed when the non-LDP Hosokawa coalition took office."
   },
   {
    "id": "qid11368/texp/0",
    "ja": "55年体制とは、1955年(昭和30年)にできた自由民主党と日本社会党による二大政党政治の体制のことです。\n二大政党による政権交代が期待されましたが、社会党は多数を得られず、さらに民主社会党や公明党が結成され野党が多党化したため、自民党の長期政権がつづきました。\n政局は安定し、高度経済成長が国の政策として進められましたが、その反面、政界、官界、財界の癒着が生まれる温床となって政治腐敗事件が続発するようになりました。\n1989年(平成元年)の参議院選挙で自民党は過半数割れし、1993年(平成５年)の衆議院選挙でも過半数をとれずに政権を失い、非自民の細川連立政権が誕生して、55年体制は崩壊しました。",
-   "en": ""
+   "en": "The 1955 System was the two-party politics of the Liberal Democratic Party and the Japan Socialist Party formed in 1955.\nPeople expected the two to trade power, but the Socialists never won a majority, and with the Democratic Socialists and Komeito forming, the opposition split into many parties, so the LDP stayed in power for decades.\nPolitics was stable, and high economic growth became national policy, but it also bred cozy ties among politicians, bureaucrats, and business, and corruption scandals followed one after another.\nThe LDP lost its majority in the 1989 upper house election and again in the 1993 lower house election, losing power; the non-LDP Hosokawa coalition took office and the 1955 System collapsed."
   },
   {
    "id": "qid11368/tex1/0",
    "ja": "55年体制では、自民党の長期政権がつづきました。",
-   "en": ""
+   "en": "Under the 1955 System, the LDP stayed in power for decades."
   },
   {
    "id": "qid11368/tqs1/0",
    "ja": "「55年体制」について<red>正しくない</red>のは？",
-   "en": ""
+   "en": "Which is <red>not true</red> about the \"1955 System\"?"
   },
   {
    "id": "qid11369/data/2",
@@ -1348,42 +1348,42 @@
   {
    "id": "qid11369/tqst/0",
    "ja": "国立博物館の中で、もっとも新しいのはどれか。",
-   "en": ""
+   "en": "Which is the newest national museum?"
   },
   {
    "id": "qid11369/tans/0",
    "ja": "<x>東京国立博物館",
-   "en": ""
+   "en": "<x>Tokyo National Museum"
   },
   {
    "id": "qid11369/tans/1",
    "ja": "<x>京都国立博物館",
-   "en": ""
+   "en": "<x>Kyoto National Museum"
   },
   {
    "id": "qid11369/tans/2",
    "ja": "<x>奈良国立博物館",
-   "en": ""
+   "en": "<x>Nara National Museum"
   },
   {
    "id": "qid11369/tans/3",
    "ja": "<o>九州国立博物館",
-   "en": ""
+   "en": "<o>Kyushu National Museum"
   },
   {
    "id": "qid11369/texp/0",
    "ja": "2005年10月に、４番目の国立博物館として、福岡県の太宰府市に九州国立博物館が開館しました。\n<img 1R>そのほか国立博物館には、東京国立博物館、京都国立博物館、奈良国立博物館があります。国立の博物館には、国立科学博物館や国立民族学博物館、国立歴史民俗博物館があります。\n国立博物館は、有形文化財の収集、保管、展示および調査研究、教育事業をおこなっています。\nまた、休館日や夜間に企業が博物館を借り切って、新製品の発表会やファッションショーを開くミュージアムパーティーなど、事業拡大のための新たな取り組みもはじまっています。",
-   "en": ""
+   "en": "In October 2005, the Kyushu National Museum opened in Dazaifu, Fukuoka, as the fourth national museum.\n<img 1R>The others are the Tokyo, Kyoto, and Nara National Museums. Other national museums include the National Museum of Nature and Science, the National Museum of Ethnology, and the National Museum of Japanese History.\nNational museums collect, store, exhibit, research, and teach about tangible cultural properties.\nThey've also begun new ventures, like museum parties where companies rent the museum on closed days or at night for product launches and fashion shows."
   },
   {
    "id": "qid11369/tex1/0",
    "ja": "九州国立博物館は、2005年10月に、４番目の国立博物館として開館しました。",
-   "en": ""
+   "en": "The Kyushu National Museum opened in October 2005 as the fourth national museum."
   },
   {
    "id": "qid11369/tqs1/0",
    "ja": "もっとも新しい国立博物館は？",
-   "en": ""
+   "en": "Which is the newest national museum?"
   },
   {
    "id": "qid11370/data/2",
@@ -1393,7 +1393,7 @@
   {
    "id": "qid11370/tqst/0",
    "ja": "総務省をはじめ、数多くの行政機関の本省や人事院などが集中する、東京都千代田区の一帯を何というか。",
-   "en": ""
+   "en": "What's the area of Chiyoda, Tokyo, where many ministries' main offices and the National Personnel Authority are concentrated?"
   },
   {
    "id": "qid11370/tans/0",
@@ -1408,17 +1408,17 @@
   {
    "id": "qid11370/texp/0",
    "ja": "東京都千代田区の一帯で、桜田門から虎ノ門にかけて、総務省や外務省、財務省、経済産業省など行政機関の本省や、人事院などが集中する地区を、霞が関といいます。\nかつて日本武尊が蝦夷にそなえて、大和から雲霞をへだてた(遠くはなれたという意味)この地に関所をもうけたのが名前の由来といわれています。\n江戸時代には、浅野家、黒田家、上杉家など諸国の大名の上屋敷が建てられていました。\n明治時代になり、広大な屋敷のあった場所は軍用地として利用され、陸軍省や参謀本部がおかれました。\nそして1936年(昭和11年)に、永田町に国会議事堂が建てられてからは、霞が関一帯は中央官庁街としてととのえられました。",
-   "en": ""
+   "en": "The area of Chiyoda, Tokyo, from Sakuradamon to Toranomon, where the main offices of ministries like Internal Affairs, Foreign Affairs, Finance, and Economy, Trade and Industry, plus the National Personnel Authority, are concentrated, is Kasumigaseki.\nThe name is said to come from Yamato Takeru setting up a barrier here, \"far beyond the haze,\" against the Emishi.\nIn the Edo period, the main residences of feudal lords like the Asano, Kuroda, and Uesugi stood here.\nIn the Meiji era, the vast estates became military land for the Army Ministry and General Staff.\nAfter the Diet Building was built in Nagatacho in 1936, Kasumigaseki was organized as the central government district."
   },
   {
    "id": "qid11370/tex1/0",
    "ja": "霞が関には、総務省や外務省、財務省の本省などが集中しています。",
-   "en": ""
+   "en": "Kasumigaseki is home to the main offices of many ministries."
   },
   {
    "id": "qid11370/tqs1/0",
    "ja": "数多くの行政機関などが集中する東京都千代田区の一帯は？",
-   "en": ""
+   "en": "What's the Tokyo area full of government offices?"
   },
   {
    "id": "qid11371/data/2",
@@ -1428,82 +1428,82 @@
   {
    "id": "qid11371/tqst/0",
    "ja": "平成に入ってから2007年(平成19年)末までに内閣総理大臣に就任した人物はだれか。\n次の中から、<red>３人</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> people who became prime minister from the start of Heisei to the end of 2007."
   },
   {
    "id": "qid11371/tans/0",
    "ja": "<o>海部俊樹",
-   "en": ""
+   "en": "<o>Toshiki Kaifu"
   },
   {
    "id": "qid11371/tans/1",
    "ja": "<o>森喜朗",
-   "en": ""
+   "en": "<o>Yoshiro Mori"
   },
   {
    "id": "qid11371/tans/2",
    "ja": "<o>小泉純一郎",
-   "en": ""
+   "en": "<o>Junichiro Koizumi"
   },
   {
    "id": "qid11371/tans/3",
    "ja": "<x>中曽根康弘",
-   "en": ""
+   "en": "<x>Yasuhiro Nakasone"
   },
   {
    "id": "qid11371/tans/4",
    "ja": "<x>鈴木善幸",
-   "en": ""
+   "en": "<x>Zenko Suzuki"
   },
   {
    "id": "qid11371/tans/5",
    "ja": "<x>大平正芳",
-   "en": ""
+   "en": "<x>Masayoshi Ohira"
   },
   {
    "id": "qid11371/tans/6",
    "ja": "<x>福田赳夫",
-   "en": ""
+   "en": "<x>Takeo Fukuda"
   },
   {
    "id": "qid11371/tans/7",
    "ja": "<x>三木武夫",
-   "en": ""
+   "en": "<x>Takeo Miki"
   },
   {
    "id": "qid11371/tans/8",
    "ja": "<x>田中角栄",
-   "en": ""
+   "en": "<x>Kakuei Tanaka"
   },
   {
    "id": "qid11371/tans/9",
    "ja": "<x>佐藤栄作",
-   "en": ""
+   "en": "<x>Eisaku Sato"
   },
   {
    "id": "qid11371/tans/10",
    "ja": "<x>池田勇人",
-   "en": ""
+   "en": "<x>Hayato Ikeda"
   },
   {
    "id": "qid11371/tans/11",
    "ja": "<x>岸信介",
-   "en": ""
+   "en": "<x>Nobusuke Kishi"
   },
   {
    "id": "qid11371/texp/0",
    "ja": "内閣総理大臣は内閣の首長であり、内閣府の長である国務大臣です。\n国会議員の中から国会で指名され、天皇によって任命されます。\n平成時代の内閣総理大臣は竹下登(就任は昭和62年。任期中に昭和から平成へ)、宇野宗佑、海部俊樹、宮沢喜一、細川護煕、羽田孜、村山富市、橋本龍太郎、小渕恵三、森喜朗、小泉純一郎、安倍晋三、福田康夫です。",
-   "en": ""
+   "en": "The prime minister heads the Cabinet and is the minister in charge of the Cabinet Office.\nThe Diet chooses them from among its members, and the Emperor appoints them.\nHeisei-era prime ministers were Noboru Takeshita (took office in 1987, during the switch from Showa to Heisei), Sosuke Uno, Toshiki Kaifu, Kiichi Miyazawa, Morihiro Hosokawa, Tsutomu Hata, Tomiichi Murayama, Ryutaro Hashimoto, Keizo Obuchi, Yoshiro Mori, Junichiro Koizumi, Shinzo Abe, and Yasuo Fukuda."
   },
   {
    "id": "qid11371/tex1/0",
    "ja": "平成時代の内閣総理大臣としては、現在までに13名が就任しています。",
-   "en": ""
+   "en": "Thirteen people have served as prime minister in the Heisei era so far."
   },
   {
    "id": "qid11371/tqs1/0",
    "ja": "平成に入ってから内閣総理大臣に就任したのは？",
-   "en": ""
+   "en": "Who became prime minister in the Heisei era?"
   },
   {
    "id": "qid11373/data/2",
@@ -1513,42 +1513,42 @@
   {
    "id": "qid11373/tqst/0",
    "ja": "「文楽」ともよばれる伝統芸能、「人形浄瑠璃」の人形は、一般的に何人であやつるか。",
-   "en": ""
+   "en": "In ningyo joruri puppet theater, also called \"bunraku,\" how many people usually work one puppet?"
   },
   {
    "id": "qid11373/tans/0",
    "ja": "<x>１人",
-   "en": ""
+   "en": "<x>1"
   },
   {
    "id": "qid11373/tans/1",
    "ja": "<x>２人",
-   "en": ""
+   "en": "<x>2"
   },
   {
    "id": "qid11373/tans/2",
    "ja": "<o>３人",
-   "en": ""
+   "en": "<o>3"
   },
   {
    "id": "qid11373/tans/3",
    "ja": "<x>４人",
-   "en": ""
+   "en": "<x>4"
   },
   {
    "id": "qid11373/texp/0",
    "ja": "浄瑠璃と三味線の伴奏にあわせて、人形遣いが人形をあやつって演ずる日本独特の人形劇を、人形浄瑠璃とよびます。\nかつて１人遣いだった人形のあやつり方も、現在では３人遣いが一般的で、人形も大きく複雑な動きができるようになっています。\n現在では文楽とよばれ、国立文楽劇場などで上演されています。",
-   "en": ""
+   "en": "Ningyo joruri is uniquely Japanese puppet theater where puppeteers work puppets to joruri chanting and shamisen.\nPuppets were once worked by one person, but now three per puppet is usual, letting larger puppets make complex movements.\nToday it's called bunraku and is performed at places like the National Bunraku Theatre."
   },
   {
    "id": "qid11373/tex1/0",
    "ja": "かつては１人であやつっていましたが、現在では３人遣いが一般的です。",
-   "en": ""
+   "en": "Puppets were once worked by one person, but now three is usual."
   },
   {
    "id": "qid11373/tqs1/0",
    "ja": "「人形浄瑠璃」の人形は何人であやつる？",
-   "en": ""
+   "en": "How many people work a \"ningyo joruri\" puppet?"
   },
   {
    "id": "qid11374/data/2",
@@ -1558,37 +1558,37 @@
   {
    "id": "qid11374/tqst/0",
    "ja": "歌舞伎で「見得を切る」といったらどういうことか。",
-   "en": ""
+   "en": "In kabuki, what does \"mie wo kiru\" mean?"
   },
   {
    "id": "qid11374/tans/0",
    "ja": "一瞬動きを止め、ポーズをとること",
-   "en": ""
+   "en": "Freezing for a moment to strike a pose"
   },
   {
    "id": "qid11374/tans/1",
    "ja": "得意のはずの演目を失敗してしまうこと",
-   "en": ""
+   "en": "Botching a play you're supposed to be good at"
   },
   {
    "id": "qid11374/tans/2",
    "ja": "演目終了後に、観客にあいさつすること",
-   "en": ""
+   "en": "Greeting the audience after the play"
   },
   {
    "id": "qid11374/texp/0",
    "ja": "見得とは、場面の効果を高めるために、クライマックスで一瞬動きを止めて、ポーズをとる歌舞伎の演技の型です。",
-   "en": ""
+   "en": "A mie is a kabuki acting form where an actor freezes for a moment and strikes a pose at a climax to heighten the scene."
   },
   {
    "id": "qid11374/tex1/0",
    "ja": "クライマックスで一瞬動きを止めて、ポーズをとることを「見得」といいます。",
-   "en": ""
+   "en": "Freezing for a moment to strike a pose at a climax is a \"mie.\""
   },
   {
    "id": "qid11374/tqs1/0",
    "ja": "歌舞伎用語「見得を切る」とは？",
-   "en": ""
+   "en": "What does the kabuki term \"mie wo kiru\" mean?"
   },
   {
    "id": "qid11376/data/2",
@@ -1598,7 +1598,7 @@
   {
    "id": "qid11376/tqst/0",
    "ja": "歌舞伎俳優の「団菊左」とは、九世市川団十郎、五世尾上菊五郎と、もう一人はだれのことか。",
-   "en": ""
+   "en": "The kabuki actors \"Dan-Kiku-Sa\" were Ichikawa Danjuro IX, Onoe Kikugoro V, and who else?"
   },
   {
    "id": "qid11376/tans/0",
@@ -1613,17 +1613,17 @@
   {
    "id": "qid11376/texp/0",
    "ja": "団菊左とは、明治期を代表する歌舞伎俳優で、九世市川団十郎、五世尾上菊五郎、初世市川左団次のことです。\n九世市川団十郎は活歴という新史劇を創始、五世尾上菊五郎は新古演劇十種を制定、そして初世市川左団次は明治座を創設するなど、それぞれ歌舞伎界に大きく貢献しました。",
-   "en": ""
+   "en": "\"Dan-Kiku-Sa\" are the leading kabuki actors of the Meiji era: Ichikawa Danjuro IX, Onoe Kikugoro V, and Ichikawa Sadanji I.\nDanjuro IX created the new historical drama \"katsureki,\" Kikugoro V set the \"Shinko Engeki Jusshu\" collection, and Sadanji I founded the Meijiza theater, each contributing greatly to kabuki."
   },
   {
    "id": "qid11376/tex1/0",
    "ja": "初世市川左団次は、東京の明治座を創設したことでも知られます。",
-   "en": ""
+   "en": "Ichikawa Sadanji I is also known for founding Tokyo's Meijiza theater."
   },
   {
    "id": "qid11376/tqs1/0",
    "ja": "「団菊左」とは、九世市川団十郎、五世尾上菊五郎と、もう一人は？",
-   "en": ""
+   "en": "\"Dan-Kiku-Sa\" were Danjuro IX, Kikugoro V, and who?"
   },
   {
    "id": "qid11378/data/2",
@@ -1633,7 +1633,7 @@
   {
    "id": "qid11378/tqst/0",
    "ja": "落語『寿限無』は、饅頭を怖がる男が主人公である。",
-   "en": ""
+   "en": "The hero of the rakugo story \"Jugemu\" is a man afraid of manju buns."
   },
   {
    "id": "qid11378/tans/0",
@@ -1643,17 +1643,17 @@
   {
    "id": "qid11378/texp/0",
    "ja": "『寿限無』は古典落語の一つです。\n「寿限無寿限無」で始まる、めでたい物を羅列した、とても長い名前によって引き起こされる笑いを主題としたもので、前座噺の代表的なものとされています。",
-   "en": ""
+   "en": "\"Jugemu\" is a classic rakugo story.\nIts humor comes from a very long name that starts \"Jugemu, Jugemu\" and lists lucky things, and it's a classic piece for beginning storytellers."
   },
   {
    "id": "qid11378/tex1/0",
    "ja": "『寿限無』は、とても長い名前のおかしさが魅力となっている、古典落語の一つです。",
-   "en": ""
+   "en": "\"Jugemu\" is a classic rakugo story whose charm is a ridiculously long name."
   },
   {
    "id": "qid11378/tqs1/0",
    "ja": "落語『寿限無』は、饅頭を怖がる男が主人公である。",
-   "en": ""
+   "en": "The hero of \"Jugemu\" is a man afraid of manju."
   },
   {
    "id": "qid11379/data/2",
@@ -1663,42 +1663,42 @@
   {
    "id": "qid11379/tqst/0",
    "ja": "寄席で、落語家が演じる際に上がる、一段高くなった席を何というか。",
-   "en": ""
+   "en": "At a yose hall, what's the raised seat where the rakugo storyteller performs?"
   },
   {
    "id": "qid11379/tans/0",
    "ja": "高座",
-   "en": ""
+   "en": "Koza"
   },
   {
    "id": "qid11379/tans/1",
    "ja": "金座",
-   "en": ""
+   "en": "Kinza"
   },
   {
    "id": "qid11379/tans/2",
    "ja": "銭座",
-   "en": ""
+   "en": "Zeniza"
   },
   {
    "id": "qid11379/tans/3",
    "ja": "楽座",
-   "en": ""
+   "en": "Rakuza"
   },
   {
    "id": "qid11379/texp/0",
    "ja": "寄席で、落語家など演芸をする者のために設けられた一段高い席を、高座といいます。\nその語源は、寺などで説教をする人が座っていた「講座」で、聴衆より高い位置に置かれたところから「高座」と書くようになったといわれています。",
-   "en": ""
+   "en": "The raised seat at a yose for rakugo storytellers and other performers is called the koza.\nIt's said to come from the \"koza\" where preachers sat at temples, written as \"high seat\" because it was above the audience."
   },
   {
    "id": "qid11379/tex1/0",
    "ja": "演芸をする者のために設けられた一段高い席を、高座といいます。",
-   "en": ""
+   "en": "The raised seat for performers is called the koza."
   },
   {
    "id": "qid11379/tqs1/0",
    "ja": "落語家が上がる、一段高くなった席は？",
-   "en": ""
+   "en": "What's the rakugo storyteller's raised seat?"
   },
   {
    "id": "qid11380/data/2",
@@ -1708,37 +1708,37 @@
   {
    "id": "qid11380/tqst/0",
    "ja": "落語の「三題噺」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "Which correctly describes rakugo \"sandaibanashi\"?"
   },
   {
    "id": "qid11380/tans/0",
    "ja": "客が出した三つのお題を、即興で一つの落語にまとめること",
-   "en": ""
+   "en": "Improvising one story from three topics given by the audience"
   },
   {
    "id": "qid11380/tans/1",
    "ja": "『時そば』『寿限無』『饅頭こわい』の３題目を連続で演じること",
-   "en": ""
+   "en": "Performing \"Toki Soba,\" \"Jugemu,\" and \"Manju Kowai\" in a row"
   },
   {
    "id": "qid11380/tans/2",
    "ja": "同じ題目を３人の落語家が演じ、その違いを楽しむこと",
-   "en": ""
+   "en": "Three storytellers performing the same story to compare"
   },
   {
    "id": "qid11380/texp/0",
    "ja": "三題噺とは、寄席の客が出した三つのバラバラなお題を(例えば「プロ野球」「受験勉強」「スイーツ」など)、即座に一席の落語にまとめて演じることです。\n初代三笑亭可楽が始めたといわれ、『芝浜』『鰍沢』などの名作落語は、三題噺を練り上げたものであるともいわれています。",
-   "en": ""
+   "en": "Sandaibanashi is quickly turning three unrelated topics from the audience (like \"pro baseball,\" \"exam study,\" and \"sweets\") into one rakugo story and performing it.\nIt's said to have been started by Sanshotei Karaku I, and classic stories like \"Shibahama\" and \"Kajikazawa\" are said to be polished sandaibanashi."
   },
   {
    "id": "qid11380/tex1/0",
    "ja": "『芝浜』『鰍沢』などの名作落語は、三題噺を練り上げたものともいわれています。",
-   "en": ""
+   "en": "Classics like \"Shibahama\" and \"Kajikazawa\" are said to be polished sandaibanashi."
   },
   {
    "id": "qid11380/tqs1/0",
    "ja": "落語の「三題噺」について正しいのは？",
-   "en": ""
+   "en": "What's true about rakugo \"sandaibanashi\"?"
   },
   {
    "id": "qid11381/data/2",
@@ -1748,42 +1748,42 @@
   {
    "id": "qid11381/tqst/0",
    "ja": "大家と長屋の住人が、自分たちなりに工夫した宴席を楽しむさまを描いた落語の題目は、『長屋の( ？ )』。\n( ？ )に入る催しを選べ。",
-   "en": ""
+   "en": "A rakugo story about a landlord and tenement residents enjoying a party their own way is \"The Tenement ( ? ).\"\nWhich event fills the ( ? )?"
   },
   {
    "id": "qid11381/tans/0",
    "ja": "花見",
-   "en": ""
+   "en": "Cherry-Blossom Viewing"
   },
   {
    "id": "qid11381/tans/1",
    "ja": "花火",
-   "en": ""
+   "en": "Fireworks"
   },
   {
    "id": "qid11381/tans/2",
    "ja": "月見",
-   "en": ""
+   "en": "Moon Viewing"
   },
   {
    "id": "qid11381/tans/3",
    "ja": "七夕",
-   "en": ""
+   "en": "Tanabata"
   },
   {
    "id": "qid11381/texp/0",
    "ja": "大家の誘いで、貧乏長屋の連中が花見に行き、茶を酒にみたてるなど貧乏ならではの工夫をする…という内容の落語の題目は、『長屋の花見』です。\n上方落語『貧乏花見』では、長屋の連中の発議で出かけるなど、少し異なる部分があります。",
-   "en": ""
+   "en": "The rakugo story where the landlord takes the poor tenement folk to view cherry blossoms and they make do, like pretending tea is sake, is \"The Tenement Cherry-Blossom Viewing.\"\nThe Osaka version, \"Binbo Hanami,\" differs a little, such as the tenants proposing the outing."
   },
   {
    "id": "qid11381/tex1/0",
    "ja": "『長屋の花見』では、大家と長屋の連中が花見に出かけたようすを描いています。",
-   "en": ""
+   "en": "\"The Tenement Cherry-Blossom Viewing\" shows the landlord and tenants out viewing blossoms."
   },
   {
    "id": "qid11381/tqs1/0",
    "ja": "大家と長屋の住人が宴席を楽しむ落語は『長屋の( ？ )』。",
-   "en": ""
+   "en": "A landlord and tenants' party is \"The Tenement ( ? ).\""
   },
   {
    "id": "qid11382/data/2",
@@ -1793,7 +1793,7 @@
   {
    "id": "qid11382/tqst/0",
    "ja": "落語で、本題に入る前に語る小噺のことを何というか。",
-   "en": ""
+   "en": "In rakugo, what's the short warm-up story before the main tale called?"
   },
   {
    "id": "qid11382/tans/0",
@@ -1808,17 +1808,17 @@
   {
    "id": "qid11382/texp/0",
    "ja": "落語などで、本題の前に語る小噺を中心とした部分のことを、まくらといいます。\n会場を盛り上げる、下げ(しめくくりのひと言)の前振りにする、などの目的で用いられます。",
-   "en": ""
+   "en": "In rakugo, the part before the main story, mostly short anecdotes, is called the makura (pillow).\nIt's used to warm up the audience and set up the punchline (the closing line)."
   },
   {
    "id": "qid11382/tex1/0",
    "ja": "まくらとは、本題の前の小噺を中心とした部分のことです。",
-   "en": ""
+   "en": "The makura is the part before the main story, mostly short anecdotes."
   },
   {
    "id": "qid11382/tqs1/0",
    "ja": "落語で、本題に入る前の小噺を何という？",
-   "en": ""
+   "en": "What's the short story before the main tale?"
   },
   {
    "id": "qid11383/data/2",
@@ -1828,82 +1828,82 @@
   {
    "id": "qid11383/tqst/0",
    "ja": "次のうち、落語家の位にあるのはどれか。\n<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Which are ranks of rakugo storytellers?\nChoose <red>3</red>."
   },
   {
    "id": "qid11383/tans/0",
    "ja": "<o><size 160%>真打</size>",
-   "en": ""
+   "en": "<o><size 130%>Shin'uchi</size>"
   },
   {
    "id": "qid11383/tans/1",
    "ja": "<o><size 160%>二つ目</size>",
-   "en": ""
+   "en": "<o><size 130%>Futatsume</size>"
   },
   {
    "id": "qid11383/tans/2",
    "ja": "<o><size 160%>前座</size>",
-   "en": ""
+   "en": "<o><size 130%>Zenza</size>"
   },
   {
    "id": "qid11383/tans/3",
    "ja": "<x><size 160%>小結</size>",
-   "en": ""
+   "en": "<x><size 130%>Komusubi</size>"
   },
   {
    "id": "qid11383/tans/4",
    "ja": "<x><size 160%>十両</size>",
-   "en": ""
+   "en": "<x><size 130%>Juryo</size>"
   },
   {
    "id": "qid11383/tans/5",
    "ja": "<x><size 160%>幕下</size>",
-   "en": ""
+   "en": "<x><size 130%>Makushita</size>"
   },
   {
    "id": "qid11383/tans/6",
    "ja": "<x><size 160%>三段目</size>",
-   "en": ""
+   "en": "<x><size 130%>Sandanme</size>"
   },
   {
    "id": "qid11383/tans/7",
    "ja": "<x><size 160%>序二段</size>",
-   "en": ""
+   "en": "<x><size 130%>Jonidan</size>"
   },
   {
    "id": "qid11383/tans/8",
    "ja": "<x><size 160%>序ノ口</size>",
-   "en": ""
+   "en": "<x><size 130%>Jonokuchi</size>"
   },
   {
    "id": "qid11383/tans/9",
    "ja": "<x><size 160%>錬士</size>",
-   "en": ""
+   "en": "<x><size 130%>Renshi</size>"
   },
   {
    "id": "qid11383/tans/10",
    "ja": "<x><size 160%>教士</size>",
-   "en": ""
+   "en": "<x><size 130%>Kyoshi</size>"
   },
   {
    "id": "qid11383/tans/11",
    "ja": "<x><size 160%>範士</size>",
-   "en": ""
+   "en": "<x><size 130%>Hanshi</size>"
   },
   {
    "id": "qid11383/texp/0",
    "ja": "落語家の位は大きく三つに分かれ、それぞれ真打、二つ目、前座と呼ばれます。\n真打とは、その日の最後の演目に出演してすぐれた芸を演ずる、最上級格の落語家です(上方の落語家には用いません)。\n二つ目は真打の下。前座は最初の位で、寄席で最初に演じたり、楽屋で立ち働いたりします。",
-   "en": ""
+   "en": "Rakugo storytellers have three main ranks: shin'uchi, futatsume, and zenza.\nShin'uchi are top-rank storytellers who perform the last act of the day with great skill (not used in Osaka rakugo).\nFutatsume is below shin'uchi. Zenza is the first rank; they perform first at the yose and work backstage."
   },
   {
    "id": "qid11383/tex1/0",
    "ja": "落語家の位は大きく三つに分かれ、それぞれ真打、二つ目、前座と呼ばれます。",
-   "en": ""
+   "en": "Rakugo has three main ranks: shin'uchi, futatsume, and zenza."
   },
   {
    "id": "qid11383/tqs1/0",
    "ja": "落語家の位にあるのはどれ？",
-   "en": ""
+   "en": "Which are rakugo ranks?"
   },
   {
    "id": "qid11384/data/2",
@@ -1913,7 +1913,7 @@
   {
    "id": "qid11384/tqst/0",
    "ja": "大相撲では、すべての力士が大銀杏を結う。",
-   "en": ""
+   "en": "In sumo, every wrestler wears the oicho-mage topknot."
   },
   {
    "id": "qid11384/tans/0",
@@ -1923,17 +1923,17 @@
   {
    "id": "qid11384/texp/0",
    "ja": "大銀杏とは男性の髪形で、髷の先をイチョウの葉の形に大きく広げた結い方をいいます。\n大相撲で、大銀杏を結うことが許されているのは十両以上の力士です。",
-   "en": ""
+   "en": "The oicho-mage is a men's hairstyle where the end of the topknot spreads wide like a ginkgo leaf.\nIn sumo, only wrestlers of juryo rank and above may wear it."
   },
   {
    "id": "qid11384/tex1/0",
    "ja": "大銀杏を結うことを許されているのは、十両以上の力士です。",
-   "en": ""
+   "en": "Only wrestlers of juryo rank and above may wear the oicho-mage."
   },
   {
    "id": "qid11384/tqs1/0",
    "ja": "大相撲では、すべての力士が大銀杏を結う。",
-   "en": ""
+   "en": "Every sumo wrestler wears the oicho-mage."
   },
   {
    "id": "qid11385/data/2",
@@ -1943,42 +1943,42 @@
   {
    "id": "qid11385/tqst/0",
    "ja": "大相撲で、その日のすべての取組が終わったあとに行われる儀式を「<ex 0>取り式」という。\n<ex 0>に入る武器は何か。",
-   "en": ""
+   "en": "In sumo, the ceremony after the day's last bout is the \"<ex 0>-twirling ceremony.\"\nWhich weapon fills <ex 0>?"
   },
   {
    "id": "qid11385/tans/0",
    "ja": "弓",
-   "en": ""
+   "en": "Bow"
   },
   {
    "id": "qid11385/tans/1",
    "ja": "刀",
-   "en": ""
+   "en": "Sword"
   },
   {
    "id": "qid11385/tans/2",
    "ja": "斧",
-   "en": ""
+   "en": "Axe"
   },
   {
    "id": "qid11385/tans/3",
    "ja": "槍",
-   "en": ""
+   "en": "Spear"
   },
   {
    "id": "qid11385/texp/0",
    "ja": "その日のすべての取組が終わったあとに、弓を持った力士によって行われる儀式を弓取り式といいます。\n結びの一番の勝ち力士に与える弓を、作法を心得たほかの力士が代わりに受け取って、頭上でまわしたり、土俵をはらい清めたり、肩にかついで四股を踏んだりします。",
-   "en": ""
+   "en": "The ceremony after all of the day's bouts, performed by a wrestler with a bow, is the yumitori-shiki (bow-twirling ceremony).\nA wrestler versed in the ritual receives the bow on behalf of the winner of the final bout, twirls it overhead, purifies the ring, and stamps with it on his shoulder."
   },
   {
    "id": "qid11385/tex1/0",
    "ja": "弓取り式は、すべての取組のあと、作法を心得た力士によって行われます。",
-   "en": ""
+   "en": "The bow-twirling ceremony is done after the last bout by a wrestler versed in the ritual."
   },
   {
    "id": "qid11385/tqs1/0",
    "ja": "大相撲で、すべての取組の終了後に行われる儀式は「<ex 0>取り式」。",
-   "en": ""
+   "en": "The ceremony after the last bout is the \"<ex 0>-twirling ceremony.\""
   },
   {
    "id": "qid11386/data/2",
@@ -1988,37 +1988,37 @@
   {
    "id": "qid11386/tqst/0",
    "ja": "相撲の稽古で、「鉄砲」とはどのようなものか。",
-   "en": ""
+   "en": "In sumo training, what is \"teppo\"?"
   },
   {
    "id": "qid11386/tans/0",
    "ja": "手で柱を何度も突く稽古",
-   "en": ""
+   "en": "Thrusting at a pillar with your hands again and again"
   },
   {
    "id": "qid11386/tans/1",
    "ja": "投げられたときに受身をとる稽古",
-   "en": ""
+   "en": "Practicing falls when thrown"
   },
   {
    "id": "qid11386/tans/2",
    "ja": "本場所直前に行う試合形式の稽古",
-   "en": ""
+   "en": "Practice bouts just before a tournament"
   },
   {
    "id": "qid11386/texp/0",
    "ja": "相撲の稽古における鉄砲とは、腰を割り、脇を固めて足を出しながら手で柱を突くことをいいます。\n腕力を鍛えるための基本的な稽古の一つとして、重要視されています。",
-   "en": ""
+   "en": "In sumo training, teppo is thrusting at a pillar with your hands, hips low and elbows in, stepping forward.\nIt's valued as a basic drill for building arm strength."
   },
   {
    "id": "qid11386/tex1/0",
    "ja": "脇を固めて手で柱を突く相撲の稽古を、鉄砲といいます。",
-   "en": ""
+   "en": "Thrusting at a pillar with elbows in is the sumo drill called teppo."
   },
   {
    "id": "qid11386/tqs1/0",
    "ja": "相撲の稽古で「鉄砲」といえば？",
-   "en": ""
+   "en": "What is \"teppo\" in sumo training?"
   },
   {
    "id": "qid11387/data/2",
@@ -2028,42 +2028,42 @@
   {
    "id": "qid11387/tqst/0",
    "ja": "相撲で、立ち合いのときに相手の目の前で手を叩く奇襲戦法を「<ex 0>だまし」という。\n<ex 0>に入る動物を選べ。",
-   "en": ""
+   "en": "In sumo, the surprise tactic of clapping in front of the opponent's face at the charge is the \"<ex 0> fooler.\"\nWhich animal fills <ex 0>?"
   },
   {
    "id": "qid11387/tans/0",
    "ja": "猫",
-   "en": ""
+   "en": "Cat"
   },
   {
    "id": "qid11387/tans/1",
    "ja": "犬",
-   "en": ""
+   "en": "Dog"
   },
   {
    "id": "qid11387/tans/2",
    "ja": "猿",
-   "en": ""
+   "en": "Monkey"
   },
   {
    "id": "qid11387/tans/3",
    "ja": "狐",
-   "en": ""
+   "en": "Fox"
   },
   {
    "id": "qid11387/texp/0",
    "ja": "立ち合いのときに相手の目の前で手を叩き、相手がひるんだすきに有利に組みついたり、技を掛けたりすることを、猫だましといいます。\n相撲における、奇襲戦法の一つです。",
-   "en": ""
+   "en": "Clapping in front of the opponent's face at the charge, then grabbing or attacking while they flinch, is called nekodamashi (cat fooler).\nIt's one of sumo's surprise tactics."
   },
   {
    "id": "qid11387/tex1/0",
    "ja": "猫だましは、立ち合いの際に目の前で手を叩き、相手をひるませる戦法です。",
-   "en": ""
+   "en": "Nekodamashi is a tactic of clapping in front of the opponent's face to make them flinch."
   },
   {
    "id": "qid11387/tqs1/0",
    "ja": "相撲の奇襲戦法は「<ex 0>だまし」。",
-   "en": ""
+   "en": "The sumo surprise tactic is the \"<ex 0> fooler.\""
   },
   {
    "id": "qid11388/data/2",
@@ -2073,7 +2073,7 @@
   {
    "id": "qid11388/tqst/0",
    "ja": "大相撲で69連勝という大記録をもつ力士はだれか。",
-   "en": ""
+   "en": "Which sumo wrestler holds the great record of 69 straight wins?"
   },
   {
    "id": "qid11388/tans/0",
@@ -2088,17 +2088,17 @@
   {
    "id": "qid11388/texp/0",
    "ja": "大相撲史上最高の69連勝の大記録を樹立した力士は、双葉山です。\n昭和時代の力士で、第35代横綱です。\n1932年に入幕。1937年には25歳で横綱となりました。\n1936年から連勝がはじまり、双葉山時代とよばれる一時期を築きました。優勝12回のうち、８回が全勝優勝です。\n1945年に引退し、1957年、日本相撲協会理事長となりました。",
-   "en": ""
+   "en": "The wrestler with the all-time record of 69 straight wins is Futabayama.\nA Showa-era wrestler, he was the 35th yokozuna.\nHe reached the top division in 1932 and became yokozuna at 25 in 1937.\nHis streak began in 1936, launching the \"Futabayama era.\" Of his 12 championships, 8 were perfect records.\nHe retired in 1945 and became chairman of the Japan Sumo Association in 1957."
   },
   {
    "id": "qid11388/tex1/0",
    "ja": "双葉山は、69連勝という大記録を樹立した第35代横綱です。",
-   "en": ""
+   "en": "Futabayama, the 35th yokozuna, set the record of 69 straight wins."
   },
   {
    "id": "qid11388/tqs1/0",
    "ja": "大相撲で69連勝という大記録をもつ力士は？",
-   "en": ""
+   "en": "Who holds the record of 69 straight wins?"
   },
   {
    "id": "qid11389/data/2",
@@ -2108,82 +2108,82 @@
   {
    "id": "qid11389/tqst/0",
    "ja": "次のうち、大相撲で「幕内」とよばれる位を<red>５つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>5</red> ranks in sumo's \"makuuchi\" (top division)."
   },
   {
    "id": "qid11389/tans/0",
    "ja": "<o><size 160%>横綱</size>",
-   "en": ""
+   "en": "<o><size 130%>Yokozuna</size>"
   },
   {
    "id": "qid11389/tans/1",
    "ja": "<o><size 160%>大関</size>",
-   "en": ""
+   "en": "<o><size 130%>Ozeki</size>"
   },
   {
    "id": "qid11389/tans/2",
    "ja": "<o><size 160%>関脇</size>",
-   "en": ""
+   "en": "<o><size 130%>Sekiwake</size>"
   },
   {
    "id": "qid11389/tans/3",
    "ja": "<o><size 160%>小結</size>",
-   "en": ""
+   "en": "<o><size 130%>Komusubi</size>"
   },
   {
    "id": "qid11389/tans/4",
    "ja": "<o><size 160%>前頭</size>",
-   "en": ""
+   "en": "<o><size 130%>Maegashira</size>"
   },
   {
    "id": "qid11389/tans/5",
    "ja": "<x><size 160%>十両</size>",
-   "en": ""
+   "en": "<x><size 130%>Juryo</size>"
   },
   {
    "id": "qid11389/tans/6",
    "ja": "<x><size 160%>幕下</size>",
-   "en": ""
+   "en": "<x><size 130%>Makushita</size>"
   },
   {
    "id": "qid11389/tans/7",
    "ja": "<x><size 160%>三段目</size>",
-   "en": ""
+   "en": "<x><size 130%>Sandanme</size>"
   },
   {
    "id": "qid11389/tans/8",
    "ja": "<x><size 160%>序二段</size>",
-   "en": ""
+   "en": "<x><size 130%>Jonidan</size>"
   },
   {
    "id": "qid11389/tans/9",
    "ja": "<x><size 160%>序ノ口</size>",
-   "en": ""
+   "en": "<x><size 130%>Jonokuchi</size>"
   },
   {
    "id": "qid11389/tans/10",
    "ja": "<x><size 160%>立行司</size>",
-   "en": ""
+   "en": "<x><size 130%>Tate-gyoji</size>"
   },
   {
    "id": "qid11389/tans/11",
    "ja": "<x><size 160%>床山</size>",
-   "en": ""
+   "en": "<x><size 130%>Tokoyama</size>"
   },
   {
    "id": "qid11389/texp/0",
    "ja": "幕内力士とは、大相撲の番付で第１段目に名をしるされる力士のことで、横綱、大関、関脇、小結、前頭をさします。\n江戸時代に、将軍が相撲をみる際、幔幕の内側にひかえることをゆるされた、数人の上位力士をいったことから、そうよばれるようになりました。",
-   "en": ""
+   "en": "Makuuchi wrestlers are those listed on the top tier of the sumo rankings: yokozuna, ozeki, sekiwake, komusubi, and maegashira.\nThe name comes from the Edo period, when a few top wrestlers were allowed to wait inside the curtain (maku) while the shogun watched sumo."
   },
   {
    "id": "qid11389/tex1/0",
    "ja": "幕内力士とは、横綱、大関、関脇、小結、前頭をさします。",
-   "en": ""
+   "en": "Makuuchi means yokozuna, ozeki, sekiwake, komusubi, and maegashira."
   },
   {
    "id": "qid11389/tqs1/0",
    "ja": "大相撲で「幕内」とよばれるのはどれ？",
-   "en": ""
+   "en": "Which are sumo's \"makuuchi\" ranks?"
   },
   {
    "id": "qid11391/data/2",
@@ -2193,42 +2193,42 @@
   {
    "id": "qid11391/tqst/0",
    "ja": "気軽に更新できることから、多くの利用者を生んでいる、日記形式のホームページを何というか。",
-   "en": ""
+   "en": "What's the diary-style website, popular because it's easy to update?"
   },
   {
    "id": "qid11391/tans/0",
    "ja": "ウェブログ",
-   "en": ""
+   "en": "Weblog"
   },
   {
    "id": "qid11391/tans/1",
    "ja": "イントラネット",
-   "en": ""
+   "en": "Intranet"
   },
   {
    "id": "qid11391/tans/2",
    "ja": "アーカイブ",
-   "en": ""
+   "en": "Archive"
   },
   {
    "id": "qid11391/tans/3",
    "ja": "ホットスポット",
-   "en": ""
+   "en": "Hotspot"
   },
   {
    "id": "qid11391/texp/0",
    "ja": "ウェブログとは、継続して更新することができる日記形式のホームページのことです。略してブログともよばれ、主に個人の情報発信の場となっています。\n大手のプロバイダーなどがおこなっているブログの登録、作成サービスを利用すれば、専門的な知識がなくてもかんたんに作成、更新ができます。\n特徴として、ブログ内の記事に対して読者がコメントするしくみや、関心のあるテーマをあつかったブログと自分のブログをむすぶトラックバック機能などがあります。\nこれらの機能をつかうことで、利用者間の意見交換や議論が可能になり、より多くの人と交流を深められます。\n現在、日本でも急速に広まっており、小・中学校で児童や生徒が運用・更新するブログを設置するところもふえています。\nまた、ブログから得た情報を販売促進に活用したり、人気ブログの内容を書籍化するなど、ビジネスでの活用もはじまっています。",
-   "en": ""
+   "en": "A weblog is a diary-style website you can keep updating. Called a blog for short, it's mainly a place for individuals to share information.\nUsing blog services from big providers, anyone can create and update one easily without special knowledge.\nFeatures include readers commenting on posts and trackbacks linking your blog to others on related topics.\nThese let users exchange views and discuss, connecting with more people.\nBlogs are spreading fast in Japan, and more elementary and junior high schools have blogs run by students.\nBusinesses have also started using them, such as using blog information for sales promotion or turning popular blogs into books."
   },
   {
    "id": "qid11391/tex1/0",
    "ja": "ウェブログは略して「ブログ」とよばれ、個人の情報発信の場となっています。",
-   "en": ""
+   "en": "A weblog, or \"blog,\" is a place for individuals to share information."
   },
   {
    "id": "qid11391/tqs1/0",
    "ja": "日記形式のホームページの正式名称は？",
-   "en": ""
+   "en": "What's the formal name for a diary-style website?"
   },
   {
    "id": "qid11392/data/2",
@@ -2238,37 +2238,37 @@
   {
    "id": "qid11392/tqst/0",
    "ja": "インターネット上において、多くの利用者がいる「SNS」とは何か。",
-   "en": ""
+   "en": "What is an \"SNS,\" used by many people on the Internet?"
   },
   {
    "id": "qid11392/tans/0",
    "ja": "インターネット上で知人をつくることをサポートするサービス",
-   "en": ""
+   "en": "A service that helps you make acquaintances online"
   },
   {
    "id": "qid11392/tans/1",
    "ja": "動画や画像などを、インターネット上で配信するサービス",
-   "en": ""
+   "en": "A service that streams videos and images online"
   },
   {
    "id": "qid11392/tans/2",
    "ja": "世界各国のあらゆるデータを集めたデータベースを公開するサービス",
-   "en": ""
+   "en": "A service publishing a database of data from every country"
   },
   {
    "id": "qid11392/texp/0",
    "ja": "SNSとはsocial networking serviceの略で、主にインターネット上で知人を増やし、ネットワークを広げることをサポートするサービスのことです。\n友人同士の情報交換や、「友人の友人」へのアクセスなどが可能で、ビジネスや趣味の人脈づくりに利用されています。",
-   "en": ""
+   "en": "SNS stands for social networking service, mainly a service that helps you make acquaintances and widen your network online.\nYou can exchange information with friends or reach \"friends of friends,\" and it's used to build business and hobby connections."
   },
   {
    "id": "qid11392/tex1/0",
    "ja": "SNSとは、social networking serviceの略です。",
-   "en": ""
+   "en": "SNS stands for social networking service."
   },
   {
    "id": "qid11392/tqs1/0",
    "ja": "インターネット上における「SNS」とは？",
-   "en": ""
+   "en": "What's an \"SNS\" on the Internet?"
   },
   {
    "id": "qid11394/data/2",
@@ -2278,7 +2278,7 @@
   {
    "id": "qid11394/tqst/0",
    "ja": "インターネット上で用いる、自分のニックネームを何というか。",
-   "en": ""
+   "en": "What's the nickname you use on the Internet called?"
   },
   {
    "id": "qid11394/tans/0",
@@ -2298,17 +2298,17 @@
   {
    "id": "qid11394/texp/0",
    "ja": "インターネットなどで用いる、本名以外の名前のことを、ハンドルネームといいます。\nハンドルには、「通称」「あだ名」などの意味があります。",
-   "en": ""
+   "en": "A name other than your real name used online is called a handle name.\n\"Handle\" means a popular name or nickname."
   },
   {
    "id": "qid11394/tex1/0",
    "ja": "ハンドルには、「通称」「あだ名」などの意味があります。",
-   "en": ""
+   "en": "\"Handle\" means a popular name or nickname."
   },
   {
    "id": "qid11394/tqs1/0",
    "ja": "ネット上の自分のニックネームは？",
-   "en": ""
+   "en": "What's your online nickname called?"
   },
   {
    "id": "qid11395/data/2",
@@ -2318,7 +2318,7 @@
   {
    "id": "qid11395/tqst/0",
    "ja": "携帯電話からパソコンにメールを送る場合などに特定の文字が化けてしまって読めないのは、その文字が「機種依存文字」だからである。",
-   "en": ""
+   "en": "When mail from a cell phone to a PC shows garbled characters, it's because they are \"platform-dependent characters.\""
   },
   {
    "id": "qid11395/tans/0",
@@ -2328,17 +2328,17 @@
   {
    "id": "qid11395/texp/0",
    "ja": "機種依存文字とは、コンピューターや携帯電話などにおいて、特定メーカーの機種や特定の基本ソフト(OS)でしか読むことのできない特殊な文字のことです。\n文字種と符号の組み合わせが異なるため、データ交換などの際に、文字化けが発生する可能性があります。\n携帯電話から送ったメールの「絵文字」が、パソコンでは化けてしまうのは、その絵文字が機種依存文字だからです。",
-   "en": ""
+   "en": "Platform-dependent characters are special characters that only certain makers' devices or certain operating systems can read, on computers, cell phones, and so on.\nBecause character sets and codes differ, they can turn into garbage when data is exchanged.\nEmoji in mail sent from a cell phone get garbled on a PC because they're platform-dependent characters."
   },
   {
    "id": "qid11395/tex1/0",
    "ja": "機種依存文字は、特定の基本ソフトなどでしか読めない特殊な文字のことです。",
-   "en": ""
+   "en": "Platform-dependent characters can only be read on certain systems."
   },
   {
    "id": "qid11395/tqs1/0",
    "ja": "携帯電話からパソコンにメールを送る場合などに特定の文字が化けてしまって読めないのは、その文字が「機種依存文字」だからである。",
-   "en": ""
+   "en": "Garbled characters in phone-to-PC mail are \"platform-dependent characters.\""
   },
   {
    "id": "qid11396/data/2",
@@ -2348,7 +2348,7 @@
   {
    "id": "qid11396/tqst/0",
    "ja": "国の代表者が署名した条約を、議会が承認し、国家が条約の当事国となる最終的な意思をしめす行為のことを「批准」という。",
-   "en": ""
+   "en": "When the legislature approves a treaty signed by a country's representative, showing the nation's final will to become a party, it's called \"ratification.\""
   },
   {
    "id": "qid11396/tans/0",
@@ -2358,17 +2358,17 @@
   {
    "id": "qid11396/texp/0",
    "ja": "批准とは、国の代表者が署名した条約を、議会が承認し、国家が条約に同意したことをしめす行為のことです。\n条約は、基本的に国内法に優先するので、国内法に矛盾する点があれば、批准のときにその改正をおこなわなければなりません。",
-   "en": ""
+   "en": "Ratification is when the legislature approves a treaty signed by the country's representative, showing the nation agrees to it.\nTreaties generally take priority over domestic law, so any conflicting domestic laws must be revised at ratification."
   },
   {
    "id": "qid11396/tex1/0",
    "ja": "条約は、基本的に国内法に優先するので、国内法に矛盾する点があれば、批准のときにその改正をおこなわなければなりません。",
-   "en": ""
+   "en": "Treaties generally take priority over domestic law, so conflicting laws must be revised at ratification."
   },
   {
    "id": "qid11396/tqs1/0",
    "ja": "国の代表者が署名した条約を、議会が承認し、国家が条約の当事国となる最終的な意思をしめす行為のことを「批准」という。",
-   "en": ""
+   "en": "Approving a signed treaty to become a party is \"ratification.\""
   },
   {
    "id": "qid11397/data/2",
@@ -2378,42 +2378,42 @@
   {
    "id": "qid11397/tqst/0",
    "ja": "次のうち、水鳥の生息地を守るための国際条約はどれか。",
-   "en": ""
+   "en": "Which international treaty protects waterbird habitats?"
   },
   {
    "id": "qid11397/tans/0",
    "ja": "ラムサール条約",
-   "en": ""
+   "en": "Ramsar Convention"
   },
   {
    "id": "qid11397/tans/1",
    "ja": "ジュネーブ条約",
-   "en": ""
+   "en": "Geneva Conventions"
   },
   {
    "id": "qid11397/tans/2",
    "ja": "バーゼル条約",
-   "en": ""
+   "en": "Basel Convention"
   },
   {
    "id": "qid11397/tans/3",
    "ja": "ウィーン条約",
-   "en": ""
+   "en": "Vienna Convention"
   },
   {
    "id": "qid11397/texp/0",
    "ja": "水鳥の生息地を汚染や乾燥、破壊から守るための国際条約を、ラムサール条約といいます。\n正式名は「特に水鳥の生息地として国際的に重要な湿地に関する条約」です。\n1971年にイランのラムサールで採択されたことから、ラムサール条約とよばれています。\n日本は1980年(昭和55年)に加盟。現在では、水鳥の生息地にかぎらず、広い意味での湿地が保全の対象になっています。\n日本では、タンチョウの生息地として知られる釧路湿原が第１号の登録指定地とされ、その後、琵琶湖、東京湾の谷津干潟などが指定されました。\nこれほど湿地が重要視されているのは、水鳥にとってたいせつな生息地であるばかりでなく、陸域と水域がつながっている場所であるために、実にさまざまな動植物が生息しているからです。\nまた、生息地は複数の国にまたがっている場合が多いため、各国間の協力がとくに必要とされています。",
-   "en": ""
+   "en": "The international treaty protecting waterbird habitats from pollution, drying, and destruction is the Ramsar Convention.\nIts formal name is the \"Convention on Wetlands of International Importance especially as Waterfowl Habitat.\"\nIt's named after Ramsar, Iran, where it was adopted in 1971.\nJapan joined in 1980. Now wetlands in a broad sense, not only waterbird habitats, are protected.\nIn Japan, the Kushiro Marsh, known for red-crowned cranes, was the first site listed, followed by Lake Biwa and Yatsu Tidal Flat on Tokyo Bay.\nWetlands are valued not only as vital waterbird habitat but because, where land and water meet, a great variety of plants and animals live.\nAnd since habitats often span several countries, international cooperation is especially needed."
   },
   {
    "id": "qid11397/tex1/0",
    "ja": "ラムサール条約には日本も加盟しており、釧路湿原などが指定されています。",
-   "en": ""
+   "en": "Japan is a member of the Ramsar Convention, with sites like the Kushiro Marsh."
   },
   {
    "id": "qid11397/tqs1/0",
    "ja": "水鳥の生息地を守る国際条約は？",
-   "en": ""
+   "en": "Which treaty protects waterbird habitats?"
   },
   {
    "id": "qid11398/data/2",
@@ -2423,22 +2423,22 @@
   {
    "id": "qid11398/tqst/0",
    "ja": "国際条約「CTBT」とは、何に関する条約か。",
-   "en": ""
+   "en": "What is the international treaty \"CTBT\" about?"
   },
   {
    "id": "qid11398/tans/0",
    "ja": "核実験",
-   "en": ""
+   "en": "Nuclear tests"
   },
   {
    "id": "qid11398/tans/1",
    "ja": "産業廃棄物",
-   "en": ""
+   "en": "Industrial waste"
   },
   {
    "id": "qid11398/tans/2",
    "ja": "基本的人権",
-   "en": ""
+   "en": "Basic human rights"
   },
   {
    "id": "qid11398/tans/3",
@@ -2448,17 +2448,17 @@
   {
    "id": "qid11398/texp/0",
    "ja": "CTBTとは地下核実験をふくむあらゆる核実験を禁止する条約「包括的核実験禁止条約」の略称です。\n1963年にアメリカ、イギリス、ソビエト連邦(ソ連)の合意で成立し、各国が参加した部分的核実験禁止条約は、その後アメリカとソ連が約2000回にもおよぶ地下核実験をおこなったため無意味になってしまいました。\nそこでこの条約が、1996年の国連総会で採択され、アメリカ、イギリス、フランス、ソ連をひきついだロシア、中国の核保有５大国をはじめ各国が調印しました。\nしかし、条約は先に核開発をした核保有大国の利益を守るものだとして、署名を拒否したインドとパキスタンは、1998年、あいついで地下核実験をおこないました。\n日本はこの条約を批准していますが、条約発効に必要な条件のうち、インド、パキスタンが未署名、アメリカ、中国が未批准であるなどの問題があり、条約の発効のめどはたっていません。",
-   "en": ""
+   "en": "CTBT stands for the Comprehensive Nuclear-Test-Ban Treaty, which bans all nuclear tests, including underground ones.\nThe Partial Test Ban Treaty, agreed by the U.S., UK, and USSR in 1963 and joined by many countries, became meaningless after the U.S. and USSR carried out about 2,000 underground tests.\nSo this treaty was adopted at the UN General Assembly in 1996 and signed by many countries, including the five nuclear powers: the U.S., UK, France, Russia (succeeding the USSR), and China.\nBut India and Pakistan refused to sign, saying it protected the powers that developed nuclear arms first, and both carried out underground tests in 1998.\nJapan has ratified it, but with India and Pakistan unsigned and the U.S. and China not ratifying, among other issues, there's no prospect of it taking effect."
   },
   {
    "id": "qid11398/tex1/0",
    "ja": "核実験を禁止する条約「包括的核実験禁止条約」の略称を、CTBTといいます。",
-   "en": ""
+   "en": "CTBT stands for the Comprehensive Nuclear-Test-Ban Treaty."
   },
   {
    "id": "qid11398/tqs1/0",
    "ja": "「CTBT」とは、何に関する条約？",
-   "en": ""
+   "en": "What is the \"CTBT\" about?"
   },
   {
    "id": "qid11399/data/2",
@@ -2468,42 +2468,42 @@
   {
    "id": "qid11399/tqst/0",
    "ja": "1972年９月に「日中共同声明」に調印した、当時の日本の首相はだれか。",
-   "en": ""
+   "en": "Which Japanese prime minister signed the \"Japan-China Joint Communique\" in September 1972?"
   },
   {
    "id": "qid11399/tans/0",
    "ja": "田中角栄",
-   "en": ""
+   "en": "Kakuei Tanaka"
   },
   {
    "id": "qid11399/tans/1",
    "ja": "佐藤栄作",
-   "en": ""
+   "en": "Eisaku Sato"
   },
   {
    "id": "qid11399/tans/2",
    "ja": "三木武夫",
-   "en": ""
+   "en": "Takeo Miki"
   },
   {
    "id": "qid11399/tans/3",
    "ja": "池田勇人",
-   "en": ""
+   "en": "Hayato Ikeda"
   },
   {
    "id": "qid11399/texp/0",
    "ja": "1972年９月に日中共同声明に調印した、当時の日本の首相は田中角栄です。\n日中共同声明は、日本が戦争によって中国国民に重大な被害をあたえたことをあやまり、深く反省し、今後友好関係を樹立することをうたったものです。\nこのほか、日本は中華人民共和国が中国の唯一の合法政府であることをみとめ、台湾が不可分の領土であることを尊重するとしました。\nこの声明により、日中間の戦争状態が終わり、ようやく国交が回復されることになったのです。",
-   "en": ""
+   "en": "The prime minister who signed the Japan-China Joint Communique in September 1972 was Kakuei Tanaka.\nIn it, Japan apologized and deeply reflected on the grave harm the war caused the Chinese people, and both pledged to build friendly relations.\nJapan also recognized the People's Republic of China as China's sole legal government and said it respected that Taiwan is an inalienable part of its territory.\nWith this, the state of war between Japan and China ended and diplomatic relations were finally restored."
   },
   {
    "id": "qid11399/tex1/0",
    "ja": "日中共同声明は、日本と中国が友好関係を樹立することをうたったものです。",
-   "en": ""
+   "en": "The Japan-China Joint Communique pledged friendly relations between the two countries."
   },
   {
    "id": "qid11399/tqs1/0",
    "ja": "「日中共同声明」に調印した、日本の首相は？",
-   "en": ""
+   "en": "Which prime minister signed the \"Japan-China Joint Communique\"?"
   },
   {
    "id": "qid11400/data/2",
@@ -2513,7 +2513,7 @@
   {
    "id": "qid11400/tqst/0",
    "ja": "1948年の国連総会で採択された「世界平和は人権が尊重される世界を築く中でこそ守られる」という原則をはじめて国際的に確認した宣言を何というか。",
-   "en": ""
+   "en": "What declaration, adopted at the 1948 UN General Assembly, first confirmed internationally that world peace is kept by building a world that respects human rights?"
   },
   {
    "id": "qid11400/tans/0",
@@ -2528,17 +2528,17 @@
   {
    "id": "qid11400/texp/0",
    "ja": "地球上のすべての人間に保障されるべき自由と権利を具体的に規定したこの宣言は、世界人権宣言といいます。\n世界平和は人権が尊重される世界を築く中でこそ守られる、という原則をはじめて国際的に確認した宣言で、第２次世界大戦後、発足して間もない1948年の国連総会で採択されました。\nこの宣言には法的な強制力がないので、その後国際連合は国際人権規約、人種差別撤廃条約など人権関係の条約を数多く採択し、各国の参加と国内法の整備をうながしています。",
-   "en": ""
+   "en": "This declaration, which spells out the freedoms and rights every person on earth should have, is the Universal Declaration of Human Rights.\nIt was the first to confirm internationally that world peace is kept by building a world that respects human rights, adopted at the 1948 General Assembly soon after the UN was founded after World War II.\nIt isn't legally binding, so the UN later adopted many human rights treaties, like the International Covenants on Human Rights and the Convention on the Elimination of Racial Discrimination, urging countries to join and update their laws."
   },
   {
    "id": "qid11400/tex1/0",
    "ja": "世界人権宣言は、すべての人間に保障されるべき自由と権利を規定しました。",
-   "en": ""
+   "en": "The Universal Declaration of Human Rights set out the freedoms and rights every person should have."
   },
   {
    "id": "qid11400/tqs1/0",
    "ja": "1948年の国連総会で採択された宣言は？",
-   "en": ""
+   "en": "What declaration was adopted at the 1948 UN General Assembly?"
   },
   {
    "id": "qid11401/data/2",
@@ -2548,82 +2548,82 @@
   {
    "id": "qid11401/tqst/0",
    "ja": "次の日本の史跡、地域のうち、世界遺産として登録されているものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Which <red>3</red> Japanese sites are registered as World Heritage?"
   },
   {
    "id": "qid11401/tans/0",
    "ja": "<o><size 160%>姫路城</size>",
-   "en": ""
+   "en": "<o><size 120%>Himeji Castle</size>"
   },
   {
    "id": "qid11401/tans/1",
    "ja": "<o><size 120%>原爆ドーム</size>",
-   "en": ""
+   "en": "<o><size 110%>A-Bomb Dome</size>"
   },
   {
    "id": "qid11401/tans/2",
    "ja": "<o><size 160%>屋久島</size>",
-   "en": ""
+   "en": "<o><size 120%>Yakushima</size>"
   },
   {
    "id": "qid11401/tans/3",
    "ja": "<x><size 120%>京都タワー</size>",
-   "en": ""
+   "en": "<x><size 110%>Kyoto Tower</size>"
   },
   {
    "id": "qid11401/tans/4",
    "ja": "<x><size 140%>播磨屋橋</size>",
-   "en": ""
+   "en": "<x><size 110%>Harimaya Bridge</size>"
   },
   {
    "id": "qid11401/tans/5",
    "ja": "<x><size 120%>札幌時計台</size>",
-   "en": ""
+   "en": "<x><size 100%>Sapporo Clock Tower</size>"
   },
   {
    "id": "qid11401/tans/6",
    "ja": "<x><size 160%>富士山</size>",
-   "en": ""
+   "en": "<x><size 120%>Mt. Fuji</size>"
   },
   {
    "id": "qid11401/tans/7",
    "ja": "<x><size 160%>東京駅</size>",
-   "en": ""
+   "en": "<x><size 110%>Tokyo Station</size>"
   },
   {
    "id": "qid11401/tans/8",
    "ja": "<x><size 160%>錦帯橋</size>",
-   "en": ""
+   "en": "<x><size 110%>Kintai Bridge</size>"
   },
   {
    "id": "qid11401/tans/9",
    "ja": "<x><size 160%>礼文島</size>",
-   "en": ""
+   "en": "<x><size 120%>Rebun Island</size>"
   },
   {
    "id": "qid11401/tans/10",
    "ja": "<x><size 160%>青葉城</size>",
-   "en": ""
+   "en": "<x><size 110%>Aoba Castle</size>"
   },
   {
    "id": "qid11401/tans/11",
    "ja": "<x><size 160%>馬籠</size>",
-   "en": ""
+   "en": "<x><size 120%>Magome</size>"
   },
   {
    "id": "qid11401/texp/0",
    "ja": "世界遺産は、1972年の第17回UNESCO(国連教育科学文化機関)総会で採択された世界遺産条約にもとづいて登録された文化、自然、複合遺産です。人類の文化や地球の自然を「たいせつな宝物」として守り、未来へひきついでいく試みの１つです。\nこの条約は184か国が加盟する国際保護条約で、国や民族をこえた人類共通の財産として、多種多様な自国の文化や自然を世界遺産に登録しています。\n<img 1L>日本は1992年(平成４年)に加盟。日本の世界遺産の数は、姫路城や屋久島、原爆ドーム、そして2007年に登録された石見銀山を加え、文化遺産が11、自然遺産が３あります。",
-   "en": ""
+   "en": "World Heritage Sites are cultural, natural, and mixed sites listed under the World Heritage Convention adopted at UNESCO's 17th General Conference in 1972. It's an effort to protect human culture and the earth's nature as precious treasures and pass them on.\nThe convention has 184 member countries, which list their diverse culture and nature as heritage shared by all humanity beyond nations and peoples.\n<img 1L>Japan joined in 1992. Including Himeji Castle, Yakushima, the A-Bomb Dome, and the Iwami Ginzan Silver Mine listed in 2007, Japan has 11 cultural and 3 natural sites."
   },
   {
    "id": "qid11401/tex1/0",
    "ja": "日本の世界遺産の数は、文化遺産が11、自然遺産が３あります。",
-   "en": ""
+   "en": "Japan has 11 cultural and 3 natural World Heritage Sites."
   },
   {
    "id": "qid11401/tqs1/0",
    "ja": "世界遺産として登録されているのはどれ？",
-   "en": ""
+   "en": "Which are World Heritage Sites?"
   },
   {
    "id": "qid11407/data/2",
@@ -2633,82 +2633,82 @@
   {
    "id": "qid11407/tqst/0",
    "ja": "次のうち、平安時代の６人の歌人「六歌仙」にふくまれる人物を<red>３人</red>えらべ。",
-   "en": ""
+   "en": "Which <red>3</red> are among the \"Six Poetic Immortals\" of the Heian period?"
   },
   {
    "id": "qid11407/tans/0",
    "ja": "<o><size 140%>在原業平</size>",
-   "en": ""
+   "en": "<o><size 110%>Ariwara no Narihira</size>"
   },
   {
    "id": "qid11407/tans/1",
    "ja": "<o><size 140%>大伴黒主</size>",
-   "en": ""
+   "en": "<o><size 110%>Otomo no Kuronushi</size>"
   },
   {
    "id": "qid11407/tans/2",
    "ja": "<o><size 140%>小野小町</size>",
-   "en": ""
+   "en": "<o><size 110%>Ono no Komachi</size>"
   },
   {
    "id": "qid11407/tans/3",
    "ja": "<x><size 140%>和泉式部</size>",
-   "en": ""
+   "en": "<x><size 110%>Izumi Shikibu</size>"
   },
   {
    "id": "qid11407/tans/4",
    "ja": "<x><size 140%>醍醐天皇</size>",
-   "en": ""
+   "en": "<x><size 110%>Emperor Daigo</size>"
   },
   {
    "id": "qid11407/tans/5",
    "ja": "<x><size 140%>大伴家持</size>",
-   "en": ""
+   "en": "<x><size 110%>Otomo no Yakamochi</size>"
   },
   {
    "id": "qid11407/tans/6",
    "ja": "<x><size 160%>西行</size>",
-   "en": ""
+   "en": "<x><size 120%>Saigyo</size>"
   },
   {
    "id": "qid11407/tans/7",
    "ja": "<x><size 140%>山上憶良</size>",
-   "en": ""
+   "en": "<x><size 110%>Yamanoue no Okura</size>"
   },
   {
    "id": "qid11407/tans/8",
    "ja": "<x><size 120%>後白河法皇</size>",
-   "en": ""
+   "en": "<x><size 100%>Retired Emperor Go-Shirakawa</size>"
   },
   {
    "id": "qid11407/tans/9",
    "ja": "<x><size 140%>松尾芭蕉</size>",
-   "en": ""
+   "en": "<x><size 110%>Matsuo Basho</size>"
   },
   {
    "id": "qid11407/tans/10",
    "ja": "<x><size 140%>与謝蕪村</size>",
-   "en": ""
+   "en": "<x><size 110%>Yosa Buson</size>"
   },
   {
    "id": "qid11407/tans/11",
    "ja": "<x><size 140%>小林一茶</size>",
-   "en": ""
+   "en": "<x><size 110%>Kobayashi Issa</size>"
   },
   {
    "id": "qid11407/texp/0",
    "ja": "六歌仙とは、平安時代前期の６人の歌人で、在原業平、遍照、大伴黒主、文屋康秀、喜撰、小野小町をさします。\n<img 1L>『古今和歌集』の序文に紀貫之が「近き世にその名聞えたる人」としてあげました。",
-   "en": ""
+   "en": "The Six Poetic Immortals are six poets of the early Heian period: Ariwara no Narihira, Henjo, Otomo no Kuronushi, Fun'ya no Yasuhide, Kisen, and Ono no Komachi.\n<img 1L>Ki no Tsurayuki named them in the preface to the \"Kokin Wakashu\" as \"people famous in recent times.\""
   },
   {
    "id": "qid11407/tex1/0",
    "ja": "六歌仙とは、紀貫之が「近き世にその名聞えたる人」としてあげた６人をさします。",
-   "en": ""
+   "en": "The Six Poetic Immortals are the six Ki no Tsurayuki named as \"famous in recent times.\""
   },
   {
    "id": "qid11407/tqs1/0",
    "ja": "「六歌仙」にふくまれる歌人は？",
-   "en": ""
+   "en": "Who are among the \"Six Poetic Immortals\"?"
   },
   {
    "id": "qid11413/data/2",
@@ -2718,82 +2718,82 @@
   {
    "id": "qid11413/tqst/0",
    "ja": "次のうち、これまで開発されたスペースシャトルの名前として、実際につかわれたものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Which <red>3</red> were actual names of space shuttles?"
   },
   {
    "id": "qid11413/tans/0",
    "ja": "<o>アトランティス",
-   "en": ""
+   "en": "<o>Atlantis"
   },
   {
    "id": "qid11413/tans/1",
    "ja": "<o>ディスカバリー",
-   "en": ""
+   "en": "<o>Discovery"
   },
   {
    "id": "qid11413/tans/2",
    "ja": "<o>エンデバー",
-   "en": ""
+   "en": "<o>Endeavour"
   },
   {
    "id": "qid11413/tans/3",
    "ja": "<x>アイオワ",
-   "en": ""
+   "en": "<x>Iowa"
   },
   {
    "id": "qid11413/tans/4",
    "ja": "<x>モンタナ",
-   "en": ""
+   "en": "<x>Montana"
   },
   {
    "id": "qid11413/tans/5",
    "ja": "<x>キティホーク",
-   "en": ""
+   "en": "<x>Kitty Hawk"
   },
   {
    "id": "qid11413/tans/6",
    "ja": "<x>ブルックリン",
-   "en": ""
+   "en": "<x>Brooklyn"
   },
   {
    "id": "qid11413/tans/7",
    "ja": "<x>マンハッタン",
-   "en": ""
+   "en": "<x>Manhattan"
   },
   {
    "id": "qid11413/tans/8",
    "ja": "<x>メンフィス",
-   "en": ""
+   "en": "<x>Memphis"
   },
   {
    "id": "qid11413/tans/9",
    "ja": "<x>ハリウッド",
-   "en": ""
+   "en": "<x>Hollywood"
   },
   {
    "id": "qid11413/tans/10",
    "ja": "<x>リバティー",
-   "en": ""
+   "en": "<x>Liberty"
   },
   {
    "id": "qid11413/tans/11",
    "ja": "<x>ラスベガス",
-   "en": ""
+   "en": "<x>Las Vegas"
   },
   {
    "id": "qid11413/texp/0",
    "ja": "スペースシャトルとは、アメリカで開発された宇宙往還型有人宇宙船です。\n従来のロケットとはちがい、人工衛星の放出や回収、天文観測、無重量状態でのさまざまな実験など多目的に利用され、地上と宇宙のあいだを何度も運航し、宇宙開発のコスト低減をめざしたのが特徴です。\n1981年４月12日にコロンビア号が初飛行に成功。1986年、チャレンジャー号の爆発事故で計画が見直されたものの、1988年に再開されました。\nその後、ディスカバリー、アトランティス、エンデバー、コロンビアと計４機のオービタ(軌道船)が活動していました。\nそして、2003年２月のコロンビア号の事故により、ふたたび中断されていましたが、2005年７月にディスカバリー号が打ち上げられ、日本人宇宙飛行士の野口聡一が搭乗しました。",
-   "en": ""
+   "en": "The space shuttle is a reusable crewed spacecraft developed in the U.S.\nUnlike earlier rockets, it served many purposes, like launching and retrieving satellites, astronomy, and experiments in weightlessness, flying between earth and space again and again to cut costs.\nColumbia first flew successfully on April 12, 1981. After the Challenger explosion in 1986 the program was reviewed, then resumed in 1988.\nAfter that, four orbiters flew: Discovery, Atlantis, Endeavour, and Columbia.\nFlights stopped again after the Columbia accident in February 2003, but Discovery launched in July 2005 with Japanese astronaut Soichi Noguchi aboard."
   },
   {
    "id": "qid11413/tex1/0",
    "ja": "スペースシャトルとは、アメリカで開発された宇宙往還型有人宇宙船です。",
-   "en": ""
+   "en": "The space shuttle is a reusable crewed spacecraft developed in the U.S."
   },
   {
    "id": "qid11413/tqs1/0",
    "ja": "スペースシャトルの名前としてつかわれたのはどれ？",
-   "en": ""
+   "en": "Which were space shuttle names?"
   },
   {
    "id": "qid11414/data/2",
@@ -2803,7 +2803,7 @@
   {
    "id": "qid11414/tqst/0",
    "ja": "企業の経営維持に必要な費用を「イニシャルコスト」という。",
-   "en": ""
+   "en": "The cost a company needs to keep operating is called \"initial cost.\""
   },
   {
    "id": "qid11414/tans/0",
@@ -2813,17 +2813,17 @@
   {
    "id": "qid11414/texp/0",
    "ja": "企業が経営を維持していくのに必要な費用、いわゆる運転資金のことをランニングコストといいます。\nイニシャルコストとは、技術開発費や機械・設備の購入費・据えつけ費など、製品開発から製造開始までにかかる、いわゆる初期費用のことをいいます。",
-   "en": ""
+   "en": "The cost a company needs to keep running, its operating funds, is called running cost.\nInitial cost is the up-front cost from product development to the start of production, like R&D and buying and installing machinery and equipment."
   },
   {
    "id": "qid11414/tex1/0",
    "ja": "企業の経営維持に必要な費用を「ランニングコスト」といいます。",
-   "en": ""
+   "en": "The cost to keep a company operating is \"running cost.\""
   },
   {
    "id": "qid11414/tqs1/0",
    "ja": "企業の経営維持に必要な費用を「イニシャルコスト」という。",
-   "en": ""
+   "en": "The cost to keep a company operating is \"initial cost.\""
   },
   {
    "id": "qid11415/data/2",
@@ -2833,42 +2833,42 @@
   {
    "id": "qid11415/tqst/0",
    "ja": "トヨタ自動車がおこなっていることで知られる、部品在庫量をへらす生産方法を何方式というか。",
-   "en": ""
+   "en": "What's the production method known from Toyota that cuts parts inventory?"
   },
   {
    "id": "qid11415/tans/0",
    "ja": "かんばん方式",
-   "en": ""
+   "en": "Kanban system"
   },
   {
    "id": "qid11415/tans/1",
    "ja": "分離分割方式",
-   "en": ""
+   "en": "Split-division system"
   },
   {
    "id": "qid11415/tans/2",
    "ja": "コスタリカ方式",
-   "en": ""
+   "en": "Costa Rica system"
   },
   {
    "id": "qid11415/tans/3",
    "ja": "ドント方式",
-   "en": ""
+   "en": "D'Hondt method"
   },
   {
    "id": "qid11415/texp/0",
    "ja": "トヨタ自動車がおこなっていることで知られる、手持ちの部品在庫量をへらす生産方法をかんばん方式といいます。\n英語でジャスト・イン・タイム(適時・適量)という呼び名ができるほど、外国からも注目されました。\n自動車メーカーは、下請け部品メーカーにつくらせている何千という部品を組み立てて、自動車を生産しています。\nトヨタ自動車は、これらの部品を工場内に大量に保管しておくことをやめて、部品メーカーにそのつど必要なだけを納品させ、在庫を管理する倉庫や人手にかかる費用をへらしました。\nこの連絡につかわれる作業指図票の名が「かんばん」であったことからこうよばれています。",
-   "en": ""
+   "en": "The production method known from Toyota that cuts parts inventory is the kanban system.\nIt drew so much attention abroad that it got the English name \"just-in-time.\"\nCarmakers build cars by assembling thousands of parts made by subcontractors.\nToyota stopped storing large amounts of parts in its plants and had suppliers deliver only what was needed each time, cutting the cost of warehouses and workers to manage stock.\nIt's named after the \"kanban,\" the work order slips used to communicate."
   },
   {
    "id": "qid11415/tex1/0",
    "ja": "英語でジャスト・イン・タイム(適時・適量)という呼び名ができるほど、外国からも注目されました。",
-   "en": ""
+   "en": "It drew so much attention abroad that it got the English name \"just-in-time.\""
   },
   {
    "id": "qid11415/tqs1/0",
    "ja": "部品在庫量をへらす生産方法は？",
-   "en": ""
+   "en": "What production method cuts parts inventory?"
   },
   {
    "id": "qid11416/data/2",
@@ -2878,37 +2878,37 @@
   {
    "id": "qid11416/tqst/0",
    "ja": "2005年(平成17年)６月に制定された「会社法」の説明として、<red>正しくない</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>not true</red> about the \"Companies Act\" enacted in June 2005?"
   },
   {
    "id": "qid11416/tans/0",
    "ja": "最低資本金が5000万円に引き上げられた",
-   "en": ""
+   "en": "Minimum capital was raised to 50 million yen."
   },
   {
    "id": "qid11416/tans/1",
    "ja": "株式会社と有限会社の統合が行われた",
-   "en": ""
+   "en": "Joint-stock and limited companies were merged."
   },
   {
    "id": "qid11416/tans/2",
    "ja": "組織再編に関する規制緩和が行われた",
-   "en": ""
+   "en": "Rules on reorganization were relaxed."
   },
   {
    "id": "qid11416/texp/0",
    "ja": "会社法とは、会社の設立・組織・運営・管理などについて規定する、会社に関する基本法です。\n2005年(平成17年)の商法改正に伴い、旧商法第二編「会社」及びその関係法律が一つの法典に編成されて制定されました。\n株式会社と有限会社の統合、最低資本金制度の廃止、機関設計の柔軟化、組織再編に関する規制緩和、会計参与の創設、合同会社の創設などが、従来の会社法制からの変更点です。",
-   "en": ""
+   "en": "The Companies Act is the basic law on companies, covering their founding, structure, operation, and management.\nWith the 2005 revision of the Commercial Code, the old code's part on companies and related laws were combined into one code.\nChanges from earlier company law include merging joint-stock and limited companies, abolishing minimum capital, more flexible governance structures, relaxed reorganization rules, accounting advisors, and limited liability companies (godo kaisha)."
   },
   {
    "id": "qid11416/tex1/0",
    "ja": "「会社法」では、最低資本金制度は廃止されました。",
-   "en": ""
+   "en": "The Companies Act abolished minimum capital."
   },
   {
    "id": "qid11416/tqs1/0",
    "ja": "「会社法」について<red>正しくない</red>のは？",
-   "en": ""
+   "en": "Which is <red>not true</red> about the \"Companies Act\"?"
   },
   {
    "id": "qid11417/data/2",
@@ -2918,42 +2918,42 @@
   {
    "id": "qid11417/tqst/0",
    "ja": "「レッドチップ」とは、どこの都市の株式市場に上場している中国企業のことか。",
-   "en": ""
+   "en": "\"Red chips\" are Chinese companies listed on which city's stock market?"
   },
   {
    "id": "qid11417/tans/0",
    "ja": "香港",
-   "en": ""
+   "en": "Hong Kong"
   },
   {
    "id": "qid11417/tans/1",
    "ja": "ソウル",
-   "en": ""
+   "en": "Seoul"
   },
   {
    "id": "qid11417/tans/2",
    "ja": "北京",
-   "en": ""
+   "en": "Beijing"
   },
   {
    "id": "qid11417/tans/3",
    "ja": "モスクワ",
-   "en": ""
+   "en": "Moscow"
   },
   {
    "id": "qid11417/texp/0",
    "ja": "レッドチップとは、香港の株式市場に上場している中国本土の企業のことをさすことばです。\nその企業の株式の通称としても用いられ、中国内外の投資家によって売買されます。",
-   "en": ""
+   "en": "Red chips are mainland Chinese companies listed on the Hong Kong stock market.\nThe term is also used for their shares, traded by investors in and outside China."
   },
   {
    "id": "qid11417/tex1/0",
    "ja": "香港の株式市場に上場している中国本土の企業を、レッドチップといいます。",
-   "en": ""
+   "en": "Mainland Chinese companies listed in Hong Kong are called red chips."
   },
   {
    "id": "qid11417/tqs1/0",
    "ja": "「レッドチップ」は、どこの都市の株式市場に上場している中国企業？",
-   "en": ""
+   "en": "Where are \"red chip\" Chinese companies listed?"
   },
   {
    "id": "qid11418/data/2",
@@ -2963,7 +2963,7 @@
   {
    "id": "qid11418/tqst/0",
    "ja": "敵対的買収を仕掛けられた企業を救うために、友好的買収を行う企業を何というか。",
-   "en": ""
+   "en": "What's a company that makes a friendly takeover to rescue a company facing a hostile bid?"
   },
   {
    "id": "qid11418/tans/0",
@@ -2978,17 +2978,17 @@
   {
    "id": "qid11418/texp/0",
    "ja": "敵対的買収を仕掛けられた企業からの要請に従い、友好的買収などを行う企業のことをホワイトナイトといいます。\nホワイトナイト(white knight)とは、英語で「白馬の騎士」を意味します。",
-   "en": ""
+   "en": "A company that makes a friendly takeover at the request of a company facing a hostile bid is called a white knight.\n\"White knight\" means a knight on a white horse."
   },
   {
    "id": "qid11418/tex1/0",
    "ja": "ホワイトナイトとは、英語で「白馬の騎士」を意味します。",
-   "en": ""
+   "en": "\"White knight\" means a knight on a white horse."
   },
   {
    "id": "qid11418/tqs1/0",
    "ja": "友好的買収を行う企業を何という？",
-   "en": ""
+   "en": "What's a company making a friendly takeover called?"
   },
   {
    "id": "qid11419/data/2",
@@ -2998,7 +2998,7 @@
   {
    "id": "qid11419/tqst/0",
    "ja": "企業が社内でおこなっていた仕事を、外部の専門会社にまかせることを何というか。",
-   "en": ""
+   "en": "What's it called when a company hands work it did in-house to an outside specialist firm?"
   },
   {
    "id": "qid11419/tans/0",
@@ -3018,17 +3018,17 @@
   {
    "id": "qid11419/texp/0",
    "ja": "外部(アウト)の資源(ソース)を活用する経営方法をアウトソーシングといいます。企業が社内でおこなっていた情報処理などの仕事を、外部の専門会社にまかせることをさし、「外部委託」と訳されます。\n1989年にアメリカのコダック社が、情報処理部門をIBM社へアウトソーシングした例が有名で、その後人事部門や法務部門、技術開発から生産まで、さまざまな仕事が外部委託されるようになっています。",
-   "en": ""
+   "en": "The management method of using outside resources is outsourcing: handing work a company did in-house, like data processing, to an outside specialist firm.\nA famous example is Kodak outsourcing its data processing to IBM in 1989; since then many kinds of work, from HR and legal to R&D and production, have been outsourced."
   },
   {
    "id": "qid11419/tex1/0",
    "ja": "アウトソーシングは、「外部委託」と訳されます。",
-   "en": ""
+   "en": "Outsourcing means contracting work out."
   },
   {
    "id": "qid11419/tqs1/0",
    "ja": "外部の会社に仕事をまかせることを何という？",
-   "en": ""
+   "en": "What's handing work to an outside firm called?"
   },
   {
    "id": "qid11420/data/2",
@@ -3038,7 +3038,7 @@
   {
    "id": "qid11420/tqst/0",
    "ja": "美容用語で、額と鼻をつないだ区域を「Ｕゾーン」という。",
-   "en": ""
+   "en": "In beauty terms, the area joining the forehead and nose is the \"U-zone.\""
   },
   {
    "id": "qid11420/tans/0",
@@ -3048,17 +3048,17 @@
   {
    "id": "qid11420/texp/0",
    "ja": "額と鼻をつないだ区域を、美容用語でＴゾーンといいます。\n<img 1L>顔面のほかの部分に比べて皮脂の分泌量が多く、スキンケアで重視される部分です。\n<img 1R>ちなみに、頬と口の周りをつないだ区域をＵゾーンといいます。\n顔面のほかの部分に比べて乾燥しやすい部分で、やはりスキンケアで重視されます。",
-   "en": ""
+   "en": "In beauty terms, the area joining the forehead and nose is the T-zone.\n<img 1L>It produces more sebum than the rest of the face and gets special attention in skin care.\n<img 1R>By the way, the area joining the cheeks and around the mouth is the U-zone.\nIt dries out more easily than other parts of the face and also matters in skin care."
   },
   {
    "id": "qid11420/tex1/0",
    "ja": "額と鼻をつないだ区域はTゾーンと呼ばれます。",
-   "en": ""
+   "en": "The area joining the forehead and nose is the T-zone."
   },
   {
    "id": "qid11420/tqs1/0",
    "ja": "美容用語で、額と鼻をつないだ区域を「Ｕゾーン」という。",
-   "en": ""
+   "en": "In beauty terms, the forehead-and-nose area is the \"U-zone.\""
   },
   {
    "id": "qid11421/data/2",
@@ -3068,42 +3068,42 @@
   {
    "id": "qid11421/tqst/0",
    "ja": "「タラソテラピー」とは、どんな環境を利用した美容法のことか。",
-   "en": ""
+   "en": "\"Thalassotherapy\" is a beauty treatment that uses which environment?"
   },
   {
    "id": "qid11421/tans/0",
    "ja": "海洋",
-   "en": ""
+   "en": "The sea"
   },
   {
    "id": "qid11421/tans/1",
    "ja": "森林",
-   "en": ""
+   "en": "Forests"
   },
   {
    "id": "qid11421/tans/2",
    "ja": "砂漠",
-   "en": ""
+   "en": "Deserts"
   },
   {
    "id": "qid11421/tans/3",
    "ja": "寒冷地",
-   "en": ""
+   "en": "Cold regions"
   },
   {
    "id": "qid11421/texp/0",
    "ja": "タラソテラピーとは、海洋環境・海洋資源(海水・海藻・海泥など)を、美容・病気治療・健康増進に利用する方法のことをいいます。\nギリシャ語で海を意味する「タラッサ」と、治療を意味する「テラペイア」からなる造語で、手術後のリハビリテーションや、神経痛の治療、肌の活性化などを目的として行われます。",
-   "en": ""
+   "en": "Thalassotherapy uses the marine environment and marine resources (seawater, seaweed, sea mud, and so on) for beauty, treating illness, and health.\nThe word combines Greek \"thalassa\" (sea) and \"therapeia\" (treatment), and it's used for rehab after surgery, treating neuralgia, revitalizing skin, and more."
   },
   {
    "id": "qid11421/tex1/0",
    "ja": "海水や海藻などを、美容・病気治療に利用することをタラソテラピーといいます。",
-   "en": ""
+   "en": "Using seawater and seaweed for beauty and treatment is thalassotherapy."
   },
   {
    "id": "qid11421/tqs1/0",
    "ja": "「タラソテラピー」は何を利用する美容法？",
-   "en": ""
+   "en": "What does \"thalassotherapy\" use?"
   },
   {
    "id": "qid11423/data/2",
@@ -3113,42 +3113,42 @@
   {
    "id": "qid11423/tqst/0",
    "ja": "「エメリーボード」とは、体のどの部分の手入れに使う用具か。",
-   "en": ""
+   "en": "An \"emery board\" is used to care for which part of the body?"
   },
   {
    "id": "qid11423/tans/0",
    "ja": "爪",
-   "en": ""
+   "en": "Nails"
   },
   {
    "id": "qid11423/tans/1",
    "ja": "耳",
-   "en": ""
+   "en": "Ears"
   },
   {
    "id": "qid11423/tans/2",
    "ja": "脇の下",
-   "en": ""
+   "en": "Armpits"
   },
   {
    "id": "qid11423/tans/3",
    "ja": "腹",
-   "en": ""
+   "en": "Belly"
   },
   {
    "id": "qid11423/texp/0",
    "ja": "エメリーボードとは、爪やすりのことです。<bc>\n<img 1L>薄く、目が細かいやすりなので、爪に負担をかけずに、細部まで整えることができます。 \nまた、ファイルと呼ばれる人工爪用の爪やすりもあります。",
-   "en": ""
+   "en": "An emery board is a nail file.<bc>\n<img 1L>It's a thin, fine-grained file, so you can shape the details without stressing the nail.\nThere are also files for artificial nails."
   },
   {
    "id": "qid11423/tex1/0",
    "ja": "エメリーボードとは、爪やすりのことです。",
-   "en": ""
+   "en": "An emery board is a nail file."
   },
   {
    "id": "qid11423/tqs1/0",
    "ja": "「エメリーボード」は、どこの手入れに使う？",
-   "en": ""
+   "en": "What is an \"emery board\" used on?"
   },
   {
    "id": "qid11426/data/2",
@@ -3158,7 +3158,7 @@
   {
    "id": "qid11426/tqst/0",
    "ja": "受信状況によって、テレビの画像に出来る二重像や乱像を「ゴースト」という。",
-   "en": ""
+   "en": "Double or distorted images on a TV caused by reception are called \"ghosts.\""
   },
   {
    "id": "qid11426/tans/0",
@@ -3168,17 +3168,17 @@
   {
    "id": "qid11426/texp/0",
    "ja": "テレビの画像に、建物などの反射電波の影響によって、テレビ画像に映し出される二重像や乱像をゴーストといいます。\n高層ビルが多い都市部や、高い山に挟まれた山間部などで起こりやすいとされています。\nデジタル放送では、データ受信側にゴーストを補正する装置が搭載されています。",
-   "en": ""
+   "en": "Double or distorted images on a TV screen caused by signals reflecting off buildings and such are called ghosts.\nThey tend to happen in cities with many tall buildings and in valleys between high mountains.\nDigital broadcast receivers have devices that correct ghosts."
   },
   {
    "id": "qid11426/tex1/0",
    "ja": "テレビの画像に出来る二重像や乱像を、ゴーストといいます。",
-   "en": ""
+   "en": "Double or distorted TV images are called ghosts."
   },
   {
    "id": "qid11426/tqs1/0",
    "ja": "受信状況によって、テレビの画像に出来る二重像や乱像を「ゴースト」という。",
-   "en": ""
+   "en": "Double or distorted TV images from reception are \"ghosts.\""
   },
   {
    "id": "qid11427/data/2",
@@ -3188,42 +3188,42 @@
   {
    "id": "qid11427/tqst/0",
    "ja": "デジタル放送を受信するテレビやチューナーにさしこむ、不正コピー防止用のICカードを何というか。",
-   "en": ""
+   "en": "What's the anti-piracy IC card inserted in TVs and tuners that receive digital broadcasts?"
   },
   {
    "id": "qid11427/tans/0",
    "ja": "B-CASカード",
-   "en": ""
+   "en": "B-CAS card"
   },
   {
    "id": "qid11427/tans/1",
    "ja": "LANカード",
-   "en": ""
+   "en": "LAN card"
   },
   {
    "id": "qid11427/tans/2",
    "ja": "モデムカード",
-   "en": ""
+   "en": "Modem card"
   },
   {
    "id": "qid11427/tans/3",
    "ja": "SDメモリーカード",
-   "en": ""
+   "en": "SD memory card"
   },
   {
    "id": "qid11427/texp/0",
    "ja": "デジタル放送を受信するテレビやチューナーにさしこみ、有料放送の視聴や不正コピーの防止などにつかわれるICカードを、B-CASカードといいます。\n<img 1L>地上デジタル放送、BSデジタル放送、110度CSデジタル放送などを受信したり、データ放送の双方向サービスを利用したり、NHKの受信確認の自動表示メッセージを受けたりする際、受信装置や受信者を特定するためにつかわれます。\nデジタルテレビやデジタルチューナーを買うと、必ずB-CASカードがついていて、このカードがなければ、デジタル放送をみることができません。",
-   "en": ""
+   "en": "The IC card inserted in digital TVs and tuners for watching pay channels and preventing illegal copies is the B-CAS card.\n<img 1L>It identifies the receiver and viewer for terrestrial, BS, and 110° CS digital broadcasts, two-way data broadcast services, and NHK's automatic reception-confirmation messages.\nEvery digital TV or tuner comes with a B-CAS card, and you can't watch digital broadcasts without it."
   },
   {
    "id": "qid11427/tex1/0",
    "ja": "B-CASカードがないと、デジタル放送をみることができません。",
-   "en": ""
+   "en": "You can't watch digital broadcasts without a B-CAS card."
   },
   {
    "id": "qid11427/tqs1/0",
    "ja": "デジタル放送の際に用いるICカードは？",
-   "en": ""
+   "en": "What IC card is used for digital broadcasts?"
   },
   {
    "id": "qid11428/data/2",
@@ -3233,42 +3233,42 @@
   {
    "id": "qid11428/tqst/0",
    "ja": "テレビモニターにおける「アスペクト比」とは、何のことをさすか。",
-   "en": ""
+   "en": "What is the \"aspect ratio\" of a TV screen?"
   },
   {
    "id": "qid11428/tans/0",
    "ja": "画面の縦と横の比率",
-   "en": ""
+   "en": "The ratio of height to width"
   },
   {
    "id": "qid11428/tans/1",
    "ja": "リモコン操作の受信限界距離",
-   "en": ""
+   "en": "The remote's maximum range"
   },
   {
    "id": "qid11428/tans/2",
    "ja": "音声スピーカーの精度",
-   "en": ""
+   "en": "The accuracy of the speakers"
   },
   {
    "id": "qid11428/tans/3",
    "ja": "画面出力の鮮やかさを表す数値",
-   "en": ""
+   "en": "A number for picture vividness"
   },
   {
    "id": "qid11428/texp/0",
    "ja": "アスペクト比とは、テレビの画面や映画のスクリーンの縦横の比率をさすことばです。\nまた、飛行機の翼の面積と長さの比率など工学分野でも使われています。",
-   "en": ""
+   "en": "Aspect ratio is the ratio of height to width of a TV or movie screen.\nIt's also used in engineering, like the ratio of a wing's span to its area."
   },
   {
    "id": "qid11428/tex1/0",
    "ja": "アスペクト比は、モニターの縦横の比率をさすことばです。",
-   "en": ""
+   "en": "Aspect ratio is a screen's ratio of height to width."
   },
   {
    "id": "qid11428/tqs1/0",
    "ja": "テレビモニターの「アスペクト比」とは？",
-   "en": ""
+   "en": "What's a TV's \"aspect ratio\"?"
   },
   {
    "id": "qid11430/data/2",
@@ -3278,7 +3278,7 @@
   {
    "id": "qid11430/tqst/0",
    "ja": "青紫色レーザーを用いていることが特徴である、「HD DVD」とならぶ次世代光ディスク規格は何か。",
-   "en": ""
+   "en": "Which next-generation optical disc format, rival to \"HD DVD,\" is known for its blue-violet laser?"
   },
   {
    "id": "qid11430/tans/0",
@@ -3293,17 +3293,17 @@
   {
    "id": "qid11430/texp/0",
    "ja": "HD DVDとブルーレイディスクは、それぞれ青紫色レーザーを用いる次世代光ディスク規格です。\nブルーレイディスクは、DVDの５倍以上の記憶容量を持ち、デジタルハイビジョン放送を２時間以上録画できます。\nHD DVDは、DVDフォーラムが策定した規格で、ブルーレイディスクと次世代標準規格を競っています。",
-   "en": ""
+   "en": "HD DVD and Blu-ray Disc are both next-generation optical disc formats using a blue-violet laser.\nBlu-ray holds over five times as much as a DVD and can record over two hours of digital HD broadcasts.\nHD DVD, set by the DVD Forum, competes with Blu-ray to be the next standard."
   },
   {
    "id": "qid11430/tex1/0",
    "ja": "HD DVDとブルーレイディスクは、次世代光ディスク規格として知られています。",
-   "en": ""
+   "en": "HD DVD and Blu-ray Disc are known as next-generation optical disc formats."
   },
   {
    "id": "qid11430/tqs1/0",
    "ja": "青紫色レーザーを用いた次世代光ディスク規格は？",
-   "en": ""
+   "en": "Which next-gen disc format uses a blue-violet laser?"
   },
   {
    "id": "qid11433/data/2",
@@ -3313,42 +3313,42 @@
   {
    "id": "qid11433/tqst/0",
    "ja": "排出ガスを少しでもへらすために推進されている、自動車のエンジンのからまわりをやめる運動を何というか。",
-   "en": ""
+   "en": "What's the campaign to stop cars idling their engines, to cut exhaust even a little?"
   },
   {
    "id": "qid11433/tans/0",
    "ja": "アイドリングストップ運動",
-   "en": ""
+   "en": "Idling stop campaign"
   },
   {
    "id": "qid11433/tans/1",
    "ja": "エンジンストップ運動",
-   "en": ""
+   "en": "Engine stop campaign"
   },
   {
    "id": "qid11433/tans/2",
    "ja": "カーストップ運動",
-   "en": ""
+   "en": "Car stop campaign"
   },
   {
    "id": "qid11433/tans/3",
    "ja": "バスストップ運動",
-   "en": ""
+   "en": "Bus stop campaign"
   },
   {
    "id": "qid11433/texp/0",
    "ja": "エンジンをからまわりさせるのをやめ、自動車排出ガスを少しでもへらそうという運動を、アイドリングストップ運動といいます。\n<img 1L>アイドリングとは、自動車のエンジンを待機状態でからまわりさせている状態のことです。\nアイドリングは車をすぐに発進させるためには便利ですが、その際の排出ガスは、大気汚染や地球温暖化などの環境悪化を進める原因の１つとなってしまいます。\nそのため、最近では「アイドリングストップ運動」が推進され、赤信号で停車するときにはエンジンをとめるバスなどがふえています。",
-   "en": ""
+   "en": "The campaign to stop running engines while parked and cut exhaust even a little is the idling stop campaign.\n<img 1L>Idling means a car's engine running while it waits.\nIt's handy for driving off quickly, but the exhaust is one cause of environmental damage like air pollution and global warming.\nSo the \"idling stop\" campaign is promoted these days, and more buses and the like turn off their engines at red lights."
   },
   {
    "id": "qid11433/tex1/0",
    "ja": "アイドリングによる排出ガスは、地球温暖化などの原因の１つとされています。",
-   "en": ""
+   "en": "Exhaust from idling is one cause of global warming."
   },
   {
    "id": "qid11433/tqs1/0",
    "ja": "自動車のエンジンのからまわりをやめる運動は？",
-   "en": ""
+   "en": "What campaign stops engines idling?"
   },
   {
    "id": "qid11436/data/2",
@@ -3358,42 +3358,42 @@
   {
    "id": "qid11436/tqst/0",
    "ja": "給湯器や洗濯乾燥機などに利用されている、低温の物体から高温の物体へ熱を運ぶ装置を何というか。",
-   "en": ""
+   "en": "What's the device used in water heaters and washer-dryers that moves heat from a cooler object to a warmer one?"
   },
   {
    "id": "qid11436/tans/0",
    "ja": "ヒートポンプ",
-   "en": ""
+   "en": "Heat pump"
   },
   {
    "id": "qid11436/tans/1",
    "ja": "エアコンプレッサー",
-   "en": ""
+   "en": "Air compressor"
   },
   {
    "id": "qid11436/tans/2",
    "ja": "マグネトロン",
-   "en": ""
+   "en": "Magnetron"
   },
   {
    "id": "qid11436/tans/3",
    "ja": "IH",
-   "en": ""
+   "en": "IH"
   },
   {
    "id": "qid11436/texp/0",
    "ja": "低温の物体から高温の物体へ熱を運ぶ装置をヒートポンプといいます。\n冷媒の吸熱作用・発熱作用を利用したシステムで、冷暖房、家庭用給湯器、洗濯乾燥機などに応用されています。\nエアコンプレッサーは、高圧の圧縮空気をつくる機械です。\nマグネトロンはマイクロ波用の真空管で、レーダーや電子レンジなどに用いられます。\nIHはinduction heatingの略で、誘導加熱のことです。電磁誘導による発熱を利用して加熱する方法で、調理用のコンロや電気炊飯器などに利用されています。",
-   "en": ""
+   "en": "A device that moves heat from a cooler object to a warmer one is a heat pump.\nIt uses a refrigerant absorbing and releasing heat, and is applied to heating and cooling, home water heaters, washer-dryers, and more.\nAn air compressor makes high-pressure compressed air.\nA magnetron is a microwave vacuum tube used in radar and microwave ovens.\nIH stands for induction heating, which heats using electromagnetic induction and is used in cooktops and rice cookers."
   },
   {
    "id": "qid11436/tex1/0",
    "ja": "ヒートポンプは、冷媒の吸熱・発熱作用を利用したシステムです。",
-   "en": ""
+   "en": "A heat pump uses a refrigerant absorbing and releasing heat."
   },
   {
    "id": "qid11436/tqs1/0",
    "ja": "低温物体から高温物体へ熱を運ぶ装置は？",
-   "en": ""
+   "en": "What moves heat from cool to warm?"
   },
   {
    "id": "qid11437/data/2",
@@ -3403,82 +3403,82 @@
   {
    "id": "qid11437/tqst/0",
    "ja": "次にあげるエネルギー源のうち、化石燃料にふくまれるものを<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> energy sources that are fossil fuels."
   },
   {
    "id": "qid11437/tans/0",
    "ja": "<o>石炭",
-   "en": ""
+   "en": "<o>Coal"
   },
   {
    "id": "qid11437/tans/1",
    "ja": "<o>石油",
-   "en": ""
+   "en": "<o>Oil"
   },
   {
    "id": "qid11437/tans/2",
    "ja": "<o>天然ガス",
-   "en": ""
+   "en": "<o>Natural gas"
   },
   {
    "id": "qid11437/tans/3",
    "ja": "<x>太陽光",
-   "en": ""
+   "en": "<x>Sunlight"
   },
   {
    "id": "qid11437/tans/4",
    "ja": "<x>太陽熱",
-   "en": ""
+   "en": "<x>Solar heat"
   },
   {
    "id": "qid11437/tans/5",
    "ja": "<x>風力",
-   "en": ""
+   "en": "<x>Wind"
   },
   {
    "id": "qid11437/tans/6",
    "ja": "<x>水力",
-   "en": ""
+   "en": "<x>Hydro"
   },
   {
    "id": "qid11437/tans/7",
    "ja": "<x>潮力",
-   "en": ""
+   "en": "<x>Tidal"
   },
   {
    "id": "qid11437/tans/8",
    "ja": "<x>地熱",
-   "en": ""
+   "en": "<x>Geothermal"
   },
   {
    "id": "qid11437/tans/9",
    "ja": "<x>雪氷熱",
-   "en": ""
+   "en": "<x>Snow/ice heat"
   },
   {
    "id": "qid11437/tans/10",
    "ja": "<x>バイオマス",
-   "en": ""
+   "en": "<x>Biomass"
   },
   {
    "id": "qid11437/tans/11",
    "ja": "<x>ウラン",
-   "en": ""
+   "en": "<x>Uranium"
   },
   {
    "id": "qid11437/texp/0",
    "ja": "化石燃料とは、古代生物の死がいが長期間かかって地中で変化してできた燃料のことで、石炭、石油、天然ガスなどをさします。\n現在、人々の生活は、限りある化石燃料の大量消費の上になりたっていますが、それにともなって資源の枯渇や地球温暖化などの問題が生まれています。\nとくに、化石燃料を燃やすことによって発生する二酸化炭素がひきおこす地球温暖化現象は、海面の上昇や気候の変化などをもたらし、地球上の生物に深刻な影響をおよぼすとみられています。",
-   "en": ""
+   "en": "Fossil fuels formed underground over long ages from the remains of ancient living things: coal, oil, natural gas, and so on.\nModern life rests on heavy use of these limited fuels, which brings problems like resource depletion and global warming.\nIn particular, global warming caused by the carbon dioxide from burning fossil fuels raises sea levels and changes climates, and is expected to seriously affect life on earth."
   },
   {
    "id": "qid11437/tex1/0",
    "ja": "化石燃料とは、石炭、石油、天然ガスなどをさします。",
-   "en": ""
+   "en": "Fossil fuels mean coal, oil, natural gas, and the like."
   },
   {
    "id": "qid11437/tqs1/0",
    "ja": "化石燃料はどれ？",
-   "en": ""
+   "en": "Which are fossil fuels?"
   },
   {
    "id": "qid11438/data/2",
@@ -3488,42 +3488,42 @@
   {
    "id": "qid11438/tqst/0",
    "ja": "乳がんの早期発見・治療を呼びかける運動のシンボルマークとなっているのはどれか。",
-   "en": ""
+   "en": "What's the symbol of the campaign for early detection and treatment of breast cancer?"
   },
   {
    "id": "qid11438/tans/0",
    "ja": "ピンクリボン",
-   "en": ""
+   "en": "Pink ribbon"
   },
   {
    "id": "qid11438/tans/1",
    "ja": "レッドリボン",
-   "en": ""
+   "en": "Red ribbon"
   },
   {
    "id": "qid11438/tans/2",
    "ja": "ブルーリボン",
-   "en": ""
+   "en": "Blue ribbon"
   },
   {
    "id": "qid11438/tans/3",
    "ja": "イエローリボン",
-   "en": ""
+   "en": "Yellow ribbon"
   },
   {
    "id": "qid11438/texp/0",
    "ja": "ピンク色のリボンをシンボルに、乳がんの早期発見・診断・治療を呼びかける運動を、ピンクリボン運動といいます。\n1980年代のアメリカで始まりました。",
-   "en": ""
+   "en": "The campaign using a pink ribbon as its symbol to promote early detection, diagnosis, and treatment of breast cancer is the Pink Ribbon campaign.\nIt began in America in the 1980s."
   },
   {
    "id": "qid11438/tex1/0",
    "ja": "ピンクリボン運動は、1980年代のアメリカで始まりました。",
-   "en": ""
+   "en": "The Pink Ribbon campaign began in America in the 1980s."
   },
   {
    "id": "qid11438/tqs1/0",
    "ja": "乳がんの早期発見運動のシンボルマークは？",
-   "en": ""
+   "en": "What's the symbol of the breast cancer campaign?"
   },
   {
    "id": "qid11439/data/2",
@@ -3533,42 +3533,42 @@
   {
    "id": "qid11439/tqst/0",
    "ja": "縦に溝のついた形が特徴の、フランスの伝統的な焼き菓子を何というか。",
-   "en": ""
+   "en": "What's this traditional French pastry with a vertically grooved shape?"
   },
   {
    "id": "qid11439/tans/0",
    "ja": "カヌレ",
-   "en": ""
+   "en": "Canele"
   },
   {
    "id": "qid11439/tans/1",
    "ja": "クイニアマン",
-   "en": ""
+   "en": "Kouign-amann"
   },
   {
    "id": "qid11439/tans/2",
    "ja": "ザッハトルテ",
-   "en": ""
+   "en": "Sachertorte"
   },
   {
    "id": "qid11439/tans/3",
    "ja": "ティラミス",
-   "en": ""
+   "en": "Tiramisu"
   },
   {
    "id": "qid11439/texp/0",
    "ja": "この写真の菓子はカヌレです。\nカヌレは、フランスのボルドー地方の修道院でつくられた伝統的な焼き菓子です。\n縦に溝のついた独特の焼き型に蜜蝋を塗り、生地を入れて焼きます。\n外側は固く濃い焼き色がつきますが、内部は柔らかいのが特徴です。\nクイニアマンは、フランスのブルターニュ地方の伝統的な焼き菓子です。\nザッハトルテは、ドイツのチョコレートケーキで、創作者の名前にちなんで名づけられました。\nティラミスは、コーヒーやリキュールをしみこませたスポンジケーキが特徴の、イタリアのケーキです。",
-   "en": ""
+   "en": "The pastry in this photo is a canele.\nIt's a traditional baked sweet first made at a convent in Bordeaux, France.\nBatter is baked in a special grooved mold coated with beeswax.\nThe outside is hard and dark, but the inside is soft.\nKouign-amann is a traditional pastry of Brittany, France.\nSachertorte is a chocolate cake from Austria, named after its creator.\nTiramisu is an Italian cake of sponge soaked in coffee and liqueur."
   },
   {
    "id": "qid11439/tex1/0",
    "ja": "カヌレは、フランスのボルドー地方で生まれた焼き菓子です。",
-   "en": ""
+   "en": "The canele is a pastry from Bordeaux, France."
   },
   {
    "id": "qid11439/tqs1/0",
    "ja": "縦に溝のついた形が特徴の焼き菓子は？",
-   "en": ""
+   "en": "What's the grooved baked pastry?"
   },
   {
    "id": "qid11440/data/2",
@@ -3578,7 +3578,7 @@
   {
    "id": "qid11440/tqst/0",
    "ja": "1975年以降、毎年１回開催されている主要国首脳会議を何というか。",
-   "en": ""
+   "en": "What's the meeting of leaders of major nations held once a year since 1975 called?"
   },
   {
    "id": "qid11440/tans/0",
@@ -3598,17 +3598,17 @@
   {
    "id": "qid11440/texp/0",
    "ja": "1975年以降、毎年１回開催されている主要国首脳会議をサミットといいます。\nイギリス、アメリカ、日本、フランス、ドイツ、イタリア、カナダ、ロシアの８か国の首脳と、EUの委員長が参加します。",
-   "en": ""
+   "en": "The annual meeting of major nations' leaders held since 1975 is called the summit.\nThe leaders of eight countries, Britain, the U.S., Japan, France, Germany, Italy, Canada, and Russia, plus the President of the European Commission take part."
   },
   {
    "id": "qid11440/tex1/0",
    "ja": "サミットは、イギリス、アメリカ、日本など８か国の首脳、およびEUの委員長が参加して毎年開催される首脳会議です。",
-   "en": ""
+   "en": "The summit is an annual meeting of eight countries' leaders, including Britain, the U.S., and Japan, plus the EU."
   },
   {
    "id": "qid11440/tqs1/0",
    "ja": "主要国首脳会議を何という？",
-   "en": ""
+   "en": "What's the meeting of major nations' leaders?"
   },
   {
    "id": "qid11441/data/2",
@@ -3618,7 +3618,7 @@
   {
    "id": "qid11441/tqst/0",
    "ja": "国会の議決などで、投票箱までわざとゆっくり歩き議決を遅らせることを、次のどの動物の歩みに例えていうか。",
-   "en": ""
+   "en": "Walking slowly to the ballot box on purpose to delay a Diet vote is compared to which animal's walk?"
   },
   {
    "id": "qid11441/tans/0",
@@ -3628,32 +3628,32 @@
   {
    "id": "qid11441/tans/1",
    "ja": "馬",
-   "en": ""
+   "en": "Horse"
   },
   {
    "id": "qid11441/tans/2",
    "ja": "鹿",
-   "en": ""
+   "en": "Deer"
   },
   {
    "id": "qid11441/tans/3",
    "ja": "山羊",
-   "en": ""
+   "en": "Goat"
   },
   {
    "id": "qid11441/texp/0",
    "ja": "議会で、審議を引き延ばすために、投票のとき、極端なのろのろ歩きをすることを、牛歩戦術といいます。\n主に少数派が多数派に対して行う抵抗手段ですが、採決に対する責任放棄だという批判もあります。",
-   "en": ""
+   "en": "Walking extremely slowly when voting to drag out proceedings is called the \"cow walk\" tactic (gyuho).\nIt's mainly a minority's way of resisting the majority, but some criticize it as dodging responsibility for the vote."
   },
   {
    "id": "qid11441/tex1/0",
    "ja": "牛歩は、審議を引き延ばす目的で用いられます。",
-   "en": ""
+   "en": "The cow walk is used to drag out proceedings."
   },
   {
    "id": "qid11441/tqs1/0",
    "ja": "議決を遅らせる妨害術は「(？)歩」。",
-   "en": ""
+   "en": "The delaying tactic is the \"(?) walk.\""
   },
   {
    "id": "qid11442/data/2",
@@ -3663,42 +3663,42 @@
   {
    "id": "qid11442/tqst/0",
    "ja": "高等学校卒業者と同等以上の学力があるかどうかを認定する検定試験の、2005年度からの名称はどれか。",
-   "en": ""
+   "en": "What's the name, from 2005, of the exam that certifies you have the same academic ability as a high school graduate?"
   },
   {
    "id": "qid11442/tans/0",
    "ja": "高等学校卒業程度認定試験",
-   "en": ""
+   "en": "High School Equivalency Exam"
   },
   {
    "id": "qid11442/tans/1",
    "ja": "高等学校卒業見込認定試験",
-   "en": ""
+   "en": "Expected Graduation Exam"
   },
   {
    "id": "qid11442/tans/2",
    "ja": "高等学校卒業証明認定試験",
-   "en": ""
+   "en": "Graduation Certificate Exam"
   },
   {
    "id": "qid11442/tans/3",
    "ja": "高等学校卒業確実認定試験",
-   "en": ""
+   "en": "Sure Graduation Exam"
   },
   {
    "id": "qid11442/texp/0",
    "ja": "高等学校卒業者と同等以上の学力があるかどうかを認定する、国の検定試験を高等学校卒業程度認定試験といいます。\n受験年度の３月31日に満16歳以上になる人はだれでも受験可能で、合格者には大学・短期大学・専門学校の受験資格が与えられます。\n大学入学資格検定(大検)に替わる制度として、2005年(平成17年)より実施されています。\n大検と異なって、全日制高校の在学生も受験でき、また高校によっては卒業単位への算入も可能です。",
-   "en": ""
+   "en": "The national exam certifying you have at least the academic ability of a high school graduate is the High School Equivalency Exam.\nAnyone 16 or over by March 31 of that year can take it, and those who pass can apply to universities, junior colleges, and vocational schools.\nIt replaced the University Entrance Qualification Exam (Daiken) in 2005.\nUnlike the Daiken, full-time high school students can take it, and some high schools count it toward graduation credits."
   },
   {
    "id": "qid11442/tex1/0",
    "ja": "この検定試験は、かつては「大学入学資格検定(大検)」と呼ばれていました。",
-   "en": ""
+   "en": "This exam used to be called the University Entrance Qualification Exam (Daiken)."
   },
   {
    "id": "qid11442/tqs1/0",
    "ja": "高卒と同等以上の学力の有無を認定する試験は？",
-   "en": ""
+   "en": "What exam certifies high-school-level ability?"
   },
   {
    "id": "qid11443/data/2",
@@ -3708,42 +3708,42 @@
   {
    "id": "qid11443/tqst/0",
    "ja": "国際赤十字を創始した、この人物の名前を何というか。",
-   "en": ""
+   "en": "What's the name of this person, founder of the International Red Cross?"
   },
   {
    "id": "qid11443/tans/0",
    "ja": "アンリ=デュナン",
-   "en": ""
+   "en": "Henry Dunant"
   },
   {
    "id": "qid11443/tans/1",
    "ja": "キング牧師",
-   "en": ""
+   "en": "Martin Luther King Jr."
   },
   {
    "id": "qid11443/tans/2",
    "ja": "ガンディー",
-   "en": ""
+   "en": "Gandhi"
   },
   {
    "id": "qid11443/tans/3",
    "ja": "セオドア=ルーズベルト",
-   "en": ""
+   "en": "Theodore Roosevelt"
   },
   {
    "id": "qid11443/texp/0",
    "ja": "国際赤十字の創始者であるスイスの社会事業家は、アンリ=デュナンです。\nアンリ=デュナンは、1859年のイタリア統一戦争で悲惨な戦場を目にした経験から、戦時に負傷した人々を敵や味方の区別なく、平等に助けるための団体が必要であるとうったえました。\nそして、1863年にジュネーブでヨーロッパ各国による赤十字の創設を推進。この功績により、1901年に第１回ノーベル平和賞を受賞しました。",
-   "en": ""
+   "en": "The Swiss social activist who founded the International Red Cross is Henry Dunant.\nAfter seeing the horror of the battlefield in the 1859 war for Italian unification, he argued for a group to help those wounded in war equally, friend or foe.\nIn 1863 in Geneva he pushed European countries to found the Red Cross, and for this he received the first Nobel Peace Prize in 1901."
   },
   {
    "id": "qid11443/tex1/0",
    "ja": "アンリ=デュナンは、1901年に第１回ノーベル平和賞を受賞しました。",
-   "en": ""
+   "en": "Henry Dunant received the first Nobel Peace Prize in 1901."
   },
   {
    "id": "qid11443/tqs1/0",
    "ja": "国際赤十字を創始した、この人物は？",
-   "en": ""
+   "en": "Who founded the International Red Cross?"
   },
   {
    "id": "qid11444/data/2",
@@ -3753,82 +3753,82 @@
   {
    "id": "qid11444/tqst/0",
    "ja": "日本の中央競馬で「三冠馬」とよばれるのは、どのタイトルを制した競走馬か。\n次の中から、<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "In Japanese horse racing, a \"Triple Crown\" horse wins which races?\nChoose <red>3</red>."
   },
   {
    "id": "qid11444/tans/0",
    "ja": "<o>皐月賞",
-   "en": ""
+   "en": "<o>Satsuki Sho"
   },
   {
    "id": "qid11444/tans/1",
    "ja": "<o>日本<br>ダービー",
-   "en": ""
+   "en": "<o>Japanese<br>Derby"
   },
   {
    "id": "qid11444/tans/2",
    "ja": "<o>菊花賞",
-   "en": ""
+   "en": "<o>Kikuka Sho"
   },
   {
    "id": "qid11444/tans/3",
    "ja": "<x>安田記念",
-   "en": ""
+   "en": "<x>Yasuda Kinen"
   },
   {
    "id": "qid11444/tans/4",
    "ja": "<x>NHK<br>マイルカップ",
-   "en": ""
+   "en": "<x>NHK<br>Mile Cup"
   },
   {
    "id": "qid11444/tans/5",
    "ja": "<x>宝塚記念",
-   "en": ""
+   "en": "<x>Takarazuka Kinen"
   },
   {
    "id": "qid11444/tans/6",
    "ja": "<x>高松宮記念",
-   "en": ""
+   "en": "<x>Takamatsunomiya Kinen"
   },
   {
    "id": "qid11444/tans/7",
    "ja": "<x>天皇賞(春)",
-   "en": ""
+   "en": "<x>Tenno Sho (Spring)"
   },
   {
    "id": "qid11444/tans/8",
    "ja": "<x>ジャパン<br>カップ",
-   "en": ""
+   "en": "<x>Japan<br>Cup"
   },
   {
    "id": "qid11444/tans/9",
    "ja": "<x>有馬記念",
-   "en": ""
+   "en": "<x>Arima Kinen"
   },
   {
    "id": "qid11444/tans/10",
    "ja": "<x>天皇賞(秋)",
-   "en": ""
+   "en": "<x>Tenno Sho (Autumn)"
   },
   {
    "id": "qid11444/tans/11",
    "ja": "<x>フェブラリー<br>ステークス",
-   "en": ""
+   "en": "<x>February<br>Stakes"
   },
   {
    "id": "qid11444/texp/0",
    "ja": "日本中央競馬会(JRA)が主催する３歳馬のクラシックレースのうち、皐月賞、日本ダービー、菊花賞のすべてで１着になった競走馬のことを、三冠馬とよびます。\n三冠馬にはセントライト、シンザン、ミスターシービー、シンボリルドルフ、ナリタブライアン、ディープインパクトの６頭がいます。",
-   "en": ""
+   "en": "A horse that wins all three of JRA's classic races for 3-year-olds, the Satsuki Sho, Japanese Derby, and Kikuka Sho, is called a Triple Crown horse.\nThere have been six: St Lite, Shinzan, Mr. C.B., Symboli Rudolf, Narita Brian, and Deep Impact."
   },
   {
    "id": "qid11444/tex1/0",
    "ja": "皐月賞、日本ダービー、菊花賞のすべてで１着になった馬を、三冠馬とよびます。",
-   "en": ""
+   "en": "A horse that wins the Satsuki Sho, Japanese Derby, and Kikuka Sho is a Triple Crown horse."
   },
   {
    "id": "qid11444/tqs1/0",
    "ja": "「三冠馬」とは、どのタイトルを制した競走馬？",
-   "en": ""
+   "en": "Which races make a \"Triple Crown\" horse?"
   },
   {
    "id": "qid11445/data/2",
@@ -3838,42 +3838,42 @@
   {
    "id": "qid11445/tqst/0",
    "ja": "一つの住居が二つ以上の階にまたがる共同住宅を何というか。",
-   "en": ""
+   "en": "What's an apartment where one home spans two or more floors called?"
   },
   {
    "id": "qid11445/tans/0",
    "ja": "メゾネット",
-   "en": ""
+   "en": "Maisonette"
   },
   {
    "id": "qid11445/tans/1",
    "ja": "アルコーブ",
-   "en": ""
+   "en": "Alcove"
   },
   {
    "id": "qid11445/tans/2",
    "ja": "デン",
-   "en": ""
+   "en": "Den"
   },
   {
    "id": "qid11445/tans/3",
    "ja": "グルニエ",
-   "en": ""
+   "en": "Grenier"
   },
   {
    "id": "qid11445/texp/0",
    "ja": "メゾネットとは、各住戸が複数階にまたがる形式の共同住宅のことです。\nアルコーブとは、建物の外壁面や、室内の壁からくぼんだ形になっている空間のことです。\nデンとは、こぢんまりした私室のことで、多くの場合マンションなどで、書斎や趣味の部屋などに適した小部屋をさします。\nグルニエとは、フランス語で屋根裏部屋という意味です。",
-   "en": ""
+   "en": "A maisonette is an apartment where each home spans more than one floor.\nAn alcove is a space recessed from a building's outer wall or a room's wall.\nA den is a cozy private room, usually a small room in a condo suited for a study or hobbies.\nGrenier is French for an attic room."
   },
   {
    "id": "qid11445/tex1/0",
    "ja": "各住戸が複数階にまたがる形式の共同住宅を、メゾネットといいます。",
-   "en": ""
+   "en": "An apartment where each home spans several floors is a maisonette."
   },
   {
    "id": "qid11445/tqs1/0",
    "ja": "一つの住居が二つ以上の階にまたがるのは？",
-   "en": ""
+   "en": "What's a home spanning two or more floors?"
   },
   {
    "id": "qid11446/data/2",
@@ -3883,37 +3883,37 @@
   {
    "id": "qid11446/tqst/0",
    "ja": "衆議院議員の総選挙において採用されている小選挙区比例代表並立制について、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about the mixed single-seat and proportional system used for lower house elections?"
   },
   {
    "id": "qid11446/tans/0",
    "ja": "小選挙区の候補者は比例ブロックでの政党の名簿登載者になれない",
-   "en": ""
+   "en": "Single-seat candidates can't be on their party's proportional list."
   },
   {
    "id": "qid11446/tans/1",
    "ja": "有権者は候補者へ投票することができる",
-   "en": ""
+   "en": "Voters can vote for a candidate."
   },
   {
    "id": "qid11446/tans/2",
    "ja": "惜敗率により、重複立候補者の中から当選者を決定する",
-   "en": ""
+   "en": "Dual candidates are elected by \"close-loss ratio.\""
   },
   {
    "id": "qid11446/texp/0",
    "ja": "小選挙区比例代表並立制とは小選挙区制と比例代表制を並立して行う選挙制度のことです。\n有権者は小選挙区選挙では候補者に、比例代表区選挙では政党に投票できます。\n小選挙区の候補者は同時に比例ブロックでの政党の名簿登載者となることができ、これを重複立候補といいます。\nまた、比例代表区の政党別名簿登載順位が同一の重複立候補者の中から当選者を決定する数値を、惜敗率といい、小選挙区選挙での、最多得票者の得票数に対する各重複立候補者の得票数の割合で、数値が大きい順に当選となります。",
-   "en": ""
+   "en": "The mixed system runs single-seat districts and proportional representation side by side.\nVoters vote for a candidate in the single-seat race and for a party in the proportional race.\nSingle-seat candidates can also be on their party's proportional list at the same time; this is called dual candidacy.\nAmong dual candidates ranked the same on a party list, winners are decided by the \"close-loss ratio\": each candidate's votes divided by the district winner's votes, highest first."
   },
   {
    "id": "qid11446/tex1/0",
    "ja": "小選挙区の候補者は、同時に比例ブロックでの政党の名簿登載者になれます。",
-   "en": ""
+   "en": "Single-seat candidates can also be on their party's proportional list."
   },
   {
    "id": "qid11446/tqs1/0",
    "ja": "「小選挙区比例代表並立制」について、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about the mixed electoral system?"
   },
   {
    "id": "qid11447/data/2",
@@ -3923,42 +3923,42 @@
   {
    "id": "qid11447/tqst/0",
    "ja": "選挙において、支持する政党・候補者の一定しない有権者が投じる票を、特に何というか。",
-   "en": ""
+   "en": "What are the votes cast by voters with no fixed party or candidate called?"
   },
   {
    "id": "qid11447/tans/0",
    "ja": "浮動票",
-   "en": ""
+   "en": "Swing votes"
   },
   {
    "id": "qid11447/tans/1",
    "ja": "在外投票",
-   "en": ""
+   "en": "Overseas votes"
   },
   {
    "id": "qid11447/tans/2",
    "ja": "組織票",
-   "en": ""
+   "en": "Bloc votes"
   },
   {
    "id": "qid11447/tans/3",
    "ja": "白票",
-   "en": ""
+   "en": "Blank votes"
   },
   {
    "id": "qid11447/texp/0",
    "ja": "選挙で、支持する政党・候補者の一定しない有権者が投じる票を浮動票といいます。\n逆に、選挙のたびに、ほぼ決まって特定の党または候補者に投じられる推計可能な支持票を固定票といいます。",
-   "en": ""
+   "en": "Votes cast by voters without a fixed party or candidate are called swing (floating) votes.\nThe opposite, predictable votes that go to a certain party or candidate almost every election, are called fixed votes."
   },
   {
    "id": "qid11447/tex1/0",
    "ja": "浮動票とは逆に、特定の政党・候補者に投じられる支持票を「固定票」といいます。",
-   "en": ""
+   "en": "The opposite of swing votes are \"fixed votes\" for a set party or candidate."
   },
   {
    "id": "qid11447/tqs1/0",
    "ja": "支持政党・候補者の一定しない有権者が投じる票を何という？",
-   "en": ""
+   "en": "What are votes from voters with no fixed party called?"
   },
   {
    "id": "qid11448/data/2",
@@ -3968,37 +3968,37 @@
   {
    "id": "qid11448/tqst/0",
    "ja": "選挙における「出口調査」とは、どんなことをさすか。",
-   "en": ""
+   "en": "What is an \"exit poll\" in an election?"
   },
   {
    "id": "qid11448/tans/0",
    "ja": "投票所の出口で、投票者に投票態度をたずねる調査",
-   "en": ""
+   "en": "Asking voters at the polling station exit how they voted"
   },
   {
    "id": "qid11448/tans/1",
    "ja": "演説終了後、記者が候補者に対して手応えなどを聞く調査",
-   "en": ""
+   "en": "Reporters asking candidates how their speech went"
   },
   {
    "id": "qid11448/tans/2",
    "ja": "選挙事務所の勝手口で、スタッフが不正をしていないかチェックする調査",
-   "en": ""
+   "en": "Checking at a campaign office's back door for fraud"
   },
   {
    "id": "qid11448/texp/0",
    "ja": "出口調査とは、投票所の出口で、有権者の投票態度をたずねる調査のことです。\n選挙結果を予測するために報道機関が行います。",
-   "en": ""
+   "en": "An exit poll asks voters at the polling station exit how they voted.\nNews organizations do it to predict election results."
   },
   {
    "id": "qid11448/tex1/0",
    "ja": "出口調査は、選挙結果予測のために報道機関が行います。",
-   "en": ""
+   "en": "News organizations run exit polls to predict results."
   },
   {
    "id": "qid11448/tqs1/0",
    "ja": "「出口調査」とは、どんなことをさす？",
-   "en": ""
+   "en": "What is an \"exit poll\"?"
   },
   {
    "id": "qid11449/data/2",
@@ -4008,42 +4008,42 @@
   {
    "id": "qid11449/tqst/0",
    "ja": "俗に、選挙で当選するのに必要な三つのものを「三ばん」というが、その中に<red>含まれない</red>ものはどれか。",
-   "en": ""
+   "en": "It's said three \"ban\" are needed to win an election. Which is <red>not</red> one of them?"
   },
   {
    "id": "qid11449/tans/0",
    "ja": "そろばん",
-   "en": ""
+   "en": "Soroban (abacus)"
   },
   {
    "id": "qid11449/tans/1",
    "ja": "地盤",
-   "en": ""
+   "en": "Jiban (support base)"
   },
   {
    "id": "qid11449/tans/2",
    "ja": "看板",
-   "en": ""
+   "en": "Kanban (name value)"
   },
   {
    "id": "qid11449/tans/3",
    "ja": "鞄",
-   "en": ""
+   "en": "Kaban (bag of money)"
   },
   {
    "id": "qid11449/texp/0",
    "ja": "俗に、選挙で当選するのに必要とされる「三ばん」とは、地盤、看板、鞄の三つです。\nこの場合、地盤とは選挙民とのつながりを、看板とは肩書きを、鞄とは選挙資金を、それぞれ意味しています。",
-   "en": ""
+   "en": "The \"three ban\" said to be needed to win an election are jiban, kanban, and kaban.\nHere jiban means ties with voters, kanban means title or reputation, and kaban (bag) means campaign money."
   },
   {
    "id": "qid11449/tex1/0",
    "ja": "俗に、選挙で当選するのに必要とされる「三ばん」とは、地盤、看板、鞄です。",
-   "en": ""
+   "en": "The \"three ban\" for winning an election are jiban, kanban, and kaban."
   },
   {
    "id": "qid11449/tqs1/0",
    "ja": "選挙当選に必要な「三ばん」に<red>含まれない</red>のは？",
-   "en": ""
+   "en": "Which is <red>not</red> one of the \"three ban\"?"
   },
   {
    "id": "qid11450/data/2",
@@ -4053,7 +4053,7 @@
   {
    "id": "qid11450/tqst/0",
    "ja": "小選挙区比例代表並立制の選挙で、選挙区が重なる同一政党の候補者が、小選挙区での選挙と比例代表区での選挙に交代で立候補する方式を「コスタリカ方式」と呼ぶ。",
-   "en": ""
+   "en": "When same-party candidates with overlapping districts take turns running in the single-seat and proportional races, it's called the \"Costa Rica method.\""
   },
   {
    "id": "qid11450/tans/0",
@@ -4063,17 +4063,17 @@
   {
    "id": "qid11450/texp/0",
    "ja": "小選挙区比例代表並立制の下で、同一政党に属する複数の候補者が、小選挙区での選挙と比例代表区での選挙に交代で立候補する方式をコスタリカ方式といいます。\n議員の同一選挙区での連続再選が禁止されているコスタリカ共和国の制度を参考にしたことから、この名がつきました。",
-   "en": ""
+   "en": "Under the mixed system, when several candidates of the same party take turns running in the single-seat and proportional races, it's called the Costa Rica method.\nIt's named after the system of the Republic of Costa Rica, where legislators can't be reelected consecutively in the same district."
   },
   {
    "id": "qid11450/tex1/0",
    "ja": "コスタリカ共和国の制度を参考にしたことから、この名がつきました。",
-   "en": ""
+   "en": "It's named after the system of the Republic of Costa Rica."
   },
   {
    "id": "qid11450/tqs1/0",
    "ja": "小選挙区比例代表並立制の選挙で、選挙区が重なる同一政党の候補者が、小選挙区での選挙と比例代表区での選挙に交代で立候補する方式を「コスタリカ方式」と呼ぶ。",
-   "en": ""
+   "en": "Same-party candidates taking turns in each race is the \"Costa Rica method.\""
   },
   {
    "id": "qid11452/data/2",
@@ -4083,7 +4083,7 @@
   {
    "id": "qid11452/tqst/0",
    "ja": "ブログなどに広告を掲載し、その広告の効果に応じて、広告主が報酬を支払うシステムを「アフィリエートプログラム」と呼ぶ。",
-   "en": ""
+   "en": "A system where you put ads on a blog or the like and the advertiser pays you based on results is called an \"affiliate program.\""
   },
   {
    "id": "qid11452/tans/0",
@@ -4093,17 +4093,17 @@
   {
    "id": "qid11452/texp/0",
    "ja": "「アフィリエートプログラム」とは、インターネット上の広告において、広告主が広告掲載者に対して、売上げに応じた手数料を支払うシステムのことです。\nバナー広告からアクセスしてきたユーザーが買い物をした場合、その購入金額に応じて、広告主が広告掲載者に報酬を支払う仕組みになっています。",
-   "en": ""
+   "en": "An affiliate program is an Internet ad system where the advertiser pays the site showing the ad a commission based on sales.\nWhen a user who came through a banner ad buys something, the advertiser pays the site a reward based on the amount."
   },
   {
    "id": "qid11452/tex1/0",
    "ja": "「アフィリエート」には「提携する」という意味があります。",
-   "en": ""
+   "en": "\"Affiliate\" means to partner with."
   },
   {
    "id": "qid11452/tqs1/0",
    "ja": "ブログなどに広告を掲載し、その広告の効果に応じて、広告主が報酬を支払うシステムを「アフィリエートプログラム」と呼ぶ。",
-   "en": ""
+   "en": "Ads on blogs paid by results are an \"affiliate program.\""
   },
   {
    "id": "qid11453/data/2",
@@ -4113,42 +4113,42 @@
   {
    "id": "qid11453/tqst/0",
    "ja": "マーケティングなどに用いられる用語「Ｆ１」「Ｆ２」の「Ｆ」とは何をさすものか。",
-   "en": ""
+   "en": "In marketing terms like \"F1\" and \"F2,\" what does \"F\" stand for?"
   },
   {
    "id": "qid11453/tans/0",
    "ja": "女性(female)",
-   "en": ""
+   "en": "Female"
   },
   {
    "id": "qid11453/tans/1",
    "ja": "未来(future)",
-   "en": ""
+   "en": "Future"
   },
   {
    "id": "qid11453/tans/2",
    "ja": "感じる(feel)",
-   "en": ""
+   "en": "Feel"
   },
   {
    "id": "qid11453/tans/3",
    "ja": "流行(fashion)",
-   "en": ""
+   "en": "Fashion"
   },
   {
    "id": "qid11453/texp/0",
    "ja": "マーケティング用語の「Ｆ１」「Ｆ２」とは、調査・広告対象者の区分の一つで、アルファベットの「Ｆ」は、女性(female)を、数字は年齢層を表しています。\n「Ｆ１」は20～34歳の女性、「Ｆ２」は35～49歳の女性、「Ｆ３」は50歳以上の女性を意味します。\nちなみに、男性の場合は「Ｍ(male)」で表されます。",
-   "en": ""
+   "en": "\"F1\" and \"F2\" are marketing segments for research and ads: \"F\" means female, and the number means age group.\n\"F1\" is women 20-34, \"F2\" women 35-49, and \"F3\" women 50 and over.\nFor men, \"M\" (male) is used."
   },
   {
    "id": "qid11453/tex1/0",
    "ja": "「Ｆ１」「Ｆ２」の「Ｆ」は、女性を意味する「female」の頭文字です。",
-   "en": ""
+   "en": "\"F\" in \"F1\" and \"F2\" is for \"female.\""
   },
   {
    "id": "qid11453/tqs1/0",
    "ja": "マーケティング用語「Ｆ１」「Ｆ２」の「Ｆ」は？",
-   "en": ""
+   "en": "What's the \"F\" in marketing's \"F1\" and \"F2\"?"
   },
   {
    "id": "qid11454/data/2",
@@ -4158,37 +4158,37 @@
   {
    "id": "qid11454/tqst/0",
    "ja": "「キラーコンテンツ」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "Which correctly describes \"killer content\"?"
   },
   {
    "id": "qid11454/tans/0",
    "ja": "システムの普及につながる人気サービス",
-   "en": ""
+   "en": "A popular service that drives a system's spread"
   },
   {
    "id": "qid11454/tans/1",
    "ja": "ユーザーの評判が著しく悪いサービス",
-   "en": ""
+   "en": "A service users really dislike"
   },
   {
    "id": "qid11454/tans/2",
    "ja": "システムにおける標準的なサービス",
-   "en": ""
+   "en": "A system's standard service"
   },
   {
    "id": "qid11454/texp/0",
    "ja": "「キラーコンテンツ」とは、あるシステムにおいて、そのシステムの普及のきっかけになるようなサービスのことをいいます。\n例えば、家庭用ビデオゲーム機における人気ゲームソフトなどがこれにあたります。",
-   "en": ""
+   "en": "\"Killer content\" is a service that triggers a system's spread.\nFor example, a hit game for a home video game console."
   },
   {
    "id": "qid11454/tex1/0",
    "ja": "システムの普及のきっかけになるサービスを、「キラーコンテンツ」といいます。",
-   "en": ""
+   "en": "A service that drives a system's spread is \"killer content.\""
   },
   {
    "id": "qid11454/tqs1/0",
    "ja": "「キラーコンテンツ」について、正しいのは？",
-   "en": ""
+   "en": "What's true about \"killer content\"?"
   },
   {
    "id": "qid11455/data/2",
@@ -4198,37 +4198,37 @@
   {
    "id": "qid11455/tqst/0",
    "ja": "次のうち、「バナー広告」と呼ばれるものはどれか。",
-   "en": ""
+   "en": "Which is a \"banner ad\"?"
   },
   {
    "id": "qid11455/tans/0",
    "ja": "ホームページに貼りつけられる広告",
-   "en": ""
+   "en": "An ad placed on a website"
   },
   {
    "id": "qid11455/tans/1",
    "ja": "ビルの屋上などに設置される広告",
-   "en": ""
+   "en": "An ad on a building rooftop"
   },
   {
    "id": "qid11455/tans/2",
    "ja": "電車の中づり広告",
-   "en": ""
+   "en": "A hanging ad on a train"
   },
   {
    "id": "qid11455/texp/0",
    "ja": "バナーは、旗、横断幕のことです。\n「バナー広告」とは、インターネットのホームページ上の帯状の広告です。\nクリックすることで広告主のホームページへジャンプし、より詳しい情報を得ることができます。\nまた、店頭広告における、紙やプラスチックで長方形や半円形につくった旗広告のことも「バナー広告」といいます。",
-   "en": ""
+   "en": "A banner is a flag or a long sign.\nA \"banner ad\" is a strip-shaped ad on a website.\nClicking it takes you to the advertiser's site for more information.\nRectangular or semicircular flag ads made of paper or plastic for store displays are also called banner ads."
   },
   {
    "id": "qid11455/tex1/0",
    "ja": "ホームページ上に見られる、帯状の広告を「バナー広告」といいます。",
-   "en": ""
+   "en": "A strip-shaped ad on a website is a \"banner ad.\""
   },
   {
    "id": "qid11455/tqs1/0",
    "ja": "「バナー広告」はどれ？",
-   "en": ""
+   "en": "Which is a \"banner ad\"?"
   },
   {
    "id": "qid11456/data/2",
@@ -4238,7 +4238,7 @@
   {
    "id": "qid11456/tqst/0",
    "ja": "新商品を試験的に売り出す店舗のことを何というか。",
-   "en": ""
+   "en": "What's a shop that sells new products on a trial basis called?"
   },
   {
    "id": "qid11456/tans/0",
@@ -4258,17 +4258,17 @@
   {
    "id": "qid11456/texp/0",
    "ja": "メーカーが新商品を市場に売り出す前に、試験的に販売を行う小売店舗のことをアンテナショップといいます。\n消費者の反応を探るアンテナの働きをもつことから、この名前がつきました。パイロットショップと呼ぶ場合もあります。",
-   "en": ""
+   "en": "A shop where a maker sells new products on a trial basis before launching them on the market is an antenna shop.\nIt's named for acting as an antenna to pick up consumer reactions. It's also called a pilot shop."
   },
   {
    "id": "qid11456/tex1/0",
    "ja": "アンテナショップは、消費者の反応を探る目的で設置されます。",
-   "en": ""
+   "en": "Antenna shops are set up to gauge consumer reactions."
   },
   {
    "id": "qid11456/tqs1/0",
    "ja": "新商品を試験的に売る店舗を何という？",
-   "en": ""
+   "en": "What's a shop selling new products on trial?"
   },
   {
    "id": "qid11458/data/2",
@@ -4278,7 +4278,7 @@
   {
    "id": "qid11458/tqst/0",
    "ja": "カジノで有名な都市、ラスベガスは、砂漠の中につくられた街である。",
-   "en": ""
+   "en": "Las Vegas, the city famous for casinos, was built in a desert."
   },
   {
    "id": "qid11458/tans/0",
@@ -4288,17 +4288,17 @@
   {
    "id": "qid11458/texp/0",
    "ja": "ラスベガスはアメリカ合衆国ネバダ州の南端にある都市、標高600ｍの砂漠にあります。\nアリゾナ州との境を流れるコロラド川に、1935年に完成したフーバーダムの建設基地として発展しました。\n世界恐慌のとき、州は経済復興政策の１つとしてギャンブルを公認し、いまでは、カジノ、ホテル、レストラン、劇場などが多数立ちならぶ州の最大都市として、世界的に知られています。",
-   "en": ""
+   "en": "Las Vegas is a city at the southern tip of Nevada, U.S., in a desert 600 m above sea level.\nIt grew as the base for building the Hoover Dam on the Colorado River along the Arizona border, finished in 1935.\nDuring the Great Depression, the state legalized gambling to revive its economy, and now, lined with casinos, hotels, restaurants, and theaters, it's the state's largest city and known worldwide."
   },
   {
    "id": "qid11458/tex1/0",
    "ja": "カジノの街ラスベガスは、アメリカ・ネバダ州の標高600ｍの砂漠にあります。",
-   "en": ""
+   "en": "Las Vegas, the casino city, is in a desert 600 m above sea level in Nevada."
   },
   {
    "id": "qid11458/tqs1/0",
    "ja": "カジノで有名な都市、ラスベガスは、砂漠の中につくられた街である。",
-   "en": ""
+   "en": "Las Vegas, famous for casinos, was built in a desert."
   },
   {
    "id": "qid11459/data/2",
@@ -4308,42 +4308,42 @@
   {
    "id": "qid11459/tqst/0",
    "ja": "かつては紫禁城とよばれていた、北京にある建物を何というか。",
-   "en": ""
+   "en": "What's the building in Beijing once called the Forbidden City?"
   },
   {
    "id": "qid11459/tans/0",
    "ja": "故宮博物院",
-   "en": ""
+   "en": "Palace Museum"
   },
   {
    "id": "qid11459/tans/1",
    "ja": "天安門",
-   "en": ""
+   "en": "Tiananmen"
   },
   {
    "id": "qid11459/tans/2",
    "ja": "南大門",
-   "en": ""
+   "en": "Namdaemun"
   },
   {
    "id": "qid11459/tans/3",
    "ja": "楼蘭",
-   "en": ""
+   "en": "Loulan"
   },
   {
    "id": "qid11459/texp/0",
    "ja": "北京にある中国を代表する博物館は故宮博物院です。\n1925年、北京の中心にある明・清時代の皇帝が住んだ紫禁城で、明・清歴代の皇帝が収集した絵画、陶磁器、祭器など、数十万点におよぶ歴代王朝のコレクションを一般に公開したのがそのはじまりでした。\n中国の歴史・文化の粋を集めたもので、古いものには殷・周時代の品もあります。\nなお、国共内戦の際に、国民党政府によって台湾に移された数万点の美術品を所蔵・展示する台北の博物館も故宮博物院といいます。",
-   "en": ""
+   "en": "China's leading museum in Beijing is the Palace Museum.\nIt began in 1925 when the Forbidden City, home of Ming and Qing emperors in the heart of Beijing, opened to the public hundreds of thousands of items collected by the emperors, like paintings, porcelain, and ritual vessels.\nIt gathers the best of Chinese history and culture, with items as old as the Shang and Zhou dynasties.\nThe museum in Taipei holding tens of thousands of artworks moved to Taiwan by the Nationalist government during the civil war is also called the Palace Museum."
   },
   {
    "id": "qid11459/tex1/0",
    "ja": "故宮博物院は、中国の代表的な博物館です。",
-   "en": ""
+   "en": "The Palace Museum is China's leading museum."
   },
   {
    "id": "qid11459/tqs1/0",
    "ja": "紫禁城とよばれていた建物は？",
-   "en": ""
+   "en": "What was once called the Forbidden City?"
   },
   {
    "id": "qid11461/data/2",
@@ -4353,37 +4353,37 @@
   {
    "id": "qid11461/tqst/0",
    "ja": "パリのエッフェル塔についての説明で、<red>まちがっている</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about the Eiffel Tower in Paris?"
   },
   {
    "id": "qid11461/tans/0",
    "ja": "パリ五輪の記念に建てられた",
-   "en": ""
+   "en": "It was built for the Paris Olympics."
   },
   {
    "id": "qid11461/tans/1",
    "ja": "設計者の名前はエッフェル",
-   "en": ""
+   "en": "Its designer was named Eiffel."
   },
   {
    "id": "qid11461/tans/2",
    "ja": "建設当時は、あまり評判がよくなかった",
-   "en": ""
+   "en": "It wasn't well liked when built."
   },
   {
    "id": "qid11461/texp/0",
    "ja": "エッフェル塔は、1889年にフランス革命の100周年を記念して、パリで開催された万国博覧会のときにつくられた鉄塔です。\n高さは地上312ｍでしたが、現在は324ｍとなりました。\n塔の名前は、設計者のギュスターブ=エッフェルの名前からつけられました。\n建設当時は、この塔がパリの街の印象ににあわないとする意見が多く、議論もまきおこりましたが、現在ではパリのシンボル的存在となっています。",
-   "en": ""
+   "en": "The Eiffel Tower is an iron tower built for the 1889 World's Fair in Paris, marking 100 years since the French Revolution.\nIt was 312 m tall, now 324 m.\nIt's named after its designer, Gustave Eiffel.\nWhen built, many said it didn't fit Paris, sparking debate, but it's now the symbol of Paris."
   },
   {
    "id": "qid11461/tex1/0",
    "ja": "エッフェル塔は、パリで開催された万国博覧会のときにつくられました。",
-   "en": ""
+   "en": "The Eiffel Tower was built for the World's Fair in Paris."
   },
   {
    "id": "qid11461/tqs1/0",
    "ja": "エッフェル塔の説明として、<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about the Eiffel Tower?"
   },
   {
    "id": "qid11462/data/2",
@@ -4393,42 +4393,42 @@
   {
    "id": "qid11462/tqst/0",
    "ja": "次のうち、フランスにあるものはどれか。",
-   "en": ""
+   "en": "Which of these is in France?"
   },
   {
    "id": "qid11462/tans/0",
    "ja": "(シャンゼリゼ大通り)",
-   "en": ""
+   "en": "(Champs-Elysees)"
   },
   {
    "id": "qid11462/tans/1",
    "ja": "(スカラ座)",
-   "en": ""
+   "en": "(La Scala)"
   },
   {
    "id": "qid11462/tans/2",
    "ja": "(大クレムリン宮殿)",
-   "en": ""
+   "en": "(Grand Kremlin Palace)"
   },
   {
    "id": "qid11462/tans/3",
    "ja": "(セントポール大聖堂)",
-   "en": ""
+   "en": "(St Paul's Cathedral)"
   },
   {
    "id": "qid11462/texp/0",
    "ja": "シャンゼリゼは、フランスの首都パリ西部にある大通りです。\n<img 1L>セーヌ川北岸にあり、東はオベリスクの立つコンコルド広場から、西は凱旋門のあるシャルル・ド・ゴール広場までのびています。\nマロニエとプラタナスの美しい並木道で、南側の道沿いには、プチ・パレ(美術館)やグラン・パレ(博物館および展示場)などがあります。\nパリを代表するはなやかな通りで、高級ブティック、レストラン、カフェ、劇場などが立ちならび、多くの観光客でにぎわいます。",
-   "en": ""
+   "en": "The Champs-Elysees is a grand avenue in western Paris, France.\n<img 1L>On the north bank of the Seine, it runs from the Place de la Concorde with its obelisk in the east to the Place Charles de Gaulle with the Arc de Triomphe in the west.\nIt's a beautiful avenue lined with horse chestnuts and plane trees, with the Petit Palais (art museum) and Grand Palais (museum and exhibition hall) on the south side.\nParis's most glamorous street, it's lined with luxury boutiques, restaurants, cafes, and theaters, and crowded with tourists."
   },
   {
    "id": "qid11462/tex1/0",
    "ja": "シャンゼリゼは、フランスの首都パリ西部にあり、凱旋門までつづく大通りです。",
-   "en": ""
+   "en": "The Champs-Elysees is an avenue in western Paris leading to the Arc de Triomphe."
   },
   {
    "id": "qid11462/tqs1/0",
    "ja": "フランスにあるのはどれ？",
-   "en": ""
+   "en": "Which is in France?"
   },
   {
    "id": "qid11463/data/2",
@@ -4438,42 +4438,42 @@
   {
    "id": "qid11463/tqst/0",
    "ja": "フィリピンの首都マニラにある、大統領官邸は、次のうちどれか。",
-   "en": ""
+   "en": "Which is the presidential palace in Manila, capital of the Philippines?"
   },
   {
    "id": "qid11463/tans/0",
    "ja": "マラカニアン宮殿",
-   "en": ""
+   "en": "Malacanang Palace"
   },
   {
    "id": "qid11463/tans/1",
    "ja": "トプカプ宮殿",
-   "en": ""
+   "en": "Topkapi Palace"
   },
   {
    "id": "qid11463/tans/2",
    "ja": "アルハンブラ宮殿",
-   "en": ""
+   "en": "Alhambra"
   },
   {
    "id": "qid11463/tans/3",
    "ja": "バチカン宮殿",
-   "en": ""
+   "en": "Apostolic Palace"
   },
   {
    "id": "qid11463/texp/0",
    "ja": "東南アジア、フィリピンの首都マニラにある大統領官邸をマラカニアン宮殿といいます。\n1802年にスペイン貴族の屋敷として建てられ、その後スペイン総督邸、アメリカ総督官邸をへて、フィリピン大統領の官邸となりました。\nマラカニアンとはタガログ語で「高貴な人が住む」という意味です。",
-   "en": ""
+   "en": "The presidential palace in Manila, capital of the Philippines in Southeast Asia, is Malacanang Palace.\nBuilt in 1802 as a Spanish noble's mansion, it became the Spanish and then American governor's residence before becoming the Philippine president's.\nIts name is said to come from Tagalog meaning \"where a noble lives.\""
   },
   {
    "id": "qid11463/tex1/0",
    "ja": "マラカニアン宮殿は、貴族の屋敷として建てられ、のちに大統領官邸となりました。",
-   "en": ""
+   "en": "Malacanang Palace was built as a noble's mansion and later became the presidential palace."
   },
   {
    "id": "qid11463/tqs1/0",
    "ja": "マニラにある、大統領官邸は？",
-   "en": ""
+   "en": "What's the presidential palace in Manila?"
   },
   {
    "id": "qid11464/data/2",
@@ -4483,7 +4483,7 @@
   {
    "id": "qid11464/tqst/0",
    "ja": "駅を改修してつくられた、パリにある国立美術館を何というか。",
-   "en": ""
+   "en": "What's the national museum in Paris made from a converted railway station?"
   },
   {
    "id": "qid11464/tans/0",
@@ -4498,17 +4498,17 @@
   {
    "id": "qid11464/texp/0",
    "ja": "1900年のパリ万国博覧会でつかわれた駅を改修してつくられたこの美術館は、オルセー美術館です。\n19世紀後半～20世紀初頭のフランスを中心とした印象主義や象徴主義、また、アールヌーボーなどの作品がおさめられています。\n絵画、彫刻、工芸のほか、デザイン、建築、写真など幅広い分野の作品がおさめられており、美術だけでなく、時代そのものが感じられるような展示になっているのが特徴です。",
-   "en": ""
+   "en": "This museum, converted from a station used for the 1900 Paris World's Fair, is the Musee d'Orsay.\nIt holds works of Impressionism, Symbolism, Art Nouveau, and more, mainly French, from the late 1800s to the early 1900s.\nBesides painting, sculpture, and crafts, it covers design, architecture, and photography, so you can feel the era itself, not just its art."
   },
   {
    "id": "qid11464/tex1/0",
    "ja": "オルセー美術館には、印象主義や象徴主義などの作品が多数おさめられています。",
-   "en": ""
+   "en": "The Musee d'Orsay holds many Impressionist and Symbolist works."
   },
   {
    "id": "qid11464/tqs1/0",
    "ja": "駅を改修した、パリの国立美術館は？",
-   "en": ""
+   "en": "What Paris museum was a railway station?"
   },
   {
    "id": "qid11465/data/2",
@@ -4518,7 +4518,7 @@
   {
    "id": "qid11465/tqst/0",
    "ja": "日本初の南極観測基地の名称を何というか。",
-   "en": ""
+   "en": "What's Japan's first Antarctic research station called?"
   },
   {
    "id": "qid11465/tans/0",
@@ -4533,17 +4533,17 @@
   {
    "id": "qid11465/texp/0",
    "ja": "南極大陸のリュツォホルム湾、東オングル島にある日本初の南極観測基地、それが昭和基地です。\n1957年～1958年(昭和32年～33年)にかけての国際地球観測年に、南極観測をおこなうために建設されました。\n1982年に、世界ではじめてオゾンホールの存在を発見したことなどで知られ、現在は南東につくられたみずほ基地とならんで、国立極地研究所の付属施設として、極地の研究がつづけられています。",
-   "en": ""
+   "en": "Japan's first Antarctic station, on East Ongul Island in Lutzow-Holm Bay, is Showa Station.\nIt was built to do research during the International Geophysical Year of 1957-1958.\nIt's known for being the first in the world to discover the ozone hole, in 1982, and with Mizuho Station to the southeast, continues polar research as part of the National Institute of Polar Research."
   },
   {
    "id": "qid11465/tex1/0",
    "ja": "昭和基地は、1957年～1958年にかけての国際地球観測年に建設されました。",
-   "en": ""
+   "en": "Showa Station was built during the International Geophysical Year of 1957-1958."
   },
   {
    "id": "qid11465/tqs1/0",
    "ja": "日本初の南極観測基地は？",
-   "en": ""
+   "en": "What's Japan's first Antarctic station?"
   }
  ]
 }

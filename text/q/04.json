@@ -1243,47 +1243,47 @@
   {
    "id": "qid11043/tqst/0",
    "ja": "歌、舞踊、台詞、立ち回りからなる音楽劇「京劇」が発展した国はどこか。",
-   "en": ""
+   "en": "Which country developed \"Peking opera,\" a musical theater of song, dance, dialogue, and acrobatic fighting?"
   },
   {
    "id": "qid11043/tans/0",
    "ja": "43,126,-8,210",
-   "en": ""
+   "en": "43,126,-8,210"
   },
   {
    "id": "qid11043/tans/1",
    "ja": "39.3002,116.4550,中国",
-   "en": ""
+   "en": "39.3002,116.4550,China"
   },
   {
    "id": "qid11043/tans/2",
    "ja": "37.2303,127.1777,韓国",
-   "en": ""
+   "en": "37.2303,127.1777,South Korea"
   },
   {
    "id": "qid11043/tans/3",
    "ja": "35.7197,139.6911,日本",
-   "en": ""
+   "en": "35.7197,139.6911,Japan"
   },
   {
    "id": "qid11043/tans/4",
    "ja": "47.9899,106.6113,モンゴル",
-   "en": ""
+   "en": "47.9899,106.6113,Mongolia"
   },
   {
    "id": "qid11043/texp/0",
    "ja": "「京劇」は、中国の伝統芸能です。\n北京で発達したことから「京」の文字をとって「京劇」と呼ばれています。\n京劇が発展したのは、中国・清の時代でのことです。\n歌、舞踊、台詞、立ち回りからなる音楽劇で、本来は舞台装置を用いません。",
-   "en": ""
+   "en": "Peking opera is a traditional Chinese performing art.\nIt's called \"Jingju\" in Chinese, after Beijing, where it developed.\nIt developed during China's Qing dynasty.\nIt's musical theater of song, dance, dialogue, and acrobatic fighting, traditionally with no stage sets."
   },
   {
    "id": "qid11043/tex1/0",
    "ja": "北京で発達したことから「京劇」という名がつきました。",
-   "en": ""
+   "en": "It's named after Beijing, where it developed."
   },
   {
    "id": "qid11043/tqs1/0",
    "ja": "音楽劇「京劇」が発展した国は？",
-   "en": ""
+   "en": "Where did \"Peking opera\" develop?"
   },
   {
    "id": "qid11046/data/2",
@@ -1293,42 +1293,42 @@
   {
    "id": "qid11046/tqst/0",
    "ja": "カントリーミュージックの演奏には欠かせない、この楽器の名前は何か。",
-   "en": ""
+   "en": "What's the name of this instrument, a must for country music?"
   },
   {
    "id": "qid11046/tans/0",
    "ja": "バンジョー",
-   "en": ""
+   "en": "Banjo"
   },
   {
    "id": "qid11046/tans/1",
    "ja": "ウクレレ",
-   "en": ""
+   "en": "Ukulele"
   },
   {
    "id": "qid11046/tans/2",
    "ja": "チャランゴ",
-   "en": ""
+   "en": "Charango"
   },
   {
    "id": "qid11046/tans/3",
    "ja": "バラライカ",
-   "en": ""
+   "en": "Balalaika"
   },
   {
    "id": "qid11046/texp/0",
    "ja": "バンジョーは、円形の木枠の片面に羊皮またはプラスチックの膜をはり、長いネック(さお)をとりつけた、ギターに似た弦楽器です。\n４弦～６弦の楽器で、かまえたときいちばん上にくる「親指弦」が極端に短いのが特徴で、カントリーミュージックの演奏に欠かせない楽器です。",
-   "en": ""
+   "en": "The banjo is a guitar-like string instrument with sheepskin or plastic stretched over one side of a round wooden frame and a long neck.\nIt has 4 to 6 strings, and the \"thumb string,\" on top as you hold it, is very short. It's a must for country music."
   },
   {
    "id": "qid11046/tex1/0",
    "ja": "バンジョーは、円形の木枠の片面に膜をはり、ネックをつけた弦楽器です。",
-   "en": ""
+   "en": "The banjo is a string instrument with a skin stretched over a round frame and a neck."
   },
   {
    "id": "qid11046/tqs1/0",
    "ja": "この楽器を何という？",
-   "en": ""
+   "en": "What's this instrument?"
   },
   {
    "id": "qid11047/data/2",
@@ -1338,42 +1338,42 @@
   {
    "id": "qid11047/tqst/0",
    "ja": "この音楽記号は、どのような指示を意味しているか。",
-   "en": ""
+   "en": "What does this musical symbol tell you to do?"
   },
   {
    "id": "qid11047/tans/0",
    "ja": "音を半音下げる",
-   "en": ""
+   "en": "Lower the note a half step"
   },
   {
    "id": "qid11047/tans/1",
    "ja": "音を半音上げる",
-   "en": ""
+   "en": "Raise the note a half step"
   },
   {
    "id": "qid11047/tans/2",
    "ja": "上げたり下げたりした音を戻す",
-   "en": ""
+   "en": "Restore a raised or lowered note"
   },
   {
    "id": "qid11047/tans/3",
    "ja": "音を短く切って演奏する",
-   "en": ""
+   "en": "Play the note short"
   },
   {
    "id": "qid11047/texp/0",
    "ja": "この記号は「♭(フラット)」といい、音を半音下げるよう指示するときに用いる変化記号です。\n変化記号にはこのほかに、音を半音上げるよう指示する「♯(シャープ)」などがあります。",
-   "en": ""
+   "en": "This symbol is the \"♭\" (flat), an accidental that tells you to lower a note a half step.\nOther accidentals include the \"♯\" (sharp), which raises a note a half step."
   },
   {
    "id": "qid11047/tex1/0",
    "ja": "この記号は「フラット」といい、音を半音下げるよう指示するときに用います。",
-   "en": ""
+   "en": "This symbol is the \"flat,\" used to lower a note a half step."
   },
   {
    "id": "qid11047/tqs1/0",
    "ja": "「♭」が意味しているのは？",
-   "en": ""
+   "en": "What does \"♭\" mean?"
   },
   {
    "id": "qid11048/data/2",
@@ -1383,42 +1383,42 @@
   {
    "id": "qid11048/tqst/0",
    "ja": "1963年(昭和38年)から放映された、国産初のテレビアニメーションのタイトルは何か。",
-   "en": ""
+   "en": "What was Japan's first homemade TV anime series, aired from 1963?"
   },
   {
    "id": "qid11048/tans/0",
    "ja": "『鉄腕アトム』",
-   "en": ""
+   "en": "\"Astro Boy\""
   },
   {
    "id": "qid11048/tans/1",
    "ja": "『鉄人28号』",
-   "en": ""
+   "en": "\"Gigantor\""
   },
   {
    "id": "qid11048/tans/2",
    "ja": "『マジンガーＺ 』",
-   "en": ""
+   "en": "\"Mazinger Z\""
   },
   {
    "id": "qid11048/tans/3",
    "ja": "『ジャングル大帝』",
-   "en": ""
+   "en": "\"Kimba the White Lion\""
   },
   {
    "id": "qid11048/texp/0",
    "ja": "国産初のテレビアニメーションは、手塚治虫原作の『鉄腕アトム』です。\n10万馬力のパワーで悪に立ちむかうロボット少年アトムの活躍は、たちまち話題となり、第一次アニメーションブームをまきおこしました。",
-   "en": ""
+   "en": "Japan's first homemade TV anime was \"Astro Boy\" (Tetsuwan Atom), from Osamu Tezuka's manga.\nThe adventures of Atom, a robot boy fighting evil with 100,000 horsepower, quickly became a hit and set off the first anime boom."
   },
   {
    "id": "qid11048/tex1/0",
    "ja": "『鉄腕アトム』は、ロボット少年アトムの活躍をえがいたアニメーションです。",
-   "en": ""
+   "en": "\"Astro Boy\" is an anime about the adventures of the robot boy Atom."
   },
   {
    "id": "qid11048/tqs1/0",
    "ja": "国産初のテレビアニメーションは？",
-   "en": ""
+   "en": "What was Japan's first homemade TV anime?"
   },
   {
    "id": "qid11049/data/2",
@@ -1428,42 +1428,42 @@
   {
    "id": "qid11049/tqst/0",
    "ja": "アルゼンチン、コンチネンタルなどの種類があるダンスは何か。",
-   "en": ""
+   "en": "Which dance has Argentine and Continental styles?"
   },
   {
    "id": "qid11049/tans/0",
    "ja": "タンゴ",
-   "en": ""
+   "en": "Tango"
   },
   {
    "id": "qid11049/tans/1",
    "ja": "ジルバ",
-   "en": ""
+   "en": "Jitterbug"
   },
   {
    "id": "qid11049/tans/2",
    "ja": "サンバ",
-   "en": ""
+   "en": "Samba"
   },
   {
    "id": "qid11049/tans/3",
    "ja": "チャールストン",
-   "en": ""
+   "en": "Charleston"
   },
   {
    "id": "qid11049/texp/0",
    "ja": "タンゴは、アルゼンチンで生まれたダンスとその音楽です。\n<img 1L>歯切れのよい４分の２拍子や８分の４拍子の曲にあわせて、男女が組んでおどる、きびきびとした身のこなしのはなやかなダンスです。\nその後20世紀はじめにヨーロッパに伝わり大流行したものが、日本ではコンチネンタルタンゴ(ヨーロッパ大陸のタンゴ)とよばれています。",
-   "en": ""
+   "en": "The tango is a dance and music born in Argentina.\n<img 1L>It's a showy, crisp dance by a couple to music in a snappy 2/4 or 4/8 time.\nIt reached Europe in the early 1900s and became a craze; that version is called Continental tango in Japan."
   },
   {
    "id": "qid11049/tex1/0",
    "ja": "タンゴは、アルゼンチンで生まれました。",
-   "en": ""
+   "en": "The tango was born in Argentina."
   },
   {
    "id": "qid11049/tqs1/0",
    "ja": "アルゼンチン、コンチネンタルなどの種類があるダンスは？",
-   "en": ""
+   "en": "Which dance has Argentine and Continental styles?"
   },
   {
    "id": "qid11051/data/2",
@@ -1473,42 +1473,42 @@
   {
    "id": "qid11051/tqst/0",
    "ja": "日本の参議院議員の任期は何年か。",
-   "en": ""
+   "en": "How long is the term of a member of Japan's House of Councillors?"
   },
   {
    "id": "qid11051/tans/0",
    "ja": "<x>３年",
-   "en": ""
+   "en": "<x>3 years"
   },
   {
    "id": "qid11051/tans/1",
    "ja": "<x>４年",
-   "en": ""
+   "en": "<x>4 years"
   },
   {
    "id": "qid11051/tans/2",
    "ja": "<x>５年",
-   "en": ""
+   "en": "<x>5 years"
   },
   {
    "id": "qid11051/tans/3",
    "ja": "<o>６年",
-   "en": ""
+   "en": "<o>6 years"
   },
   {
    "id": "qid11051/texp/0",
    "ja": "参議院は日本国憲法の下、衆議院とともに国会を構成する一院です。\n参議院議員の任期は６年で、３年ごとに半数が改選されます。\nちなみに、被選挙権は満30歳以上で得られます。",
-   "en": ""
+   "en": "Under the Constitution, the House of Councillors is one of the two houses of the Diet, with the House of Representatives.\nCouncillors serve 6 years, and half are elected every 3 years.\nBy the way, you can run at age 30."
   },
   {
    "id": "qid11051/tex1/0",
    "ja": "参議院議員の任期は６年で、３年ごとに半数が改選されます。",
-   "en": ""
+   "en": "Councillors serve 6 years, and half are elected every 3 years."
   },
   {
    "id": "qid11051/tqs1/0",
    "ja": "参議院議員の任期は何年？",
-   "en": ""
+   "en": "How long is a Councillor's term?"
   },
   {
    "id": "qid11052/data/2",
@@ -1518,42 +1518,42 @@
   {
    "id": "qid11052/tqst/0",
    "ja": "次のうち、経済産業省の外局で<red>ない</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>not</red> an external agency of the Ministry of Economy, Trade and Industry?"
   },
   {
    "id": "qid11052/tans/0",
    "ja": "金融庁",
-   "en": ""
+   "en": "Financial Services Agency"
   },
   {
    "id": "qid11052/tans/1",
    "ja": "資源エネルギー庁",
-   "en": ""
+   "en": "Agency for Natural Resources and Energy"
   },
   {
    "id": "qid11052/tans/2",
    "ja": "中小企業庁",
-   "en": ""
+   "en": "Small and Medium Enterprise Agency"
   },
   {
    "id": "qid11052/tans/3",
    "ja": "特許庁",
-   "en": ""
+   "en": "Japan Patent Office"
   },
   {
    "id": "qid11052/texp/0",
    "ja": "経済産業省は、我が国の行政機関の一つです。\n経済構造改革の推進、産業政策・通商政策・鉱工業・資源およびエネルギー・中小企業振興などに関する事務を取り扱います。\n外局としては、資源エネルギー庁・特許庁・中小企業庁があります。\n金融庁は内閣府の外局です。",
-   "en": ""
+   "en": "The Ministry of Economy, Trade and Industry is one of Japan's government bodies.\nIt handles economic reform, industrial and trade policy, mining and manufacturing, resources and energy, and small business.\nIts external agencies are the Agency for Natural Resources and Energy, the Japan Patent Office, and the Small and Medium Enterprise Agency.\nThe Financial Services Agency belongs to the Cabinet Office."
   },
   {
    "id": "qid11052/tex1/0",
    "ja": "金融庁は内閣府の外局です。",
-   "en": ""
+   "en": "The Financial Services Agency belongs to the Cabinet Office."
   },
   {
    "id": "qid11052/tqs1/0",
    "ja": "経済産業省の外局で<red>ない</red>のは？",
-   "en": ""
+   "en": "Which is <red>not</red> under METI?"
   },
   {
    "id": "qid11053/data/2",
@@ -1563,42 +1563,42 @@
   {
    "id": "qid11053/tqst/0",
    "ja": "罰金刑ですむ軽い刑事事件の第一審がおこなわれるのはどこか。",
-   "en": ""
+   "en": "Where are minor criminal cases with only a fine tried first?"
   },
   {
    "id": "qid11053/tans/0",
    "ja": "簡易裁判所",
-   "en": ""
+   "en": "Summary court"
   },
   {
    "id": "qid11053/tans/1",
    "ja": "家庭裁判所",
-   "en": ""
+   "en": "Family court"
   },
   {
    "id": "qid11053/tans/2",
    "ja": "地方裁判所",
-   "en": ""
+   "en": "District court"
   },
   {
    "id": "qid11053/tans/3",
    "ja": "高等裁判所",
-   "en": ""
+   "en": "High court"
   },
   {
    "id": "qid11053/texp/0",
    "ja": "簡易裁判所は、下級裁判所の１つです。\n軽微な刑事事件や、140万円以下の少額を争う民事事件などの第一審がおこなわれます。\n裁判の判決に不服の場合は、民事事件は地方裁判所へ、刑事事件は高等裁判所へ控訴することができます。",
-   "en": ""
+   "en": "The summary court is one of the lower courts.\nIt hears minor criminal cases and civil cases over small sums up to 1.4 million yen.\nIf you disagree with the ruling, civil cases can be appealed to a district court and criminal cases to a high court."
   },
   {
    "id": "qid11053/tex1/0",
    "ja": "簡易裁判所は、下級裁判所の１つです。",
-   "en": ""
+   "en": "The summary court is one of the lower courts."
   },
   {
    "id": "qid11053/tqs1/0",
    "ja": "軽い刑事事件の第一審をおこなう裁判所は？",
-   "en": ""
+   "en": "Which court first hears minor criminal cases?"
   },
   {
    "id": "qid11054/data/2",
@@ -1608,37 +1608,37 @@
   {
    "id": "qid11054/tqst/0",
    "ja": "次のうち、「日照権」の説明として正しいものはどれか。",
-   "en": ""
+   "en": "Which is the correct description of the \"right to sunlight\"?"
   },
   {
    "id": "qid11054/tans/0",
    "ja": "住宅において日当たりを享受する権利",
-   "en": ""
+   "en": "The right to enjoy sunlight in your home"
   },
   {
    "id": "qid11054/tans/1",
    "ja": "日焼けしすぎと認定された際に、治療費が免除される権利",
-   "en": ""
+   "en": "The right to free treatment if ruled too sunburned"
   },
   {
    "id": "qid11054/tans/2",
    "ja": "天候不良により発育が思わしくなかった作物などを補償してもらえる権利",
-   "en": ""
+   "en": "The right to compensation for crops hurt by bad weather"
   },
   {
    "id": "qid11054/texp/0",
    "ja": "日照権とは、日当たりを享受する権利のことです。\n隣接する建築物によって日当たりが妨害され、不利益をこうむった場合に、損害賠償・妨害排除などを請求する際の根拠として主張されます。",
-   "en": ""
+   "en": "The right to sunlight is the right to enjoy sunshine.\nIt's claimed as grounds for damages or removal when a neighboring building blocks your sunlight and harms you."
   },
   {
    "id": "qid11054/tex1/0",
    "ja": "日照権とは、日当たりを享受する権利のことです。",
-   "en": ""
+   "en": "The right to sunlight is the right to enjoy sunshine."
   },
   {
    "id": "qid11054/tqs1/0",
    "ja": "「日照権」について正しいのは？",
-   "en": ""
+   "en": "What's the \"right to sunlight\"?"
   },
   {
    "id": "qid11055/data/2",
@@ -1648,42 +1648,42 @@
   {
    "id": "qid11055/tqst/0",
    "ja": "選挙の際に、自党に有利になるように選挙区の区割りをすることを何というか。",
-   "en": ""
+   "en": "What's it called when election districts are drawn to favor your own party?"
   },
   {
    "id": "qid11055/tans/0",
    "ja": "ゲリマンダー",
-   "en": ""
+   "en": "Gerrymandering"
   },
   {
    "id": "qid11055/tans/1",
    "ja": "マネーロンダリング",
-   "en": ""
+   "en": "Money laundering"
   },
   {
    "id": "qid11055/tans/2",
    "ja": "ネガティブキャンペーン",
-   "en": ""
+   "en": "Negative campaign"
   },
   {
    "id": "qid11055/tans/3",
    "ja": "フィリバスター",
-   "en": ""
+   "en": "Filibuster"
   },
   {
    "id": "qid11055/texp/0",
    "ja": "自党に有利になるように選挙区の区割りをすることをゲリマンダーといいます。\n1812年にアメリカのマサチューセッツ州知事Ｅ=ゲリーが、自党に有利な選挙区をつくったところ、その選挙区の形が伝説上の怪物サラマンダーに似ていたことからこのように呼ばれるようになりました。",
-   "en": ""
+   "en": "Drawing election districts to favor your own party is called gerrymandering.\nIn 1812, Massachusetts Governor Elbridge Gerry drew a district to favor his party, and its shape looked like the legendary salamander, giving the practice its name."
   },
   {
    "id": "qid11055/tex1/0",
    "ja": "自党に有利になるように選挙区を区割りすることを「ゲリマンダー」といいます。",
-   "en": ""
+   "en": "Drawing districts to favor your own party is \"gerrymandering.\""
   },
   {
    "id": "qid11055/tqs1/0",
    "ja": "自党に有利になるように選挙区を区割りすることを何という？",
-   "en": ""
+   "en": "What's drawing districts to favor your party called?"
   },
   {
    "id": "qid11056/data/2",
@@ -1693,42 +1693,42 @@
   {
    "id": "qid11056/tqst/0",
    "ja": "独立行政法人「国民生活センター」は何について研究しているか。",
-   "en": ""
+   "en": "What does the \"National Consumer Affairs Center of Japan\" study?"
   },
   {
    "id": "qid11056/tans/0",
    "ja": "国民の消費生活の安定",
-   "en": ""
+   "en": "Stable consumer life for citizens"
   },
   {
    "id": "qid11056/tans/1",
    "ja": "国民の労働環境の改善",
-   "en": ""
+   "en": "Better working conditions"
   },
   {
    "id": "qid11056/tans/2",
    "ja": "国民の家庭問題の解決",
-   "en": ""
+   "en": "Solving family problems"
   },
   {
    "id": "qid11056/tans/3",
    "ja": "国民の教育機会の向上",
-   "en": ""
+   "en": "More education opportunities"
   },
   {
    "id": "qid11056/texp/0",
    "ja": "国民生活センターは、国民の消費生活の安定と向上を図る消費者行政の１つとして、情報提供や調査、研究をおこなっている独立行政法人です。\n危害をもたらす商品についての情報収集や、商品の性能、安全面に問題がないかをテストするなど、さまざまな活動をおこなっています。",
-   "en": ""
+   "en": "The National Consumer Affairs Center is an independent agency that provides information, surveys, and research to stabilize and improve people's consumer life.\nIt gathers information on harmful products and tests products' performance and safety, among other activities."
   },
   {
    "id": "qid11056/tex1/0",
    "ja": "国民生活センターは、国民の消費生活の安定と向上を図る独立行政法人です。",
-   "en": ""
+   "en": "The center is an independent agency for stable, better consumer life."
   },
   {
    "id": "qid11056/tqs1/0",
    "ja": "「国民生活センター」が研究しているのは？",
-   "en": ""
+   "en": "What does the \"National Consumer Affairs Center\" study?"
   },
   {
    "id": "qid11057/data/2",
@@ -1738,42 +1738,42 @@
   {
    "id": "qid11057/tqst/0",
    "ja": "植物プランクトンが水面近くで急激にふえたためにおこる、写真のような現象を何というか。",
-   "en": ""
+   "en": "What's the phenomenon in the photo, caused by plant plankton multiplying rapidly near the surface?"
   },
   {
    "id": "qid11057/tans/0",
    "ja": "赤潮",
-   "en": ""
+   "en": "Red tide"
   },
   {
    "id": "qid11057/tans/1",
    "ja": "磯焼け",
-   "en": ""
+   "en": "Isoyake (barren rocky shore)"
   },
   {
    "id": "qid11057/tans/2",
    "ja": "ヒートアイランド",
-   "en": ""
+   "en": "Heat island"
   },
   {
    "id": "qid11057/tans/3",
    "ja": "液状化",
-   "en": ""
+   "en": "Liquefaction"
   },
   {
    "id": "qid11057/texp/0",
    "ja": "赤潮は、主に植物プランクトンが異常にふえすぎ、海面の水が赤色やオレンジ色にみえる現象のことです。\n海だけでなく、湖や沼でもおこります。\n大量のプランクトンの死がいを海底で微生物が分解するため、海底付近の海水が酸素不足となり、魚介類が死んでしまったりもします。\nプランクトンが大量に発生するのは、海水のよごれや水温の上昇が原因です。\n家庭や工場からの排水にふくまれる窒素やリンなどが、川や海に流れこんで水質を富栄養化させ、さらにプランクトンの増殖に適した水温という条件が加わって、爆発的にふえてしまうのです。",
-   "en": ""
+   "en": "A red tide is when plant plankton multiply abnormally and the sea surface looks red or orange.\nIt happens not only at sea but in lakes and marshes too.\nMicrobes break down the masses of dead plankton on the seabed, starving the water near the bottom of oxygen and killing fish and shellfish.\nPlankton blooms are caused by polluted water and rising water temperatures.\nNitrogen and phosphorus in waste water from homes and factories flow into rivers and the sea, overfertilizing the water; add a water temperature that suits plankton and they multiply explosively."
   },
   {
    "id": "qid11057/tex1/0",
    "ja": "赤潮の発生には、海水のよごれや水温の上昇が関係しています。",
-   "en": ""
+   "en": "Red tides are linked to polluted seawater and rising water temperatures."
   },
   {
    "id": "qid11057/tqs1/0",
    "ja": "植物プランクトンの異常増加でおこる現象は？",
-   "en": ""
+   "en": "What's caused by a plankton bloom?"
   },
   {
    "id": "qid11058/data/2",
@@ -1783,42 +1783,42 @@
   {
    "id": "qid11058/tqst/0",
    "ja": "各種メーカーや専門店が、余った在庫品を割引価格で販売する店舗のことを何というか。",
-   "en": ""
+   "en": "What's a shop where makers and specialty stores sell leftover stock at a discount?"
   },
   {
    "id": "qid11058/tans/0",
    "ja": "アウトレットストア",
-   "en": ""
+   "en": "Outlet store"
   },
   {
    "id": "qid11058/tans/1",
    "ja": "アンテナショップ",
-   "en": ""
+   "en": "Antenna shop"
   },
   {
    "id": "qid11058/tans/2",
    "ja": "セレクトショップ",
-   "en": ""
+   "en": "Select shop"
   },
   {
    "id": "qid11058/tans/3",
    "ja": "チェーンストア",
-   "en": ""
+   "en": "Chain store"
   },
   {
    "id": "qid11058/texp/0",
    "ja": "メーカーや専門店が、余剰在庫を大幅な割引価格で販売する店舗をアウトレットストアといいます。\nこのアウトレットストアが集まった場所をアウトレットモールといい、大型商業地として人気を博しています。",
-   "en": ""
+   "en": "A shop where makers and specialty stores sell surplus stock at big discounts is an outlet store.\nA place full of outlet stores is an outlet mall, a popular big shopping area."
   },
   {
    "id": "qid11058/tex1/0",
    "ja": "余剰在庫が割引価格で販売される店舗を、アウトレットストアといいます。",
-   "en": ""
+   "en": "A shop selling surplus stock at a discount is an outlet store."
   },
   {
    "id": "qid11058/tqs1/0",
    "ja": "余った在庫品を割引価格で販売する店舗は？",
-   "en": ""
+   "en": "What's a shop selling leftover stock at a discount?"
   },
   {
    "id": "qid11060/data/2",
@@ -1828,37 +1828,37 @@
   {
    "id": "qid11060/tqst/0",
    "ja": "次の日本の税金の中で、関税にあたるものはどれか。",
-   "en": ""
+   "en": "Which of these Japanese taxes is a customs duty?"
   },
   {
    "id": "qid11060/tans/0",
    "ja": "輸入されるものに対してかけられる税金",
-   "en": ""
+   "en": "A tax on imported goods"
   },
   {
    "id": "qid11060/tans/1",
    "ja": "高速道路の料金所を通過するときに払う税金",
-   "en": ""
+   "en": "A tax paid at expressway tollgates"
   },
   {
    "id": "qid11060/tans/2",
    "ja": "高額な貴金属を購入する際に払う税金",
-   "en": ""
+   "en": "A tax paid when buying expensive jewelry"
   },
   {
    "id": "qid11060/texp/0",
    "ja": "関税とは、貨物が国境を通過する際に課せられる税金です。\n関税には輸入税と輸出税がありますが、現在日本には輸入税しかありません。\n財源調達手段(財政関税)と国内産業保護(保護関税)などの機能を有しています。",
-   "en": ""
+   "en": "Customs duty is a tax on goods crossing a border.\nThere are import and export duties, but Japan now has only import duties.\nThey raise revenue (revenue tariffs) and protect domestic industry (protective tariffs)."
   },
   {
    "id": "qid11060/tex1/0",
    "ja": "関税とは、貨物が国境を通過する際に課せられる税金です。",
-   "en": ""
+   "en": "Customs duty is a tax on goods crossing a border."
   },
   {
    "id": "qid11060/tqs1/0",
    "ja": "次の日本の税金の中で、関税にあたるものはどれ？",
-   "en": ""
+   "en": "Which Japanese tax is a customs duty?"
   },
   {
    "id": "qid11061/data/2",
@@ -1868,42 +1868,42 @@
   {
    "id": "qid11061/tqst/0",
    "ja": "広告や宣伝のために配布する目的でつくられる、社名や商品名が入った記念品のことを何というか。",
-   "en": ""
+   "en": "What are the promotional giveaways printed with a company or product name called?"
   },
   {
    "id": "qid11061/tans/0",
    "ja": "ノベルティー",
-   "en": ""
+   "en": "Novelties"
   },
   {
    "id": "qid11061/tans/1",
    "ja": "アメニティー",
-   "en": ""
+   "en": "Amenities"
   },
   {
    "id": "qid11061/tans/2",
    "ja": "オーダー",
-   "en": ""
+   "en": "Orders"
   },
   {
    "id": "qid11061/tans/3",
    "ja": "パーティー",
-   "en": ""
+   "en": "Parties"
   },
   {
    "id": "qid11061/texp/0",
    "ja": "企業が広告・宣伝のために、社名や自社商品の名前を入れて配布する記念品のことをノベルティーといいます。\nペンやメモ帳、ライターなど、その種類はさまざまです。",
-   "en": ""
+   "en": "Giveaways printed with a company or product name for advertising are called novelties.\nThey come in all kinds, like pens, notepads, and lighters."
   },
   {
    "id": "qid11061/tex1/0",
    "ja": "ペンやメモ帳、ライターなど、ノベルティーの種類はさまざまです。",
-   "en": ""
+   "en": "Novelties come in all kinds, like pens, notepads, and lighters."
   },
   {
    "id": "qid11061/tqs1/0",
    "ja": "社名や商品名が入った記念品を何という？",
-   "en": ""
+   "en": "What are giveaways with a company name called?"
   },
   {
    "id": "qid11062/data/2",
@@ -1913,42 +1913,42 @@
   {
    "id": "qid11062/tqst/0",
    "ja": "株式会社における最高意思決定機関を何というか。",
-   "en": ""
+   "en": "What is the highest decision-making body of a joint-stock company?"
   },
   {
    "id": "qid11062/tans/0",
    "ja": "株主総会",
-   "en": ""
+   "en": "General meeting of shareholders"
   },
   {
    "id": "qid11062/tans/1",
    "ja": "取締役会",
-   "en": ""
+   "en": "Board of directors"
   },
   {
    "id": "qid11062/tans/2",
    "ja": "大発会",
-   "en": ""
+   "en": "First trading day"
   },
   {
    "id": "qid11062/tans/3",
    "ja": "大納会",
-   "en": ""
+   "en": "Last trading day"
   },
   {
    "id": "qid11062/texp/0",
    "ja": "株式会社内部の最高意思決定機関は株主総会です。\n株主総会は、取締役が株主を招集して行い、組織、運営、管理など、会社に関するさまざまな事項について決議します。",
-   "en": ""
+   "en": "A company's highest decision-making body is the general meeting of shareholders.\nThe directors call the shareholders together, and the meeting votes on many matters, such as the company's structure, operations, and management."
   },
   {
    "id": "qid11062/tex1/0",
    "ja": "株主総会は、取締役が株主を招集して行います。",
-   "en": ""
+   "en": "The directors call the shareholders to the general meeting."
   },
   {
    "id": "qid11062/tqs1/0",
    "ja": "株式会社の最高意思決定機関は？",
-   "en": ""
+   "en": "What's a company's highest decision-making body?"
   },
   {
    "id": "qid11063/data/2",
@@ -1958,42 +1958,42 @@
   {
    "id": "qid11063/tqst/0",
    "ja": "地方自治法に基づいて、地域の中心的都市機能を備えていると認定された都市のことを何というか。",
-   "en": ""
+   "en": "Under the Local Autonomy Act, what's a city recognized as having the functions of a regional hub?"
   },
   {
    "id": "qid11063/tans/0",
    "ja": "中核市",
-   "en": ""
+   "en": "Core city"
   },
   {
    "id": "qid11063/tans/1",
    "ja": "中級市",
-   "en": ""
+   "en": "Mid-grade city"
   },
   {
    "id": "qid11063/tans/2",
    "ja": "中間市",
-   "en": ""
+   "en": "Middle city"
   },
   {
    "id": "qid11063/tans/3",
    "ja": "中流市",
-   "en": ""
+   "en": "Midstream city"
   },
   {
    "id": "qid11063/texp/0",
    "ja": "中核市とは、地方自治法に基づいて、地域の中心的都市機能を備えていると認定された都市のことで、人口が30万人以上であることが要件とされています。\n中核市としての指定を受けると、保健衛生や都市計画など、政令指定都市なみの権限が都道府県より委譲されます。",
-   "en": ""
+   "en": "A core city is one recognized under the Local Autonomy Act as having regional hub functions; it must have a population of 300,000 or more.\nOnce designated, it gets powers like those of a designated major city, such as health and city planning, handed down from the prefecture."
   },
   {
    "id": "qid11063/tex1/0",
    "ja": "30万人以上の人口を有することが主な条件です。",
-   "en": ""
+   "en": "The main condition is a population of 300,000 or more."
   },
   {
    "id": "qid11063/tqs1/0",
    "ja": "地域の中心的都市と認定された都市を何という？",
-   "en": ""
+   "en": "What's a city recognized as a regional hub?"
   },
   {
    "id": "qid11064/data/2",
@@ -2003,42 +2003,42 @@
   {
    "id": "qid11064/tqst/0",
    "ja": "国際連合の本部がある都市はどこか。",
-   "en": ""
+   "en": "Which city is the United Nations headquarters in?"
   },
   {
    "id": "qid11064/tans/0",
    "ja": "ニューヨーク",
-   "en": ""
+   "en": "New York"
   },
   {
    "id": "qid11064/tans/1",
    "ja": "ロンドン",
-   "en": ""
+   "en": "London"
   },
   {
    "id": "qid11064/tans/2",
    "ja": "パリ",
-   "en": ""
+   "en": "Paris"
   },
   {
    "id": "qid11064/tans/3",
    "ja": "モスクワ",
-   "en": ""
+   "en": "Moscow"
   },
   {
    "id": "qid11064/texp/0",
    "ja": "国際連合は、国際平和と安全の維持、経済・社会・文化面の国際協力の達成などを目的とする組織で、1945年10月24日に発足しました。\n主要な機関には、国連総会、安全保障理事会、経済社会理事会、信託統治理事会、国際司法裁判所、国連事務局があり、本部はニューヨークにあります。",
-   "en": ""
+   "en": "The United Nations was founded on October 24, 1945, to keep international peace and security and achieve cooperation in economic, social, and cultural areas.\nIts main organs are the General Assembly, Security Council, Economic and Social Council, Trusteeship Council, International Court of Justice, and Secretariat, and its headquarters is in New York."
   },
   {
    "id": "qid11064/tex1/0",
    "ja": "国際連合は1945年10月24日に発足し、本部はアメリカのニューヨークにあります。",
-   "en": ""
+   "en": "The UN was founded on October 24, 1945, and is headquartered in New York."
   },
   {
    "id": "qid11064/tqs1/0",
    "ja": "国際連合の本部がある都市は？",
-   "en": ""
+   "en": "Where is the UN headquarters?"
   },
   {
    "id": "qid11065/data/2",
@@ -2048,37 +2048,37 @@
   {
    "id": "qid11065/tqst/0",
    "ja": "「ラムサール条約」とは、何に関する国際的な条約か。",
-   "en": ""
+   "en": "What is the \"Ramsar Convention\" an international treaty about?"
   },
   {
    "id": "qid11065/tans/0",
    "ja": "水鳥が生息する湿地に関する条約",
-   "en": ""
+   "en": "Wetlands where waterbirds live"
   },
   {
    "id": "qid11065/tans/1",
    "ja": "都市景観の保護に関する条約",
-   "en": ""
+   "en": "Protecting city landscapes"
   },
   {
    "id": "qid11065/tans/2",
    "ja": "地下に埋まる資源に関する条約",
-   "en": ""
+   "en": "Underground resources"
   },
   {
    "id": "qid11065/texp/0",
    "ja": "ラムサール条約は、水鳥の生息地を汚染や乾燥、破壊から守るための国際条約です。\n正式名は「特に水鳥の生息地として国際的に重要な湿地に関する条約」といいます。\n<img 1L>湿地は、水鳥にとってたいせつな生息地であるとともに、実にさまざまな動植物が生息していることから重要視されています。\n<img 1R>日本では、タンチョウの生息地として知られる釧路湿原が第１号の登録指定地とされ、その後、伊豆沼、琵琶湖、東京湾の谷津干潟などが指定されています。",
-   "en": ""
+   "en": "The Ramsar Convention is an international treaty protecting waterbird habitats from pollution, drying, and destruction.\nIts formal name is the \"Convention on Wetlands of International Importance especially as Waterfowl Habitat.\"\n<img 1L>Wetlands are valued as vital waterbird habitat and home to a great variety of plants and animals.\n<img 1R>In Japan, the Kushiro Marsh, known for red-crowned cranes, was the first site listed, followed by Izunuma, Lake Biwa, and Yatsu Tidal Flat on Tokyo Bay."
   },
   {
    "id": "qid11065/tex1/0",
    "ja": "正式名は「特に水鳥の生息地として国際的に重要な湿地に関する条約」といいます。",
-   "en": ""
+   "en": "Its formal name is the \"Convention on Wetlands of International Importance especially as Waterfowl Habitat.\""
   },
   {
    "id": "qid11065/tqs1/0",
    "ja": "「ラムサール条約」は、何に関する条約？",
-   "en": ""
+   "en": "What is the \"Ramsar Convention\" about?"
   },
   {
    "id": "qid11066/data/2",
@@ -2088,37 +2088,37 @@
   {
    "id": "qid11066/tqst/0",
    "ja": "「劣化ウラン」についての説明として、<red>まちがっている</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about \"depleted uranium\"?"
   },
   {
    "id": "qid11066/tans/0",
    "ja": "放射能はまったくふくんでいない",
-   "en": ""
+   "en": "It's not radioactive at all."
   },
   {
    "id": "qid11066/tans/1",
    "ja": "濃縮ウランをつくるときの副産物",
-   "en": ""
+   "en": "It's a byproduct of making enriched uranium."
   },
   {
    "id": "qid11066/tans/2",
    "ja": "兵器への転用が憂慮されている",
-   "en": ""
+   "en": "There's concern about its use in weapons."
   },
   {
    "id": "qid11066/texp/0",
    "ja": "劣化ウランとは、濃縮ウランをつくる際に生じる副産物です。\nウラン235の濃度が非常に低いものの、放射能はふくまれています。\n比重が鉄の倍以上あることから、近年では対戦車砲などの砲弾に利用されており、放射能汚染が問題となっています。",
-   "en": ""
+   "en": "Depleted uranium is a byproduct of making enriched uranium.\nIts uranium-235 content is very low, but it is still radioactive.\nIt's more than twice as dense as iron, so it's been used in anti-tank shells in recent years, and radioactive contamination has become an issue."
   },
   {
    "id": "qid11066/tex1/0",
    "ja": "劣化ウランには微量ではありますが、放射能がふくまれています。",
-   "en": ""
+   "en": "Depleted uranium is still slightly radioactive."
   },
   {
    "id": "qid11066/tqs1/0",
    "ja": "「劣化ウラン」について、<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about \"depleted uranium\"?"
   },
   {
    "id": "qid11067/data/2",
@@ -2128,42 +2128,42 @@
   {
    "id": "qid11067/tqst/0",
    "ja": "日本の歴代首相の１人、佐藤栄作が受賞しているノーベル賞の部門は何か。",
-   "en": ""
+   "en": "Former Japanese Prime Minister Eisaku Sato won a Nobel Prize in which field?"
   },
   {
    "id": "qid11067/tans/0",
    "ja": "平和賞",
-   "en": ""
+   "en": "Peace"
   },
   {
    "id": "qid11067/tans/1",
    "ja": "経済学賞",
-   "en": ""
+   "en": "Economics"
   },
   {
    "id": "qid11067/tans/2",
    "ja": "文学賞",
-   "en": ""
+   "en": "Literature"
   },
   {
    "id": "qid11067/tans/3",
    "ja": "物理学賞",
-   "en": ""
+   "en": "Physics"
   },
   {
    "id": "qid11067/texp/0",
    "ja": "佐藤栄作は第61～63代内閣総理大臣です。\n1974年に非核三原則を推進したことで、国際的に評価を受け、ノーベル平和賞が授与されました。",
-   "en": ""
+   "en": "Eisaku Sato was Japan's 61st to 63rd prime minister.\nIn 1974 he was praised internationally for promoting the Three Non-Nuclear Principles and was awarded the Nobel Peace Prize."
   },
   {
    "id": "qid11067/tex1/0",
    "ja": "1974年に、佐藤栄作はノーベル平和賞を受賞しました。",
-   "en": ""
+   "en": "Eisaku Sato won the Nobel Peace Prize in 1974."
   },
   {
    "id": "qid11067/tqs1/0",
    "ja": "佐藤栄作が受賞したノーベル賞の部門は？",
-   "en": ""
+   "en": "Which Nobel Prize did Eisaku Sato win?"
   },
   {
    "id": "qid11068/data/2",
@@ -2173,42 +2173,42 @@
   {
    "id": "qid11068/tqst/0",
    "ja": "集めたり、交換したり、記入された数値を使って対戦したりできるカードゲームを総称して何というか。",
-   "en": ""
+   "en": "What are card games you collect, trade, and battle with using the numbers on the cards called?"
   },
   {
    "id": "qid11068/tans/0",
    "ja": "トレーディングカードゲーム",
-   "en": ""
+   "en": "Trading card games"
   },
   {
    "id": "qid11068/tans/1",
    "ja": "フライングカードゲーム",
-   "en": ""
+   "en": "Flying card games"
   },
   {
    "id": "qid11068/tans/2",
    "ja": "ファイティングカードゲーム",
-   "en": ""
+   "en": "Fighting card games"
   },
   {
    "id": "qid11068/tans/3",
    "ja": "チェンジングカードゲーム",
-   "en": ""
+   "en": "Changing card games"
   },
   {
    "id": "qid11068/texp/0",
    "ja": "トレーディングカードゲームは、カードに記されたイラストや数値を用いて対戦できるゲームです。\n有利な数値や設定が書き込まれたカードは、発行数が少ないため貴重とされています。",
-   "en": ""
+   "en": "Trading card games let you battle using the art and numbers on the cards.\nCards with strong numbers or abilities are printed in small numbers, so they're prized."
   },
   {
    "id": "qid11068/tex1/0",
    "ja": "対戦に有利なカードは、発行数が少ないため貴重とされています。",
-   "en": ""
+   "en": "Strong cards are printed in small numbers, so they're prized."
   },
   {
    "id": "qid11068/tqs1/0",
    "ja": "集めたり、交換したりするカードゲームは？",
-   "en": ""
+   "en": "What are card games you collect and trade?"
   },
   {
    "id": "qid11069/data/2",
@@ -2218,42 +2218,42 @@
   {
    "id": "qid11069/tqst/0",
    "ja": "王将を自分の陣地の隅で囲う、将棋の陣形を何というか。",
-   "en": ""
+   "en": "In shogi, what's the formation that guards the king in a corner of your camp?"
   },
   {
    "id": "qid11069/tans/0",
    "ja": "穴熊囲い",
-   "en": ""
+   "en": "Anaguma (bear in the hole)"
   },
   {
    "id": "qid11069/tans/1",
    "ja": "矢倉囲い",
-   "en": ""
+   "en": "Yagura (fortress)"
   },
   {
    "id": "qid11069/tans/2",
    "ja": "美濃囲い",
-   "en": ""
+   "en": "Mino castle"
   },
   {
    "id": "qid11069/tans/3",
    "ja": "舟囲い",
-   "en": ""
+   "en": "Boat castle"
   },
   {
    "id": "qid11069/texp/0",
    "ja": "王将を自陣の隅で囲う戦法を、穴熊囲いといいます。\n金、銀、桂馬などで、大切な王将を強固に守る陣形です。",
-   "en": ""
+   "en": "The strategy of guarding the king in a corner of your camp is the anaguma (bear in the hole).\nIt's a formation that protects the precious king firmly with golds, silvers, and knights."
   },
   {
    "id": "qid11069/tex1/0",
    "ja": "穴熊囲いは、金、銀、桂馬などで、大切な王将を強固に守る陣形です。",
-   "en": ""
+   "en": "The anaguma protects the king firmly with golds, silvers, and knights."
   },
   {
    "id": "qid11069/tqs1/0",
    "ja": "将棋で、王将を陣地の隅で囲う陣形は？",
-   "en": ""
+   "en": "Which shogi formation guards the king in a corner?"
   },
   {
    "id": "qid11072/data/2",
@@ -2263,42 +2263,42 @@
   {
    "id": "qid11072/tqst/0",
    "ja": "ビリヤードで、手球と１番から９番までの球を使って行う競技を何というか。",
-   "en": ""
+   "en": "In billiards, what's the game played with the cue ball and balls 1 to 9?"
   },
   {
    "id": "qid11072/tans/0",
    "ja": "ナインボール",
-   "en": ""
+   "en": "Nine-ball"
   },
   {
    "id": "qid11072/tans/1",
    "ja": "キャロム",
-   "en": ""
+   "en": "Carom"
   },
   {
    "id": "qid11072/tans/2",
    "ja": "ローテーション",
-   "en": ""
+   "en": "Rotation"
   },
   {
    "id": "qid11072/tans/3",
    "ja": "スヌーカー",
-   "en": ""
+   "en": "Snooker"
   },
   {
    "id": "qid11072/texp/0",
    "ja": "ビリヤード競技の一種であるナインボールには、手球と１番から９番までの球を用います。\n手球を台上の最小番号の球に当てていき、最終的に９番のボールをポケットに落としたプレイヤーが勝ちとなります。",
-   "en": ""
+   "en": "Nine-ball, a type of billiards, uses the cue ball and balls 1 to 9.\nYou hit the lowest-numbered ball on the table first, and whoever pockets the 9 ball wins."
   },
   {
    "id": "qid11072/tex1/0",
    "ja": "ナインボールでは、９番のボールをポケットに落としたプレイヤーが勝ちとなります。",
-   "en": ""
+   "en": "In nine-ball, whoever pockets the 9 ball wins."
   },
   {
    "id": "qid11072/tqs1/0",
    "ja": "手球と１番から９番までの球を使うビリヤードの競技は？",
-   "en": ""
+   "en": "Which billiards game uses balls 1 to 9?"
   },
   {
    "id": "qid11073/data/2",
@@ -2308,42 +2308,42 @@
   {
    "id": "qid11073/tqst/0",
    "ja": "毎年夏に、オートバイの８時間耐久ロードレースがおこなわれるサーキットはどこか。",
-   "en": ""
+   "en": "At which circuit is the 8-hour motorcycle endurance race held every summer?"
   },
   {
    "id": "qid11073/tans/0",
    "ja": "鈴鹿サーキット",
-   "en": ""
+   "en": "Suzuka Circuit"
   },
   {
    "id": "qid11073/tans/1",
    "ja": "富士スピードウェイ",
-   "en": ""
+   "en": "Fuji Speedway"
   },
   {
    "id": "qid11073/tans/2",
    "ja": "ツインリンクもてぎ",
-   "en": ""
+   "en": "Twin Ring Motegi"
   },
   {
    "id": "qid11073/tans/3",
    "ja": "スポーツランドSUGO",
-   "en": ""
+   "en": "Sportsland SUGO"
   },
   {
    "id": "qid11073/texp/0",
    "ja": "８時間耐久ロードレースがおこなわれるのは、三重県にある鈴鹿サーキットです。\n鈴鹿サーキットは1962年(昭和37年)に開設された、日本最初の世界水準コースです。\n国内外のさまざまなレースがおこなわれるほか、周辺には遊園地やリゾート施設などもあり、多くの人でにぎわいます。",
-   "en": ""
+   "en": "The 8-hour endurance road race is held at Suzuka Circuit in Mie Prefecture.\nSuzuka opened in 1962 as Japan's first world-class course.\nIt hosts many Japanese and international races, and with an amusement park and resort nearby, it draws big crowds."
   },
   {
    "id": "qid11073/tex1/0",
    "ja": "鈴鹿サーキットは1962年に開設された、日本最初の世界水準コースです。",
-   "en": ""
+   "en": "Suzuka opened in 1962 as Japan's first world-class course."
   },
   {
    "id": "qid11073/tqs1/0",
    "ja": "８時間耐久ロードレースがおこなわれるのは？",
-   "en": ""
+   "en": "Where's the 8-hour endurance road race?"
   },
   {
    "id": "qid11074/data/2",
@@ -2353,42 +2353,42 @@
   {
    "id": "qid11074/tqst/0",
    "ja": "キャンプ場などでご飯をたく、この道具の名前は何か。",
-   "en": ""
+   "en": "What's this tool for cooking rice at a campsite called?"
   },
   {
    "id": "qid11074/tans/0",
    "ja": "飯ごう",
-   "en": ""
+   "en": "Hango (mess tin)"
   },
   {
    "id": "qid11074/tans/1",
    "ja": "コッヘル",
-   "en": ""
+   "en": "Kocher"
   },
   {
    "id": "qid11074/tans/2",
    "ja": "ランタン",
-   "en": ""
+   "en": "Lantern"
   },
   {
    "id": "qid11074/tans/3",
    "ja": "はいのう",
-   "en": ""
+   "en": "Rucksack"
   },
   {
    "id": "qid11074/texp/0",
    "ja": "飯ごうは、野外でご飯をたくための道具です。\nアルミニウム製で持ち運びが便利なため、登山やキャンプなどで使用されています。",
-   "en": ""
+   "en": "A hango is a tool for cooking rice outdoors.\nIt's made of aluminum and easy to carry, so it's used for hiking and camping."
   },
   {
    "id": "qid11074/tex1/0",
    "ja": "飯ごうは、野外でご飯をたくための道具です。",
-   "en": ""
+   "en": "A hango is a tool for cooking rice outdoors."
   },
   {
    "id": "qid11074/tqs1/0",
    "ja": "キャンプ場でご飯をたく道具は？",
-   "en": ""
+   "en": "What's used to cook rice at camp?"
   },
   {
    "id": "qid11075/data/2",
@@ -2443,42 +2443,42 @@
   {
    "id": "qid11076/tqst/0",
    "ja": "釣りに用いられる金属やプラスチック製の擬似餌のことを何というか。",
-   "en": ""
+   "en": "What's a metal or plastic fake bait used in fishing called?"
   },
   {
    "id": "qid11076/tans/0",
    "ja": "ルアー",
-   "en": ""
+   "en": "Lure"
   },
   {
    "id": "qid11076/tans/1",
    "ja": "テグス",
-   "en": ""
+   "en": "Leader line"
   },
   {
    "id": "qid11076/tans/2",
    "ja": "ロッド",
-   "en": ""
+   "en": "Rod"
   },
   {
    "id": "qid11076/tans/3",
    "ja": "リール",
-   "en": ""
+   "en": "Reel"
   },
   {
    "id": "qid11076/texp/0",
    "ja": "釣りに用いられる、金属やプラスチック製の擬似餌のことを、ルアーといいます。\nルアーにはスプーン、スピナー、プラグ、ジグなどさまざまな種類があり、それぞれ小魚や小動物に似せてつくられています。",
-   "en": ""
+   "en": "A metal or plastic fake bait used in fishing is called a lure.\nThere are many kinds, like spoons, spinners, plugs, and jigs, each made to look like small fish or animals."
   },
   {
    "id": "qid11076/tex1/0",
    "ja": "ルアーにはさまざまな種類があり、それぞれ小魚や小動物に似せてつくられています。",
-   "en": ""
+   "en": "Lures come in many kinds, each made to look like small fish or animals."
   },
   {
    "id": "qid11076/tqs1/0",
    "ja": "金属やプラスチック製の擬似餌は？",
-   "en": ""
+   "en": "What's a metal or plastic fake bait?"
   },
   {
    "id": "qid11077/data/2",
@@ -2488,42 +2488,42 @@
   {
    "id": "qid11077/tqst/0",
    "ja": "カメラ本体において、被写体を見るための\nのぞき窓部分のことを何というか。",
-   "en": ""
+   "en": "On a camera, what's the little window\nyou look through to see your subject?"
   },
   {
    "id": "qid11077/tans/0",
    "ja": "ファインダー",
-   "en": ""
+   "en": "Viewfinder"
   },
   {
    "id": "qid11077/tans/1",
    "ja": "シャッター",
-   "en": ""
+   "en": "Shutter"
   },
   {
    "id": "qid11077/tans/2",
    "ja": "ストロボ",
-   "en": ""
+   "en": "Flash"
   },
   {
    "id": "qid11077/tans/3",
    "ja": "レンズ",
-   "en": ""
+   "en": "Lens"
   },
   {
    "id": "qid11077/texp/0",
    "ja": "被写体を見るためののぞき窓部分を、ファインダーと呼びます。\nシャッターを押す前に、被写体を見たり、撮影範囲、焦点の調整具合を確認したりするために用います。",
-   "en": ""
+   "en": "The window you look through to see your subject is the viewfinder.\nYou use it before pressing the shutter to see the subject and check framing and focus."
   },
   {
    "id": "qid11077/tex1/0",
    "ja": "ファインダーは、被写体や撮影範囲、焦点の調整具合を見るために用います。",
-   "en": ""
+   "en": "The viewfinder is for checking the subject, framing, and focus."
   },
   {
    "id": "qid11077/tqs1/0",
    "ja": "カメラで、被写体を見るための窓を何という？",
-   "en": ""
+   "en": "What's the camera window for seeing your subject?"
   },
   {
    "id": "qid11078/data/2",
@@ -2533,42 +2533,42 @@
   {
    "id": "qid11078/tqst/0",
    "ja": "柄の先に小さな歯車がついた、この裁縫用具の名前を何というか。",
-   "en": ""
+   "en": "What's this sewing tool with a small toothed wheel on the end called?"
   },
   {
    "id": "qid11078/tans/0",
    "ja": "ルレット",
-   "en": ""
+   "en": "Tracing wheel"
   },
   {
    "id": "qid11078/tans/1",
    "ja": "チャコ",
-   "en": ""
+   "en": "Tailor's chalk"
   },
   {
    "id": "qid11078/tans/2",
    "ja": "リッパー",
-   "en": ""
+   "en": "Seam ripper"
   },
   {
    "id": "qid11078/tans/3",
    "ja": "スレーダー",
-   "en": ""
+   "en": "Threader"
   },
   {
    "id": "qid11078/texp/0",
    "ja": "ルレットは、裁縫用具のひとつです。<bc>\n<img 1L>柄の先に小さな歯車がついていて、紙や布の上をころがして点線状の印(ガイド)をつけるのに用いられます。",
-   "en": ""
+   "en": "A tracing wheel is a sewing tool.<bc>\n<img 1L>It has a small toothed wheel on the end of a handle, rolled over paper or cloth to make dotted guide marks."
   },
   {
    "id": "qid11078/tex1/0",
    "ja": "ルレットは、歯車を布の上でころがして、点線状の印をつけるのに用います。",
-   "en": ""
+   "en": "A tracing wheel is rolled over cloth to make dotted marks."
   },
   {
    "id": "qid11078/tqs1/0",
    "ja": "小さな歯車のついた裁縫用具は？",
-   "en": ""
+   "en": "What's the sewing tool with a small wheel?"
   },
   {
    "id": "qid11079/data/2",
@@ -2578,42 +2578,42 @@
   {
    "id": "qid11079/tqst/0",
    "ja": "イギリス原産の、胴が長いこの犬の品種名は何か。",
-   "en": ""
+   "en": "What's this long-bodied dog breed from Britain?"
   },
   {
    "id": "qid11079/tans/0",
    "ja": "ウェルシュコーギー",
-   "en": ""
+   "en": "Welsh Corgi"
   },
   {
    "id": "qid11079/tans/1",
    "ja": "ダックスフント",
-   "en": ""
+   "en": "Dachshund"
   },
   {
    "id": "qid11079/tans/2",
    "ja": "シーズー",
-   "en": ""
+   "en": "Shih Tzu"
   },
   {
    "id": "qid11079/tans/3",
    "ja": "エアデールテリア",
-   "en": ""
+   "en": "Airedale Terrier"
   },
   {
    "id": "qid11079/texp/0",
    "ja": "ウェルシュコーギーはイギリス原産の犬です。\n体高は25～30cmで、胴が長くて脚が短く、耳が立っているのが特徴です。\n長い毛が生えた狐のような尾をもつカーディガンと、短い毛のペンブロークの２種があります。",
-   "en": ""
+   "en": "The Welsh Corgi is a dog from Britain.\nIt stands 25-30 cm tall with a long body, short legs, and upright ears.\nThere are two kinds: the Cardigan, with a long-haired foxlike tail, and the short-haired Pembroke."
   },
   {
    "id": "qid11079/tex1/0",
    "ja": "ウェルシュコーギーは長い胴と立った耳が特徴です。",
-   "en": ""
+   "en": "The Welsh Corgi has a long body and upright ears."
   },
   {
    "id": "qid11079/tqs1/0",
    "ja": "この犬の品種名は？",
-   "en": ""
+   "en": "What's this dog breed?"
   },
   {
    "id": "qid11080/data/2",
@@ -2623,7 +2623,7 @@
   {
    "id": "qid11080/tqst/0",
    "ja": "この、「黄玉」という別名もある、11月の誕生石は何か。",
-   "en": ""
+   "en": "What's this November birthstone, also called \"yellow gem\" in Japanese?"
   },
   {
    "id": "qid11080/tans/0",
@@ -2633,32 +2633,32 @@
   {
    "id": "qid11080/tans/1",
    "ja": "アクアマリン",
-   "en": ""
+   "en": "Aquamarine"
   },
   {
    "id": "qid11080/tans/2",
    "ja": "ガーネット",
-   "en": ""
+   "en": "Garnet"
   },
   {
    "id": "qid11080/tans/3",
    "ja": "トルコ石",
-   "en": ""
+   "en": "Turquoise"
   },
   {
    "id": "qid11080/texp/0",
    "ja": "トパーズは11月の誕生石として知られる宝石です。\n青、紫、緑など、さまざまな色がありますが、黄色のものが特に珍重されています。\nちなみに、ガーネットは１月、アクアマリンは３月、トルコ石は12月の誕生石です。",
-   "en": ""
+   "en": "Topaz is known as November's birthstone.\nIt comes in many colors, like blue, purple, and green, but yellow ones are especially prized.\nBy the way, garnet is January's birthstone, aquamarine March's, and turquoise December's."
   },
   {
    "id": "qid11080/tex1/0",
    "ja": "11月の誕生石であるトパーズは、黄色のものが特に珍重されています。",
-   "en": ""
+   "en": "Yellow topaz, November's birthstone, is especially prized."
   },
   {
    "id": "qid11080/tqs1/0",
    "ja": "別名を「黄玉」という11月の誕生石は？",
-   "en": ""
+   "en": "Which November birthstone is the \"yellow gem\"?"
   },
   {
    "id": "qid11081/data/2",
@@ -2668,7 +2668,7 @@
   {
    "id": "qid11081/tqst/0",
    "ja": "脚の下の底木が弓形になっている揺り椅子のことを何というか。",
-   "en": ""
+   "en": "What's a chair on curved runners that rocks called?"
   },
   {
    "id": "qid11081/tans/0",
@@ -2683,17 +2683,17 @@
   {
    "id": "qid11081/texp/0",
    "ja": "写真のように、脚の下に弓形の底木のある椅子を、ロッキングチェア(rocking chair)といいます。\n「rocking」とは、揺れ、振動という意味の英語で、その名のとおり、座って前後に揺り動かせるのが特徴です。",
-   "en": ""
+   "en": "A chair with curved runners under its legs, like the one in the photo, is a rocking chair.\nAs the name says, you can sit and rock back and forth."
   },
   {
    "id": "qid11081/tex1/0",
    "ja": "ロッキングチェアは、座って前後に揺り動かせるのが特徴です。",
-   "en": ""
+   "en": "You can sit in a rocking chair and rock back and forth."
   },
   {
    "id": "qid11081/tqs1/0",
    "ja": "写真のような揺り椅子を何という？",
-   "en": ""
+   "en": "What's a chair like the one in the photo called?"
   },
   {
    "id": "qid11082/data/2",
@@ -2703,42 +2703,42 @@
   {
    "id": "qid11082/tqst/0",
    "ja": "ガーデニングによく用いられる、木製や金属製の格子でできた柵を何というか。",
-   "en": ""
+   "en": "What's the wood or metal crisscross fence often used in gardening called?"
   },
   {
    "id": "qid11082/tans/0",
    "ja": "ラティス",
-   "en": ""
+   "en": "Lattice"
   },
   {
    "id": "qid11082/tans/1",
    "ja": "プランター",
-   "en": ""
+   "en": "Planter"
   },
   {
    "id": "qid11082/tans/2",
    "ja": "トレリス",
-   "en": ""
+   "en": "Trellis"
   },
   {
    "id": "qid11082/tans/3",
    "ja": "パーゴラ",
-   "en": ""
+   "en": "Pergola"
   },
   {
    "id": "qid11082/texp/0",
    "ja": "木材や金属でつくられた規則的な形の格子からなる柵をラティス、またはラティスフェンスといいます。\nハンギングバスケットをつるしたり、ツタをはわせたりと、ガーデニングによく用いられます。",
-   "en": ""
+   "en": "A fence of evenly spaced crisscross wood or metal is called a lattice, or lattice fence.\nIt's often used in gardening to hang baskets or grow ivy."
   },
   {
    "id": "qid11082/tex1/0",
    "ja": "ラティスは、ガーデニングにおいてさまざまな用途に用いられます。",
-   "en": ""
+   "en": "A lattice has many uses in gardening."
   },
   {
    "id": "qid11082/tqs1/0",
    "ja": "ガーデニングに用いる、格子でできた柵は？",
-   "en": ""
+   "en": "What's a crisscross fence for gardening?"
   },
   {
    "id": "qid11083/data/2",
@@ -2748,42 +2748,42 @@
   {
    "id": "qid11083/tqst/0",
    "ja": "漫画『ベルサイユのばら』の舞台となった史実は、次のうちどれか。",
-   "en": ""
+   "en": "Which historical event is the setting of the manga \"The Rose of Versailles\"?"
   },
   {
    "id": "qid11083/tans/0",
    "ja": "フランス革命",
-   "en": ""
+   "en": "The French Revolution"
   },
   {
    "id": "qid11083/tans/1",
    "ja": "百年戦争",
-   "en": ""
+   "en": "The Hundred Years' War"
   },
   {
    "id": "qid11083/tans/2",
    "ja": "スペイン内乱",
-   "en": ""
+   "en": "The Spanish Civil War"
   },
   {
    "id": "qid11083/tans/3",
    "ja": "南北戦争",
-   "en": ""
+   "en": "The American Civil War"
   },
   {
    "id": "qid11083/texp/0",
    "ja": "『ベルサイユのばら』は、漫画家・池田理代子の長編漫画です。\n18世紀末のパリを舞台に、フランス革命の最中、主人公オスカルの波乱に満ちた人生をえがいた壮大な歴史ロマンです。\nこの作品は、その後、宝塚歌劇団によって上演されました。",
-   "en": ""
+   "en": "\"The Rose of Versailles\" is a long manga by Riyoko Ikeda.\nSet in late-1700s Paris during the French Revolution, it's a grand historical romance about the turbulent life of its heroine, Oscar.\nIt was later staged by the Takarazuka Revue."
   },
   {
    "id": "qid11083/tex1/0",
    "ja": "『ベルサイユのばら』は、漫画家・池田理代子の長編漫画です。",
-   "en": ""
+   "en": "\"The Rose of Versailles\" is a long manga by Riyoko Ikeda."
   },
   {
    "id": "qid11083/tqs1/0",
    "ja": "『ベルサイユのばら』の舞台となった史実は？",
-   "en": ""
+   "en": "What's the setting of \"The Rose of Versailles\"?"
   },
   {
    "id": "qid11084/data/2",
@@ -2838,42 +2838,42 @@
   {
    "id": "qid11085/tqst/0",
    "ja": "「数の子」は、何という魚の卵か。",
-   "en": ""
+   "en": "\"Kazunoko\" is the roe of which fish?"
   },
   {
    "id": "qid11085/tans/0",
    "ja": "ニシン",
-   "en": ""
+   "en": "Herring"
   },
   {
    "id": "qid11085/tans/1",
    "ja": "マグロ",
-   "en": ""
+   "en": "Tuna"
   },
   {
    "id": "qid11085/tans/2",
    "ja": "タラ",
-   "en": ""
+   "en": "Cod"
   },
   {
    "id": "qid11085/tans/3",
    "ja": "イワシ",
-   "en": ""
+   "en": "Sardine"
   },
   {
    "id": "qid11085/texp/0",
    "ja": "数の子は、ニシンの卵、またはそれを加工したもののことをいいます。\nニシンの卵巣には数万の卵がふくまれるので、子孫繁栄の縁起をかついで、よくお節料理に用いられます。",
-   "en": ""
+   "en": "Kazunoko is herring roe, or a dish made from it.\nA herring's ovary holds tens of thousands of eggs, so it's a lucky food for many descendants and often part of New Year's osechi."
   },
   {
    "id": "qid11085/tex1/0",
    "ja": "ニシンの卵、またはそれを加工したものを、数の子といいます。",
-   "en": ""
+   "en": "Kazunoko is herring roe, or a dish made from it."
   },
   {
    "id": "qid11085/tqs1/0",
    "ja": "「数の子」は、どの魚の卵？",
-   "en": ""
+   "en": "\"Kazunoko\" is the roe of which fish?"
   },
   {
    "id": "qid11086/data/2",
@@ -2883,42 +2883,42 @@
   {
    "id": "qid11086/tqst/0",
    "ja": "ぬめりのある芽や若葉を汁の具などに用いる、この水草を何というか。",
-   "en": ""
+   "en": "What's this water plant whose slimy shoots and young leaves go in soups?"
   },
   {
    "id": "qid11086/tans/0",
    "ja": "じゅんさい",
-   "en": ""
+   "en": "Junsai (water shield)"
   },
   {
    "id": "qid11086/tans/1",
    "ja": "こまつな",
-   "en": ""
+   "en": "Komatsuna"
   },
   {
    "id": "qid11086/tans/2",
    "ja": "しゅんぎく",
-   "en": ""
+   "en": "Shungiku"
   },
   {
    "id": "qid11086/tans/3",
    "ja": "とんぶり",
-   "en": ""
+   "en": "Tonburi"
   },
   {
    "id": "qid11086/texp/0",
    "ja": "この水草は、じゅんさいです。\nじゅんさいは、池沼に自生する多年生の水草で、茎や葉にぬめりがあり、若い芽・葉を食用にします。\n小松菜は、葉の大きい濃緑色の野菜です。\n春菊は、若い茎や葉に独特の香りがある野菜です。\nとんぶりはホウキギの実で、その食感から「畑のキャビア」と呼ばれます。",
-   "en": ""
+   "en": "This water plant is junsai.\nIt's a perennial that grows wild in ponds and marshes; its stems and leaves are slimy, and its young shoots and leaves are eaten.\nKomatsuna is a dark green leafy vegetable.\nShungiku (garland chrysanthemum) has young stems and leaves with a distinctive scent.\nTonburi is the seed of the kochia plant, called \"field caviar\" for its texture."
   },
   {
    "id": "qid11086/tex1/0",
    "ja": "じゅんさいは、池や沼に自生する多年生の水草です。",
-   "en": ""
+   "en": "Junsai is a perennial water plant that grows wild in ponds and marshes."
   },
   {
    "id": "qid11086/tqs1/0",
    "ja": "この水草を何という？",
-   "en": ""
+   "en": "What's this water plant?"
   },
   {
    "id": "qid11088/data/2",
@@ -2928,42 +2928,42 @@
   {
    "id": "qid11088/tqst/0",
    "ja": "麻婆豆腐には欠かせない、中国・四川省生まれのこの調味料の名前を何というか。",
-   "en": ""
+   "en": "What's this seasoning from Sichuan, China, a must for mapo tofu?"
   },
   {
    "id": "qid11088/tans/0",
    "ja": "トウバンジャン",
-   "en": ""
+   "en": "Doubanjiang"
   },
   {
    "id": "qid11088/tans/1",
    "ja": "ゲッケイジュ",
-   "en": ""
+   "en": "Bay leaf"
   },
   {
    "id": "qid11088/tans/2",
    "ja": "ラオチュウ",
-   "en": ""
+   "en": "Laojiu"
   },
   {
    "id": "qid11088/tans/3",
    "ja": "テンメンジャン",
-   "en": ""
+   "en": "Tianmianjiang"
   },
   {
    "id": "qid11088/texp/0",
    "ja": "トウバンジャンは中国・四川省生まれの調味料です。\n辛みの強いトウガラシみそで、麻婆豆腐やナスのみそいためなどに用いられます。",
-   "en": ""
+   "en": "Doubanjiang is a seasoning from Sichuan, China.\nIt's a very hot chili bean paste used in mapo tofu and stir-fried eggplant with miso."
   },
   {
    "id": "qid11088/tex1/0",
    "ja": "トウバンジャンとは、辛みの強いトウガラシみそです。",
-   "en": ""
+   "en": "Doubanjiang is a very hot chili bean paste."
   },
   {
    "id": "qid11088/tqs1/0",
    "ja": "この調味料を何という？",
-   "en": ""
+   "en": "What's this seasoning?"
   },
   {
    "id": "qid11090/data/2",
@@ -2973,42 +2973,42 @@
   {
    "id": "qid11090/tqst/0",
    "ja": "食材を、うすく長方形に切る切り方を何というか。",
-   "en": ""
+   "en": "What's the cut that slices food into thin rectangles?"
   },
   {
    "id": "qid11090/tans/0",
    "ja": "短冊切り",
-   "en": ""
+   "en": "Tanzaku-giri (strips)"
   },
   {
    "id": "qid11090/tans/1",
    "ja": "いちょう切り",
-   "en": ""
+   "en": "Icho-giri (quarter rounds)"
   },
   {
    "id": "qid11090/tans/2",
    "ja": "乱切り",
-   "en": ""
+   "en": "Ran-giri (rolling cut)"
   },
   {
    "id": "qid11090/tans/3",
    "ja": "千切り",
-   "en": ""
+   "en": "Sen-giri (julienne)"
   },
   {
    "id": "qid11090/texp/0",
    "ja": "短冊切りという呼び方は、食材を短冊のようにうすく長方形に切ることからつけられました。\n主に、ニンジンやダイコンといった野菜を切るときにつかう切り方です。",
-   "en": ""
+   "en": "Tanzaku-giri is named after tanzaku, the thin rectangular poem cards, since food is cut thin and rectangular like them.\nIt's mainly used for vegetables like carrots and daikon."
   },
   {
    "id": "qid11090/tex1/0",
    "ja": "短冊切りは、主にニンジンやダイコンなどを切るときにつかう切り方です。",
-   "en": ""
+   "en": "Tanzaku-giri is mainly used for carrots and daikon."
   },
   {
    "id": "qid11090/tqs1/0",
    "ja": "食材をうすく長方形に切る切り方は？",
-   "en": ""
+   "en": "Which cut makes thin rectangles?"
   },
   {
    "id": "qid11091/data/2",
@@ -3018,42 +3018,42 @@
   {
    "id": "qid11091/tqst/0",
    "ja": "「茶碗蒸しに鬆が入る」とは、どういう状態のことをいうか。",
-   "en": ""
+   "en": "What does it mean when chawanmushi \"gets su\"?"
   },
   {
    "id": "qid11091/tans/0",
    "ja": "中にすき間が出来ること",
-   "en": ""
+   "en": "Holes form inside it."
   },
   {
    "id": "qid11091/tans/1",
    "ja": "酸っぱくなること",
-   "en": ""
+   "en": "It turns sour."
   },
   {
    "id": "qid11091/tans/2",
    "ja": "香ばしくなること",
-   "en": ""
+   "en": "It gets toasty."
   },
   {
    "id": "qid11091/tans/3",
    "ja": "おこげが出来ること",
-   "en": ""
+   "en": "It gets scorched."
   },
   {
    "id": "qid11091/texp/0",
    "ja": "「鬆が入る」とは、茶碗蒸しを加熱しすぎたときに、内部に穴が出来てしまうことをいいます。\nまた、時季を過ぎた大根や牛蒡、煮すぎた豆腐などの内部に出来るすき間や穴のことも「鬆」といいます。",
-   "en": ""
+   "en": "\"Getting su\" means holes form inside chawanmushi when it's heated too much.\nThe gaps or holes inside out-of-season daikon or burdock, or overcooked tofu, are also called \"su.\""
   },
   {
    "id": "qid11091/tex1/0",
    "ja": "「鬆が入る」は、茶碗蒸しを加熱しすぎた際に、内部に穴が出来ることをいいます。",
-   "en": ""
+   "en": "\"Getting su\" means holes form inside overheated chawanmushi."
   },
   {
    "id": "qid11091/tqs1/0",
    "ja": "「茶碗蒸しに鬆が入る」とは、どういう状態？",
-   "en": ""
+   "en": "What does \"su\" in chawanmushi mean?"
   },
   {
    "id": "qid11092/data/2",
@@ -3063,42 +3063,42 @@
   {
    "id": "qid11092/tqst/0",
    "ja": "タイの代表的なスープ料理である「トム・ヤム・クン」の「クン」とは、どういった意味か。",
-   "en": ""
+   "en": "In tom yum kung, Thailand's famous soup, what does \"kung\" mean?"
   },
   {
    "id": "qid11092/tans/0",
    "ja": "エビ",
-   "en": ""
+   "en": "Shrimp"
   },
   {
    "id": "qid11092/tans/1",
    "ja": "煮る",
-   "en": ""
+   "en": "Boil"
   },
   {
    "id": "qid11092/tans/2",
    "ja": "まぜる",
-   "en": ""
+   "en": "Mix"
   },
   {
    "id": "qid11092/tans/3",
    "ja": "からい",
-   "en": ""
+   "en": "Spicy"
   },
   {
    "id": "qid11092/texp/0",
    "ja": "トム・ヤム・クンは、エビ、レモングラス、バイマックルー、パクチーといった材料を用いて、ナンプラーなどの調味料で味をととのえたスープ料理です。\nさわやかな酸味と辛みが調和した、日本人にも人気のメニューです。",
-   "en": ""
+   "en": "Tom yum kung is a soup of shrimp, lemongrass, makrut lime leaves, and cilantro, seasoned with fish sauce and more.\nIts refreshing blend of sour and spicy is popular in Japan too."
   },
   {
    "id": "qid11092/tex1/0",
    "ja": "「トム」は煮る、「ヤム」は調味料などをまぜる、「クン」はエビという意味です。",
-   "en": ""
+   "en": "\"Tom\" means boil, \"yum\" means mix seasonings, and \"kung\" means shrimp."
   },
   {
    "id": "qid11092/tqs1/0",
    "ja": "「トム・ヤム・クン」の「クン」とは、どういう意味？",
-   "en": ""
+   "en": "What does \"kung\" in \"tom yum kung\" mean?"
   },
   {
    "id": "qid11093/data/2",
@@ -3108,42 +3108,42 @@
   {
    "id": "qid11093/tqst/0",
    "ja": "スペインのバレンシア地方名物である、この料理の名前を何というか。",
-   "en": ""
+   "en": "What's this dish from the Valencia region of Spain?"
   },
   {
    "id": "qid11093/tans/0",
    "ja": "パエーリャ",
-   "en": ""
+   "en": "Paella"
   },
   {
    "id": "qid11093/tans/1",
    "ja": "リゾット",
-   "en": ""
+   "en": "Risotto"
   },
   {
    "id": "qid11093/tans/2",
    "ja": "ピラフ",
-   "en": ""
+   "en": "Pilaf"
   },
   {
    "id": "qid11093/tans/3",
    "ja": "ナシゴレン",
-   "en": ""
+   "en": "Nasi goreng"
   },
   {
    "id": "qid11093/texp/0",
    "ja": "パエーリャは、米を使ったスペイン料理です。\n米と肉や魚介類、野菜に、オリーブ油とサフランを加え煮込んでつくります。\nリゾットは、油で炒めた米にスープを含ませてつくる、イタリア料理です。\nピラフは、バターで炒めた米をスープで炊いてつくる、トルコ生まれの料理です。\nナシゴレンは、炊いた米と具を混ぜ、調味料で味つけして炒めるインドネシアの料理です。",
-   "en": ""
+   "en": "Paella is a Spanish rice dish.\nRice is simmered with meat or seafood and vegetables, plus olive oil and saffron.\nRisotto is an Italian dish of rice fried in oil and soaked with broth.\nPilaf, born in Turkey, is rice fried in butter and cooked in broth.\nNasi goreng is an Indonesian dish of cooked rice stir-fried with other ingredients and seasonings."
   },
   {
    "id": "qid11093/tex1/0",
    "ja": "パエーリャは、米を使ったスペイン料理です。",
-   "en": ""
+   "en": "Paella is a Spanish rice dish."
   },
   {
    "id": "qid11093/tqs1/0",
    "ja": "写真の料理の名前は？",
-   "en": ""
+   "en": "What's the dish in the photo?"
   },
   {
    "id": "qid11094/data/2",
@@ -3153,42 +3153,42 @@
   {
    "id": "qid11094/tqst/0",
    "ja": "トウモロコシ粉でつくったトルティーヤで、挽き肉やチーズなどをはさんだ、メキシコ料理といえば何か。",
-   "en": ""
+   "en": "Which Mexican dish is a corn tortilla filled with ground meat, cheese, and more?"
   },
   {
    "id": "qid11094/tans/0",
    "ja": "タコス",
-   "en": ""
+   "en": "Tacos"
   },
   {
    "id": "qid11094/tans/1",
    "ja": "ケバブ",
-   "en": ""
+   "en": "Kebab"
   },
   {
    "id": "qid11094/tans/2",
    "ja": "ジャンバラヤ",
-   "en": ""
+   "en": "Jambalaya"
   },
   {
    "id": "qid11094/tans/3",
    "ja": "シシカバブ",
-   "en": ""
+   "en": "Shish kebab"
   },
   {
    "id": "qid11094/texp/0",
    "ja": "タコスはメキシコ料理の一つで、トウモロコシ粉でつくったトルティーヤという皮に炒めた挽き肉やチーズ、レタスなどをはさんだものです。\n香辛料を利かせたトマトソースで食べるのが一般的です。",
-   "en": ""
+   "en": "Tacos are a Mexican dish: a corn tortilla filled with fried ground meat, cheese, lettuce, and so on.\nThey're usually eaten with spicy tomato sauce."
   },
   {
    "id": "qid11094/tex1/0",
    "ja": "タコスは、香辛料を利かせたトマトソースで食べるのが一般的です。",
-   "en": ""
+   "en": "Tacos are usually eaten with spicy tomato sauce."
   },
   {
    "id": "qid11094/tqs1/0",
    "ja": "トルティーヤで、挽き肉などをはさんだ料理は？",
-   "en": ""
+   "en": "What's a tortilla filled with ground meat?"
   },
   {
    "id": "qid11095/data/2",
@@ -3198,42 +3198,42 @@
   {
    "id": "qid11095/tqst/0",
    "ja": "もちもちとした食感が人気の、このパンの名前は何というか。",
-   "en": ""
+   "en": "What's this bread, popular for its chewy texture?"
   },
   {
    "id": "qid11095/tans/0",
    "ja": "ベーグル",
-   "en": ""
+   "en": "Bagel"
   },
   {
    "id": "qid11095/tans/1",
    "ja": "バゲット",
-   "en": ""
+   "en": "Baguette"
   },
   {
    "id": "qid11095/tans/2",
    "ja": "クロワッサン",
-   "en": ""
+   "en": "Croissant"
   },
   {
    "id": "qid11095/tans/3",
    "ja": "チャパティ",
-   "en": ""
+   "en": "Chapati"
   },
   {
    "id": "qid11095/texp/0",
    "ja": "写真のパンはベーグルです。\nベーグルは、生地をむしたり、ゆでたりしてから焼きあげる、リング状のパンで、きめが細かく、もちもちした食感が特徴です。\nミネラル成分が豊富で、脂肪やカロリーは少なく、近年、日本にも広まっています。",
-   "en": ""
+   "en": "The bread in the photo is a bagel.\nA bagel is a ring-shaped bread that's steamed or boiled before baking, with a fine, chewy texture.\nIt's rich in minerals and low in fat and calories, and it has spread in Japan in recent years."
   },
   {
    "id": "qid11095/tex1/0",
    "ja": "ベーグルはミネラル成分が豊富で、脂肪やカロリーも少ないパンです。",
-   "en": ""
+   "en": "Bagels are rich in minerals and low in fat and calories."
   },
   {
    "id": "qid11095/tqs1/0",
    "ja": "もちもちとした食感のパンは？",
-   "en": ""
+   "en": "What's this chewy bread?"
   },
   {
    "id": "qid11097/data/2",
@@ -3243,42 +3243,42 @@
   {
    "id": "qid11097/tqst/0",
    "ja": "ナシ、リンゴ、モモなどでつくられる果物のシロップ煮のことを何というか。",
-   "en": ""
+   "en": "What's fruit like pears, apples, or peaches stewed in syrup called?"
   },
   {
    "id": "qid11097/tans/0",
    "ja": "コンポート",
-   "en": ""
+   "en": "Compote"
   },
   {
    "id": "qid11097/tans/1",
    "ja": "アフォガート",
-   "en": ""
+   "en": "Affogato"
   },
   {
    "id": "qid11097/tans/2",
    "ja": "メルバ",
-   "en": ""
+   "en": "Melba"
   },
   {
    "id": "qid11097/tans/3",
    "ja": "フラッペ",
-   "en": ""
+   "en": "Frappe"
   },
   {
    "id": "qid11097/texp/0",
    "ja": "果物をシロップで煮たものをコンポートといいます。\nまた、果物や冷たいデザートをもる、足つきの皿のこともコンポートといいます。",
-   "en": ""
+   "en": "Fruit stewed in syrup is called compote.\nA footed dish for fruit or cold desserts is also called a compote."
   },
   {
    "id": "qid11097/tex1/0",
    "ja": "果物や冷たいデザートをもる、足つきの皿のこともコンポートといいます。",
-   "en": ""
+   "en": "A footed dish for fruit or cold desserts is also called a compote."
   },
   {
    "id": "qid11097/tqs1/0",
    "ja": "果物のシロップ煮を何という？",
-   "en": ""
+   "en": "What's fruit stewed in syrup called?"
   },
   {
    "id": "qid11098/data/2",
@@ -3288,42 +3288,42 @@
   {
    "id": "qid11098/tqst/0",
    "ja": "貝殻形が特徴の、フランス生まれのこのスポンジケーキの名前を何というか。",
-   "en": ""
+   "en": "What's this shell-shaped sponge cake from France?"
   },
   {
    "id": "qid11098/tans/0",
    "ja": "マドレーヌ",
-   "en": ""
+   "en": "Madeleine"
   },
   {
    "id": "qid11098/tans/1",
    "ja": "スフレ",
-   "en": ""
+   "en": "Souffle"
   },
   {
    "id": "qid11098/tans/2",
    "ja": "タルト",
-   "en": ""
+   "en": "Tart"
   },
   {
    "id": "qid11098/tans/3",
    "ja": "カヌレ",
-   "en": ""
+   "en": "Canele"
   },
   {
    "id": "qid11098/texp/0",
    "ja": "マドレーヌは、バターをふんだんにつかった、フランスのスポンジケーキです。\n貝殻形のものが多いですが、これ以外の型で焼く場合もあります。\nその名前は、18世紀の女性料理人マドレーヌが考案したことからつけられた、といわれています。",
-   "en": ""
+   "en": "The madeleine is a buttery French sponge cake.\nMost are shell-shaped, but some are baked in other molds.\nIt's said to be named after Madeleine, an 18th-century woman cook who invented it."
   },
   {
    "id": "qid11098/tex1/0",
    "ja": "マドレーヌは、18世紀の女性料理人からその名前をつけられたといわれています。",
-   "en": ""
+   "en": "The madeleine is said to be named after an 18th-century woman cook."
   },
   {
    "id": "qid11098/tqs1/0",
    "ja": "フランスのこのスポンジケーキの名前は？",
-   "en": ""
+   "en": "What's this French sponge cake?"
   },
   {
    "id": "qid11099/data/2",
@@ -3333,7 +3333,7 @@
   {
    "id": "qid11099/tqst/0",
    "ja": "大麦、トウモロコシなどからつくられる、ロシアの代表的な酒は何か。",
-   "en": ""
+   "en": "What's Russia's best-known liquor, made from barley, corn, and more?"
   },
   {
    "id": "qid11099/tans/0",
@@ -3353,22 +3353,22 @@
   {
    "id": "qid11099/tans/3",
    "ja": "バーボン",
-   "en": ""
+   "en": "Bourbon"
   },
   {
    "id": "qid11099/texp/0",
    "ja": "ウォッカはロシアの代表的な酒です。\n大麦、ライ麦、小麦、トウモロコシなどに麦芽を加えて、糖化・発酵させ蒸留した後に、白樺の木炭で脱臭・濾過してつくられます。\nアルコール分40～60％と非常に強い酒であることから「火酒」とも呼ばれます。",
-   "en": ""
+   "en": "Vodka is Russia's best-known liquor.\nBarley, rye, wheat, or corn is mixed with malt, saccharified, fermented, and distilled, then filtered through birch charcoal to remove odors.\nAt 40-60% alcohol it's very strong, so it's also called \"fire liquor.\""
   },
   {
    "id": "qid11099/tex1/0",
    "ja": "ウォッカは、アルコール分40～60％と非常に強い酒です。",
-   "en": ""
+   "en": "Vodka is very strong, at 40-60% alcohol."
   },
   {
    "id": "qid11099/tqs1/0",
    "ja": "大麦などからつくられる、ロシアの酒は？",
-   "en": ""
+   "en": "What's the Russian liquor made from barley?"
   },
   {
    "id": "qid11100/data/2",
@@ -3378,42 +3378,42 @@
   {
    "id": "qid11100/tqst/0",
    "ja": "番茶を加熱して香りをつけた日本茶を、何とよぶか。",
-   "en": ""
+   "en": "What's the Japanese tea made by roasting bancha for aroma?"
   },
   {
    "id": "qid11100/tans/0",
    "ja": "ほうじ茶",
-   "en": ""
+   "en": "Hojicha"
   },
   {
    "id": "qid11100/tans/1",
    "ja": "煎茶",
-   "en": ""
+   "en": "Sencha"
   },
   {
    "id": "qid11100/tans/2",
    "ja": "麦茶",
-   "en": ""
+   "en": "Mugicha"
   },
   {
    "id": "qid11100/tans/3",
    "ja": "玉露",
-   "en": ""
+   "en": "Gyokuro"
   },
   {
    "id": "qid11100/texp/0",
    "ja": "ほうじ茶とは、番茶をほうじて(加熱して)、香りをつけたお茶です。\nカフェインやタンニンが少ないので、こどもや病気の人が飲むのにも適しています。",
-   "en": ""
+   "en": "Hojicha is bancha roasted (heated) to give it aroma.\nIt's low in caffeine and tannin, so it's suitable for children and the sick."
   },
   {
    "id": "qid11100/tex1/0",
    "ja": "ほうじ茶はカフェインやタンニンが少ないことで知られます。",
-   "en": ""
+   "en": "Hojicha is known for being low in caffeine and tannin."
   },
   {
    "id": "qid11100/tqs1/0",
    "ja": "番茶を加熱して香りをつけた日本茶は？",
-   "en": ""
+   "en": "What's roasted bancha tea called?"
   },
   {
    "id": "qid11104/data/2",
@@ -3423,42 +3423,42 @@
   {
    "id": "qid11104/tqst/0",
    "ja": "端午の節句に入る風習があるのは何を入れた風呂か。",
-   "en": ""
+   "en": "On Boys' Day, it's customary to take a bath with what in it?"
   },
   {
    "id": "qid11104/tans/0",
    "ja": "ショウブ",
-   "en": ""
+   "en": "Iris leaves"
   },
   {
    "id": "qid11104/tans/1",
    "ja": "ネギ",
-   "en": ""
+   "en": "Green onions"
   },
   {
    "id": "qid11104/tans/2",
    "ja": "ニラ",
-   "en": ""
+   "en": "Garlic chives"
   },
   {
    "id": "qid11104/tans/3",
    "ja": "ヨモギ",
-   "en": ""
+   "en": "Mugwort"
   },
   {
    "id": "qid11104/texp/0",
    "ja": "５月５日の端午の節句には、しょうぶ湯に入る風習があります。\nショウブには薬草としての効き目があり、邪気を払うといわれています。",
-   "en": ""
+   "en": "On Boys' Day, May 5, it's customary to take an iris bath.\nIris has medicinal effects and is said to drive away evil."
   },
   {
    "id": "qid11104/tex1/0",
    "ja": "ショウブには、薬草としての効き目があり、邪気を払うともいわれています。",
-   "en": ""
+   "en": "Iris has medicinal effects and is said to drive away evil."
   },
   {
    "id": "qid11104/tqs1/0",
    "ja": "端午の節句に風呂に入れるのは？",
-   "en": ""
+   "en": "What goes in the bath on Boys' Day?"
   },
   {
    "id": "qid11111/data/2",
@@ -3468,42 +3468,42 @@
   {
    "id": "qid11111/tqst/0",
    "ja": "DVD+RWの「RW」は、何という英語の略か。",
-   "en": ""
+   "en": "What English word does \"RW\" in DVD+RW stand for?"
   },
   {
    "id": "qid11111/tans/0",
    "ja": "Rewritable",
-   "en": ""
+   "en": "Rewritable"
   },
   {
    "id": "qid11111/tans/1",
    "ja": "Rainbow",
-   "en": ""
+   "en": "Rainbow"
   },
   {
    "id": "qid11111/tans/2",
    "ja": "Renew",
-   "en": ""
+   "en": "Renew"
   },
   {
    "id": "qid11111/tans/3",
    "ja": "Rowel",
-   "en": ""
+   "en": "Rowel"
   },
   {
    "id": "qid11111/texp/0",
    "ja": "DVD+RWの「RW」は、Rewritableという英単語の略です。\nRewritableとは「書き換え可能」という意味で、その名の通り、DVD+RWは繰り返し書き換え可能な光ディスクです。",
-   "en": ""
+   "en": "\"RW\" in DVD+RW stands for the English word \"Rewritable.\"\nRewritable means it can be written over, and as the name says, a DVD+RW is an optical disc you can rewrite again and again."
   },
   {
    "id": "qid11111/tex1/0",
    "ja": "DVD+RWの「RW」は、Rewritableの略で、「書き換え可能」を意味します。",
-   "en": ""
+   "en": "\"RW\" in DVD+RW stands for \"Rewritable.\""
   },
   {
    "id": "qid11111/tqs1/0",
    "ja": "DVD+RWの「RW」は、何の略？",
-   "en": ""
+   "en": "What does \"RW\" in DVD+RW stand for?"
   },
   {
    "id": "qid11114/data/2",
@@ -3513,42 +3513,42 @@
   {
    "id": "qid11114/tqst/0",
    "ja": "災害や事故などで、大量の負傷者が同時発生した場合に、負傷者の治療の優先順位を設定することを何というか。",
-   "en": ""
+   "en": "When a disaster or accident injures many people at once, what's setting the order of treatment called?"
   },
   {
    "id": "qid11114/tans/0",
    "ja": "トリアージ",
-   "en": ""
+   "en": "Triage"
   },
   {
    "id": "qid11114/tans/1",
    "ja": "ライフセイバー",
-   "en": ""
+   "en": "Lifesaver"
   },
   {
    "id": "qid11114/tans/2",
    "ja": "リスクコミュニケーション",
-   "en": ""
+   "en": "Risk communication"
   },
   {
    "id": "qid11114/tans/3",
    "ja": "サイマルキャスト",
-   "en": ""
+   "en": "Simulcast"
   },
   {
    "id": "qid11114/texp/0",
    "ja": "トリアージとは、災害や事故などで同時発生した大量の負傷者を治療する際に、負傷者に治療の優先順位を設定する作業です。\n限られた医療資源で最大限の救命効果をもたらそうとする、医療現場における緊急手段といえるでしょう。",
-   "en": ""
+   "en": "Triage is setting treatment priorities when many people are injured at once in a disaster or accident.\nIt's an emergency measure in medicine to save as many lives as possible with limited resources."
   },
   {
    "id": "qid11114/tex1/0",
    "ja": "トリアージは、限られた医療資源で最大限の救命効果をもたらすために行われます。",
-   "en": ""
+   "en": "Triage aims to save as many lives as possible with limited medical resources."
   },
   {
    "id": "qid11114/tqs1/0",
    "ja": "災害時などに、負傷者の治療に優先順位を設けることを何という？",
-   "en": ""
+   "en": "What's prioritizing the injured in a disaster called?"
   },
   {
    "id": "qid11115/data/2",
@@ -3558,37 +3558,37 @@
   {
    "id": "qid11115/tqst/0",
    "ja": "女性の和服における礼装である「振袖」と「留袖」は、どのように使い分けるか。",
-   "en": ""
+   "en": "How are the formal kimono \"furisode\" and \"tomesode\" worn differently?"
   },
   {
    "id": "qid11115/tans/0",
    "ja": "未婚女性が「振袖」、既婚女性が「留袖」",
-   "en": ""
+   "en": "Furisode for unmarried women, tomesode for married"
   },
   {
    "id": "qid11115/tans/1",
    "ja": "20歳未満が「振袖」、20歳以上が「留袖」",
-   "en": ""
+   "en": "Furisode under 20, tomesode 20 and over"
   },
   {
    "id": "qid11115/tans/2",
    "ja": "学生が「振袖」、社会人が「留袖」",
-   "en": ""
+   "en": "Furisode for students, tomesode for workers"
   },
   {
    "id": "qid11115/texp/0",
    "ja": "振袖は、未婚女性の礼装用の和服です。\n華やかな柄のものが多く、成人式や結婚式などのときに着用されます。\n袖丈の長さによって、大振袖、中振袖、小振袖に分類されます。\nちなみに留袖は、既婚女性の礼装用の和服です。",
-   "en": ""
+   "en": "The furisode is formal kimono for unmarried women.\nMost have showy patterns and are worn to Coming-of-Age Day and weddings.\nBy sleeve length, they're divided into large, medium, and small.\nThe tomesode is formal kimono for married women."
   },
   {
    "id": "qid11115/tex1/0",
    "ja": "振袖は未婚女性が、留袖は既婚女性が着ます。",
-   "en": ""
+   "en": "Unmarried women wear furisode; married women wear tomesode."
   },
   {
    "id": "qid11115/tqs1/0",
    "ja": "「振袖」と「留袖」は、どう使い分ける？",
-   "en": ""
+   "en": "How are \"furisode\" and \"tomesode\" used?"
   },
   {
    "id": "qid11116/data/2",
@@ -3598,42 +3598,42 @@
   {
    "id": "qid11116/tqst/0",
    "ja": "各種法律の相談や民事法律の扶助など、国民に総合的な法律サービスを提供する「法テラス」の正式名称は何か。",
-   "en": ""
+   "en": "What's the official name of \"Ho Terasu,\" which offers people all-round legal services like advice and civil legal aid?"
   },
   {
    "id": "qid11116/tans/0",
    "ja": "日本司法支援センター",
-   "en": ""
+   "en": "Japan Legal Support Center"
   },
   {
    "id": "qid11116/tans/1",
    "ja": "法律扶助協会",
-   "en": ""
+   "en": "Legal Aid Association"
   },
   {
    "id": "qid11116/tans/2",
    "ja": "民事法務協会",
-   "en": ""
+   "en": "Civil Legal Affairs Association"
   },
   {
    "id": "qid11116/tans/3",
    "ja": "日弁連法務研究財団",
-   "en": ""
+   "en": "Japan Bar Legal Research Foundation"
   },
   {
    "id": "qid11116/texp/0",
    "ja": "法テラスは、司法ネット構想の一環として2006年(平成18年)10月よりサービスが開始された、日本司法支援センターの愛称です。\n全国の都道府県庁所在地などに地方事務所が設置され、情報提供・民事法律扶助・犯罪被害者支援・司法過疎対策・国選弁護関連の業務を行なっています。",
-   "en": ""
+   "en": "\"Ho Terasu\" is the nickname of the Japan Legal Support Center, which began service in October 2006 as part of a justice network plan.\nIt has local offices in prefectural capitals and elsewhere, providing information, civil legal aid, crime victim support, help for areas short of lawyers, and court-appointed defense work."
   },
   {
    "id": "qid11116/tex1/0",
    "ja": "日本司法支援センターは、法律の相談や犯罪被害者の支援などを行います。",
-   "en": ""
+   "en": "The Japan Legal Support Center offers legal advice and crime victim support."
   },
   {
    "id": "qid11116/tqs1/0",
    "ja": "「法テラス」の正式名称は何？",
-   "en": ""
+   "en": "What's the official name of \"Ho Terasu\"?"
   },
   {
    "id": "qid11119/data/2",
@@ -3643,37 +3643,37 @@
   {
    "id": "qid11119/tqst/0",
    "ja": "「郵便私書箱」の説明で、<red>まちがっている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>wrong</red> about a \"post office box\"?"
   },
   {
    "id": "qid11119/tans/0",
    "ja": "個人で利用することはできない",
-   "en": ""
+   "en": "Individuals can't use one."
   },
   {
    "id": "qid11119/tans/1",
    "ja": "郵便局内に設置される",
-   "en": ""
+   "en": "It's inside a post office."
   },
   {
    "id": "qid11119/tans/2",
    "ja": "受取人専用の郵便受け箱である",
-   "en": ""
+   "en": "It's a mailbox for one recipient only."
   },
   {
    "id": "qid11119/texp/0",
    "ja": "郵便私書箱とは、自分あての郵便物をまとめて受けるため、郵便局内に設置されている箱です。\n企業や団体しか利用できないと思われがちですが、決められている利用条件を満たし、郵便局長の承認があれば、個人でももうけることができます。",
-   "en": ""
+   "en": "A post office box is a box inside a post office for collecting your mail.\nPeople often think only companies and groups can use them, but individuals can too if they meet the conditions and the postmaster approves."
   },
   {
    "id": "qid11119/tex1/0",
    "ja": "企業・団体用と思われがちな郵便私書箱ですが、個人でももうけることができます。",
-   "en": ""
+   "en": "Post office boxes seem to be for companies, but individuals can have them too."
   },
   {
    "id": "qid11119/tqs1/0",
    "ja": "「郵便私書箱」の説明で<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>wrong</red> about a \"post office box\"?"
   },
   {
    "id": "qid11121/data/2",
@@ -3683,42 +3683,42 @@
   {
    "id": "qid11121/tqst/0",
    "ja": "主に、公務員が加入する年金制度を何というか。",
-   "en": ""
+   "en": "What's the pension plan mainly for public servants called?"
   },
   {
    "id": "qid11121/tans/0",
    "ja": "共済年金",
-   "en": ""
+   "en": "Mutual aid pension"
   },
   {
    "id": "qid11121/tans/1",
    "ja": "公員年金",
-   "en": ""
+   "en": "Public member pension"
   },
   {
    "id": "qid11121/tans/2",
    "ja": "経務年金",
-   "en": ""
+   "en": "Business affairs pension"
   },
   {
    "id": "qid11121/tans/3",
    "ja": "民主年金",
-   "en": ""
+   "en": "Democratic pension"
   },
   {
    "id": "qid11121/texp/0",
    "ja": "公務員や私立学校教職員などの共済組合の職員に給付される年金を、共済年金といいます。\n会社員などが加入する厚生年金と同様に、国民年金に上乗せする形で成り立っています。",
-   "en": ""
+   "en": "The pension paid to members of mutual aid associations, such as public servants and private school staff, is the mutual aid pension.\nLike the employees' pension for company workers, it's added on top of the national pension."
   },
   {
    "id": "qid11121/tex1/0",
    "ja": "共済年金は、国民年金に上乗せする形で成り立っています。",
-   "en": ""
+   "en": "The mutual aid pension is added on top of the national pension."
   },
   {
    "id": "qid11121/tqs1/0",
    "ja": "公務員が加入する年金制度は？",
-   "en": ""
+   "en": "What pension do public servants join?"
   },
   {
    "id": "qid11122/data/2",
@@ -3728,7 +3728,7 @@
   {
    "id": "qid11122/tqst/0",
    "ja": "「高齢者や障害のある人にとって、社会生活を送るうえで妨げになるものを取り除こう」という考え方を何というか。",
-   "en": ""
+   "en": "What's the idea of removing what gets in the way of older and disabled people living in society?"
   },
   {
    "id": "qid11122/tans/0",
@@ -3743,17 +3743,17 @@
   {
    "id": "qid11122/texp/0",
    "ja": "高齢者や障害者が社会生活を送るうえで、障壁となるものを取り除くことをバリアフリーといいます。\n当初は、道路や建物の段差や仕切りをなくそうとする運動をさしていましたが、現在では、社会制度や人々の意識、情報の提供などに生じるさまざまな障壁を含めて、それらを取り除こうとする考え方をさします。",
-   "en": ""
+   "en": "Removing barriers for older and disabled people in social life is called \"barrier-free.\"\nAt first it meant removing steps and partitions on roads and in buildings; now it means removing all kinds of barriers, including in social systems, people's attitudes, and access to information."
   },
   {
    "id": "qid11122/tex1/0",
    "ja": "バリアフリーは、高齢者や障害者にとっての障壁をなくそうとする考え方です。",
-   "en": ""
+   "en": "\"Barrier-free\" is the idea of removing barriers for older and disabled people."
   },
   {
    "id": "qid11122/tqs1/0",
    "ja": "「高齢者や障害のある人にとって、妨げになるものを取り除こう」という考え方は？",
-   "en": ""
+   "en": "What's the idea of removing obstacles for older and disabled people?"
   },
   {
    "id": "qid11123/data/2",
@@ -3763,42 +3763,42 @@
   {
    "id": "qid11123/tqst/0",
    "ja": "近年、公共施設などへの設置が進んでいる「自動体外式除細動器」を、アルファベット３文字で何というか。",
-   "en": ""
+   "en": "What three-letter abbreviation is used for the \"automated external defibrillator\" now placed in many public places?"
   },
   {
    "id": "qid11123/tans/0",
    "ja": "AED",
-   "en": ""
+   "en": "AED"
   },
   {
    "id": "qid11123/tans/1",
    "ja": "ADB",
-   "en": ""
+   "en": "ADB"
   },
   {
    "id": "qid11123/tans/2",
    "ja": "ATC",
-   "en": ""
+   "en": "ATC"
   },
   {
    "id": "qid11123/tans/3",
    "ja": "ATP",
-   "en": ""
+   "en": "ATP"
   },
   {
    "id": "qid11123/texp/0",
    "ja": "「自動体外式除細動器」は英語で「automated external defibrillator」といい、AEDと略されます。\n<img 1L>突然、心停止状態に陥った人に用いる救命装置です。\n<img 1R>医療経験のない人でも扱えるように、多くの場合、音声指示装置が備わっています。",
-   "en": ""
+   "en": "The \"automated external defibrillator\" is abbreviated AED.\n<img 1L>It's a lifesaving device used on someone whose heart suddenly stops.\n<img 1R>Most have voice instructions so people with no medical experience can use them."
   },
   {
    "id": "qid11123/tex1/0",
    "ja": "AEDは、突然、心停止状態に陥った人に用いる救命装置です。",
-   "en": ""
+   "en": "An AED is a lifesaving device for someone whose heart suddenly stops."
   },
   {
    "id": "qid11123/tqs1/0",
    "ja": "「自動体外式除細動器」の略称は？",
-   "en": ""
+   "en": "What's the abbreviation for \"automated external defibrillator\"?"
   },
   {
    "id": "qid11125/data/2",
@@ -3808,42 +3808,42 @@
   {
    "id": "qid11125/tqst/0",
    "ja": "国が運営する、無料の職業紹介機関の通称を何というか。",
-   "en": ""
+   "en": "What's the common name of the free government job placement office?"
   },
   {
    "id": "qid11125/tans/0",
    "ja": "ハローワーク",
-   "en": ""
+   "en": "Hello Work"
   },
   {
    "id": "qid11125/tans/1",
    "ja": "ワークシェアリング",
-   "en": ""
+   "en": "Work sharing"
   },
   {
    "id": "qid11125/tans/2",
    "ja": "SOHO",
-   "en": ""
+   "en": "SOHO"
   },
   {
    "id": "qid11125/tans/3",
    "ja": "アウトプレースメント",
-   "en": ""
+   "en": "Outplacement"
   },
   {
    "id": "qid11125/texp/0",
    "ja": "ハローワークとは、職業安定法にもとづいて国が運営している、無料の職業紹介機関の通称です。\n職を求める人と企業の仲立ち、失業者への職業指導、失業手当の支払いなど、労働者の職業生活を安定させる、さまざまな事業をおこなっています。",
-   "en": ""
+   "en": "Hello Work is the common name of the free job placement office the government runs under the Employment Security Act.\nIt does many things to stabilize workers' lives, such as matching job seekers with companies, guiding the unemployed, and paying unemployment benefits."
   },
   {
    "id": "qid11125/tex1/0",
    "ja": "ハローワークでは、求職者と企業の仲立ち、失業手当の支払いなどをおこなっています。",
-   "en": ""
+   "en": "Hello Work matches job seekers with companies and pays unemployment benefits."
   },
   {
    "id": "qid11125/tqs1/0",
    "ja": "国が運営する、職業紹介機関の通称は？",
-   "en": ""
+   "en": "What's the government job office called?"
   },
   {
    "id": "qid11126/data/2",
@@ -3853,42 +3853,42 @@
   {
    "id": "qid11126/tqst/0",
    "ja": "個人所得税と法人税に適用される申告納税制度のことを、その申告用紙の色から何というか。",
-   "en": ""
+   "en": "The self-assessment tax system for personal income and corporate tax is named for its form's color. What is it?"
   },
   {
    "id": "qid11126/tans/0",
    "ja": "青色申告",
-   "en": ""
+   "en": "Blue return"
   },
   {
    "id": "qid11126/tans/1",
    "ja": "赤色申告",
-   "en": ""
+   "en": "Red return"
   },
   {
    "id": "qid11126/tans/2",
    "ja": "黄色申告",
-   "en": ""
+   "en": "Yellow return"
   },
   {
    "id": "qid11126/tans/3",
    "ja": "緑色申告",
-   "en": ""
+   "en": "Green return"
   },
   {
    "id": "qid11126/texp/0",
    "ja": "青色申告は申告納税制度の一つです。\n事業所得・山林所得・不動産所得による個人所得税と法人税とに適用されます。\n申告用紙が青色であることから、こう呼ばれるようになりました。",
-   "en": ""
+   "en": "The blue return is one kind of self-assessment tax filing.\nIt applies to personal income tax on business, forestry, and real estate income, and to corporate tax.\nIt's named for its blue filing form."
   },
   {
    "id": "qid11126/tex1/0",
    "ja": "青色申告は、申告用紙が青色であることから、こう呼ばれるようになりました。",
-   "en": ""
+   "en": "The blue return is named for its blue filing form."
   },
   {
    "id": "qid11126/tqs1/0",
    "ja": "個人所得税と法人税に適用される申告納税制度は？",
-   "en": ""
+   "en": "What tax filing is named for its form's color?"
   },
   {
    "id": "qid11127/data/2",
@@ -3898,42 +3898,42 @@
   {
    "id": "qid11127/tqst/0",
    "ja": "布地をぬいちぢめてつくる細かい「しわ」のことを何というか。",
-   "en": ""
+   "en": "What are fine folds made by stitching cloth and pulling it tight called?"
   },
   {
    "id": "qid11127/tans/0",
    "ja": "ギャザー",
-   "en": ""
+   "en": "Gathers"
   },
   {
    "id": "qid11127/tans/1",
    "ja": "ドレープ",
-   "en": ""
+   "en": "Drape"
   },
   {
    "id": "qid11127/tans/2",
    "ja": "バイアス",
-   "en": ""
+   "en": "Bias"
   },
   {
    "id": "qid11127/tans/3",
    "ja": "スリット",
-   "en": ""
+   "en": "Slit"
   },
   {
    "id": "qid11127/texp/0",
    "ja": "布地をぬいちぢめてつくる細かい「しわ」のことをギャザーといいます。\n主にスカートや、ゆったりした上着などに用いられ、ふくらみのある形をつくったり、動きにゆとりをもたせたりします。",
-   "en": ""
+   "en": "Fine folds made by stitching cloth and drawing it in are called gathers.\nThey're mainly used on skirts and loose tops to add fullness and room to move."
   },
   {
    "id": "qid11127/tex1/0",
    "ja": "ギャザーはスカートなどに用い、動きにゆとりをもたせます。",
-   "en": ""
+   "en": "Gathers are used on skirts and the like for room to move."
   },
   {
    "id": "qid11127/tqs1/0",
    "ja": "布地をぬいちぢめてつくる「しわ」を何という？",
-   "en": ""
+   "en": "What are folds made by drawing in cloth called?"
   },
   {
    "id": "qid11129/data/2",
@@ -3943,42 +3943,42 @@
   {
    "id": "qid11129/tqst/0",
    "ja": "目の下の隈や、しみなどを隠すための下地化粧品を何というか。",
-   "en": ""
+   "en": "What's the base makeup used to hide dark circles and spots?"
   },
   {
    "id": "qid11129/tans/0",
    "ja": "コンシーラー",
-   "en": ""
+   "en": "Concealer"
   },
   {
    "id": "qid11129/tans/1",
    "ja": "チーク",
-   "en": ""
+   "en": "Blush"
   },
   {
    "id": "qid11129/tans/2",
    "ja": "ビューラー",
-   "en": ""
+   "en": "Eyelash curler"
   },
   {
    "id": "qid11129/tans/3",
    "ja": "リムーバー",
-   "en": ""
+   "en": "Remover"
   },
   {
    "id": "qid11129/texp/0",
    "ja": "コンシーラーは下地化粧品の一つです。\n目の下の隈や、しみなどを隠すために用います。\nちなみに、コンシーラーには「隠すもの」という意味があります。",
-   "en": ""
+   "en": "Concealer is a base makeup.\nIt's used to hide dark circles under the eyes, spots, and so on.\nBy the way, \"concealer\" means \"something that hides.\""
   },
   {
    "id": "qid11129/tex1/0",
    "ja": "コンシーラーには「隠すもの」という意味があります。",
-   "en": ""
+   "en": "\"Concealer\" means \"something that hides.\""
   },
   {
    "id": "qid11129/tqs1/0",
    "ja": "目の下の隈や、しみを隠す下地化粧品は？",
-   "en": ""
+   "en": "What base makeup hides dark circles and spots?"
   },
   {
    "id": "qid11130/data/2",
@@ -3988,42 +3988,42 @@
   {
    "id": "qid11130/tqst/0",
    "ja": "日本家屋で、天井と鴨居のあいだにとりつけられる、格子やすかし彫りの板のことを何というか。",
-   "en": ""
+   "en": "In a Japanese house, what's the latticed or openwork panel between the ceiling and the lintel?"
   },
   {
    "id": "qid11130/tans/0",
    "ja": "らんま",
-   "en": ""
+   "en": "Ranma"
   },
   {
    "id": "qid11130/tans/1",
    "ja": "ひろえん",
-   "en": ""
+   "en": "Hiroen"
   },
   {
    "id": "qid11130/tans/2",
    "ja": "てんぶくろ",
-   "en": ""
+   "en": "Tenbukuro"
   },
   {
    "id": "qid11130/tans/3",
    "ja": "いただたみ",
-   "en": ""
+   "en": "Itadatami"
   },
   {
    "id": "qid11130/texp/0",
    "ja": "天井と鴨居のあいだの部分にとりつけた、格子やすかし彫りの板をらんまといいます。\n外の光をとり入れたり、風通しをよくするためにもうけられます。\n平安時代に仏堂に用いられ、住宅などに広まりました。日本独特の様式で、現代の和風建築にも受けつがれています。",
-   "en": ""
+   "en": "A ranma is a latticed or openwork panel set between the ceiling and the lintel.\nIt lets in outside light and improves airflow.\nUsed in Buddhist halls in the Heian period, it spread to homes. It's a uniquely Japanese style still found in Japanese-style buildings today."
   },
   {
    "id": "qid11130/tex1/0",
    "ja": "らんまは、外の光をとり入れたり、風通しをよくするためにもうけられます。",
-   "en": ""
+   "en": "A ranma lets in light and improves airflow."
   },
   {
    "id": "qid11130/tqs1/0",
    "ja": "天井と鴨居のあいだのすかし彫りの板は？",
-   "en": ""
+   "en": "What's the openwork panel above the lintel?"
   },
   {
    "id": "qid11132/data/2",
@@ -4033,42 +4033,42 @@
   {
    "id": "qid11132/tqst/0",
    "ja": "パソコンやデジカメなどのデータをもちはこぶ際に利用される、このデータ記憶装置の名前を何というか。",
-   "en": ""
+   "en": "What's this storage device used to carry data from computers or digital cameras?"
   },
   {
    "id": "qid11132/tans/0",
    "ja": "フラッシュメモリー",
-   "en": ""
+   "en": "Flash memory"
   },
   {
    "id": "qid11132/tans/1",
    "ja": "MO",
-   "en": ""
+   "en": "MO"
   },
   {
    "id": "qid11132/tans/2",
    "ja": "ハードディスク",
-   "en": ""
+   "en": "Hard disk"
   },
   {
    "id": "qid11132/tans/3",
    "ja": "ハブ",
-   "en": ""
+   "en": "Hub"
   },
   {
    "id": "qid11132/texp/0",
    "ja": "写真の記憶装置はフラッシュメモリーの一種であるUSBフラッシュメモリーです。\nフラッシュメモリーは電源を切っても内容が保存されるうえ、データのやりとりのスピードも速いという特徴があります。\nハードディスクに記録させるよりも短時間でデータのやりとりができ、かつ小型であるため、さまざまな用途に用いられており、今後も利用範囲が広がっていくことが期待されています。",
-   "en": ""
+   "en": "The device in the photo is a USB flash drive, a kind of flash memory.\nFlash memory keeps its contents with the power off and moves data quickly.\nIt transfers data faster than a hard disk and is small, so it's used for many things, and its uses are expected to keep growing."
   },
   {
    "id": "qid11132/tex1/0",
    "ja": "フラッシュメモリーは、電源を切っても内容が保存されるなどの利点があります。",
-   "en": ""
+   "en": "Flash memory has advantages like keeping data with the power off."
   },
   {
    "id": "qid11132/tqs1/0",
    "ja": "このデータ記憶装置を何という？",
-   "en": ""
+   "en": "What's this storage device?"
   },
   {
    "id": "qid11137/data/2",
@@ -4078,42 +4078,42 @@
   {
    "id": "qid11137/tqst/0",
    "ja": "岐阜市の長良川でおこなわれる、写真の伝統的な漁法を何というか。",
-   "en": ""
+   "en": "What's the traditional fishing method in the photo, used on the Nagara River in Gifu?"
   },
   {
    "id": "qid11137/tans/0",
    "ja": "鵜飼い",
-   "en": ""
+   "en": "Cormorant fishing"
   },
   {
    "id": "qid11137/tans/1",
    "ja": "投網",
-   "en": ""
+   "en": "Cast netting"
   },
   {
    "id": "qid11137/tans/2",
    "ja": "やな漁",
-   "en": ""
+   "en": "Weir fishing"
   },
   {
    "id": "qid11137/tans/3",
    "ja": "友釣り",
-   "en": ""
+   "en": "Decoy fishing"
   },
   {
    "id": "qid11137/texp/0",
    "ja": "岐阜市を流れる長良川では、毎年５月から10月にかけて、水鳥の鵜をつかった伝統的な漁「鵜飼い」がおこなわれています。\n鵜が水にもぐって魚をとらえる習性を利用したこの漁では、主にアユ、ウグイなどがとれます。",
-   "en": ""
+   "en": "On the Nagara River in Gifu City, traditional \"ukai\" fishing with cormorants takes place every year from May to October.\nIt uses the cormorant's habit of diving to catch fish, mainly sweetfish (ayu) and dace."
   },
   {
    "id": "qid11137/tex1/0",
    "ja": "鵜飼いは、鵜が水にもぐって魚をとらえる習性を利用した漁です。",
-   "en": ""
+   "en": "Ukai uses the cormorant's habit of diving to catch fish."
   },
   {
    "id": "qid11137/tqs1/0",
    "ja": "長良川でおこなわれる、この伝統的な漁法を何という？",
-   "en": ""
+   "en": "What's this traditional fishing on the Nagara River?"
   },
   {
    "id": "qid11140/data/2",
@@ -4123,42 +4123,42 @@
   {
    "id": "qid11140/tqst/0",
    "ja": "福岡と鹿児島をむすぶ、この新幹線の名称は何か。",
-   "en": ""
+   "en": "What's the name of this Shinkansen linking Fukuoka and Kagoshima?"
   },
   {
    "id": "qid11140/tans/0",
    "ja": "つばめ",
-   "en": ""
+   "en": "Tsubame"
   },
   {
    "id": "qid11140/tans/1",
    "ja": "ひばり",
-   "en": ""
+   "en": "Hibari"
   },
   {
    "id": "qid11140/tans/2",
    "ja": "かささぎ",
-   "en": ""
+   "en": "Kasasagi"
   },
   {
    "id": "qid11140/tans/3",
    "ja": "かもめ",
-   "en": ""
+   "en": "Kamome"
   },
   {
    "id": "qid11140/texp/0",
    "ja": "九州新幹線つばめは、新八代～鹿児島中央間において、2004年(平成16年)に開業しました。\n今後、博多～新八代間も開通する予定で、福岡県の博多駅と鹿児島県の鹿児島中央駅がむすばれます。",
-   "en": ""
+   "en": "The Kyushu Shinkansen Tsubame opened between Shin-Yatsushiro and Kagoshima-Chuo in 2004.\nThe Hakata to Shin-Yatsushiro section is planned next, linking Hakata Station in Fukuoka with Kagoshima-Chuo in Kagoshima."
   },
   {
    "id": "qid11140/tex1/0",
    "ja": "九州新幹線つばめは、新八代～鹿児島中央間において、2004年に開業しました。",
-   "en": ""
+   "en": "The Kyushu Shinkansen Tsubame opened between Shin-Yatsushiro and Kagoshima-Chuo in 2004."
   },
   {
    "id": "qid11140/tqs1/0",
    "ja": "福岡と鹿児島をむすぶ、この新幹線は？",
-   "en": ""
+   "en": "Which Shinkansen links Fukuoka and Kagoshima?"
   },
   {
    "id": "qid11142/data/2",
@@ -4168,42 +4168,42 @@
   {
    "id": "qid11142/tqst/0",
    "ja": "アメリカ・ワイオミング州のイエローストーン国立公園のものが有名な、熱水が周期的にわきだす温泉を何というか。",
-   "en": ""
+   "en": "What's a hot spring that spouts hot water periodically, famously in Yellowstone National Park, Wyoming?"
   },
   {
    "id": "qid11142/tans/0",
    "ja": "間欠泉",
-   "en": ""
+   "en": "Geyser"
   },
   {
    "id": "qid11142/tans/1",
    "ja": "噴泉",
-   "en": ""
+   "en": "Fountain spring"
   },
   {
    "id": "qid11142/tans/2",
    "ja": "出湯",
-   "en": ""
+   "en": "Ideyu"
   },
   {
    "id": "qid11142/tans/3",
    "ja": "霊泉",
-   "en": ""
+   "en": "Sacred spring"
   },
   {
    "id": "qid11142/texp/0",
    "ja": "熱水が周期的にわきだす温泉の中で、噴水のように噴きでる温泉のことを、とくに間欠泉といいます。\n間欠泉がおこるしくみについては、地下水が地熱で熱せられて沸騰し、その水蒸気の圧力によって熱水が噴き上げられるためといわれています。\nイエローストーン国立公園は、300もの間欠泉があることで、世界的に有名です。\n中でも「オールドフェースフル間欠泉」は、温泉を約50ｍの高さまで噴き上げます。",
-   "en": ""
+   "en": "A hot spring that periodically shoots hot water like a fountain is called a geyser.\nGeysers are said to happen when groundwater is heated by the earth and boils, and steam pressure shoots the hot water up.\nYellowstone National Park is world-famous for its 300 geysers.\nAmong them, \"Old Faithful\" shoots water about 50 m high."
   },
   {
    "id": "qid11142/tex1/0",
    "ja": "間欠泉は、地熱で熱せられた地下水が噴き上げられておきる、といわれています。",
-   "en": ""
+   "en": "Geysers are said to happen when groundwater heated by the earth shoots up."
   },
   {
    "id": "qid11142/tqs1/0",
    "ja": "熱水が周期的にわきだす温泉は？",
-   "en": ""
+   "en": "What's a spring that spouts hot water periodically?"
   },
   {
    "id": "qid11143/data/2",
@@ -4213,42 +4213,42 @@
   {
    "id": "qid11143/tqst/0",
    "ja": "アルゼンチンとブラジルとの国境にある、世界一大規模な滝を何というか。",
-   "en": ""
+   "en": "What's the world's largest waterfall system, on the Argentina-Brazil border?"
   },
   {
    "id": "qid11143/tans/0",
    "ja": "イグアスの滝",
-   "en": ""
+   "en": "Iguazu Falls"
   },
   {
    "id": "qid11143/tans/1",
    "ja": "ナイアガラの滝",
-   "en": ""
+   "en": "Niagara Falls"
   },
   {
    "id": "qid11143/tans/2",
    "ja": "ビクトリア滝",
-   "en": ""
+   "en": "Victoria Falls"
   },
   {
    "id": "qid11143/tans/3",
    "ja": "エンゼル滝",
-   "en": ""
+   "en": "Angel Falls"
   },
   {
    "id": "qid11143/texp/0",
    "ja": "世界最大の滝は、アルゼンチンとブラジルとの国境を流れるイグアス川にあるイグアスの滝です。\n落差70ｍ、幅４kmという雄大な景観が、見る者を圧倒します。",
-   "en": ""
+   "en": "The world's largest falls are Iguazu Falls, on the Iguazu River along the Argentina-Brazil border.\nIts grand scale, 70 m high and 4 km wide, overwhelms visitors."
   },
   {
    "id": "qid11143/tex1/0",
    "ja": "イグアスの滝は落差70ｍ、幅４kmという雄大な景観で知られます。",
-   "en": ""
+   "en": "Iguazu Falls is known for its grand scale, 70 m high and 4 km wide."
   },
   {
    "id": "qid11143/tqs1/0",
    "ja": "世界一大規模な滝は？",
-   "en": ""
+   "en": "What's the world's largest waterfall?"
   },
   {
    "id": "qid11144/data/2",
@@ -4258,42 +4258,42 @@
   {
    "id": "qid11144/tqst/0",
    "ja": "スペインのバルセロナにある、この建物の名前は何というか。",
-   "en": ""
+   "en": "What's the name of this building in Barcelona, Spain?"
   },
   {
    "id": "qid11144/tans/0",
    "ja": "サグラダファミリア教会",
-   "en": ""
+   "en": "Sagrada Familia"
   },
   {
    "id": "qid11144/tans/1",
    "ja": "システィナ礼拝堂",
-   "en": ""
+   "en": "Sistine Chapel"
   },
   {
    "id": "qid11144/tans/2",
    "ja": "リュクサンブール美術館",
-   "en": ""
+   "en": "Luxembourg Museum"
   },
   {
    "id": "qid11144/tans/3",
    "ja": "ビッグベン",
-   "en": ""
+   "en": "Big Ben"
   },
   {
    "id": "qid11144/texp/0",
    "ja": "サグラダファミリア教会は、スペインのバルセロナにある教会です。\n建築家アントニオ=ガウディの代表作として、1882年に着工されました。\n完成しているのは一部だけで、現在もなお工事が続けられています。",
-   "en": ""
+   "en": "The Sagrada Familia is a church in Barcelona, Spain.\nIt's the masterpiece of architect Antoni Gaudi, begun in 1882.\nOnly part of it is finished, and construction continues today."
   },
   {
    "id": "qid11144/tex1/0",
    "ja": "サグラダファミリア教会は、建築家アントニオ=ガウディの代表作です。",
-   "en": ""
+   "en": "The Sagrada Familia is the masterpiece of architect Antoni Gaudi."
   },
   {
    "id": "qid11144/tqs1/0",
    "ja": "バルセロナにある、この建物は？",
-   "en": ""
+   "en": "What's this building in Barcelona?"
   },
   {
    "id": "qid11145/data/2",
@@ -4303,42 +4303,42 @@
   {
    "id": "qid11145/tqst/0",
    "ja": "アフリカ大陸の約<f １/３>の面積を占める、世界最大の砂漠といえばどれか。",
-   "en": ""
+   "en": "What's the world's largest desert, covering about <f １/３> of Africa?"
   },
   {
    "id": "qid11145/tans/0",
    "ja": "サハラ砂漠",
-   "en": ""
+   "en": "Sahara"
   },
   {
    "id": "qid11145/tans/1",
    "ja": "カラハリ砂漠",
-   "en": ""
+   "en": "Kalahari"
   },
   {
    "id": "qid11145/tans/2",
    "ja": "アラモゴード砂漠",
-   "en": ""
+   "en": "Alamogordo"
   },
   {
    "id": "qid11145/tans/3",
    "ja": "タクラマカン砂漠",
-   "en": ""
+   "en": "Taklamakan"
   },
   {
    "id": "qid11145/texp/0",
    "ja": "サハラ砂漠は、アフリカ大陸北部にある世界最大の砂漠です。\n面積は約900万km<sup>2</sup>でアフリカ大陸の約<f １/３>を占め、年々拡大しています。",
-   "en": ""
+   "en": "The Sahara is the world's largest desert, in northern Africa.\nAt about 9 million km<sup>2</sup>, it covers about <f １/３> of Africa and grows every year."
   },
   {
    "id": "qid11145/tex1/0",
    "ja": "サハラ砂漠の面積は、約900万km<sup>2</sup>です。",
-   "en": ""
+   "en": "The Sahara covers about 9 million km<sup>2</sup>."
   },
   {
    "id": "qid11145/tqs1/0",
    "ja": "世界最大の砂漠は？",
-   "en": ""
+   "en": "What's the world's largest desert?"
   },
   {
    "id": "qid11146/data/2",
@@ -4348,42 +4348,42 @@
   {
    "id": "qid11146/tqst/0",
    "ja": "マレー半島中西部に位置し、欧米からも多くの観光客が訪れることで知られるタイのリゾート地はどれか。",
-   "en": ""
+   "en": "Which Thai resort on the west-central Malay Peninsula is known for drawing many Western tourists?"
   },
   {
    "id": "qid11146/tans/0",
    "ja": "プーケット島",
-   "en": ""
+   "en": "Phuket"
   },
   {
    "id": "qid11146/tans/1",
    "ja": "セブ島",
-   "en": ""
+   "en": "Cebu"
   },
   {
    "id": "qid11146/tans/2",
    "ja": "バリ島",
-   "en": ""
+   "en": "Bali"
   },
   {
    "id": "qid11146/tans/3",
    "ja": "セントサ島",
-   "en": ""
+   "en": "Sentosa"
   },
   {
    "id": "qid11146/texp/0",
    "ja": "プーケット島は、マレー半島中西部のアンダマン海にあるタイで最大の島です。\n西海岸には白い砂浜がつらなり、サンゴ礁にかこまれた美しい海が広がっています。\n多くの観光客が訪れるリゾート地としての面だけでなく、沿岸はエビ漁でも知られています。",
-   "en": ""
+   "en": "Phuket is Thailand's largest island, in the Andaman Sea off the west-central Malay Peninsula.\nIts west coast has a string of white beaches and beautiful seas ringed by coral reefs.\nBesides being a resort that draws many tourists, its coast is known for shrimp fishing."
   },
   {
    "id": "qid11146/tex1/0",
    "ja": "プーケット島は、マレー半島のアンダマン海にあるタイで最大の島です。",
-   "en": ""
+   "en": "Phuket is Thailand's largest island, in the Andaman Sea."
   },
   {
    "id": "qid11146/tqs1/0",
    "ja": "多くの観光客が訪れるタイのリゾート地は？",
-   "en": ""
+   "en": "Which Thai resort draws many tourists?"
   },
   {
    "id": "qid11147/data/2",
@@ -4393,42 +4393,42 @@
   {
    "id": "qid11147/tqst/0",
    "ja": "オーストラリアの中央部に位置し、アボリジニの聖地とされるこの岩山を何というか。",
-   "en": ""
+   "en": "What's this rock in central Australia, sacred to the Aboriginal people?"
   },
   {
    "id": "qid11147/tans/0",
    "ja": "エアーズロック",
-   "en": ""
+   "en": "Ayers Rock"
   },
   {
    "id": "qid11147/tans/1",
    "ja": "ストーンサークル",
-   "en": ""
+   "en": "Stone circle"
   },
   {
    "id": "qid11147/tans/2",
    "ja": "コルコバードの丘",
-   "en": ""
+   "en": "Corcovado"
   },
   {
    "id": "qid11147/tans/3",
    "ja": "ラシュモア山",
-   "en": ""
+   "en": "Mount Rushmore"
   },
   {
    "id": "qid11147/texp/0",
    "ja": "エアーズロックは、オーストラリアの中央部に位置する岩山で、ウルルとも呼ばれます。\n一枚岩としては世界最大の規模を誇り、オーストラリアの先住民であるアボリジニの聖地とされています。",
-   "en": ""
+   "en": "Ayers Rock, also called Uluru, is a rock in central Australia.\nIt's among the world's largest monoliths and is sacred to the Aboriginal people, Australia's original inhabitants."
   },
   {
    "id": "qid11147/tex1/0",
    "ja": "エアーズロックは、世界最大の一枚岩でアボリジニの聖地です。",
-   "en": ""
+   "en": "Ayers Rock is a huge monolith sacred to the Aboriginal people."
   },
   {
    "id": "qid11147/tqs1/0",
    "ja": "アボリジニの聖地である、写真の岩山を何という？",
-   "en": ""
+   "en": "What's this rock sacred to the Aboriginal people?"
   }
  ]
 }

@@ -98,7 +98,7 @@
   {
    "id": "qid20627/tans/1",
    "ja": "バーボン",
-   "en": ""
+   "en": "Bourbon"
   },
   {
    "id": "qid20627/tans/2",
@@ -483,7 +483,7 @@
   {
    "id": "qid20636/tans/0",
    "ja": "33.5,134,0,1000",
-   "en": ""
+   "en": "33.5,134,0,1000"
   },
   {
    "id": "qid20636/tans/1",
@@ -578,7 +578,7 @@
   {
    "id": "qid20638/tans/0",
    "ja": "マグロ",
-   "en": ""
+   "en": "Tuna"
   },
   {
    "id": "qid20638/tans/1",
@@ -913,7 +913,7 @@
   {
    "id": "qid20646/tans/0",
    "ja": "そば粉",
-   "en": ""
+   "en": "Buckwheat flour"
   },
   {
    "id": "qid20646/tans/1",
@@ -923,7 +923,7 @@
   {
    "id": "qid20646/tans/2",
    "ja": "小麦粉",
-   "en": ""
+   "en": "Wheat flour"
   },
   {
    "id": "qid20646/texp/0",
@@ -1078,17 +1078,17 @@
   {
    "id": "qid20650/tans/0",
    "ja": "do-it-yourself",
-   "en": ""
+   "en": "do-it-yourself"
   },
   {
    "id": "qid20650/tans/1",
    "ja": "do-it-youth-market",
-   "en": ""
+   "en": "do-it-youth-market"
   },
   {
    "id": "qid20650/tans/2",
    "ja": "do-it-yard-man",
-   "en": ""
+   "en": "do-it-yard-man"
   },
   {
    "id": "qid20650/texp/0",

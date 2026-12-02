@@ -253,7 +253,7 @@
   {
    "id": "qid13306/tans/2",
    "ja": "PKO",
-   "en": ""
+   "en": "PKO"
   },
   {
    "id": "qid13306/texp/0",
@@ -768,17 +768,17 @@
   {
    "id": "qid13337/tans/0",
    "ja": "one million",
-   "en": ""
+   "en": "one million"
   },
   {
    "id": "qid13337/tans/1",
    "ja": "one thousand",
-   "en": ""
+   "en": "one thousand"
   },
   {
    "id": "qid13337/tans/2",
    "ja": "one hundred",
-   "en": ""
+   "en": "one hundred"
   },
   {
    "id": "qid13337/texp/0",
@@ -808,17 +808,17 @@
   {
    "id": "qid13339/tans/0",
    "ja": "I'm ten years old.",
-   "en": ""
+   "en": "I'm ten years old."
   },
   {
    "id": "qid13339/tans/1",
    "ja": "No, I'm not old.",
-   "en": ""
+   "en": "No, I'm not old."
   },
   {
    "id": "qid13339/tans/2",
    "ja": "I'm fine, thank you.",
-   "en": ""
+   "en": "I'm fine, thank you."
   },
   {
    "id": "qid13339/texp/0",
@@ -848,17 +848,17 @@
   {
    "id": "qid13341/tans/0",
    "ja": "I'm fine, thank you.",
-   "en": ""
+   "en": "I'm fine, thank you."
   },
   {
    "id": "qid13341/tans/1",
    "ja": "I'm 53 years old.",
-   "en": ""
+   "en": "I'm 53 years old."
   },
   {
    "id": "qid13341/tans/2",
    "ja": "I'm a man.",
-   "en": ""
+   "en": "I'm a man."
   },
   {
    "id": "qid13341/texp/0",
@@ -988,12 +988,12 @@
   {
    "id": "qid13364/tans/0",
    "ja": "23,000mm",
-   "en": ""
+   "en": "23,000mm"
   },
   {
    "id": "qid13364/tans/1",
    "ja": "23cm",
-   "en": ""
+   "en": "23cm"
   },
   {
    "id": "qid13364/tans/2",
@@ -1028,7 +1028,7 @@
   {
    "id": "qid13367/tans/0",
    "ja": "100<ex 4>",
-   "en": ""
+   "en": "100<ex 4>"
   },
   {
    "id": "qid13367/tans/1",
@@ -1038,12 +1038,12 @@
   {
    "id": "qid13367/tans/2",
    "ja": "100cc",
-   "en": ""
+   "en": "100cc"
   },
   {
    "id": "qid13367/tans/3",
    "ja": "1000<ex 5>",
-   "en": ""
+   "en": "1000<ex 5>"
   },
   {
    "id": "qid13367/texp/0",
@@ -1163,17 +1163,17 @@
   {
    "id": "qid13386/tans/0",
    "ja": "<x>10<ex 5>",
-   "en": ""
+   "en": "<x>10<ex 5>"
   },
   {
    "id": "qid13386/tans/1",
    "ja": "<o>60<ex 5>",
-   "en": ""
+   "en": "<o>60<ex 5>"
   },
   {
    "id": "qid13386/tans/2",
    "ja": "<x>90<ex 5>",
-   "en": ""
+   "en": "<x>90<ex 5>"
   },
   {
    "id": "qid13386/texp/0",
@@ -1498,7 +1498,7 @@
   {
    "id": "qid13403/tans/0",
    "ja": "31.2,135,0,470",
-   "en": ""
+   "en": "31.2,135,0,470"
   },
   {
    "id": "qid13403/tans/1",
@@ -1748,22 +1748,22 @@
   {
    "id": "qid13413/tans/0",
    "ja": "<o><f 1/8>",
-   "en": ""
+   "en": "<o><f 1/8>"
   },
   {
    "id": "qid13413/tans/1",
    "ja": "<x><f 1/6>",
-   "en": ""
+   "en": "<x><f 1/6>"
   },
   {
    "id": "qid13413/tans/2",
    "ja": "<x><f 1/4>",
-   "en": ""
+   "en": "<x><f 1/4>"
   },
   {
    "id": "qid13413/tans/3",
    "ja": "<x><f 1/3>",
-   "en": ""
+   "en": "<x><f 1/3>"
   },
   {
    "id": "qid13413/texp/0",
@@ -2968,7 +2968,7 @@
   {
    "id": "qid13463/tans/2",
    "ja": "<x>10km",
-   "en": ""
+   "en": "<x>10km"
   },
   {
    "id": "qid13463/texp/0",
@@ -3848,12 +3848,12 @@
   {
    "id": "qid13501/tans/0",
    "ja": "ニューヨーク",
-   "en": ""
+   "en": "New York"
   },
   {
    "id": "qid13501/tans/1",
    "ja": "ロサンゼルス",
-   "en": ""
+   "en": "Los Angeles"
   },
   {
    "id": "qid13501/tans/2",

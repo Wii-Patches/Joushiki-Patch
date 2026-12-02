@@ -103,7 +103,7 @@
   {
    "id": "qid20384/tans/0",
    "ja": "麦茶",
-   "en": ""
+   "en": "Mugicha"
   },
   {
    "id": "qid20384/tans/1",
@@ -1448,7 +1448,7 @@
   {
    "id": "qid20425/tans/0",
    "ja": "44,-96,-12,170",
-   "en": ""
+   "en": "44,-96,-12,170"
   },
   {
    "id": "qid20425/tans/1",
@@ -1748,7 +1748,7 @@
   {
    "id": "qid20434/tans/0",
    "ja": "INSTQ_SUZUMUSI",
-   "en": ""
+   "en": "INSTQ_SUZUMUSI"
   },
   {
    "id": "qid20434/tans/1",
@@ -2038,22 +2038,22 @@
   {
    "id": "qid20441/tans/0",
    "ja": "perfume",
-   "en": ""
+   "en": "perfume"
   },
   {
    "id": "qid20441/tans/1",
    "ja": "flavor",
-   "en": ""
+   "en": "flavor"
   },
   {
    "id": "qid20441/tans/2",
    "ja": "aroma",
-   "en": ""
+   "en": "aroma"
   },
   {
    "id": "qid20441/tans/3",
    "ja": "smell",
-   "en": ""
+   "en": "smell"
   },
   {
    "id": "qid20441/texp/0",
@@ -2583,22 +2583,22 @@
   {
    "id": "qid20458/tans/0",
    "ja": "sushi",
-   "en": ""
+   "en": "sushi"
   },
   {
    "id": "qid20458/tans/1",
    "ja": "raw fish",
-   "en": ""
+   "en": "raw fish"
   },
   {
    "id": "qid20458/tans/2",
    "ja": "rice ball",
-   "en": ""
+   "en": "rice ball"
   },
   {
    "id": "qid20458/tans/3",
    "ja": "soy sauce",
-   "en": ""
+   "en": "soy sauce"
   },
   {
    "id": "qid20458/texp/0",
@@ -3418,7 +3418,7 @@
   {
    "id": "qid20480/tqs1/0",
    "ja": "この器具を何という？",
-   "en": ""
+   "en": "What's this device called?"
   },
   {
    "id": "qid20481/data/2",
@@ -3728,7 +3728,7 @@
   {
    "id": "qid20488/tans/0",
    "ja": "ブタ",
-   "en": ""
+   "en": "Pig"
   },
   {
    "id": "qid20488/tans/1",
@@ -3738,12 +3738,12 @@
   {
    "id": "qid20488/tans/2",
    "ja": "ウシ",
-   "en": ""
+   "en": "Cattle"
   },
   {
    "id": "qid20488/tans/3",
    "ja": "ガチョウ",
-   "en": ""
+   "en": "Goose"
   },
   {
    "id": "qid20488/texp/0",
@@ -4063,7 +4063,7 @@
   {
    "id": "qid20497/tans/0",
    "ja": "サケ",
-   "en": ""
+   "en": "Salmon"
   },
   {
    "id": "qid20497/tans/1",
@@ -4108,7 +4108,7 @@
   {
    "id": "qid20498/tans/0",
    "ja": "33.5,134,0,1000",
-   "en": ""
+   "en": "33.5,134,0,1000"
   },
   {
    "id": "qid20498/tans/1",
