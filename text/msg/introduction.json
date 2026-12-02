@@ -3,187 +3,187 @@
   {
    "id": "0",
    "ja": "\\z{afe,64e303038}<red>家族で常識力</red>を、始めます。",
-   "en": ""
+   "en": "\\z{afe,64e303038}Let's begin <red>Family Common Sense</red>."
   },
   {
    "id": "1",
    "ja": "\\z{afe,64e353034}常識力の向上にはコミュニケーションが不可欠です。\\nぜひ声をかけあって実践して\\nください。",
-   "en": ""
+   "en": "\\z{afe,64e353034}Communication is key to better common sense.\\nBe sure to talk it over as\\nyou play."
   },
   {
    "id": "2",
    "ja": "\\z{afe,64e303138}それでは、今テレビの前に\\nいらっしゃる方のMiiを全て\\n教えてください。",
-   "en": ""
+   "en": "\\z{afe,64e303138}Now, please tell me the Miis\\nof everyone in front of\\nthe TV right now."
   },
   {
    "id": "3",
    "ja": "\\z{cfe,64e3031304558}みんなの常識力テレビでは、\\n私と…",
-   "en": ""
+   "en": "\\z{cfe,64e3031304558}On Everyone's Common Sense TV,\\nI and..."
   },
   {
    "id": "4",
    "ja": "<center>こんにちは！\\n<%s>家の皆さん！",
-   "en": ""
+   "en": "<center>Hello!\\nThe <%s> family!"
   },
   {
    "id": "5",
    "ja": "\\z{afe,64e303132}彼の２人で案内役を\\nつとめさせて頂きます。",
-   "en": ""
+   "en": "\\z{afe,64e303132}...he will be your two\\nguides."
   },
   {
    "id": "6",
    "ja": "\\z{afe,64e303133}よろしくお願いいたします。",
-   "en": ""
+   "en": "\\z{afe,64e303133}We look forward to playing with you."
   },
   {
    "id": "7",
    "ja": "<center>お願いします。",
-   "en": ""
+   "en": "<center>Nice to meet you."
   },
   {
    "id": "8",
    "ja": "\\z{ffe,64e30,3134455830313500}ここでは、家族で一緒に<red>常識力</red>のトレーニングを行うことが\\nできます。",
-   "en": ""
+   "en": "\\z{ffe,64e30,3134455830313500}Here, your family can train their <red>common sense</red>\\ntogether."
   },
   {
    "id": "9",
    "ja": "\\z{afe,64e303136}そして、その結果から家族の\\n<red>常識力</red>を診断します。",
-   "en": ""
+   "en": "\\z{afe,64e303136}Then, based on the results, I'll\\ncheck your family's\\n<red>common sense</red>."
   },
   {
    "id": "a",
    "ja": "\\z{afe,64e303137}家族で常識力では家族の皆さんが協力する事で、より多く、より深く常識力を養えます。",
-   "en": ""
+   "en": "\\z{afe,64e303137}In Family Common Sense, working together lets the whole family build more, and deeper, common sense."
   },
   {
    "id": "b",
    "ja": "<center><%s>さんでよろしいですか？",
-   "en": ""
+   "en": "<center>Is this <%s>?"
   },
   {
    "id": "c",
    "ja": "\\z{afe,64e303334}それでは<red>常識力指数</red>が計測できましたので、その結果をお知らせします。",
-   "en": ""
+   "en": "\\z{afe,64e303334}Your <red>Common Sense Score</red> has been measured, so here are the results."
   },
   {
    "id": "d",
    "ja": "\\z{afe,64e303236}トレーニングの結果は\\n<red>常識力指数</red>という数値で\\n示されます。",
-   "en": ""
+   "en": "\\z{afe,64e303236}Your training results are\\nshown as a number called\\nthe <red>Common Sense Score</red>."
   },
   {
    "id": "e",
    "ja": "\\z{afe,64e303237}この指数は、常識力を総合的に\\n判断する目安になるものです。",
-   "en": ""
+   "en": "\\z{afe,64e303237}This score is an overall\\nmeasure of your common sense."
   },
   {
    "id": "f",
    "ja": "\\z{afe,64e353334}常識力指数<red>50</red>が、平均的な数値に\\nなっています。",
-   "en": ""
+   "en": "\\z{afe,64e353334}A Common Sense Score of <red>50</red> is\\naverage."
   },
   {
    "id": "10",
    "ja": "\\z{afe,64e353335}指数が<red>70</red>以上なら全国でもトップクラスの常識力をお持ちの方です。",
-   "en": ""
+   "en": "\\z{afe,64e353335}A score of <red>70</red> or more puts you among the top in the country."
   },
   {
    "id": "11",
    "ja": "\\z{afe,64e353336}<red>30</red>以下なら、非常識な人…と呼ばれてしまうかもしれません。",
-   "en": ""
+   "en": "\\z{afe,64e353336}At <red>30</red> or below, people might call you... lacking in common sense."
   },
   {
    "id": "12",
    "ja": "\\z{afe,64e313034}また、常識力は<red>まじめ</red>と<red>あそび</red>という２つの傾向に分類されます。\\nあなたの傾向をここで知ることもできます。",
-   "en": ""
+   "en": "\\z{afe,64e313034}Common sense also falls into two tendencies: <red>Serious</red> and <red>Playful</red>.\\nYou can find out yours here, too."
   },
   {
    "id": "13",
    "ja": "\\z{afe,64e313130}初めての診断、緊張しましたか？\\n診断結果を正面から受け止めることは、あなた自身の常識力の\\n向上につながります。",
-   "en": ""
+   "en": "\\z{afe,64e313130}Were you nervous for your first check?\\nFacing your results head-on will help you improve your own\\ncommon sense."
   },
   {
    "id": "14",
    "ja": "\\z{afe,64e313131}では、あなた用の記録を作成\\nします。\\n<red>生年月日</red>を教えてください。",
-   "en": ""
+   "en": "\\z{afe,64e313131}Now let's make a record\\nfor you.\\nPlease tell me your <red>date of birth</red>."
   },
   {
    "id": "15",
    "ja": "\\z{afe,64e313132}<red><%s>生まれ</red>で、\\nよろしいですか？",
-   "en": ""
+   "en": "\\z{afe,64e313132}<red>Born <%s></red>,\\nis that right?"
   },
   {
    "id": "16",
    "ja": "\\z{afe,64e313133}<red>お住まいの地域</red>を選んで\\nください。",
-   "en": ""
+   "en": "\\z{afe,64e313133}Please choose the <red>region\\nyou live in</red>."
   },
   {
    "id": "17",
    "ja": "\\z{afe,64e313134}<red><%s></red>で、よろしいですか？",
-   "en": ""
+   "en": "\\z{afe,64e313134}<red><%s></red>, is that right?"
   },
   {
    "id": "18",
    "ja": "<center>あなたのMiiを選んでください",
-   "en": ""
+   "en": "<center>Choose your Mii"
   },
   {
    "id": "19",
    "ja": "\\z{afe,64e303937}<red>ひとりで常識力</red>へ、ようこそ！",
-   "en": ""
+   "en": "\\z{afe,64e303937}Welcome to <red>Solo Common Sense</red>!"
   },
   {
    "id": "1a",
    "ja": "\\z{afe,64e313031}幅広い常識力を身につけることで、日常会話のきっかけとなる\\nような知識も、手に入れることが\\nできるでしょう。",
-   "en": ""
+   "en": "\\z{afe,64e313031}Broad common sense gives you knowledge that can spark\\neveryday conversations."
   },
   {
    "id": "1b",
    "ja": "\\z{afe,64e313032}トレーニングを始める前に、\\nあなたの現在の常識力を診断\\nします。",
-   "en": ""
+   "en": "\\z{afe,64e313032}Before you start training,\\nlet's check your current\\ncommon sense."
   },
   {
    "id": "1c",
    "ja": "\\z{afe,64e313033}準備は、よろしいですか？",
-   "en": ""
+   "en": "\\z{afe,64e313033}Are you ready?"
   },
   {
    "id": "1d",
    "ja": "\\z{afe,64e303130}ここでは、私と…",
-   "en": ""
+   "en": "\\z{afe,64e303130}Here, I and..."
   },
   {
    "id": "1e",
    "ja": "<center>こんにちは！\\n<%s>さん！",
-   "en": ""
+   "en": "<center>Hello!\\n<%s>!"
   },
   {
    "id": "1f",
    "ja": "\\z{afe,64e303132}彼の２人で案内役を\\nつとめさせて頂きます。",
-   "en": ""
+   "en": "\\z{afe,64e303132}...he will be your two\\nguides."
   },
   {
    "id": "20",
    "ja": "\\z{afe,64e303133}よろしくお願いいたします。",
-   "en": ""
+   "en": "\\z{afe,64e303133}We look forward to playing with you."
   },
   {
    "id": "21",
    "ja": "<center>お願いします！",
-   "en": ""
+   "en": "<center>Nice to meet you!"
   },
   {
    "id": "22",
    "ja": "\\z{ffe,64e30,3938455830393900}ここでは冠婚葬祭や礼儀作法\\nからファッション、スポーツに\\n至るまで…",
-   "en": ""
+   "en": "\\z{ffe,64e30,3938455830393900}Here you can learn everything\\nfrom ceremonies and etiquette\\nto fashion and sports..."
   },
   {
    "id": "23",
    "ja": "\\z{afe,64e313030}さまざまな常識を身につけることができます。",
-   "en": ""
+   "en": "\\z{afe,64e313030}...all kinds of common sense."
   },
   {
    "id": "24",
    "ja": "診断をはじめる",
-   "en": ""
+   "en": "Start Check"
   }
  ]
 }

@@ -3,112 +3,112 @@
   {
    "id": "0",
    "ja": "戻る",
-   "en": ""
+   "en": "Back"
   },
   {
    "id": "1",
    "ja": "ちがう",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "2",
    "ja": "再設定する",
-   "en": ""
+   "en": "Reset"
   },
   {
    "id": "3",
    "ja": "正しい",
-   "en": ""
+   "en": "Correct"
   },
   {
    "id": "4",
    "ja": "日",
-   "en": ""
+   "en": "Day"
   },
   {
    "id": "5",
    "ja": "時",
-   "en": ""
+   "en": "Hour"
   },
   {
    "id": "6",
    "ja": "\\z{afe,64e353030}<red>みんなの常識力テレビ</red>へようこそ！ これから私と楽しく常識力を身につけましょう。",
-   "en": ""
+   "en": "\\z{afe,64e353030}Welcome to <red>Everyone's Common Sense TV</red>! Let's build up your common sense together."
   },
   {
    "id": "7",
    "ja": "\\z{afe,64e353031}まずは時計の確認です。\\nこれで正しいですか？",
-   "en": ""
+   "en": "\\z{afe,64e353031}First, let's check the clock.\\nIs this correct?"
   },
   {
    "id": "8",
    "ja": "\\z{afe,64e353032}日付や時刻を変更するにはWiiで設定する必要があります。\\n詳しくはWii本体の取扱説明書を、ご覧ください。",
-   "en": ""
+   "en": "\\z{afe,64e353032}To change the date or time, set it on the Wii.\\nFor details, see the Wii Operations Manual."
   },
   {
    "id": "9",
    "ja": "\\z{afe,64e353033}みんなの常識力テレビをやめて、Wii本体のカレンダーを再設定\\nしますか？",
-   "en": ""
+   "en": "\\z{afe,64e353033}Quit Everyone's Common Sense TV and reset the Wii calendar?"
   },
   {
    "id": "a",
    "ja": "分",
-   "en": ""
+   "en": "Min."
   },
   {
    "id": "b",
    "ja": "月",
-   "en": ""
+   "en": "Month"
   },
   {
    "id": "c",
    "ja": "年",
-   "en": ""
+   "en": "Year"
   },
   {
    "id": "d",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>回答データ収集に、ご協力いただくと、\\n問題の<red>全国回答率</red>を見ることができ、\\n全国の<red>統計から割り出された問題</red>が、\\n新たに出題されるようになります。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>If you help us collect answer data,\\nyou can see the <red>national answer rate</red>\\nfor each question, and new <red>questions\\nbased on national statistics</red> will appear."
   },
   {
    "id": "e",
    "ja": "<center>「回答データを<red>収集しない</red>」\\nに設定しました。\\nこのWi-Fi設定で\\nいつでも変更が可能です。",
-   "en": ""
+   "en": "<center>Set to \"<red>Don't collect</red>\\nanswer data.\"\\nYou can change this at any time\\nin Wi-Fi Settings."
   },
   {
    "id": "f",
    "ja": "<center>「回答データを<red>収集する</red>」\\nに設定しました。\\nこのWi-Fi設定で\\nいつでも変更が可能です。",
-   "en": ""
+   "en": "<center>Set to \"<red>Collect</red>\\nanswer data.\"\\nYou can change this at any time\\nin Wi-Fi Settings."
   },
   {
    "id": "10",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>回答データ収集に、ご協力いただくと、\\n問題の<red>全国回答率</red>を見ることができ、\\n全国の<red>統計から割り出された問題</red>が、\\n新たに出題されるようになります。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>If you help us collect answer data,\\nyou can see the <red>national answer rate</red>\\nfor each question, and new <red>questions\\nbased on national statistics</red> will appear."
   },
   {
    "id": "11",
    "ja": "<center>「回答データを<red>収集しない</red>」\\nに設定しました。\\n回答データを送るか送らないかは\\nWi-Fi設定で、いつでも変更できます。",
-   "en": ""
+   "en": "<center>Set to \"<red>Don't collect</red>\\nanswer data.\"\\nYou can choose whether to send\\nanswer data at any time in Wi-Fi Settings."
   },
   {
    "id": "12",
    "ja": "<center>「回答データを<red>収集する</red>」\\nに設定しました。\\n回答データを送るか送らないかは\\nWi-Fi設定で、いつでも変更できます。",
-   "en": ""
+   "en": "<center>Set to \"<red>Collect</red>\\nanswer data.\"\\nYou can choose whether to send\\nanswer data at any time in Wi-Fi Settings."
   },
   {
    "id": "13",
    "ja": "<center>Wi-Fiによる回答データ収集に\\n ご協力いただけますか？",
-   "en": ""
+   "en": "<center>Will you help us collect\\nanswer data over Wi-Fi?"
   },
   {
    "id": "14",
    "ja": "<center>現在の<%s>さんの設定\\n「回答データを<red>収集しない</red>」\\nWi-Fiによる回答データ収集に\\nご協力いただけますか？",
-   "en": ""
+   "en": "<center><%s>'s current setting:\\n\"<red>Don't collect</red> answer data\"\\nWill you help us collect\\nanswer data over Wi-Fi?"
   },
   {
    "id": "15",
    "ja": "<center>現在の<%s>さんの設定\\n「回答データを<red>収集する</red>」\\nWi-Fiによる回答データ収集に\\nご協力いただけますか？",
-   "en": ""
+   "en": "<center><%s>'s current setting:\\n\"<red>Collect</red> answer data\"\\nWill you help us collect\\nanswer data over Wi-Fi?"
   }
  ]
 }
