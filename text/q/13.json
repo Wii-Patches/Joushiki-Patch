@@ -8,7 +8,7 @@
   {
    "id": "qid12217/tqst/0",
    "ja": "県名と県庁所在地の都市名がことなる県を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> prefectures whose capital city has a different name from the prefecture."
   },
   {
    "id": "qid12217/tans/0",
@@ -18,67 +18,67 @@
   {
    "id": "qid12217/tans/1",
    "ja": "<o>33.4612,132.4027,愛媛県",
-   "en": ""
+   "en": "<o>33.4612,132.4027,Ehime"
   },
   {
    "id": "qid12217/tans/2",
    "ja": "<o>35.0875,132.6664,島根県",
-   "en": ""
+   "en": "<o>35.0875,132.6664,Shimane"
   },
   {
    "id": "qid12217/tans/3",
    "ja": "<o>34.5416,134.6538,兵庫県",
-   "en": ""
+   "en": "<o>34.5416,134.6538,Hyogo"
   },
   {
    "id": "qid12217/tans/4",
    "ja": "<x>33.3512,130.2187,福岡県",
-   "en": ""
+   "en": "<x>33.3512,130.2187,Fukuoka"
   },
   {
    "id": "qid12217/tans/5",
    "ja": "<x>31.5241,131.0074,宮崎県",
-   "en": ""
+   "en": "<x>31.5241,131.0074,Miyazaki"
   },
   {
    "id": "qid12217/tans/6",
    "ja": "<x>34.1250,132.0621,広島県",
-   "en": ""
+   "en": "<x>34.1250,132.0621,Hiroshima"
   },
   {
    "id": "qid12217/tans/7",
    "ja": "<x>33.8163,134.1605,徳島県",
-   "en": ""
+   "en": "<x>33.8163,134.1605,Tokushima"
   },
   {
    "id": "qid12217/tans/8",
    "ja": "<x>33.7798,134.9087,和歌山県",
-   "en": ""
+   "en": "<x>33.7798,134.9087,Wakayama"
   },
   {
    "id": "qid12217/tans/9",
    "ja": "<x>32.5149,130.4153,熊本県",
-   "en": ""
+   "en": "<x>32.5149,130.4153,Kumamoto"
   },
   {
    "id": "qid12217/tans/10",
    "ja": "<x>34.8120,138.0837,静岡県",
-   "en": ""
+   "en": "<x>34.8120,138.0837,Shizuoka"
   },
   {
    "id": "qid12217/texp/0",
    "ja": "兵庫県は神戸市が、島根県は松江市が、愛媛県は松山市がそれぞれ県庁所在地です。\n東京都をのぞく46道府県のうち、道府県名と道府県庁所在地名がことなるのは18道県です(埼玉県とさいたま市は同じとみなします)。",
-   "en": ""
+   "en": "Hyogo's capital is Kobe, Shimane's is Matsue, and Ehime's is Matsuyama.\nOf the 46 prefectures other than Tokyo, 18 have a capital with a different name (Saitama and Saitama City count as the same)."
   },
   {
    "id": "qid12217/tex1/0",
    "ja": "この中で県名と県庁所在地名がことなるのは兵庫県、島根県、愛媛県です。",
-   "en": ""
+   "en": "Of these, Hyogo, Shimane, and Ehime have capitals with different names."
   },
   {
    "id": "qid12217/tqs1/0",
    "ja": "県名と県庁所在地の都市名がことなるのは？",
-   "en": ""
+   "en": "Which have a differently named capital?"
   },
   {
    "id": "qid12218/data/2",
@@ -88,7 +88,7 @@
   {
    "id": "qid12218/tqst/0",
    "ja": "県名と県庁所在地の都市名がことなる県を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> prefectures whose capital city has a different name from the prefecture."
   },
   {
    "id": "qid12218/tans/0",
@@ -98,72 +98,72 @@
   {
    "id": "qid12218/tans/1",
    "ja": "<o>35.2840,138.1595,山梨県",
-   "en": ""
+   "en": "<o>35.2840,138.1595,Yamanashi"
   },
   {
    "id": "qid12218/tans/2",
    "ja": "<o>36.2243,136.2369,石川県",
-   "en": ""
+   "en": "<o>36.2243,136.2369,Ishikawa"
   },
   {
    "id": "qid12218/tans/3",
    "ja": "<o>34.9007,136.5116,愛知県",
-   "en": ""
+   "en": "<o>34.9007,136.5116,Aichi"
   },
   {
    "id": "qid12218/tans/4",
    "ja": "<x>36.2772,137.7750,長野県",
-   "en": ""
+   "en": "<x>36.2772,137.7750,Nagano"
   },
   {
    "id": "qid12218/tans/5",
    "ja": "<x>34.7120,138.0728,静岡県",
-   "en": ""
+   "en": "<x>34.7120,138.0728,Shizuoka"
   },
   {
    "id": "qid12218/tans/6",
    "ja": "<x>35.7846,135.9304,福井県",
-   "en": ""
+   "en": "<x>35.7846,135.9304,Fukui"
   },
   {
    "id": "qid12218/tans/7",
    "ja": "<x>33.8435,134.7757,和歌山県",
-   "en": ""
+   "en": "<x>33.8435,134.7757,Wakayama"
   },
   {
    "id": "qid12218/tans/8",
    "ja": "<x>35.3126,139.8086,千葉県",
-   "en": ""
+   "en": "<x>35.3126,139.8086,Chiba"
   },
   {
    "id": "qid12218/tans/9",
    "ja": "<x>34.7389,135.3360,京都府",
-   "en": ""
+   "en": "<x>34.7389,135.3360,Kyoto"
   },
   {
    "id": "qid12218/tans/10",
    "ja": "<x>34.3964,133.6123,岡山県",
-   "en": ""
+   "en": "<x>34.3964,133.6123,Okayama"
   },
   {
    "id": "qid12218/tans/11",
    "ja": "<x>35.3232,134.0309,鳥取県",
-   "en": ""
+   "en": "<x>35.3232,134.0309,Tottori"
   },
   {
    "id": "qid12218/texp/0",
    "ja": "山梨県は甲府市が、石川県は金沢市が、愛知県は名古屋市がそれぞれ県庁所在地です。\n東京都をのぞく46道府県のうち、道府県名と道府県庁所在地名がことなるのは18道県です(埼玉県とさいたま市は同じとみなします)。",
-   "en": ""
+   "en": "Yamanashi's capital is Kofu, Ishikawa's is Kanazawa, and Aichi's is Nagoya.\nOf the 46 prefectures other than Tokyo, 18 have a capital with a different name (Saitama and Saitama City count as the same)."
   },
   {
    "id": "qid12218/tex1/0",
    "ja": "この中で県名と県庁所在地名がことなるのは山梨県、石川県、愛知県です。",
-   "en": ""
+   "en": "Of these, Yamanashi, Ishikawa, and Aichi have capitals with different names."
   },
   {
    "id": "qid12218/tqs1/0",
    "ja": "県名と県庁所在地の都市名がことなるのは？",
-   "en": ""
+   "en": "Which have a differently named capital?"
   },
   {
    "id": "qid12219/data/2",
@@ -173,7 +173,7 @@
   {
    "id": "qid12219/tqst/0",
    "ja": "県名と県庁所在地の都市名がことなる県を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> prefectures whose capital city has a different name from the prefecture."
   },
   {
    "id": "qid12219/tans/0",
@@ -183,67 +183,67 @@
   {
    "id": "qid12219/tans/1",
    "ja": "<o>39.3494,140.7413,岩手県",
-   "en": ""
+   "en": "<o>39.3494,140.7413,Iwate"
   },
   {
    "id": "qid12219/tans/2",
    "ja": "<o>37.9899,140.9557,宮城県",
-   "en": ""
+   "en": "<o>37.9899,140.9557,Miyagi"
   },
   {
    "id": "qid12219/tans/3",
    "ja": "<o>36.1802,139.4779,栃木県",
-   "en": ""
+   "en": "<o>36.1802,139.4779,Tochigi"
   },
   {
    "id": "qid12219/tans/4",
    "ja": "<x>40.4387,140.3568,青森県",
-   "en": ""
+   "en": "<x>40.4387,140.3568,Aomori"
   },
   {
    "id": "qid12219/tans/5",
    "ja": "<x>37.9813,139.6503,山形県",
-   "en": ""
+   "en": "<x>37.9813,139.6503,Yamagata"
   },
   {
    "id": "qid12219/tans/6",
    "ja": "<x>37.4682,138.5929,新潟県",
-   "en": ""
+   "en": "<x>37.4682,138.5929,Niigata"
   },
   {
    "id": "qid12219/tans/7",
    "ja": "<x>35.2394,139.8416,千葉県",
-   "en": ""
+   "en": "<x>35.2394,139.8416,Chiba"
   },
   {
    "id": "qid12219/tans/8",
    "ja": "<x>34.4054,135.4129,奈良県",
-   "en": ""
+   "en": "<x>34.4054,135.4129,Nara"
   },
   {
    "id": "qid12219/tans/9",
    "ja": "<x>36.4036,137.1082,富山県",
-   "en": ""
+   "en": "<x>36.4036,137.1082,Toyama"
   },
   {
    "id": "qid12219/tans/10",
    "ja": "<x>34.4250,132.4401,広島県",
-   "en": ""
+   "en": "<x>34.4250,132.4401,Hiroshima"
   },
   {
    "id": "qid12219/texp/0",
    "ja": "岩手県は盛岡市が、宮城県は仙台市が、栃木県は宇都宮市がそれぞれ県庁所在地です。\n東京都をのぞく46道府県のうち、道府県名と道府県庁所在地名がことなるのは18道県です(埼玉県とさいたま市は同じとみなします)。",
-   "en": ""
+   "en": "Iwate's capital is Morioka, Miyagi's is Sendai, and Tochigi's is Utsunomiya.\nOf the 46 prefectures other than Tokyo, 18 have a capital with a different name (Saitama and Saitama City count as the same)."
   },
   {
    "id": "qid12219/tex1/0",
    "ja": "この中で県名と県庁所在地名がことなるのは岩手県、宮城県、栃木県です。",
-   "en": ""
+   "en": "Of these, Iwate, Miyagi, and Tochigi have capitals with different names."
   },
   {
    "id": "qid12219/tqs1/0",
    "ja": "県名と県庁所在地の都市名がことなるのは？",
-   "en": ""
+   "en": "Which have a differently named capital?"
   },
   {
    "id": "qid12220/data/2",
@@ -253,7 +253,7 @@
   {
    "id": "qid12220/tqst/0",
    "ja": "32基の特徴的な山車がねり歩く、京都の祇園祭におけるみどころのひとつを、何とよぶか。",
-   "en": ""
+   "en": "What's the highlight of Kyoto's Gion Festival, where 32 distinctive floats parade through the streets, called?"
   },
   {
    "id": "qid12220/tans/0",
@@ -268,17 +268,17 @@
   {
    "id": "qid12220/texp/0",
    "ja": "祇園祭のこの催しを、山鉾巡行といいます。\n山鉾巡行では、長刀鉾を先頭に、各町内から集まった32基の山鉾が、華麗なかざりつけをきそい合うようにねり歩きます。",
-   "en": ""
+   "en": "This event of the Gion Festival is called the Yamaboko Junko (float parade).\nLed by the Naginata-boko, 32 floats from each neighborhood parade as if competing in splendor."
   },
   {
    "id": "qid12220/tex1/0",
    "ja": "山鉾巡行では、長刀鉾を先頭に32基の山鉾がねり歩きます。",
-   "en": ""
+   "en": "In the float parade, 32 floats led by the Naginata-boko parade through the streets."
   },
   {
    "id": "qid12220/tqs1/0",
    "ja": "京都の祇園祭における、この催しは？",
-   "en": ""
+   "en": "What's this Gion Festival event?"
   },
   {
    "id": "qid12221/data/2",
@@ -288,42 +288,42 @@
   {
    "id": "qid12221/tqst/0",
    "ja": "毎年５月に三社祭がおこなわれる、東京都台東区の神社はどこか。",
-   "en": ""
+   "en": "Which shrine in Taito, Tokyo, holds the Sanja Festival every May?"
   },
   {
    "id": "qid12221/tans/0",
    "ja": "浅草神社",
-   "en": ""
+   "en": "Asakusa Shrine"
   },
   {
    "id": "qid12221/tans/1",
    "ja": "乃木神社",
-   "en": ""
+   "en": "Nogi Shrine"
   },
   {
    "id": "qid12221/tans/2",
    "ja": "神田神社",
-   "en": ""
+   "en": "Kanda Shrine"
   },
   {
    "id": "qid12221/tans/3",
    "ja": "亀戸天神社",
-   "en": ""
+   "en": "Kameido Tenjin"
   },
   {
    "id": "qid12221/texp/0",
    "ja": "三社祭がおこなわれるのは、東京都台東区の浅草神社です。\n浅草神社が古くは三社権現社とよばれたことから「三社祭」とよばれます。\n大みこしが町内をねり歩き、古くから伝わる拍板舞が奉納されます。",
-   "en": ""
+   "en": "The Sanja Festival is held at Asakusa Shrine in Taito, Tokyo.\nIt's called \"Sanja\" (three shrines) because Asakusa Shrine was long ago called Sanja Gongen-sha.\nGreat portable shrines parade through the neighborhood, and the ancient Binzasara dance is offered."
   },
   {
    "id": "qid12221/tex1/0",
    "ja": "浅草神社が古くは三社権現社とよばれたことから「三社祭」とよばれます。",
-   "en": ""
+   "en": "Asakusa Shrine was once called Sanja Gongen-sha, hence \"Sanja Festival.\""
   },
   {
    "id": "qid12221/tqs1/0",
    "ja": "三社祭がおこなわれる、東京都台東区の神社は？",
-   "en": ""
+   "en": "Which Tokyo shrine holds the Sanja Festival?"
   },
   {
    "id": "qid12222/data/2",
@@ -333,7 +333,7 @@
   {
    "id": "qid12222/tqst/0",
    "ja": "阿波踊りの「阿波」とは、ある県の旧国名だが、それはどこか。",
-   "en": ""
+   "en": "The \"Awa\" in the Awa Odori dance is an old province name. Which prefecture is it today?"
   },
   {
    "id": "qid12222/tans/0",
@@ -358,17 +358,17 @@
   {
    "id": "qid12222/texp/0",
    "ja": "阿波とは、徳島県の昔の国名です。\n阿波踊りは、その昔に、城の新築祝いにおどったのがもとになっているなど、諸説いわれがあります。\n以前は旧盆におこなわれていましたが、現在は８月12日から４日間おこなわれます。",
-   "en": ""
+   "en": "Awa is the old province name of Tokushima.\nThere are various stories of its origin, such as dancing to celebrate a new castle long ago.\nIt used to be held at the old Obon, but now runs for 4 days from August 12."
   },
   {
    "id": "qid12222/tex1/0",
    "ja": "阿波踊りの「阿波」とは、四国東部に位置する徳島県の旧国名です。",
-   "en": ""
+   "en": "Awa is the old province name of Tokushima, in eastern Shikoku."
   },
   {
    "id": "qid12222/tqs1/0",
    "ja": "阿波踊りの「阿波」とは何県の旧国名？",
-   "en": ""
+   "en": "\"Awa\" is the old name of which prefecture?"
   },
   {
    "id": "qid12223/data/2",
@@ -378,7 +378,7 @@
   {
    "id": "qid12223/tqst/0",
    "ja": "沖縄の盆踊り「エイサー」などが知られる、沖縄の踊りのことを何というか。",
-   "en": ""
+   "en": "What's Okinawan dance, known for the Obon dance \"Eisa\" and more, called?"
   },
   {
    "id": "qid12223/tans/0",
@@ -393,17 +393,17 @@
   {
    "id": "qid12223/texp/0",
    "ja": "琉球舞踊は沖縄の踊りで、三線や太鼓を鳴らしながらおどる盆踊りの「エイサー」や、せりふ・音楽・踊りを組み合わせた、歌舞伎に似た「組踊」などが知られています。",
-   "en": ""
+   "en": "Ryukyu dance is the dance of Okinawa, known for the \"Eisa\" Obon dance performed to sanshin and drums, and \"Kumiodori,\" a Kabuki-like mix of dialogue, music, and dance."
   },
   {
    "id": "qid12223/tex1/0",
    "ja": "琉球舞踊は沖縄独自の踊りで、盆踊りの「エイサー」などが知られています。",
-   "en": ""
+   "en": "Ryukyu dance is Okinawa's own dance, known for \"Eisa\" and more."
   },
   {
    "id": "qid12223/tqs1/0",
    "ja": "「エイサー」などで知られる沖縄の踊りは？",
-   "en": ""
+   "en": "What Okinawan dance includes \"Eisa\"?"
   },
   {
    "id": "qid12224/data/2",
@@ -413,42 +413,42 @@
   {
    "id": "qid12224/tqst/0",
    "ja": "バグパイプを吹き鳴らす、スコットランドの軍楽隊の服装としてよく知られている、ひざたけの巻きスカートを何というか。",
-   "en": ""
+   "en": "What's the knee-length wrap skirt known as the uniform of Scottish bagpipe military bands called?"
   },
   {
    "id": "qid12224/tans/0",
    "ja": "キルト",
-   "en": ""
+   "en": "Kilt"
   },
   {
    "id": "qid12224/tans/1",
    "ja": "アオザイ",
-   "en": ""
+   "en": "Ao dai"
   },
   {
    "id": "qid12224/tans/2",
    "ja": "サリー",
-   "en": ""
+   "en": "Sari"
   },
   {
    "id": "qid12224/tans/3",
    "ja": "ルバシカ",
-   "en": ""
+   "en": "Rubashka"
   },
   {
    "id": "qid12224/texp/0",
    "ja": "キルトは、スコットランド北部のハイランド地方の民族衣装で、タータンとよばれる格子がらの毛織物でつくられます。\nもとは１枚の布をベルトでウエストにとめたものでしたが、現在はプリーツの入ったものが一般的です。\nバグパイプを吹き鳴らす、スコットランドの軍楽隊の服装としてよく知られています。",
-   "en": ""
+   "en": "The kilt is the traditional dress of the Highlands of northern Scotland, made of a checked wool cloth called tartan.\nIt was originally a single cloth belted at the waist, but today pleated ones are common.\nIt's well known as the uniform of Scottish military bands playing bagpipes."
   },
   {
    "id": "qid12224/tex1/0",
    "ja": "キルトは、タータンとよばれる格子がらの毛織物でつくられます。",
-   "en": ""
+   "en": "The kilt is made of a checked wool cloth called tartan."
   },
   {
    "id": "qid12224/tqs1/0",
    "ja": "スコットランドの軍楽隊の服装として知られる巻きスカートは？",
-   "en": ""
+   "en": "What's the Scottish band's wrap skirt?"
   },
   {
    "id": "qid12500/data/2",
@@ -458,7 +458,7 @@
   {
    "id": "qid12500/tqst/0",
    "ja": "フランスの作曲家オッフェンバックが作曲したこの曲は、何という喜歌劇の序曲か。",
-   "en": ""
+   "en": "This piece by French composer Offenbach is the overture to which comic opera?"
   },
   {
    "id": "qid12500/tans/0",
@@ -478,17 +478,17 @@
   {
    "id": "qid12500/texp/0",
    "ja": "オッフェンバック作曲のこの曲は、『天国と地獄』と呼ばれる喜歌劇の序曲です。\n『天国と地獄』の原題は、フランス語で『地獄のオルフェ』といい、フレンチカンカンのギャロップを含む陽気な序曲で知られています。\n作曲者のオッフェンバックは、ドイツ生まれのフランスの作曲家で、オペラコミックやオペレッタの作曲家として活躍しました。",
-   "en": ""
+   "en": "This piece by Offenbach is the overture to the comic opera \"Orpheus in the Underworld.\"\nKnown in Japan as \"Heaven and Hell,\" it's famous for its cheerful overture including the French cancan galop.\nOffenbach was a German-born French composer who was active writing opera comique and operettas."
   },
   {
    "id": "qid12500/tex1/0",
    "ja": "オッフェンバック作曲のこの曲は『天国と地獄』の序曲です。",
-   "en": ""
+   "en": "This piece by Offenbach is the overture to \"Orpheus in the Underworld.\""
   },
   {
    "id": "qid12500/tqs1/0",
    "ja": "この曲は何という喜歌劇の序曲？",
-   "en": ""
+   "en": "This overture is from which opera?"
   },
   {
    "id": "qid12501/data/2",
@@ -498,7 +498,7 @@
   {
    "id": "qid12501/tqst/0",
    "ja": "アメリカの作曲家ガーシュインが作曲した、この曲のタイトルを何というか。",
-   "en": ""
+   "en": "What's the title of this piece by American composer Gershwin?"
   },
   {
    "id": "qid12501/tans/0",
@@ -523,17 +523,17 @@
   {
    "id": "qid12501/texp/0",
    "ja": "ガーシュイン作曲のこの曲は『ラプソディインブルー』です。\nガーシュインは、ピアノ奏者としても知られるアメリカの作曲家で、シンフォニックジャズの創始者といわれ、クラシック音楽とジャズの融合をはかったことでも知られています。\n「ラプソディ」は狂詩曲とも呼ばれ、19世紀にヨーロッパで数多く作曲された、自由で幻想的な楽曲のことです。",
-   "en": ""
+   "en": "This piece by Gershwin is \"Rhapsody in Blue.\"\nGershwin was an American composer also known as a pianist; he's called the founder of symphonic jazz and is known for blending classical music and jazz.\nA \"rhapsody\" is a free, fantasy-like piece, many of which were written in 19th-century Europe."
   },
   {
    "id": "qid12501/tex1/0",
    "ja": "ガーシュイン作曲のこの曲は『ラプソディインブルー』です。",
-   "en": ""
+   "en": "This piece by Gershwin is \"Rhapsody in Blue.\""
   },
   {
    "id": "qid12501/tqs1/0",
    "ja": "ガーシュイン作曲の、この曲のタイトルは？",
-   "en": ""
+   "en": "What's this Gershwin piece?"
   },
   {
    "id": "qid12502/data/2",
@@ -543,7 +543,7 @@
   {
    "id": "qid12502/tqst/0",
    "ja": "この『ジムノペディ』第１番などで知られるフランスの作曲家はだれか。",
-   "en": ""
+   "en": "Which French composer is known for this \"Gymnopedie No. 1\" and more?"
   },
   {
    "id": "qid12502/tans/0",
@@ -553,37 +553,37 @@
   {
    "id": "qid12502/tans/1",
    "ja": "サティ",
-   "en": ""
+   "en": "Satie"
   },
   {
    "id": "qid12502/tans/2",
    "ja": "シューマン",
-   "en": ""
+   "en": "Schumann"
   },
   {
    "id": "qid12502/tans/3",
    "ja": "ガーシュイン",
-   "en": ""
+   "en": "Gershwin"
   },
   {
    "id": "qid12502/tans/4",
    "ja": "グリーグ",
-   "en": ""
+   "en": "Grieg"
   },
   {
    "id": "qid12502/texp/0",
    "ja": "この『ジムノペディ』第１番を作曲したのは、フランスの作曲家サティです。\nサティは、アカデミズムを嫌い、作曲については、ほぼ独学だったと伝えられています。\nまた、自作に奇妙な題をつけるなど奇行で知られましたが、その作風は新古典的で、純粋明晰と評価されています。",
-   "en": ""
+   "en": "This \"Gymnopedie No. 1\" was composed by French composer Satie.\nSatie disliked academia and is said to have been almost entirely self-taught in composition.\nHe was known for eccentricities like giving his works odd titles, but his style was neoclassical and is praised as pure and clear."
   },
   {
    "id": "qid12502/tex1/0",
    "ja": "『ジムノペディ』第１番を作曲したのは、フランスの作曲家サティです。",
-   "en": ""
+   "en": "\"Gymnopedie No. 1\" was composed by French composer Satie."
   },
   {
    "id": "qid12502/tqs1/0",
    "ja": "『ジムノペディ』第１番などで知られる作曲家は？",
-   "en": ""
+   "en": "Who's known for \"Gymnopedie No. 1\"?"
   },
   {
    "id": "qid12503/data/2",
@@ -593,7 +593,7 @@
   {
    "id": "qid12503/tqst/0",
    "ja": "スペインの作曲家サラサーテがつくったこの曲は、一般に何と呼ばれているか。",
-   "en": ""
+   "en": "What's this piece by Spanish composer Sarasate usually called?"
   },
   {
    "id": "qid12503/tans/0",
@@ -603,37 +603,37 @@
   {
    "id": "qid12503/tans/1",
    "ja": "『チゴイネルワイゼン』",
-   "en": ""
+   "en": "Zigeunerweisen"
   },
   {
    "id": "qid12503/tans/2",
    "ja": "『ボレロ』",
-   "en": ""
+   "en": "Bolero"
   },
   {
    "id": "qid12503/tans/3",
    "ja": "『悲愴』",
-   "en": ""
+   "en": "Pathetique"
   },
   {
    "id": "qid12503/tans/4",
    "ja": "『愛の挨拶』",
-   "en": ""
+   "en": "Salut d'Amour"
   },
   {
    "id": "qid12503/texp/0",
    "ja": "サラサーテ作曲のこのバイオリン曲は『チゴイネルワイゼン』です。\nバイオリンの演奏に、ピアノまたはオーケストラの伴奏がついて、華麗な技巧を特徴とする楽曲です。",
-   "en": ""
+   "en": "This violin piece by Sarasate is \"Zigeunerweisen.\"\nIt's a showpiece of brilliant technique for violin with piano or orchestra."
   },
   {
    "id": "qid12503/tex1/0",
    "ja": "サラサーテ作曲のこのバイオリン曲は『チゴイネルワイゼン』です。",
-   "en": ""
+   "en": "This violin piece by Sarasate is \"Zigeunerweisen.\""
   },
   {
    "id": "qid12503/tqs1/0",
    "ja": "サラサーテ作曲のこの曲は何と呼ばれる？",
-   "en": ""
+   "en": "What's this piece by Sarasate called?"
   },
   {
    "id": "qid12504/data/2",
@@ -643,7 +643,7 @@
   {
    "id": "qid12504/tqst/0",
    "ja": "フランスの作曲家サンサーンスが作曲した、この『白鳥』を含む組曲は何と呼ばれているか。",
-   "en": ""
+   "en": "What's the suite by French composer Saint-Saens that includes this \"The Swan\" called?"
   },
   {
    "id": "qid12504/tans/0",
@@ -663,17 +663,17 @@
   {
    "id": "qid12504/texp/0",
    "ja": "サンサーンス作曲のこの曲は組曲『動物の謝肉祭』の『白鳥』と呼ばれる曲です。\n『動物の謝肉祭』は14曲からなる楽曲で、中でも『白鳥』は広く知られ、チェロ独奏用編曲でよく演奏されます。\nタイトルの「謝肉祭」とは、中世ヨーロッパにおける非公式行事として定着していた祝祭のことです。",
-   "en": ""
+   "en": "This piece by Saint-Saens is \"The Swan\" from the suite \"The Carnival of the Animals.\"\n\"The Carnival of the Animals\" has 14 pieces; \"The Swan\" is the best known and is often played in its cello solo arrangement.\nThe \"carnival\" in the title is a festival that took hold as an unofficial event in medieval Europe."
   },
   {
    "id": "qid12504/tex1/0",
    "ja": "この曲は、組曲『動物の謝肉祭』の『白鳥』と呼ばれる曲です。",
-   "en": ""
+   "en": "This is \"The Swan\" from the suite \"The Carnival of the Animals.\""
   },
   {
    "id": "qid12504/tqs1/0",
    "ja": "サンサーンス作曲のこの組曲は？",
-   "en": ""
+   "en": "What's this suite by Saint-Saens?"
   },
   {
    "id": "qid12505/data/2",
@@ -683,7 +683,7 @@
   {
    "id": "qid12505/tqst/0",
    "ja": "ドイツ歌曲の王とも呼ばれる、この『野ばら』を作曲したオーストリアの作曲家はだれか。",
-   "en": ""
+   "en": "Which Austrian composer, called the king of German song, wrote this \"Heidenroslein\"?"
   },
   {
    "id": "qid12505/tans/0",
@@ -693,37 +693,37 @@
   {
    "id": "qid12505/tans/1",
    "ja": "シューベルト",
-   "en": ""
+   "en": "Schubert"
   },
   {
    "id": "qid12505/tans/2",
    "ja": "ショパン",
-   "en": ""
+   "en": "Chopin"
   },
   {
    "id": "qid12505/tans/3",
    "ja": "リスト",
-   "en": ""
+   "en": "Liszt"
   },
   {
    "id": "qid12505/tans/4",
    "ja": "ハイドン",
-   "en": ""
+   "en": "Haydn"
   },
   {
    "id": "qid12505/texp/0",
    "ja": "この『野ばら』を作曲したオーストリアの作曲家は、シューベルトです。\nドイツ歌曲(リート)の王とも呼ばれ、ロマン派初期を代表する作曲家です。\n叙情性豊かな美しい旋律で知られ、歌曲を芸術的に高度な分野として確立しました。",
-   "en": ""
+   "en": "The Austrian composer who wrote this \"Heidenroslein\" is Schubert.\nCalled the king of German song (lied), he's a leading composer of the early Romantic era.\nKnown for beautiful, lyrical melodies, he established song as a high art form."
   },
   {
    "id": "qid12505/tex1/0",
    "ja": "『野ばら』で知られるシューベルトは、ロマン派初期を代表する作曲家です。",
-   "en": ""
+   "en": "Schubert, known for \"Heidenroslein,\" is a leading early Romantic composer."
   },
   {
    "id": "qid12505/tqs1/0",
    "ja": "『野ばら』などで知られるオーストリアの作曲家は？",
-   "en": ""
+   "en": "Which Austrian wrote \"Heidenroslein\"?"
   },
   {
    "id": "qid12506/data/2",
@@ -733,7 +733,7 @@
   {
    "id": "qid12506/tqst/0",
    "ja": "ドイツの作曲家シューマンのつくった組曲『子供の情景』の第７曲である、この曲は一般に何という名で知られているか。",
-   "en": ""
+   "en": "What's this piece, No. 7 of German composer Schumann's suite \"Kinderszenen,\" generally known as?"
   },
   {
    "id": "qid12506/tans/0",
@@ -743,37 +743,37 @@
   {
    "id": "qid12506/tans/1",
    "ja": "『トロイメライ』",
-   "en": ""
+   "en": "Traumerei"
   },
   {
    "id": "qid12506/tans/2",
    "ja": "『ダッタン人の踊り』",
-   "en": ""
+   "en": "Polovtsian Dances"
   },
   {
    "id": "qid12506/tans/3",
    "ja": "『キリエ』",
-   "en": ""
+   "en": "Kyrie"
   },
   {
    "id": "qid12506/tans/4",
    "ja": "『タンホイザー』",
-   "en": ""
+   "en": "Tannhauser"
   },
   {
    "id": "qid12506/texp/0",
    "ja": "『子供の情景』はドイツの作曲家シューマンが作曲したピアノ小品集です。\n全13曲で構成され、第７曲『トロイメライ』は特に有名です。",
-   "en": ""
+   "en": "\"Kinderszenen\" (Scenes from Childhood) is a set of short piano pieces by German composer Schumann.\nIt has 13 pieces, and No. 7, \"Traumerei,\" is especially famous."
   },
   {
    "id": "qid12506/tex1/0",
    "ja": "組曲『子供の情景』の第７曲は、『トロイメライ』として広く知られています。",
-   "en": ""
+   "en": "No. 7 of \"Kinderszenen\" is widely known as \"Traumerei.\""
   },
   {
    "id": "qid12506/tqs1/0",
    "ja": "シューマンの組曲『子供の情景』の第７曲である、この曲を何という？",
-   "en": ""
+   "en": "What's No. 7 of Schumann's \"Kinderszenen\"?"
   },
   {
    "id": "qid12507/data/2",
@@ -783,7 +783,7 @@
   {
    "id": "qid12507/tqst/0",
    "ja": "オーストリアの作曲家シュトラウスのつくった、この曲のタイトルは何というか。",
-   "en": ""
+   "en": "What's the title of this piece by Austrian composer Strauss?"
   },
   {
    "id": "qid12507/tans/0",
@@ -803,17 +803,17 @@
   {
    "id": "qid12507/texp/0",
    "ja": "シュトラウス作曲のこの曲は『美しく青きドナウ』です。\n作曲者のヨハン=シュトラウス二世は、『ラデツキー行進曲』を作曲したシュトラウスの長男で、父のあとを継いで、ウインナワルツ(ウィーンから起こったテンポの速いワルツ)を大成し「ワルツの王」と称されました。\n『美しく青きドナウ』は、ヨハン=シュトラウス二世の最も有名なウインナワルツで、はじめは男声合唱曲として作曲されましたが、後に管弦楽用に編曲されました。",
-   "en": ""
+   "en": "This piece by Strauss is \"The Blue Danube.\"\nIts composer, Johann Strauss II, was the eldest son of the Strauss who wrote the \"Radetzky March\"; he followed his father in perfecting the Viennese waltz (a fast waltz born in Vienna) and was called the \"Waltz King.\"\n\"The Blue Danube\" is his most famous Viennese waltz, first written for men's chorus and later arranged for orchestra."
   },
   {
    "id": "qid12507/tex1/0",
    "ja": "シュトラウス作曲のこの曲は『美しく青きドナウ』と呼ばれています。",
-   "en": ""
+   "en": "This piece by Strauss is called \"The Blue Danube.\""
   },
   {
    "id": "qid12507/tqs1/0",
    "ja": "シュトラウス作曲のこの曲は？",
-   "en": ""
+   "en": "What's this piece by Strauss?"
   },
   {
    "id": "qid12508/data/2",
@@ -823,7 +823,7 @@
   {
    "id": "qid12508/tqst/0",
    "ja": "ワルツの父とも称される、オーストリアの作曲家シュトラウスの作曲したこのような曲を、一般に何と呼んでいるか。",
-   "en": ""
+   "en": "What's this kind of piece by Austrian composer Strauss, called the father of the waltz, generally called?"
   },
   {
    "id": "qid12508/tans/0",
@@ -833,37 +833,37 @@
   {
    "id": "qid12508/tans/1",
    "ja": "行進曲",
-   "en": ""
+   "en": "March"
   },
   {
    "id": "qid12508/tans/2",
    "ja": "嬉遊曲",
-   "en": ""
+   "en": "Divertimento"
   },
   {
    "id": "qid12508/tans/3",
    "ja": "小夜曲",
-   "en": ""
+   "en": "Serenade"
   },
   {
    "id": "qid12508/tans/4",
    "ja": "円舞曲",
-   "en": ""
+   "en": "Waltz"
   },
   {
    "id": "qid12508/texp/0",
    "ja": "ヨハン=シュトラウス作曲のこの曲は、『ラデツキー行進曲』です。\n行進曲(マーチ)とは、隊列の行進に用いられる曲や、隊列の行進を描写した楽曲のことです。\n規則正しい２拍子のものが代表的で、軍楽や儀式の音楽として多く用いられます。\nヨハン=シュトラウスは、『美しく青きドナウ』などを作曲したヨハン=シュトラウス二世の父で、この『ラデツキー行進曲』や『アンネンポルカ』など多くの舞曲をつくることでウインナワルツの基礎を築いた功績から「ワルツの父」と称されています。",
-   "en": ""
+   "en": "This piece by Johann Strauss is the \"Radetzky March.\"\nA march is music used for marching in formation, or music depicting a march.\nRegular 2-beat time is typical, and marches are often used in military and ceremonial music.\nJohann Strauss, father of Johann Strauss II of \"The Blue Danube,\" wrote many dances like this \"Radetzky March\" and the \"Annen-Polka,\" laying the foundation of the Viennese waltz, and is called the \"father of the waltz.\""
   },
   {
    "id": "qid12508/tex1/0",
    "ja": "行進曲は、軍楽や儀式の音楽として多く用いられます。",
-   "en": ""
+   "en": "Marches are often used in military and ceremonial music."
   },
   {
    "id": "qid12508/tqs1/0",
    "ja": "このような曲を、一般に何と呼ぶ？",
-   "en": ""
+   "en": "What's this kind of piece called?"
   },
   {
    "id": "qid12509/data/2",
@@ -873,7 +873,7 @@
   {
    "id": "qid12509/tqst/0",
    "ja": "ドイツの作曲家シュトラウスの作曲した、この『ツァラツストラはかく語りき』のように管弦楽によって詩的・絵画的内容を描写・表現する音楽を一般に何と呼んでいるか。",
-   "en": ""
+   "en": "What's orchestral music that depicts poetic or pictorial content, like this \"Also sprach Zarathustra\" by German composer Strauss, called?"
   },
   {
    "id": "qid12509/tans/0",
@@ -883,37 +883,37 @@
   {
    "id": "qid12509/tans/1",
    "ja": "交響詩",
-   "en": ""
+   "en": "Symphonic poem"
   },
   {
    "id": "qid12509/tans/2",
    "ja": "ソナタ",
-   "en": ""
+   "en": "Sonata"
   },
   {
    "id": "qid12509/tans/3",
    "ja": "賛美歌",
-   "en": ""
+   "en": "Hymn"
   },
   {
    "id": "qid12509/tans/4",
    "ja": "夜想曲",
-   "en": ""
+   "en": "Nocturne"
   },
   {
    "id": "qid12509/texp/0",
    "ja": "リヒャルト=シュトラウスの作曲した『ツァラツストラはかく語りき』は、「交響詩」と呼ばれます。\n交響詩とは、管弦楽によって詩的・絵画的な内容を描写・表現する音楽のことをさします。多くのものは単一楽章からなっています。\nリヒャルト=シュトラウスはドイツの作曲家で、ヨハン=シュトラウス父子とは無関係の人物です。",
-   "en": ""
+   "en": "\"Also sprach Zarathustra\" by Richard Strauss is called a \"symphonic poem.\"\nA symphonic poem is orchestral music that depicts or expresses poetic or pictorial content. Most are in a single movement.\nRichard Strauss was a German composer unrelated to Johann Strauss and his son."
   },
   {
    "id": "qid12509/tex1/0",
    "ja": "『ツァラツストラはかく語りき』は、シュトラウス作曲の交響詩です。",
-   "en": ""
+   "en": "\"Also sprach Zarathustra\" is a symphonic poem by Strauss."
   },
   {
    "id": "qid12509/tqs1/0",
    "ja": "管弦楽で、詩的・絵画的な内容を表現する音楽を何と呼ぶ？",
-   "en": ""
+   "en": "What's orchestral music depicting a poem called?"
   },
   {
    "id": "qid12510/data/2",
@@ -923,7 +923,7 @@
   {
    "id": "qid12510/tqst/0",
    "ja": "ポーランドの作曲家ショパンのつくった、この『華麗なる大円舞曲』のような３拍子の優美な舞曲を、一般に何と呼んでいるか。",
-   "en": ""
+   "en": "What's a graceful dance in triple time, like this \"Grande Valse Brillante\" by Polish composer Chopin, generally called?"
   },
   {
    "id": "qid12510/tans/0",
@@ -933,7 +933,7 @@
   {
    "id": "qid12510/tans/1",
    "ja": "ワルツ",
-   "en": ""
+   "en": "Waltz"
   },
   {
    "id": "qid12510/tans/2",
@@ -943,7 +943,7 @@
   {
    "id": "qid12510/tans/3",
    "ja": "ルンバ",
-   "en": ""
+   "en": "Rumba"
   },
   {
    "id": "qid12510/tans/4",
@@ -953,17 +953,17 @@
   {
    "id": "qid12510/texp/0",
    "ja": "ショパン作曲の『華麗なる大円舞曲』のような楽曲は「ワルツ」と呼ばれています。\nワルツは、３拍子の優美な舞曲で、社交ダンスに用いられる中庸のテンポのものから速いテンポのものまで、さまざまなものがあります。",
-   "en": ""
+   "en": "Pieces like Chopin's \"Grande Valse Brillante\" are called \"waltzes.\"\nThe waltz is a graceful dance in triple time, ranging from moderate tempos used in ballroom dance to fast ones."
   },
   {
    "id": "qid12510/tex1/0",
    "ja": "ショパン作曲の『華麗なる大円舞曲』のような楽曲は「ワルツ」と呼ばれています。",
-   "en": ""
+   "en": "Pieces like Chopin's \"Grande Valse Brillante\" are called \"waltzes.\""
   },
   {
    "id": "qid12510/tqs1/0",
    "ja": "このような、３拍子の優美な舞曲を何という？",
-   "en": ""
+   "en": "What's a graceful triple-time dance called?"
   },
   {
    "id": "qid12511/data/2",
@@ -983,7 +983,7 @@
   {
    "id": "qid12511/tans/1",
    "ja": "夜想曲",
-   "en": ""
+   "en": "Nocturne"
   },
   {
    "id": "qid12511/tans/2",
@@ -1013,7 +1013,7 @@
   {
    "id": "qid12512/tqst/0",
    "ja": "この練習曲 第３番 ホ長調『別れの曲』でも知られ、ピアノ奏者としても有名な、ポーランドやパリで活躍した作曲家はだれか。",
-   "en": ""
+   "en": "Which composer, also a famous pianist, active in Poland and Paris, is known for this Etude No. 3 in E major, \"Tristesse\"?"
   },
   {
    "id": "qid12512/tans/0",
@@ -1023,37 +1023,37 @@
   {
    "id": "qid12512/tans/1",
    "ja": "ショパン",
-   "en": ""
+   "en": "Chopin"
   },
   {
    "id": "qid12512/tans/2",
    "ja": "ラフマニノフ",
-   "en": ""
+   "en": "Rachmaninoff"
   },
   {
    "id": "qid12512/tans/3",
    "ja": "ワグナー",
-   "en": ""
+   "en": "Wagner"
   },
   {
    "id": "qid12512/tans/4",
    "ja": "スメタナ",
-   "en": ""
+   "en": "Smetana"
   },
   {
    "id": "qid12512/texp/0",
    "ja": "この『別れの曲』を作曲したのは、ポーランドの作曲家ショパンです。\nショパンは、ポーランドに生まれ、パリの社交界で活躍した作曲家で、華麗さとロマン的な憂愁に満ちたピアノ音楽を創造し、「ピアノの詩人」と呼ばれました。",
-   "en": ""
+   "en": "This \"Tristesse\" was composed by Polish composer Chopin.\nBorn in Poland and active in Paris society, he created piano music full of brilliance and romantic melancholy and was called the \"poet of the piano.\""
   },
   {
    "id": "qid12512/tex1/0",
    "ja": "『別れの曲』で知られるショパンは、「ピアノの詩人」と呼ばれました。",
-   "en": ""
+   "en": "Chopin, known for \"Tristesse,\" was called the \"poet of the piano.\""
   },
   {
    "id": "qid12512/tqs1/0",
    "ja": "『別れの曲』などで知られる、作曲家は？",
-   "en": ""
+   "en": "Who's known for \"Tristesse\"?"
   },
   {
    "id": "qid12513/data/2",
@@ -1123,7 +1123,7 @@
   {
    "id": "qid12514/tans/1",
    "ja": "スメタナ",
-   "en": ""
+   "en": "Smetana"
   },
   {
    "id": "qid12514/tans/2",
@@ -1268,7 +1268,7 @@
   {
    "id": "qid12517/tans/2",
    "ja": "小夜曲",
-   "en": ""
+   "en": "Serenade"
   },
   {
    "id": "qid12517/tans/3",
@@ -2168,7 +2168,7 @@
   {
    "id": "qid12536/tans/1",
    "ja": "ワグナー",
-   "en": ""
+   "en": "Wagner"
   },
   {
    "id": "qid12536/tans/2",

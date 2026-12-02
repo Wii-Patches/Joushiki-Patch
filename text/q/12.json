@@ -4433,7 +4433,7 @@
   {
    "id": "qid12202/tqst/0",
    "ja": "アメリカ合衆国の独立13州にふくまれる州を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> states that were among the original 13 states of the U.S."
   },
   {
    "id": "qid12202/tans/0",
@@ -4443,62 +4443,62 @@
   {
    "id": "qid12202/tans/1",
    "ja": "<o>42.7470,-73.8281,ニューヨーク州",
-   "en": ""
+   "en": "<o>42.7470,-73.8281,New York"
   },
   {
    "id": "qid12202/tans/2",
    "ja": "<o>37.5968,-77.4536,バージニア州",
-   "en": ""
+   "en": "<o>37.5968,-77.4536,Virginia"
   },
   {
    "id": "qid12202/tans/3",
    "ja": "<o>33.8704,-84.3750,ジョージア州",
-   "en": ""
+   "en": "<o>33.8704,-84.3750,Georgia"
   },
   {
    "id": "qid12202/tans/4",
    "ja": "<x>47.0626,-122.8930,ワシントン州",
-   "en": ""
+   "en": "<x>47.0626,-122.8930,Washington"
   },
   {
    "id": "qid12202/tans/5",
    "ja": "<x>39.8085,-89.6704,イリノイ州",
-   "en": ""
+   "en": "<x>39.8085,-89.6704,Illinois"
   },
   {
    "id": "qid12202/tans/6",
    "ja": "<x>30.4107,-97.7783,テキサス州",
-   "en": ""
+   "en": "<x>30.4107,-97.7783,Texas"
   },
   {
    "id": "qid12202/tans/7",
    "ja": "<x>35.8178,-105.9521,ニューメキシコ州",
-   "en": ""
+   "en": "<x>35.8178,-105.9521,New Mexico"
   },
   {
    "id": "qid12202/tans/8",
    "ja": "<x>45.0580,-93.2519,ミネソタ州",
-   "en": ""
+   "en": "<x>45.0580,-93.2519,Minnesota"
   },
   {
    "id": "qid12202/tans/9",
    "ja": "<x>39.0959,-95.7568,カンザス州",
-   "en": ""
+   "en": "<x>39.0959,-95.7568,Kansas"
   },
   {
    "id": "qid12202/texp/0",
    "ja": "アメリカの独立革命は18世紀におこりました。\n当時イギリスは、植民地であったアメリカを本国の商品の市場とするために、その産業の発展を制限していました。\nそして1763年、フランスと戦争してカナダを獲得すると、本格的にアメリカ支配を強化しました。\n1765年に新たな課税法として印紙条例をだすと、アメリカでははげしい反発がおこりました。\n当時、アメリカでの茶の販売はイギリスの東インド会社がひとり占めしていましたが、1773年、アメリカの人々が、東インド会社の船から茶を海中に投げ捨てるというボストン茶会事件が発生。\nこれをきっかけに、イギリスへの抵抗運動が高まりました。\n1775年、レキシントンで武力衝突がおこり、ついに独立戦争がはじまりました。\n植民地側は、ワシントンを総司令官として本国軍と戦い、1776年、植民地13州の代表が集まって、アメリカ独立宣言を発表しました。\nはじめ植民地側は劣勢でしたが、フランスの援助などもあってしだいにもりかえし、1781年、ヨークタウンの戦いでイギリスをやぶって勝利を確実にしました。\nそして1783年、パリ条約でアメリカの独立が正式にみとめられ、1787年にはアメリカ合衆国憲法が制定されたのです。\nそのほかの独立13州には、コネティカット州、サウスカロライナ州、ニュージャージー州、ニューハンプシャー州などがあります。",
-   "en": ""
+   "en": "The American Revolution came in the 18th century.\nBritain restricted industry in its American colonies to keep them as a market for British goods.\nAfter winning Canada in a war with France in 1763, it tightened its grip on America in earnest.\nWhen it imposed the Stamp Act, a new tax, in 1765, Americans protested fiercely.\nBritain's East India Company had a monopoly on tea sales in America, and in 1773 Americans threw its tea into the sea in the Boston Tea Party.\nThis sparked growing resistance to Britain.\nIn 1775 fighting broke out at Lexington, and the War of Independence began.\nThe colonists fought under commander-in-chief Washington, and in 1776 delegates of the 13 colonies issued the Declaration of Independence.\nAt first they were losing, but with French help they recovered and defeated Britain at Yorktown in 1781, sealing their victory.\nIn 1783 the Treaty of Paris formally recognized independence, and the U.S. Constitution was written in 1787.\nThe other original states include Connecticut, South Carolina, New Jersey, and New Hampshire."
   },
   {
    "id": "qid12202/tex1/0",
    "ja": "ニューヨーク州やバージニア州、ジョージア州などがこれにあたります。",
-   "en": ""
+   "en": "New York, Virginia, Georgia, and others were among them."
   },
   {
    "id": "qid12202/tqs1/0",
    "ja": "アメリカ独立13州は？",
-   "en": ""
+   "en": "Which were original 13 states?"
   },
   {
    "id": "qid12203/data/2",
@@ -4508,7 +4508,7 @@
   {
    "id": "qid12203/tqst/0",
    "ja": "スペイン語を公用語とする国を、次の中から、<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> countries where Spanish is an official language."
   },
   {
    "id": "qid12203/tans/0",
@@ -4518,12 +4518,12 @@
   {
    "id": "qid12203/tans/1",
    "ja": "<o>-35,-59,アルゼンチン",
-   "en": ""
+   "en": "<o>-35,-59,Argentina"
   },
   {
    "id": "qid12203/tans/2",
    "ja": "<o>0,-78,エクアドル",
-   "en": ""
+   "en": "<o>0,-78,Ecuador"
   },
   {
    "id": "qid12203/tans/3",
@@ -4538,12 +4538,12 @@
   {
    "id": "qid12203/tans/5",
    "ja": "<x>17,-76,ジャマイカ",
-   "en": ""
+   "en": "<x>17,-76,Jamaica"
   },
   {
    "id": "qid12203/tans/6",
    "ja": "<x>27,-77,バハマ",
-   "en": ""
+   "en": "<x>27,-77,Bahamas"
   },
   {
    "id": "qid12203/tans/7",
@@ -4553,17 +4553,17 @@
   {
    "id": "qid12203/texp/0",
    "ja": "スペイン語は、スペインと、ブラジルをのぞく中央・南アメリカなど多くの国々でつかわれていることばです。\nアメリカ合衆国やフィリピンなどの使用者もふくめ、使用人口は中国語、英語に次いで多いとされています。",
-   "en": ""
+   "en": "Spanish is spoken in Spain and many countries in Central and South America, except Brazil.\nCounting speakers in places like the U.S. and the Philippines, it's said to have the most speakers after Chinese and English."
   },
   {
    "id": "qid12203/tex1/0",
    "ja": "スペイン語を公用語とする国は、アルゼンチン、エクアドル、メキシコなどです。",
-   "en": ""
+   "en": "Countries with Spanish as an official language include Argentina, Ecuador, and Mexico."
   },
   {
    "id": "qid12203/tqs1/0",
    "ja": "スペイン語を公用語とする国は？",
-   "en": ""
+   "en": "Where is Spanish an official language?"
   },
   {
    "id": "qid12204/data/2",
@@ -4573,7 +4573,7 @@
   {
    "id": "qid12204/tqst/0",
    "ja": "次のうち、通貨単位がユーロでは<red>ない</red>国を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> countries whose currency is <red>NOT</red> the euro."
   },
   {
    "id": "qid12204/tans/0",
@@ -4623,17 +4623,17 @@
   {
    "id": "qid12204/texp/0",
    "ja": "ユーロは、ヨーロッパ連合(EU)の統一通貨の名称で、通貨統合により1999年から導入されました。\n1999年に通貨統合に参加した国は、当時のEU加盟15か国のうち、イギリス、ギリシャ、スウェーデン、デンマークをのぞく11か国でした。\nその後、2001年にギリシャ、2007年にスロベニア、2008年にキプロスとマルタが参加しました。\nイギリスはポンド、スウェーデンはスウェーデン・クローナ、スイスはスイス・フランを通貨単位としています。",
-   "en": ""
+   "en": "The euro is the common currency of the European Union (EU), introduced in 1999 through monetary union.\nIn 1999, 11 of the then 15 EU members joined: all except the UK, Greece, Sweden, and Denmark.\nGreece joined in 2001, Slovenia in 2007, and Cyprus and Malta in 2008.\nThe UK uses the pound, Sweden the Swedish krona, and Switzerland the Swiss franc."
   },
   {
    "id": "qid12204/tex1/0",
    "ja": "ヨーロッパの中でも、イギリス、スウェーデン、スイスはユーロを用いていません。",
-   "en": ""
+   "en": "In Europe, the UK, Sweden, and Switzerland don't use the euro."
   },
   {
    "id": "qid12204/tqs1/0",
    "ja": "通貨単位がユーロで<red>ない</red>のは？",
-   "en": ""
+   "en": "Which don't use the euro?"
   },
   {
    "id": "qid12209/data/2",
@@ -4643,7 +4643,7 @@
   {
    "id": "qid12209/tqst/0",
    "ja": "ベネルクス３国にふくまれる国を、次の中から<red>３つ</red>すべてえらべ。",
-   "en": ""
+   "en": "Choose all <red>3</red> of the Benelux countries."
   },
   {
    "id": "qid12209/tans/0",
@@ -4653,7 +4653,7 @@
   {
    "id": "qid12209/tans/1",
    "ja": "<o>51,4,ベルギー",
-   "en": ""
+   "en": "<o>51,4,Belgium"
   },
   {
    "id": "qid12209/tans/2",
@@ -4663,7 +4663,7 @@
   {
    "id": "qid12209/tans/3",
    "ja": "<o>50,7,ルクセンブルク",
-   "en": ""
+   "en": "<o>50,7,Luxembourg"
   },
   {
    "id": "qid12209/tans/4",
@@ -4683,32 +4683,32 @@
   {
    "id": "qid12209/tans/7",
    "ja": "<x>49,2,フランス",
-   "en": ""
+   "en": "<x>49,2,France"
   },
   {
    "id": "qid12209/tans/8",
    "ja": "<x>47,9,リヒテンシュタイン",
-   "en": ""
+   "en": "<x>47,9,Liechtenstein"
   },
   {
    "id": "qid12209/tans/9",
    "ja": "<x>50,14,チェコ",
-   "en": ""
+   "en": "<x>50,14,Czech Rep."
   },
   {
    "id": "qid12209/texp/0",
    "ja": "ベネルクス３国とは、ヨーロッパ北西部にあるベルギー、オランダ(ネーデルラント)、ルクセンブルクの頭文字を組み合わせた名称で、３国の総称です。\n周辺部の大国と経済的な面などで対抗する手段として、1944年、３国が関税と通貨に関する協定をむすび、1948年に発効したことから、このようによばれるようになりました。\n３国は、その後も経済同盟などをむすんで、協力をはかり、この３国の同盟がのちのヨーロッパ共同体、そしてヨーロッパ連合への発展のきっかけとなっています。",
-   "en": ""
+   "en": "Benelux is a name made from the first letters of Belgium, the Netherlands (Nederland), and Luxembourg in northwestern Europe, used for all three together.\nThe name came about after the three signed a customs and currency agreement in 1944 to compete economically with their big neighbors, which took effect in 1948.\nThey went on to form an economic union and more, and their alliance led to the later European Community and then the European Union."
   },
   {
    "id": "qid12209/tex1/0",
    "ja": "ベルギー、オランダ、ルクセンブルクの３国の総称をベネルクス３国といいます。",
-   "en": ""
+   "en": "Belgium, the Netherlands, and Luxembourg together are called Benelux."
   },
   {
    "id": "qid12209/tqs1/0",
    "ja": "ベネルクス３国にふくまれる国は？",
-   "en": ""
+   "en": "Which are the Benelux countries?"
   },
   {
    "id": "qid12210/data/2",
@@ -4718,7 +4718,7 @@
   {
    "id": "qid12210/tqst/0",
    "ja": "日本より面積が広い国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> countries larger in area than Japan."
   },
   {
    "id": "qid12210/tans/0",
@@ -4733,7 +4733,7 @@
   {
    "id": "qid12210/tans/2",
    "ja": "<o>40,-3,スペイン",
-   "en": ""
+   "en": "<o>40,-3,Spain"
   },
   {
    "id": "qid12210/tans/3",
@@ -4773,17 +4773,17 @@
   {
    "id": "qid12210/texp/0",
    "ja": "日本の国土面積は約38万km<sup>2</sup>です。\n選択肢の中でこれより大きいのは、フランス(約55万km<sup>2</sup>)、スペイン(約51万km<sup>2</sup>)、スウェーデン(約45万km<sup>2</sup>)です。",
-   "en": ""
+   "en": "Japan's area is about 380,000km<sup>2</sup>.\nOf the choices, the larger ones are France (about 550,000km<sup>2</sup>), Spain (about 510,000km<sup>2</sup>), and Sweden (about 450,000km<sup>2</sup>)."
   },
   {
    "id": "qid12210/tex1/0",
    "ja": "この中で日本より広いのは、フランス、スペイン、スウェーデンです。",
-   "en": ""
+   "en": "Of these, France, Spain, and Sweden are larger than Japan."
   },
   {
    "id": "qid12210/tqs1/0",
    "ja": "日本より面積が広い国は？",
-   "en": ""
+   "en": "Which are larger than Japan?"
   },
   {
    "id": "qid12211/data/2",
@@ -4793,7 +4793,7 @@
   {
    "id": "qid12211/tqst/0",
    "ja": "日本より人口の多い国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> countries with more people than Japan."
   },
   {
    "id": "qid12211/tans/0",
@@ -4813,7 +4813,7 @@
   {
    "id": "qid12211/tans/3",
    "ja": "<o>39,116,中国",
-   "en": ""
+   "en": "<o>39,116,China"
   },
   {
    "id": "qid12211/tans/4",
@@ -4823,7 +4823,7 @@
   {
    "id": "qid12211/tans/5",
    "ja": "<x>21.1254,105.8203,ベトナム",
-   "en": ""
+   "en": "<x>21.1254,105.8203,Vietnam"
   },
   {
    "id": "qid12211/tans/6",
@@ -4838,7 +4838,7 @@
   {
    "id": "qid12211/tans/8",
    "ja": "<x>37,128,韓国",
-   "en": ""
+   "en": "<x>37,128,South Korea"
   },
   {
    "id": "qid12211/tans/9",
@@ -4848,17 +4848,17 @@
   {
    "id": "qid12211/texp/0",
    "ja": "日本の人口は約１億2800万人です。\n選択肢の中でこれより多いのは、中国(約13億800万人)、インド(約10億9700万人)、インドネシア(約２億2000万人)です。",
-   "en": ""
+   "en": "Japan's population is about 128 million.\nOf the choices, the ones with more are China (about 1.308 billion), India (about 1.097 billion), and Indonesia (about 220 million)."
   },
   {
    "id": "qid12211/tex1/0",
    "ja": "この中で日本より人口が多いのは、中国、インド、インドネシアです。",
-   "en": ""
+   "en": "Of these, China, India, and Indonesia have more people than Japan."
   },
   {
    "id": "qid12211/tqs1/0",
    "ja": "日本より人口の多い国は？",
-   "en": ""
+   "en": "Which have more people than Japan?"
   },
   {
    "id": "qid12213/data/2",
@@ -4868,7 +4868,7 @@
   {
    "id": "qid12213/tqst/0",
    "ja": "県庁所在地である都市を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> cities that are prefectural capitals."
   },
   {
    "id": "qid12213/tans/0",
@@ -4878,57 +4878,57 @@
   {
    "id": "qid12213/tans/1",
    "ja": "<o>37.9813,140.4447,仙台市",
-   "en": ""
+   "en": "<o>37.9813,140.4447,Sendai"
   },
   {
    "id": "qid12213/tans/2",
    "ja": "<o>39.4325,140.7413,盛岡市",
-   "en": ""
+   "en": "<o>39.4325,140.7413,Morioka"
   },
   {
    "id": "qid12213/tans/3",
    "ja": "<o>36.2890,139.3889,宇都宮市",
-   "en": ""
+   "en": "<o>36.2890,139.3889,Utsunomiya"
   },
   {
    "id": "qid12213/tans/4",
    "ja": "<x>37.5355,139.7086,米沢市",
-   "en": ""
+   "en": "<x>37.5355,139.7086,Yonezawa"
   },
   {
    "id": "qid12213/tans/5",
    "ja": "<x>38.6850,141.1698,気仙沼市",
-   "en": ""
+   "en": "<x>38.6850,141.1698,Kesennuma"
   },
   {
    "id": "qid12213/tans/6",
    "ja": "<x>39.8350,139.7889,男鹿市",
-   "en": ""
+   "en": "<x>39.8350,139.7889,Oga"
   },
   {
    "id": "qid12213/tans/7",
    "ja": "<x>37.0551,140.8776,いわき市",
-   "en": ""
+   "en": "<x>37.0551,140.8776,Iwaki"
   },
   {
    "id": "qid12213/tans/8",
    "ja": "<x>36.9040,137.9178,上越市",
-   "en": ""
+   "en": "<x>36.9040,137.9178,Joetsu"
   },
   {
    "id": "qid12213/texp/0",
    "ja": "盛岡市は岩手県の、仙台市は宮城県の、宇都宮市は栃木県の、それぞれ県庁所在地です。",
-   "en": ""
+   "en": "Morioka is the capital of Iwate, Sendai of Miyagi, and Utsunomiya of Tochigi."
   },
   {
    "id": "qid12213/tex1/0",
    "ja": "この中で県庁所在地なのは盛岡市、仙台市、宇都宮市です。",
-   "en": ""
+   "en": "Of these, the prefectural capitals are Morioka, Sendai, and Utsunomiya."
   },
   {
    "id": "qid12213/tqs1/0",
    "ja": "県庁所在地である都市は？",
-   "en": ""
+   "en": "Which are prefectural capitals?"
   },
   {
    "id": "qid12214/data/2",
@@ -4938,7 +4938,7 @@
   {
    "id": "qid12214/tqst/0",
    "ja": "県庁所在地である都市を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> cities that are prefectural capitals."
   },
   {
    "id": "qid12214/tans/0",
@@ -4948,57 +4948,57 @@
   {
    "id": "qid12214/tans/1",
    "ja": "<o>34.3235,134.7647,神戸市",
-   "en": ""
+   "en": "<o>34.3235,134.7647,Kobe"
   },
   {
    "id": "qid12214/tans/2",
    "ja": "<o>36.2155,136.2259,金沢市",
-   "en": ""
+   "en": "<o>36.2155,136.2259,Kanazawa"
   },
   {
    "id": "qid12214/tans/3",
    "ja": "<o>33.9615,133.6332,高松市",
-   "en": ""
+   "en": "<o>33.9615,133.6332,Takamatsu"
   },
   {
    "id": "qid12214/tans/4",
    "ja": "<x>34.2065,136.4127,鳥羽市",
-   "en": ""
+   "en": "<x>34.2065,136.4127,Toba"
   },
   {
    "id": "qid12214/tans/5",
    "ja": "<x>35.7733,136.8412,高山市",
-   "en": ""
+   "en": "<x>35.7733,136.8412,Takayama"
   },
   {
    "id": "qid12214/tans/6",
    "ja": "<x>34.3867,137.3795,浜松市",
-   "en": ""
+   "en": "<x>34.3867,137.3795,Hamamatsu"
   },
   {
    "id": "qid12214/tans/7",
    "ja": "<x>35.2706,135.6546,敦賀市",
-   "en": ""
+   "en": "<x>35.2706,135.6546,Tsuruga"
   },
   {
    "id": "qid12214/tans/8",
    "ja": "<x>35.2621,132.4807,出雲市",
-   "en": ""
+   "en": "<x>35.2621,132.4807,Izumo"
   },
   {
    "id": "qid12214/texp/0",
    "ja": "神戸市は兵庫県の、金沢市は石川県の、高松市は香川県の、それぞれ県庁所在地です。",
-   "en": ""
+   "en": "Kobe is the capital of Hyogo, Kanazawa of Ishikawa, and Takamatsu of Kagawa."
   },
   {
    "id": "qid12214/tex1/0",
    "ja": "この中で県庁所在地なのは神戸市、金沢市、高松市です。",
-   "en": ""
+   "en": "Of these, the prefectural capitals are Kobe, Kanazawa, and Takamatsu."
   },
   {
    "id": "qid12214/tqs1/0",
    "ja": "県庁所在地である都市は？",
-   "en": ""
+   "en": "Which are prefectural capitals?"
   },
   {
    "id": "qid12215/data/2",
@@ -5008,7 +5008,7 @@
   {
    "id": "qid12215/tqst/0",
    "ja": "県庁所在地である都市を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> cities that are prefectural capitals."
   },
   {
    "id": "qid12215/tans/0",
@@ -5018,67 +5018,67 @@
   {
    "id": "qid12215/tans/1",
    "ja": "<o>33.4704,132.3917,松山市",
-   "en": ""
+   "en": "<o>33.4704,132.3917,Matsuyama"
   },
   {
    "id": "qid12215/tans/2",
    "ja": "<o>32.4519,130.3153,熊本市",
-   "en": ""
+   "en": "<o>32.4519,130.3153,Kumamoto"
   },
   {
    "id": "qid12215/tans/3",
    "ja": "<o>31.4440,130.1615,鹿児島市",
-   "en": ""
+   "en": "<o>31.4440,130.1615,Kagoshima"
   },
   {
    "id": "qid12215/tans/4",
    "ja": "<x>34.2295,131.0909,萩市",
-   "en": ""
+   "en": "<x>34.2295,131.0909,Hagi"
   },
   {
    "id": "qid12215/tans/5",
    "ja": "<x>33.5886,130.5691,北九州市",
-   "en": ""
+   "en": "<x>33.5886,130.5691,Kitakyushu"
   },
   {
    "id": "qid12215/tans/6",
    "ja": "<x>32.8019,129.3195,佐世保市",
-   "en": ""
+   "en": "<x>32.8019,129.3195,Sasebo"
   },
   {
    "id": "qid12215/tans/7",
    "ja": "<x>33.0939,131.1733,別府市",
-   "en": ""
+   "en": "<x>33.0939,131.1733,Beppu"
   },
   {
    "id": "qid12215/tans/8",
    "ja": "<x>34.1522,132.8202,尾道市",
-   "en": ""
+   "en": "<x>34.1522,132.8202,Onomichi"
   },
   {
    "id": "qid12215/tans/9",
    "ja": "<x>31.5720,131.1635,日南市",
-   "en": ""
+   "en": "<x>31.5720,131.1635,Nichinan"
   },
   {
    "id": "qid12215/tans/10",
    "ja": "<x>33.3780,133.6464,安芸市",
-   "en": ""
+   "en": "<x>33.3780,133.6464,Aki"
   },
   {
    "id": "qid12215/texp/0",
    "ja": "松山市は愛媛県の、熊本市は熊本県の、鹿児島市は鹿児島県の、それぞれ県庁所在地です。",
-   "en": ""
+   "en": "Matsuyama is the capital of Ehime, Kumamoto of Kumamoto, and Kagoshima of Kagoshima."
   },
   {
    "id": "qid12215/tex1/0",
    "ja": "この中で県庁所在地なのは松山市、熊本市、鹿児島市です。",
-   "en": ""
+   "en": "Of these, the prefectural capitals are Matsuyama, Kumamoto, and Kagoshima."
   },
   {
    "id": "qid12215/tqs1/0",
    "ja": "県庁所在地である都市は？",
-   "en": ""
+   "en": "Which are prefectural capitals?"
   },
   {
    "id": "qid12216/data/2",
@@ -5088,7 +5088,7 @@
   {
    "id": "qid12216/tqst/0",
    "ja": "日本のプロ野球でパシフィックリーグに所属しているチームのホーム球場がある都道府県を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> prefectures with home stadiums of Japanese pro baseball's Pacific League teams."
   },
   {
    "id": "qid12216/tans/0",
@@ -5098,62 +5098,62 @@
   {
    "id": "qid12216/tans/1",
    "ja": "<o>42.6929,140.9391,北海道",
-   "en": ""
+   "en": "<o>42.6929,140.9391,Hokkaido"
   },
   {
    "id": "qid12216/tans/2",
    "ja": "<o>38.0899,140.5557,宮城県",
-   "en": ""
+   "en": "<o>38.0899,140.5557,Miyagi"
   },
   {
    "id": "qid12216/tans/3",
    "ja": "<o>33.2329,130.0296,福岡県",
-   "en": ""
+   "en": "<o>33.2329,130.0296,Fukuoka"
   },
   {
    "id": "qid12216/tans/4",
    "ja": "<x>37.5182,138.6429,新潟県",
-   "en": ""
+   "en": "<x>37.5182,138.6429,Niigata"
   },
   {
    "id": "qid12216/tans/5",
    "ja": "<x>34.6209,137.9837,静岡県",
-   "en": ""
+   "en": "<x>34.6209,137.9837,Shizuoka"
   },
   {
    "id": "qid12216/tans/6",
    "ja": "<x>31.4242,130.3043,熊本県",
-   "en": ""
+   "en": "<x>31.4242,130.3043,Kumamoto"
   },
   {
    "id": "qid12216/tans/7",
    "ja": "<x>33.1871,133.1168,高知県",
-   "en": ""
+   "en": "<x>33.1871,133.1168,Kochi"
   },
   {
    "id": "qid12216/tans/8",
    "ja": "<x>34.6783,133.9123,岡山県",
-   "en": ""
+   "en": "<x>34.6783,133.9123,Okayama"
   },
   {
    "id": "qid12216/tans/9",
    "ja": "<x>36.4212,140.4492,茨城県",
-   "en": ""
+   "en": "<x>36.4212,140.4492,Ibaraki"
   },
   {
    "id": "qid12216/texp/0",
    "ja": "北海道には、北海道日本ハムファイターズのホーム球場の札幌ドームがあります。\n宮城県には東北楽天ゴールデンイーグルスのクリネックススタジアム宮城、福岡県には福岡ソフトバンクホークスの福岡Yahoo！JAPANドームが、それぞれあります。",
-   "en": ""
+   "en": "Hokkaido has Sapporo Dome, home of the Hokkaido Nippon-Ham Fighters.\nMiyagi has Kleenex Stadium Miyagi, home of the Tohoku Rakuten Golden Eagles, and Fukuoka has Fukuoka Yahoo! JAPAN Dome, home of the Fukuoka SoftBank Hawks."
   },
   {
    "id": "qid12216/tex1/0",
    "ja": "この中で、パ・リーグに所属するプロ野球チームのホーム球場があるのは、北海道、宮城県、福岡県です。",
-   "en": ""
+   "en": "Of these, Hokkaido, Miyagi, and Fukuoka have Pacific League home stadiums."
   },
   {
    "id": "qid12216/tqs1/0",
    "ja": "パ・リーグに所属するプロ野球チームのホーム球場があるのは？",
-   "en": ""
+   "en": "Which have Pacific League home stadiums?"
   }
  ]
 }
