@@ -8,7 +8,7 @@
   {
    "id": "qid20167/tqst/0",
    "ja": "ワインの賞味期限は、ボトルの底に表示されている。",
-   "en": ""
+   "en": "A wine's best-before date is printed on the bottom of the bottle."
   },
   {
    "id": "qid20167/tans/0",
@@ -18,17 +18,17 @@
   {
    "id": "qid20167/texp/0",
    "ja": "ワインに、賞味期限は書かれていません。\nなぜなら、製造後に品質の劣化が始まるほかの食品とは異なり、瓶に詰めた後も熟成していくからです。10年以上熟成を続けるワインもあります。\nかといって、寝かせれば寝かせるだけおいしくなるという訳ではなく、そのワインの特性によっては早めに飲んだほうがおいしいものもあります。\n収穫年や、そのワインのタイプなどから飲みごろを考えるというのもワインの楽しみ方の一つです。",
-   "en": ""
+   "en": "Wine has no best-before date.\nThat's because, unlike other foods that start to deteriorate after they're made, wine keeps maturing after bottling. Some wines keep maturing for over 10 years.\nBut that doesn't mean the longer it ages the better; depending on the wine, some taste better drunk young.\nWorking out when to drink a wine from its vintage and type is one of the pleasures of wine."
   },
   {
    "id": "qid20167/tex1/0",
    "ja": "ワインは、瓶に詰めた後も熟成していくので、賞味期限表示をしていません。",
-   "en": ""
+   "en": "Wine keeps maturing after bottling, so it has no best-before date."
   },
   {
    "id": "qid20167/tqs1/0",
    "ja": "ワインの賞味期限は、ボトルの底に表示されている。",
-   "en": ""
+   "en": "A wine's best-before date is printed on the bottom of the bottle."
   },
   {
    "id": "qid20168/data/2",
@@ -38,12 +38,12 @@
   {
    "id": "qid20168/tqst/0",
    "ja": "通称ドンペリと呼ばれる「ドンペリニヨン」は、何という酒の一種か。",
-   "en": ""
+   "en": "\"Dom Perignon\" is a type of what drink?"
   },
   {
    "id": "qid20168/tans/0",
    "ja": "シャンパン",
-   "en": ""
+   "en": "Champagne"
   },
   {
    "id": "qid20168/tans/1",
@@ -58,17 +58,17 @@
   {
    "id": "qid20168/texp/0",
    "ja": "ドンペリニヨンは、シャンパンを発明したとされる修道士の名を付けた最高級のシャンパンの銘柄です。\n一般的なシャンパンは、収穫年の異なるブドウを原料とするワインをブレンドしてつくられ、３年ほど熟成させます。\nこれに対し、ドンペリニヨンは品質の特によかった年に収穫したブドウのみを原料とし、また７年から８年のあいだ、長期熟成させるなど高い品質を保つために厳しい基準を設けています。",
-   "en": ""
+   "en": "Dom Perignon is a top-class brand of champagne named after the monk said to have invented champagne.\nOrdinary champagne is made by blending wines from grapes of different vintages and aged for about 3 years.\nDom Perignon, on the other hand, uses only grapes harvested in especially good years and is aged for 7 to 8 years, with strict standards to keep its quality high."
   },
   {
    "id": "qid20168/tex1/0",
    "ja": "ドンペリニヨンは、シャンパンを発明したとされる修道士の名を付けた最高級のシャンパンの銘柄です。",
-   "en": ""
+   "en": "Dom Perignon is a top-class champagne named after the monk said to have invented champagne."
   },
   {
    "id": "qid20168/tqs1/0",
    "ja": "「ドンペリニヨン」は、何という酒の一種？",
-   "en": ""
+   "en": "\"Dom Perignon\" is a type of what drink?"
   },
   {
    "id": "qid20171/data/2",
@@ -78,37 +78,37 @@
   {
    "id": "qid20171/tqst/0",
    "ja": "ダイヤモンドが最も美しく輝くといわれている、このカットを何というか。",
-   "en": ""
+   "en": "What's this cut, said to make a diamond sparkle most beautifully, called?"
   },
   {
    "id": "qid20171/tans/0",
    "ja": "ブリリアントカット",
-   "en": ""
+   "en": "Brilliant cut"
   },
   {
    "id": "qid20171/tans/1",
    "ja": "プリンセスカット",
-   "en": ""
+   "en": "Princess cut"
   },
   {
    "id": "qid20171/tans/2",
    "ja": "ステップカット",
-   "en": ""
+   "en": "Step cut"
   },
   {
    "id": "qid20171/texp/0",
    "ja": "ブリリアントカットとは、ダイヤモンドをカットするためのデザインの一種です。\n<img 1L>その中でもラウンドブリリアントカットと呼ばれるものは、ダイヤのカットを代表するものとされており、婚約指輪によく使われます。\n<img 1R>このデザインのダイヤは、上から見ると円形で、クラウンと呼ばれる上部に33面、パビリオンと呼ばれる下部に25面、計58面のファセットと呼ばれる面から構成されており、このカッティングが最もダイヤの輝きを引き立たせるといわれています。\n<img 1L>プリンセスカットは上から見た形が正方形で、そのデザインが気品に溢れているとされることからこの名があります。\n<img 1L>ステップカットは、ファセットが宝石のエッジに沿って平行にデザインされているものをいい、普通ファセットの幅がステップ式に上から下へと狭くなっています。",
-   "en": ""
+   "en": "The brilliant cut is one of the designs for cutting diamonds.\n<img 1L>Of these, the round brilliant cut is considered the classic diamond cut and is often used for engagement rings.\n<img 1R>A diamond in this design is round from above, with 58 surfaces called facets: 33 on the upper part, called the crown, and 25 on the lower part, called the pavilion. This cut is said to bring out a diamond's sparkle the most.\n<img 1L>The princess cut is square from above, and gets its name from its elegant design.\n<img 1L>In the step cut, the facets run parallel to the edges of the stone, usually getting narrower in steps from top to bottom."
   },
   {
    "id": "qid20171/tex1/0",
    "ja": "ブリリアントカットは、婚約指輪によく使われます。",
-   "en": ""
+   "en": "The brilliant cut is often used for engagement rings."
   },
   {
    "id": "qid20171/tqs1/0",
    "ja": "ダイヤモンドが最も美しく輝くカットは？",
-   "en": ""
+   "en": "What cut makes a diamond sparkle most beautifully?"
   },
   {
    "id": "qid20203/data/2",
@@ -273,37 +273,37 @@
   {
    "id": "qid20214/tqst/0",
    "ja": "映画やドラマなどでみられる「友情出演」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "In Japanese films and TV dramas, what's a \"yujo shutsuen\" (friendship appearance)?"
   },
   {
    "id": "qid20214/tans/0",
    "ja": "スタッフや出演者が、親しい俳優に頼んで出演してもらうこと",
-   "en": ""
+   "en": "A favor by an actor friend of the cast or crew"
   },
   {
    "id": "qid20214/tans/1",
    "ja": "仲の悪い俳優同士をあえて出演させること",
-   "en": ""
+   "en": "Casting actors who dislike each other"
   },
   {
    "id": "qid20214/tans/2",
    "ja": "青春ものの作品に出演する俳優陣の総称",
-   "en": ""
+   "en": "The cast of a youth drama"
   },
   {
    "id": "qid20214/texp/0",
    "ja": "友情出演とは、スタッフや出演者が、個人的に親しい俳優に頼んで出演してもらうことや、その俳優自身からお願いして出演することです。\n出演料はただか、通常より安い場合が多いようです。",
-   "en": ""
+   "en": "A friendship appearance is when cast or crew ask an actor they're personally close to to appear, or when the actor asks to appear themselves.\nThey're often paid nothing, or less than usual."
   },
   {
    "id": "qid20214/tex1/0",
    "ja": "出演料は格安な「お友達価格」になっているようです。",
-   "en": ""
+   "en": "The fee seems to be a cheap \"friends' rate.\""
   },
   {
    "id": "qid20214/tqs1/0",
    "ja": "「友情出演」について、正しいのは？",
-   "en": ""
+   "en": "What's a \"friendship appearance\"?"
   },
   {
    "id": "qid20215/data/2",
@@ -313,37 +313,37 @@
   {
    "id": "qid20215/tqst/0",
    "ja": "映画やドラマなどにおける「特別出演」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "In films and TV dramas, what's a \"special appearance\"?"
   },
   {
    "id": "qid20215/tans/0",
    "ja": "大物俳優に主役以外で出演してもらうこと",
-   "en": ""
+   "en": "A big star in a non-lead role"
   },
   {
    "id": "qid20215/tans/1",
    "ja": "ノーギャラで出てもらった役者のこと",
-   "en": ""
+   "en": "An actor who appears for free"
   },
   {
    "id": "qid20215/tans/2",
    "ja": "売出し中のタレントを目立たせるための枠",
-   "en": ""
+   "en": "A slot to promote a rising talent"
   },
   {
    "id": "qid20215/texp/0",
    "ja": "特別出演とは、大物俳優や主役級の人気俳優に、主役以外で出演してもらうことをいいます。\nまた、映画などのオープニングやポスターなどのキャスト紹介の順番が俳優の格付けにもなっているため、配役の序列と俳優の格付けが食い違う場合、大物俳優などに「特別出演」と冠します。これによって主役ではないが重要な存在だという意味を込め、出演者全体の格付けのバランスをとる役割を担っています。",
-   "en": ""
+   "en": "A special appearance is when a big star or popular lead-level actor appears in a role other than the lead.\nThe order of cast credits in a film's opening or on posters also ranks the actors, so when the order of roles doesn't match an actor's status, big stars are credited with a \"special appearance.\" This signals that they're not the lead but are important, balancing the ranking of the whole cast."
   },
   {
    "id": "qid20215/tex1/0",
    "ja": "主役ではないが重要な存在だという意味を込め、格付けのバランスをとる役割を担っています。",
-   "en": ""
+   "en": "It signals they're not the lead but are important, balancing the cast's ranking."
   },
   {
    "id": "qid20215/tqs1/0",
    "ja": "「特別出演」について、正しいのは？",
-   "en": ""
+   "en": "What's a \"special appearance\"?"
   },
   {
    "id": "qid20216/data/2",
@@ -353,37 +353,37 @@
   {
    "id": "qid20216/tqst/0",
    "ja": "映画上映における「興行収入」とは何をさすか。",
-   "en": ""
+   "en": "For a movie, what does \"box office gross\" mean?"
   },
   {
    "id": "qid20216/tans/0",
    "ja": "劇場での入場料から得られる収入",
-   "en": ""
+   "en": "Income from theater ticket sales"
   },
   {
    "id": "qid20216/tans/1",
    "ja": "スポンサーから得られる収入",
-   "en": ""
+   "en": "Income from sponsors"
   },
   {
    "id": "qid20216/tans/2",
    "ja": "関連グッズの売り上げによる収入",
-   "en": ""
+   "en": "Income from merchandise sales"
   },
   {
    "id": "qid20216/texp/0",
    "ja": "興行収入とは、劇場での入場料から得られる収入のことです。\n似たことばに「配給収入」ということばがあります。これは興行収入のうちの、映画の配給会社の取り分のことを意味しています。\n日本では、興行成績ランキングをつくるのに、長くこの配給収入の額を使ってきましたが、欧米との基準統一のため、2000年以降、興行収入の額を使うようになりました。",
-   "en": ""
+   "en": "Box office gross is the income from theater admissions.\nA similar term is \"distribution income,\" meaning the film distributor's share of the box office gross.\nJapan long used distribution income to rank box office results, but to match Western standards, it has used box office gross since 2000."
   },
   {
    "id": "qid20216/tex1/0",
    "ja": "今では興行成績ランキングはこの収入の額を使っています。",
-   "en": ""
+   "en": "Box office rankings now use this figure."
   },
   {
    "id": "qid20216/tqs1/0",
    "ja": "「興行収入」とは？",
-   "en": ""
+   "en": "What's \"box office gross\"?"
   },
   {
    "id": "qid20217/data/2",
@@ -393,37 +393,37 @@
   {
    "id": "qid20217/tqst/0",
    "ja": "いわゆる「局アナ」にはどうすればなれるか。",
-   "en": ""
+   "en": "How do you become a Japanese TV station's in-house announcer?"
   },
   {
    "id": "qid20217/tans/0",
    "ja": "テレビ局の採用試験をアナウンサー枠で受ける",
-   "en": ""
+   "en": "Apply as an announcer in the station's hiring exam"
   },
   {
    "id": "qid20217/tans/1",
    "ja": "タレント事務所に所属後、アナウンサーの希望を出す",
-   "en": ""
+   "en": "Join a talent agency and ask to be one"
   },
   {
    "id": "qid20217/tans/2",
    "ja": "毎年１回行われるオーディションを受ける",
-   "en": ""
+   "en": "Pass a yearly audition"
   },
   {
    "id": "qid20217/texp/0",
    "ja": "テレビ局のアナウンサー、いわゆる「局アナ」というのは、最近はテレビタレントと見分けがつかないほどに活躍していて、人気がありますが、あくまでテレビ局の社員です。したがって各局ごとのアナウンサー採用試験を受け、それに合格しなければなることはできません。\nさて、その試験ですが、特に東京のキー局は非常に人気があり、数人の募集に対して数千人の応募があるほどの狭き門となっているようです。試験内容は、書類選考から始まり、筆記、面接などのほか、発声試験やカメラテストなどアナウンサー試験ならではのものも含め、数段階に分けられています。\nまた、アナウンサーを目指す人たちのための専門学校や、局の主催するセミナー、大学のアナウンサー研究サークルなど、勉強や訓練をする場所もさまざまあります。",
-   "en": ""
+   "en": "TV station announcers, or \"kyoku-ana,\" are so active these days they're hard to tell apart from TV personalities, and they're very popular, but they're employees of the station. So the only way to become one is to take and pass each station's announcer hiring exam.\nThe exams, especially at Tokyo's key stations, are very popular, with thousands applying for a handful of places. They have several stages: document screening, written tests, interviews, and tests unique to announcers, like voice and camera tests.\nThere are also many places to study and train, like vocational schools for aspiring announcers, station-run seminars, and university announcer clubs."
   },
   {
    "id": "qid20217/tex1/0",
    "ja": "「局アナ」はテレビ局の社員なので、各局ごとの採用試験に合格しなければなることはできません。",
-   "en": ""
+   "en": "In-house announcers are station employees, so you must pass that station's hiring exam."
   },
   {
    "id": "qid20217/tqs1/0",
    "ja": "「局アナ」になるには？",
-   "en": ""
+   "en": "How do you become an in-house announcer?"
   },
   {
    "id": "qid20218/data/2",
@@ -478,37 +478,37 @@
   {
    "id": "qid20219/tqst/0",
    "ja": "日本酒(清酒)を醸造する際に、米を糖に変える働きをするものは、次のうちどれか。",
-   "en": ""
+   "en": "When brewing sake, what turns the rice into sugar?"
   },
   {
    "id": "qid20219/tans/0",
    "ja": "麹",
-   "en": ""
+   "en": "Koji mold"
   },
   {
    "id": "qid20219/tans/1",
    "ja": "乳酸菌",
-   "en": ""
+   "en": "Lactic acid bacteria"
   },
   {
    "id": "qid20219/tans/2",
    "ja": "酵母",
-   "en": ""
+   "en": "Yeast"
   },
   {
    "id": "qid20219/texp/0",
    "ja": "日本酒は米麹で米を発酵させてつくります。米麹は蒸した米に麹カビを加えて繁殖させたものです。\n<img 1L>このほか麹は麦や大豆などでもつくられ、醤油や味噌をつくる際にも用いられます。日本の醸造文化にとって欠かせない存在といえます。\n<img 1R>乳酸菌は、糖類を分解して乳酸に変える細菌の総称です。ヨーグルトをつくるときに使われたり、漬け物を発酵させる過程で増えて酸味を与えたりします。\n<img 1L>酵母は酵母菌、イーストとも呼ばれ、出芽または分裂によって繁殖する菌類です。醸造に用いられるビール酵母や製パン時にガスを発生させるのに利用されるパン酵母などがあります。",
-   "en": ""
+   "en": "Sake is made by fermenting rice with rice koji. Rice koji is steamed rice with koji mold added and allowed to grow.\n<img 1L>Koji is also made from barley, soybeans, and so on, and is used to make soy sauce and miso. It's essential to Japan's brewing culture.\n<img 1R>Lactic acid bacteria is the general name for bacteria that break down sugars into lactic acid. They're used to make yogurt, and multiply while pickles ferment, giving them sourness.\n<img 1L>Yeast is a fungus that reproduces by budding or dividing. There's brewer's yeast used in brewing, and baker's yeast used to make gas when baking bread."
   },
   {
    "id": "qid20219/tex1/0",
    "ja": "このほか麹は、醤油や味噌をつくる際にも用いられます。",
-   "en": ""
+   "en": "Koji is also used to make soy sauce and miso."
   },
   {
    "id": "qid20219/tqs1/0",
    "ja": "日本酒づくりで米を糖に変えるものは？",
-   "en": ""
+   "en": "What turns rice into sugar when making sake?"
   },
   {
    "id": "qid20221/data/2",
@@ -518,37 +518,37 @@
   {
    "id": "qid20221/tqst/0",
    "ja": "一般に「水虫」と呼ばれる皮膚病を引き起こす菌は、次のうちどれか。",
-   "en": ""
+   "en": "Which of these causes the skin disease commonly called athlete's foot?"
   },
   {
    "id": "qid20221/tans/0",
    "ja": "白癬菌",
-   "en": ""
+   "en": "Trichophyton"
   },
   {
    "id": "qid20221/tans/1",
    "ja": "ツボカビ菌",
-   "en": ""
+   "en": "Chytrid fungus"
   },
   {
    "id": "qid20221/tans/2",
    "ja": "ピロリ菌",
-   "en": ""
+   "en": "H. pylori"
   },
   {
    "id": "qid20221/texp/0",
    "ja": "水虫とは、足の裏や足の指のあいだなどの、皮膚の一番外側の角質層に、白癬菌を代表とする皮膚糸状菌といわれるカビの仲間が感染して起こる病気のことです。白癬菌は、角質に多く含まれるタンパク質を栄養源としているために、人体の中で特に厚い角質層をもつ足の裏に寄生することが多いのです。\nピロリ菌は、ヘリコバクターピロリといい、主に人間の胃や十二指腸などの内臓の病気に関係があるとされています。\nツボカビ菌は、カエルなどの両生類の皮膚に感染する真菌です。感染すると多くは死に至ります。近年、日本でもツボカビ菌が確認され、生態系のバランスを崩すおそれがあり、警戒されています。",
-   "en": ""
+   "en": "Athlete's foot is a disease caused when molds called dermatophytes, chiefly Trichophyton, infect the outermost layer of skin, such as on the soles and between the toes. Trichophyton feeds on the protein abundant in that layer, so it often lives on the soles, where the body's skin is thickest.\nH. pylori, Helicobacter pylori, is thought to be linked mainly to diseases of the stomach, duodenum, and other organs.\nChytrid fungus infects the skin of frogs and other amphibians, and most infected animals die. It's recently been found in Japan too, and is a concern as it may upset the balance of ecosystems."
   },
   {
    "id": "qid20221/tex1/0",
    "ja": "白癬菌は、角質のタンパク質を栄養源とし、足の裏に寄生することが多い菌です。",
-   "en": ""
+   "en": "Trichophyton feeds on protein in the skin and often lives on the soles of the feet."
   },
   {
    "id": "qid20221/tqs1/0",
    "ja": "「水虫」を引き起こすのは？",
-   "en": ""
+   "en": "What causes athlete's foot?"
   },
   {
    "id": "qid20227/data/2",
@@ -558,42 +558,42 @@
   {
    "id": "qid20227/tqst/0",
    "ja": "花札を「花合わせ」や「こいこい」のルールで遊ぶとき、この「役」を何と呼ぶか。",
-   "en": ""
+   "en": "When playing hanafuda by the \"hana-awase\" or \"koi-koi\" rules, what's this scoring set called?"
   },
   {
    "id": "qid20227/tans/0",
    "ja": "いのしかちょう",
-   "en": ""
+   "en": "Ino-shika-cho"
   },
   {
    "id": "qid20227/tans/1",
    "ja": "さんこう",
-   "en": ""
+   "en": "Sanko"
   },
   {
    "id": "qid20227/tans/2",
    "ja": "あかたん",
-   "en": ""
+   "en": "Akatan"
   },
   {
    "id": "qid20227/tans/3",
    "ja": "たね",
-   "en": ""
+   "en": "Tane"
   },
   {
    "id": "qid20227/texp/0",
    "ja": "花札は48枚が一組で、図柄によって20点札(５枚)、10点札(９枚)、５点札(10枚)、１点札(24枚)の４種類に分けられます。\n「花合せ」や「こいこい」という遊びでは、複数の札を組み合わせて色々な「役」をつくり得点を競います。\n「いのしかちょう」に必要な札は、10点札の「萩に猪」「紅葉に鹿」「牡丹に蝶」の３枚で、この役をつくると５点を得ることができます。得点は「文」で数える場合もあります。",
-   "en": ""
+   "en": "A hanafuda deck has 48 cards, split by design into 4 types: 20-point cards (5), 10-point cards (9), 5-point cards (10), and 1-point cards (24).\nIn games like hana-awase and koi-koi, players compete to score by combining cards into sets called \"yaku.\"\nIno-shika-cho needs three 10-point cards: \"boar with bush clover,\" \"deer with maple,\" and \"butterflies with peony,\" and making it scores 5 points. Points are sometimes counted in \"mon.\""
   },
   {
    "id": "qid20227/tex1/0",
    "ja": "「萩に猪」「紅葉に鹿」「牡丹に蝶」の３枚で、猪、鹿、蝶から「いのしかちょう」と呼ばれます。",
-   "en": ""
+   "en": "The three cards, boar with bush clover, deer with maple, and butterflies with peony, give it the name \"ino-shika-cho\" (boar-deer-butterfly)."
   },
   {
    "id": "qid20227/tqs1/0",
    "ja": "この「役」を何と呼ぶ？",
-   "en": ""
+   "en": "What's this set called?"
   },
   {
    "id": "qid20228/data/2",
@@ -638,42 +638,42 @@
   {
    "id": "qid20229/tqst/0",
    "ja": "次の花札のうち、上下がさかさまになっている札はどれか。",
-   "en": ""
+   "en": "Which of these hanafuda cards is upside down?"
   },
   {
    "id": "qid20229/tans/0",
    "ja": "(藤のカス札)",
-   "en": ""
+   "en": "(Wisteria chaff card)"
   },
   {
    "id": "qid20229/tans/1",
    "ja": "(牡丹に蝶の札)",
-   "en": ""
+   "en": "(Peony and butterflies card)"
   },
   {
    "id": "qid20229/tans/2",
    "ja": "(桜のカス札)",
-   "en": ""
+   "en": "(Cherry chaff card)"
   },
   {
    "id": "qid20229/tans/3",
    "ja": "(萩のカス札)",
-   "en": ""
+   "en": "(Bush clover chaff card)"
   },
   {
    "id": "qid20229/texp/0",
    "ja": "植物の図柄ですから、下から上に生えているように見える向きが正しいとついつい思いがちですが、藤棚などでよく知られているように、房状の花が垂れ下がっているのが藤の特徴です。\n<img 1L>下に垂れている向きが正しいということになります。",
-   "en": ""
+   "en": "Since they show plants, it's easy to assume the right way up is the one where they look like they're growing upward, but as wisteria trellises show, wisteria's clusters of flowers hang down.\n<img 1L>So the right way up is with them hanging down."
   },
   {
    "id": "qid20229/tex1/0",
    "ja": "房状の花が垂れ下がっているのが藤の特徴です。",
-   "en": ""
+   "en": "Wisteria's clusters of flowers hang down."
   },
   {
    "id": "qid20229/tqs1/0",
    "ja": "上下がさかさまになっているのは？",
-   "en": ""
+   "en": "Which card is upside down?"
   },
   {
    "id": "qid20230/data/2",
@@ -728,37 +728,37 @@
   {
    "id": "qid20233/tqst/0",
    "ja": "麻雀用語で、「サンマ」といえば、一般的にどんなことをさすか。",
-   "en": ""
+   "en": "In mahjong slang, what does \"sanma\" generally mean?"
   },
   {
    "id": "qid20233/tans/0",
    "ja": "３人で打つ麻雀",
-   "en": ""
+   "en": "Mahjong played by 3 people"
   },
   {
    "id": "qid20233/tans/1",
    "ja": "３回戦までで決着をつける麻雀",
-   "en": ""
+   "en": "Mahjong settled in 3 rounds"
   },
   {
    "id": "qid20233/tans/2",
    "ja": "３日間不眠不休でやる麻雀",
-   "en": ""
+   "en": "Mahjong played 3 days without sleep"
   },
   {
    "id": "qid20233/texp/0",
    "ja": "メンバーが一人足りないときなどに、３人で行う麻雀のことを「サンマ」といいます。通常の麻雀とは異なり、萬子と呼ばれる牌のうち２から８を使わない、チーができない、など独特なルールがあります。また、４人でするよりも展開が早く、点数の高い役ができやすいという特徴もあります。",
-   "en": ""
+   "en": "Mahjong played by 3 people, such as when one player is missing, is called \"sanma.\" Unlike normal mahjong, it has its own rules, like not using the 2 to 8 of the character suit and not allowing chi. It also moves faster than 4-player mahjong, and high-scoring hands come together more easily."
   },
   {
    "id": "qid20233/tex1/0",
    "ja": "メンバーが一人足りないときなどに、３人で行う麻雀のことを「サンマ」といいます。",
-   "en": ""
+   "en": "Mahjong played by 3 people, such as when one player is missing, is called \"sanma.\""
   },
   {
    "id": "qid20233/tqs1/0",
    "ja": "麻雀で「サンマ」とは何のこと？",
-   "en": ""
+   "en": "What's \"sanma\" in mahjong?"
   },
   {
    "id": "qid20234/data/2",
@@ -768,37 +768,37 @@
   {
    "id": "qid20234/tqst/0",
    "ja": "麻雀用語で、「ダマテン」といえば、一般的にどんな状態のことか。",
-   "en": ""
+   "en": "In mahjong slang, what does \"damaten\" generally mean?"
   },
   {
    "id": "qid20234/tans/0",
    "ja": "リーチができるのにもかかわらず、わざとしないこと",
-   "en": ""
+   "en": "Choosing not to riichi even though you can"
   },
   {
    "id": "qid20234/tans/1",
    "ja": "相手の手のうちを読もうとせず、やみくもに打つこと",
-   "en": ""
+   "en": "Playing blindly without reading others' hands"
   },
   {
    "id": "qid20234/tans/2",
    "ja": "ゲーム終了時に得点を集計すること",
-   "en": ""
+   "en": "Tallying the score at the end of the game"
   },
   {
    "id": "qid20234/texp/0",
    "ja": "ポンやチーなどをしないでテンパイしたときに、リーチをせずに黙って当たり牌を待っている状態のことをいい、ヤミテンともいいます。\nリーチを宣言すると役が一つ増えますが、相手に警戒されてしまいます。\nダマテンの場合は、テンパイしていることが相手に気付かれにくいため、自分の当たり牌をほかのプレイヤーが捨てる可能性が高くなるというメリットがあります。",
-   "en": ""
+   "en": "Damaten means being ready without having called pon or chi, but quietly waiting for your winning tile without declaring riichi. It's also called yamiten.\nDeclaring riichi adds a yaku, but makes the other players wary.\nWith damaten, it's harder for others to notice you're ready, so they're more likely to discard your winning tile."
   },
   {
    "id": "qid20234/tex1/0",
    "ja": "ヤミテンともいいます。",
-   "en": ""
+   "en": "It's also called yamiten."
   },
   {
    "id": "qid20234/tqs1/0",
    "ja": "麻雀で「ダマテン」とはどんな状態？",
-   "en": ""
+   "en": "What's \"damaten\" in mahjong?"
   },
   {
    "id": "qid20236/data/2",
@@ -808,7 +808,7 @@
   {
    "id": "qid20236/tqst/0",
    "ja": "パソコンや携帯電話などで、文字や記号を組み合わせて描く絵のことを何というか。",
-   "en": ""
+   "en": "What's a picture drawn by combining letters and symbols on a computer or phone called?"
   },
   {
    "id": "qid20236/tans/0",
@@ -823,17 +823,17 @@
   {
    "id": "qid20236/texp/0",
    "ja": "文字や記号だけで描かれた絵のことをアスキーアート(ASCII Art)といい、AAと略したりもします。\nもともとは、文字コードの１種であるアスキーコードの文字が使われていたことからその名前がついていますが、現在では漢字やギリシャ文字などさまざまな文字が使われています。\n携帯メールなどで一般化した(^_^)などのいわゆる顔文字も、広い意味でアスキーアートですが、一般には複数行にわたって描かれたものをいい、アニメのキャラクターや有名人の似顔絵などを非常に細かく描写したものもつくられています。",
-   "en": ""
+   "en": "A picture drawn only with letters and symbols is called ASCII art, sometimes shortened to AA.\nIt's named after ASCII, a character code whose characters it originally used, but now all kinds of characters are used, including kanji and Greek letters.\nEmoticons like (^_^), common in phone messages, are broadly ASCII art too, but the term usually means pictures spanning several lines; some are very detailed drawings of anime characters or celebrities."
   },
   {
    "id": "qid20236/tex1/0",
    "ja": "略して、AAともいいます。",
-   "en": ""
+   "en": "It's also abbreviated AA."
   },
   {
    "id": "qid20236/tqs1/0",
    "ja": "文字や記号を組み合わせて描く絵を何という？",
-   "en": ""
+   "en": "What's a picture made of letters and symbols called?"
   },
   {
    "id": "qid20238/data/2",
@@ -888,7 +888,7 @@
   {
    "id": "qid20239/tqst/0",
    "ja": "コンピューターに詳しい人、コンピューターを駆使する能力の高い人のことを、特に何というか。",
-   "en": ""
+   "en": "What's someone who knows computers well and is highly skilled at using them especially called?"
   },
   {
    "id": "qid20239/tans/0",
@@ -908,17 +908,17 @@
   {
    "id": "qid20239/texp/0",
    "ja": "ハッカーといえばコンピューター犯罪者、というイメージが強いことばですが、本来は、コンピューターに詳しい人、コンピューターを駆使する能力の高い人、という意味です。\n他人のコンピューターなどに不正アクセスしてデータを改ざんしたり、情報をコピーしたりする人をいう場合もありますが、そのような犯罪行為をなす人のことを特に「クラッカー」ということがあります。",
-   "en": ""
+   "en": "\"Hacker\" strongly suggests a computer criminal, but it originally means someone who knows computers well and is highly skilled at using them.\nIt's sometimes used for people who break into others' computers to alter data or copy information, but people who commit such crimes are specifically called \"crackers.\""
   },
   {
    "id": "qid20239/tex1/0",
    "ja": "コンピューターを駆使する能力が高い人のことを、ハッカーといいます。",
-   "en": ""
+   "en": "Someone highly skilled at using computers is called a hacker."
   },
   {
    "id": "qid20239/tqs1/0",
    "ja": "コンピューターの扱いに長けた人のことを何という？",
-   "en": ""
+   "en": "What's someone skilled with computers called?"
   },
   {
    "id": "qid20240/data/2",
@@ -928,42 +928,42 @@
   {
    "id": "qid20240/tqst/0",
    "ja": "宝石などに用いられる「カラット」とは、どの要素を測る単位か。",
-   "en": ""
+   "en": "What does the \"carat\" used for gemstones measure?"
   },
   {
    "id": "qid20240/tans/0",
    "ja": "質量",
-   "en": ""
+   "en": "Mass"
   },
   {
    "id": "qid20240/tans/1",
    "ja": "透明度",
-   "en": ""
+   "en": "Clarity"
   },
   {
    "id": "qid20240/tans/2",
    "ja": "光の反射度",
-   "en": ""
+   "en": "Reflectivity"
   },
   {
    "id": "qid20240/tans/3",
    "ja": "大きさ",
-   "en": ""
+   "en": "Size"
   },
   {
    "id": "qid20240/texp/0",
    "ja": "カラット(carat)は大きさの単位と思われがちですが、質量の単位です。古代、質量を表す基準となっていた植物の実の名に由来します。\n長いあいだ、地域によって表す質量にばらつきがありましたが、20世紀に入ってメートル法に組み込まれ、１カラット＝200mgに統一されていきました。",
-   "en": ""
+   "en": "Carat is often thought to be a unit of size, but it's a unit of mass. It comes from the name of a plant seed used as a standard of mass in ancient times.\nFor a long time the mass it stood for varied by region, but in the 20th century it was brought into the metric system and standardized as 1 carat = 200mg."
   },
   {
    "id": "qid20240/tex1/0",
    "ja": "１カラットは200mgです。",
-   "en": ""
+   "en": "1 carat is 200mg."
   },
   {
    "id": "qid20240/tqs1/0",
    "ja": "「カラット」は宝石の何を測る単位？",
-   "en": ""
+   "en": "What does \"carat\" measure for gemstones?"
   },
   {
    "id": "qid20241/data/2",
@@ -1013,42 +1013,42 @@
   {
    "id": "qid20242/tqst/0",
    "ja": "次のうち、まじりけのない「純金」を表すものはどれか。",
-   "en": ""
+   "en": "Which of these means pure gold, with nothing mixed in?"
   },
   {
    "id": "qid20242/tans/0",
    "ja": "<x>100金",
-   "en": ""
+   "en": "<x>100K"
   },
   {
    "id": "qid20242/tans/1",
    "ja": "<o>24金",
-   "en": ""
+   "en": "<o>24K"
   },
   {
    "id": "qid20242/tans/2",
    "ja": "<x>18金",
-   "en": ""
+   "en": "<x>18K"
   },
   {
    "id": "qid20242/tans/3",
    "ja": "<x>１金",
-   "en": ""
+   "en": "<x>1K"
   },
   {
    "id": "qid20242/texp/0",
    "ja": "18金の場合は、24分の18＝0.75となり、75％が金で残りの25％がほかの金属という意味です。\n純金は柔らかいものなので、加工品では銀・銅・ニッケルなどを適宜混ぜて硬度を補います。例えば、万年筆のペン先は、14金や18金が使われます。また、用途によっては色を微妙に変化させるためにも他の金属を混ぜます。\nなお、24金はK24や24Kとも書き表しますが、このKはカラット(karat)の略です。もちろん宝石の質量を表すカラット(carat)とは異なる単位です。",
-   "en": ""
+   "en": "18K means 18/24 = 0.75, so 75% is gold and the other 25% other metals.\nPure gold is soft, so in finished goods, silver, copper, nickel, and so on are mixed in as needed for hardness. For example, fountain pen nibs use 14K or 18K gold. Other metals are also mixed in for some uses to subtly change the color.\n24-karat gold is also written K24 or 24K; the K stands for karat, which of course is a different unit from the carat (ct) for a gem's mass."
   },
   {
    "id": "qid20242/tex1/0",
    "ja": "金の純度は百分率ではなく24分率で表されます。つまり純度100％は24分の24。そこで純金は24金と呼ばれます。",
-   "en": ""
+   "en": "Gold purity is measured in 24ths, not percent. 100% pure is 24/24, so pure gold is called 24-karat."
   },
   {
    "id": "qid20242/tqs1/0",
    "ja": "「純金」はどれ？",
-   "en": ""
+   "en": "Which is \"pure gold\"?"
   },
   {
    "id": "qid20243/data/2",
@@ -1058,37 +1058,37 @@
   {
    "id": "qid20243/tqst/0",
    "ja": "日本酒(清酒)と焼酎の違いとして正しいものはどれか。",
-   "en": ""
+   "en": "Which correctly describes the difference between sake and shochu?"
   },
   {
    "id": "qid20243/tans/0",
    "ja": "日本酒は醸造酒、<br>焼酎は蒸留酒",
-   "en": ""
+   "en": "Sake is brewed;<br>shochu is distilled"
   },
   {
    "id": "qid20243/tans/1",
    "ja": "東日本でつくられるのは日本酒、<br>西日本でつくられるのが焼酎",
-   "en": ""
+   "en": "Sake is made in eastern Japan;<br>shochu in western Japan"
   },
   {
    "id": "qid20243/tans/2",
    "ja": "米からつくられるのが日本酒、<br>米以外からつくられるのが焼酎",
-   "en": ""
+   "en": "Sake is made from rice;<br>shochu from other things"
   },
   {
    "id": "qid20243/texp/0",
    "ja": "酒類・味噌・醤油・酢などをつくる工程のように、原材料を発酵させ、熟成などの過程を経て食品をつくることを「醸造」といいます。\n日本酒は、米を米麹で発酵させてつくられるので「醸造酒」といいます。代表的な醸造酒には、日本酒のほか、ビールやワインがあります。\n一方焼酎は、原材料を米麹や麦麹で発酵させて得られた原酒を蒸留してつくる「蒸留酒」です。\n蒸留とは、いろいろな成分の混じった溶液を熱したときに、沸点の低い成分から気体になっていく性質を利用して、それぞれの成分を分けることです。\n蒸留によりアルコール度数が高く、不純物の少ない酒を得ることができます。\nウイスキー、ブランデー、ウォッカなども蒸留酒です。",
-   "en": ""
+   "en": "Making food by fermenting ingredients and aging them, as with alcohol, miso, soy sauce, and vinegar, is called \"brewing.\"\nSake is made by fermenting rice with rice koji, so it's a \"brewed drink.\" Typical brewed drinks besides sake include beer and wine.\nShochu, on the other hand, is a \"distilled drink,\" made by distilling a spirit fermented with rice or barley koji.\nDistilling separates the parts of a mixed liquid by heating it, using the fact that parts with lower boiling points turn to vapor first.\nDistilling gives a drink with a higher alcohol content and fewer impurities.\nWhisky, brandy, and vodka are distilled drinks too."
   },
   {
    "id": "qid20243/tex1/0",
    "ja": "日本酒は米を発酵させてつくり、焼酎は麦や芋からできた原酒を蒸留してつくります。",
-   "en": ""
+   "en": "Sake is made by fermenting rice, and shochu by distilling a spirit made from barley, sweet potato, and so on."
   },
   {
    "id": "qid20243/tqs1/0",
    "ja": "日本酒と焼酎の違いとして正しいものは？",
-   "en": ""
+   "en": "What's the difference between sake and shochu?"
   },
   {
    "id": "qid20244/data/2",
@@ -1143,37 +1143,37 @@
   {
    "id": "qid20246/tqst/0",
    "ja": "国の定める製法品質表示基準に定められている、「大吟醸」と呼ばれる日本酒(清酒)は、次のうちどれか。",
-   "en": ""
+   "en": "Under Japan's labeling standards, which is the sake called \"daiginjo\"?"
   },
   {
    "id": "qid20246/tans/0",
    "ja": "玄米を外側から50％以上削った白米でつくった日本酒",
-   "en": ""
+   "en": "Made from rice with 50%+ of the grain polished off"
   },
   {
    "id": "qid20246/tans/1",
    "ja": "通常の1.5倍程度の大粒の高級米を用いてつくった日本酒",
-   "en": ""
+   "en": "Made with premium rice 1.5x larger than usual"
   },
   {
    "id": "qid20246/tans/2",
    "ja": "原料の米の50％以上を国産米が占める日本酒",
-   "en": ""
+   "en": "Made with over 50% Japanese rice"
   },
   {
    "id": "qid20246/texp/0",
    "ja": "大吟醸酒とは、精米歩合50％以下の米、米麹、醸造アルコールでつくられた日本酒のことをいいます。\nこのうち醸造アルコールは、香りを引き出す、飲み口を軽くするなどの目的で使用されます。ただし使うことができる量は、白米の重量の10％以下と決められています。\n大吟醸酒は、ゆっくりと低温で発酵させるため、香りが高いのが特徴です。",
-   "en": ""
+   "en": "Daiginjo is sake made with rice polished to 50% or less of its original size, rice koji, and brewer's alcohol.\nThe brewer's alcohol is used to bring out the aroma and lighten the taste, but the amount is limited to 10% or less of the weight of the polished rice.\nDaiginjo is fermented slowly at low temperatures, giving it a rich aroma."
   },
   {
    "id": "qid20246/tex1/0",
    "ja": "大吟醸酒は、半分以下に磨き上げた米からつくった日本酒です。",
-   "en": ""
+   "en": "Daiginjo is sake made from rice polished down to half its size or less."
   },
   {
    "id": "qid20246/tqs1/0",
    "ja": "「大吟醸」はどんな酒？",
-   "en": ""
+   "en": "What kind of sake is \"daiginjo\"?"
   },
   {
    "id": "qid20247/data/2",
@@ -1183,7 +1183,7 @@
   {
    "id": "qid20247/tqst/0",
    "ja": "日本酒を比較する際に用いられる指標の一つ「日本酒度」とは、何を示している単位か。",
-   "en": ""
+   "en": "What does \"nihonshu-do\" (sake meter value), one of the measures used to compare sake, show?"
   },
   {
    "id": "qid20247/tans/0",
@@ -1193,27 +1193,27 @@
   {
    "id": "qid20247/tans/1",
    "ja": "香り",
-   "en": ""
+   "en": "Aroma"
   },
   {
    "id": "qid20247/tans/2",
    "ja": "透明度",
-   "en": ""
+   "en": "Clarity"
   },
   {
    "id": "qid20247/texp/0",
    "ja": "日本酒度とは、日本酒の比重を表しています。\n日本酒度計で測定すると、水(±０)に対して軽いものが＋(プラス)、重いものが－(マイナス)の値となります。\n糖分が多いと水に比べて重くなるのでマイナスに、逆に糖分が少ないとプラスになるので、一般的には日本酒の甘口、辛口の目安とされます。\nマイナスの度合いが高いほど甘口、プラスの度合いが高いほど辛口ということです。",
-   "en": ""
+   "en": "Nihonshu-do shows sake's specific gravity.\nMeasured with a sake hydrometer, sake lighter than water (0) gets a + value, and heavier sake a - value.\nMore sugar makes it heavier than water, so it's minus, and less sugar makes it plus, so it's generally used as a guide to whether sake is sweet or dry.\nThe more negative, the sweeter; the more positive, the drier."
   },
   {
    "id": "qid20247/tex1/0",
    "ja": "日本酒度とは、日本酒の比重を表す単位で、日本酒の甘口、辛口の目安とされています。",
-   "en": ""
+   "en": "Nihonshu-do shows sake's specific gravity and is used as a guide to sweet or dry."
   },
   {
    "id": "qid20247/tqs1/0",
    "ja": "「日本酒度」とは何を示す単位？",
-   "en": ""
+   "en": "What does \"nihonshu-do\" show?"
   },
   {
    "id": "qid20248/data/2",
@@ -1223,42 +1223,42 @@
   {
    "id": "qid20248/tqst/0",
    "ja": "日本酒の「大吟醸」の原料となる「米の部位」を表した図として正しいものは、次のうちどれか。",
-   "en": ""
+   "en": "Which diagram correctly shows the part of the rice grain used to make daiginjo sake?"
   },
   {
    "id": "qid20248/tans/0",
    "ja": "米の中心部分",
-   "en": ""
+   "en": "The center of the grain"
   },
   {
    "id": "qid20248/tans/1",
    "ja": "胚芽以外の部分",
-   "en": ""
+   "en": "All but the germ"
   },
   {
    "id": "qid20248/tans/2",
    "ja": "胚芽部分",
-   "en": ""
+   "en": "The germ"
   },
   {
    "id": "qid20248/tans/3",
    "ja": "全体",
-   "en": ""
+   "en": "The whole grain"
   },
   {
    "id": "qid20248/texp/0",
    "ja": "酒づくりに適した米は、酒造好適米といい、中心部に「心白」という不透明な柔らかい部分があります。心白は吸水性がよく、麹菌が繁殖しやすいという性質があります。\n醸造の際には、この心白部分を取り出すため、また、発酵の妨げになるタンパク質や脂質を多く含む外側の部分を取り除くために、玄米を削って精米します。法律により、大吟醸酒は精米歩合50％以下と定められているので、玄米の半分は削ってしまうことになります。",
-   "en": ""
+   "en": "Rice suited to brewing is called sake rice, and it has a soft, opaque center called \"shinpaku.\" Shinpaku absorbs water well and lets koji mold grow easily.\nWhen brewing, brown rice is polished to get at this center, and to remove the outer layers rich in proteins and fats that hinder fermentation. By law, daiginjo must be polished to 50% or less, so half of the brown rice is ground away."
   },
   {
    "id": "qid20248/tex1/0",
    "ja": "中心部にある不透明な柔らかい部分を「心白」といいます。",
-   "en": ""
+   "en": "The soft, opaque part at the center is called \"shinpaku.\""
   },
   {
    "id": "qid20248/tqs1/0",
    "ja": "「大吟醸」に用いられるのは、米のどの部位？",
-   "en": ""
+   "en": "Which part of the rice is used for \"daiginjo\"?"
   },
   {
    "id": "qid20250/data/2",
@@ -1308,7 +1308,7 @@
   {
    "id": "qid20251/tqst/0",
    "ja": "メダルゲームやクレーンゲームなどのアーケードゲームが設置されている娯楽施設のことを、一般に何と呼ぶか。",
-   "en": ""
+   "en": "In Japan, what are entertainment venues with arcade games like medal games and crane games generally called?"
   },
   {
    "id": "qid20251/tans/0",
@@ -1328,17 +1328,17 @@
   {
    "id": "qid20251/texp/0",
    "ja": "ゲームセンターとは、主にテレビゲームやメダルゲーム、クレーンゲームなどを設置してある娯楽施設のことです。このことばは和製英語で、英語ではgame arcade、amusement arcadeなどといいます。またゲームセンターにあるようなゲームまたはゲーム機を総称して、「アーケードゲーム」と呼ぶ場合もあります。\n今日のようなゲームセンターは、1970年代末に起こったインベーダーゲームの大流行をきっかけに、いわば「テレビゲーム専門店」として誕生したとされています。その後もさまざまな人気ゲームの登場とともに発展し、「ゲーセン」の名で親しまれているように、まさに日本の代表的な娯楽施設の一つとして普及、定着していきました。\n最近では大掛かりな体感型ゲームやオンラインゲームも存在するなど、ゲームの種類も豊富になり、家庭用ゲーム機とともに日本のゲーム文化を担う存在として根強い人気があります。",
-   "en": ""
+   "en": "A \"game center\" is an entertainment venue mainly with video games, medal games, crane games, and the like. The term is Japanese-made English; in English they're called game arcades or amusement arcades. The games and machines found there are also collectively called \"arcade games.\"\nGame centers as we know them are said to have been born as \"video game shops\" after the huge Space Invaders boom of the late 1970s. They kept growing as popular games appeared, and, affectionately nicknamed \"gesen,\" became firmly established as one of Japan's classic places for fun.\nToday there's a wide variety of games, including large motion-simulator games and online games, and along with home consoles, game centers remain popular as a pillar of Japan's game culture."
   },
   {
    "id": "qid20251/tex1/0",
    "ja": "略して「ゲーセン」の名で親しまれている、日本の代表的な娯楽施設の一つです。",
-   "en": ""
+   "en": "Nicknamed \"gesen,\" they're one of Japan's classic places for fun."
   },
   {
    "id": "qid20251/tqs1/0",
    "ja": "アーケードゲームで遊べる娯楽施設は？",
-   "en": ""
+   "en": "What are venues with arcade games called in Japan?"
   },
   {
    "id": "qid20252/data/2",
@@ -1348,37 +1348,37 @@
   {
    "id": "qid20252/tqst/0",
    "ja": "ゲームセンターでメダルゲームをした後、余ったメダルの扱い方として正しいものはどれか。",
-   "en": ""
+   "en": "After playing medal games at a Japanese game center, what's the correct thing to do with leftover medals?"
   },
   {
    "id": "qid20252/tans/0",
    "ja": "後日遊ぶときのために、店に預かってもらった",
-   "en": ""
+   "en": "Have the arcade keep them for next time"
   },
   {
    "id": "qid20252/tans/1",
    "ja": "ほかのゲームセンターに同じメダルゲーム機があったので使った",
-   "en": ""
+   "en": "Use them at another arcade with the same machine"
   },
   {
    "id": "qid20252/tans/2",
    "ja": "職場で友人に割安な価格で譲った",
-   "en": ""
+   "en": "Sell them cheap to a friend at work"
   },
   {
    "id": "qid20252/texp/0",
    "ja": "メダルの換金・譲渡・店外への持ち出しなどは風俗営業等の規制及び業務の適正化等に関する法律(風適法・風営法)で禁止されています。これは、メダルを換金するなど、メダルゲームがギャンブルとして行われることを抑制するために定められており、余ったメダルは店が預かります。",
-   "en": ""
+   "en": "Exchanging medals for money, giving them away, or taking them out of the arcade is banned under Japan's Entertainment Business Act. This is to prevent medal games from being used for gambling, such as by cashing in medals, so leftover medals are kept by the arcade."
   },
   {
    "id": "qid20252/tex1/0",
    "ja": "メダルの換金・譲渡・店外への持ち出しなどは風適法で禁止されています。",
-   "en": ""
+   "en": "Cashing in, giving away, or taking medals out of the arcade is banned by law."
   },
   {
    "id": "qid20252/tqs1/0",
    "ja": "余ったメダルの扱い方として正しいものは？",
-   "en": ""
+   "en": "What should you do with leftover medals?"
   },
   {
    "id": "qid20261/data/2",
@@ -1433,42 +1433,42 @@
   {
    "id": "qid20262/tqst/0",
    "ja": "次のうち、ビリヤードに関係の<red>ない</red>道具はどれか。",
-   "en": ""
+   "en": "Which of these has <red>nothing</red> to do with billiards?"
   },
   {
    "id": "qid20262/tans/0",
    "ja": "(ボウリングのボール)",
-   "en": ""
+   "en": "(Bowling ball)"
   },
   {
    "id": "qid20262/tans/1",
    "ja": "(キュー)",
-   "en": ""
+   "en": "(Cue)"
   },
   {
    "id": "qid20262/tans/2",
    "ja": "(チョーク)",
-   "en": ""
+   "en": "(Chalk)"
   },
   {
    "id": "qid20262/tans/3",
    "ja": "(ラック)",
-   "en": ""
+   "en": "(Rack)"
   },
   {
    "id": "qid20262/texp/0",
    "ja": "ビリヤードを行うためには、テーブルあるいはプールといわれる専用の台と、キューと呼ばれる球を撞くための棒、キューで撞かれる手球と的になる的球が必要です。\n使用される球は、ゲームの種類によって変わります。\n<img 1L>キューは、長さが１ｍ以上あり球を撞く先端部には革が張られています。手で握る部分に向かって少しずつ太くなっています。\n<img 1L>チョークは、球に回転を与えるために先端部に塗る、石灰を主成分とする滑り止めです。\n<img 1L>ラックは、ゲームの初めに球を揃えて並べるために使う枠です。ポケットテーブルという台で、台に空いている穴に数字のついた的球を落としていくゲームで使われます。",
-   "en": ""
+   "en": "To play billiards you need a special table, also called a pool table, a stick called a cue to strike the balls, a cue ball to hit, and object balls to aim at.\nThe balls used change with the type of game.\n<img 1L>A cue is over 1m long, with leather on the tip that strikes the ball. It gets gradually thicker toward the end you grip.\n<img 1L>Chalk is a non-slip coating, mostly lime, put on the tip to put spin on the ball.\n<img 1L>A rack is a frame used to line up the balls at the start of a game. It's used on pocket tables, in games where you sink numbered object balls into the table's pockets."
   },
   {
    "id": "qid20262/tex1/0",
    "ja": "これは、ボウリング用のボールです。",
-   "en": ""
+   "en": "This is a bowling ball."
   },
   {
    "id": "qid20262/tqs1/0",
    "ja": "ビリヤードに関係の<red>ない</red>ものは？",
-   "en": ""
+   "en": "Which has <red>nothing</red> to do with billiards?"
   },
   {
    "id": "qid20263/data/2",
@@ -1478,42 +1478,42 @@
   {
    "id": "qid20263/tqst/0",
    "ja": "ビリヤードで球を撞く際に用いる、この道具を何というか。",
-   "en": ""
+   "en": "What's this tool used to strike the balls in billiards called?"
   },
   {
    "id": "qid20263/tans/0",
    "ja": "キュー",
-   "en": ""
+   "en": "Cue"
   },
   {
    "id": "qid20263/tans/1",
    "ja": "バー",
-   "en": ""
+   "en": "Bar"
   },
   {
    "id": "qid20263/tans/2",
    "ja": "プール",
-   "en": ""
+   "en": "Pool"
   },
   {
    "id": "qid20263/tans/3",
    "ja": "チョーク",
-   "en": ""
+   "en": "Chalk"
   },
   {
    "id": "qid20263/texp/0",
    "ja": "現在使用されているキューはほとんどが木製で、長さ150cm、重さ500ｇ程度のものが一般的です。\n形状は先端部が一番細く、利き手で持つグリップと呼ばれる部分に向かって太くなっています。先端部には革でできたタップと呼ばれる球を撞く部分が取り付けられています。タップがあることにより、球に回転を加えることが可能になります。\n普通、ビリヤード場には自分のキューを持っていない人が使うためのキューが備え付けられており、これを「ハウスキュー」と呼びます。",
-   "en": ""
+   "en": "Nearly all cues used today are wooden, usually about 150cm long and 500g in weight.\nThe tip is the thinnest part, and it thickens toward the grip, held in your dominant hand. A leather piece called the tip is attached to the end that strikes the ball. The tip makes it possible to put spin on the ball.\nBilliard halls usually have cues for people who don't have their own; these are called \"house cues.\"\n"
   },
   {
    "id": "qid20263/tex1/0",
    "ja": "この道具は「キュー」です。また、ビリヤード場に備え付けのキューを「ハウスキュー」と呼びます。",
-   "en": ""
+   "en": "This tool is a \"cue.\" Cues provided by billiard halls are called \"house cues.\""
   },
   {
    "id": "qid20263/tqs1/0",
    "ja": "ビリヤードに用いるこの道具は？",
-   "en": ""
+   "en": "What's this billiards tool?"
   },
   {
    "id": "qid20264/data/2",
@@ -1523,22 +1523,22 @@
   {
    "id": "qid20264/tqst/0",
    "ja": "ビリヤードで使用するキューの支え方として一般的な、「スタンダードブリッジ」はどれか。",
-   "en": ""
+   "en": "Which is the \"standard bridge,\" the common way to support the cue in billiards?"
   },
   {
    "id": "qid20264/texp/0",
    "ja": "ビリヤードで球を撞くときに、特に重要なのがキューをすべらせる台となる「ブリッジ」です。右手でキューのグリップを握って撞く人は、左手でブリッジをつくります。\n最も基本的な「スタンダードブリッジ」は、手球から20～25cm後方に左手を置き、手を開いた状態で指先に若干力を入れて手のひらを浮かせ、次に、人差し指を上げて、中指と親指でつくったＶ字の付け根の部分にキューを入れ、人差し指でキューを巻くようにします。\nこのブリッジが安定しないと、キューの出る方向がぶれてしまい、正確なショットができません。",
-   "en": ""
+   "en": "When striking the ball in billiards, the \"bridge\" the cue slides on is especially important. If you grip the cue with your right hand, you make the bridge with your left.\nFor the basic \"standard bridge,\" put your left hand 20-25cm behind the cue ball, spread it, press lightly on your fingertips to lift your palm, then raise your index finger, rest the cue in the V between your middle finger and thumb, and wrap your index finger around it.\nIf this bridge isn't steady, the cue wobbles and you can't make accurate shots."
   },
   {
    "id": "qid20264/tex1/0",
    "ja": "中指と親指でつくったＶ字の付け根にキューを置き、人差し指で巻くようにします。",
-   "en": ""
+   "en": "Rest the cue in the V between your middle finger and thumb, and wrap your index finger around it."
   },
   {
    "id": "qid20264/tqs1/0",
    "ja": "「スタンダードブリッジ」はどれ？",
-   "en": ""
+   "en": "Which is the \"standard bridge\"?"
   },
   {
    "id": "qid20266/data/2",
@@ -1548,42 +1548,42 @@
   {
    "id": "qid20266/tqst/0",
    "ja": "このように脚にぴったりとフィットするシルエットを表すことばは、次のうちどれか。",
-   "en": ""
+   "en": "Which word describes a silhouette that fits tightly to the legs like this?"
   },
   {
    "id": "qid20266/tans/0",
    "ja": "スキニー",
-   "en": ""
+   "en": "Skinny"
   },
   {
    "id": "qid20266/tans/1",
    "ja": "ベルボトム",
-   "en": ""
+   "en": "Bell-bottom"
   },
   {
    "id": "qid20266/tans/2",
    "ja": "ラッパ",
-   "en": ""
+   "en": "Trumpet"
   },
   {
    "id": "qid20266/tans/3",
    "ja": "パンタロン",
-   "en": ""
+   "en": "Pantalon"
   },
   {
    "id": "qid20266/texp/0",
    "ja": "スキニーは「骨と皮ばかりの」という意味です。\n<img 1L>ファッションでは、脚にぴったりとフィットした、とてもタイトなシルエットをさします。\n<img 1R>ベルボトムは、すそがつり鐘(ベル)の形に広がったパンツのことです。日本では、1970年代に流行し、このシルエットのパンツが、パンタロン(フランス語でパンツの意味)とも呼ばれました。\nラッパズボンも裾の広がったシルエットのパンツのことです。いうまでもなく、ラッパは金管楽器のラッパです。",
-   "en": ""
+   "en": "\"Skinny\" means \"nothing but skin and bone.\"\n<img 1L>In fashion, it means a very tight silhouette that fits snugly to the legs.\n<img 1R>Bell-bottoms are trousers whose hems flare out like a bell. They were popular in Japan in the 1970s, when trousers with this silhouette were also called \"pantalon\" (French for trousers).\n\"Trumpet pants\" are also trousers that flare at the hem, named, of course, after the brass instrument."
   },
   {
    "id": "qid20266/tex1/0",
    "ja": "スキニーは「骨と皮ばかりの」という意味です。",
-   "en": ""
+   "en": "\"Skinny\" means \"nothing but skin and bone.\""
   },
   {
    "id": "qid20266/tqs1/0",
    "ja": "脚にぴったりフィットしたシルエットは？",
-   "en": ""
+   "en": "What's a silhouette that fits tightly to the legs called?"
   },
   {
    "id": "qid20267/data/2",
@@ -1593,42 +1593,42 @@
   {
    "id": "qid20267/tqst/0",
    "ja": "パーティー衣装などに用いられる、薄手で透明感のある平織りの生地を何というか。",
-   "en": ""
+   "en": "What's the thin, sheer, plain-woven fabric used for party clothes and the like called?"
   },
   {
    "id": "qid20267/tans/0",
    "ja": "オーガンジー",
-   "en": ""
+   "en": "Organza"
   },
   {
    "id": "qid20267/tans/1",
    "ja": "コーデュロイ",
-   "en": ""
+   "en": "Corduroy"
   },
   {
    "id": "qid20267/tans/2",
    "ja": "フラノ",
-   "en": ""
+   "en": "Flannel"
   },
   {
    "id": "qid20267/tans/3",
    "ja": "サテン",
-   "en": ""
+   "en": "Satin"
   },
   {
    "id": "qid20267/texp/0",
    "ja": "本来、オーガンジーは綿製ですが、絹製のもの(シルクオーガンジー)も多く見られます。最近では、シルクの素材感を出したレーヨンや、ポリエステル、ナイロンなどの上品で光沢のある柔らかな素材が主流になっています。\n女性用の、フォーマルな場面でのドレスやブラウス、スカーフなどに使われ、シースルースタイルの素材としては欠かせないものです。\nまた、下着、例えばペチコートにもよく使われる素材です。",
-   "en": ""
+   "en": "Organza was originally cotton, but silk versions (silk organza) are also common. Recently, elegant, soft, shiny materials like rayon with a silky feel, polyester, and nylon have become mainstream.\nIt's used for women's formal dresses, blouses, scarves, and so on, and is essential for see-through styles.\nIt's also often used for underwear, such as petticoats."
   },
   {
    "id": "qid20267/tex1/0",
    "ja": "特に絹製のものは、シルクオーガンジーといいます。",
-   "en": ""
+   "en": "Silk versions are called silk organza."
   },
   {
    "id": "qid20267/tqs1/0",
    "ja": "パーティー衣装などに用いる、透明感のある生地は？",
-   "en": ""
+   "en": "What's the sheer fabric used for party clothes called?"
   },
   {
    "id": "qid20269/data/2",
@@ -1638,7 +1638,7 @@
   {
    "id": "qid20269/tqst/0",
    "ja": "足の爪に施す化粧を何というか。",
-   "en": ""
+   "en": "What's cosmetic care for toenails called?"
   },
   {
    "id": "qid20269/tans/0",
@@ -1653,17 +1653,17 @@
   {
    "id": "qid20269/texp/0",
    "ja": "ペディキュアは、ラテン語で足を表す「ペデス」と、英語で手入れを表す「キュア」からきていることばで、まさに足の手入れという意味になります。\n手の爪に施すマニキュアの語源も同様です。\nペディキュアをうまく塗るために、足の指を広げるトゥーセパレーターがよく使われますが、これにはハイヒールなどで不自然に締め付けられたつま先を休ませる効果もあります。",
-   "en": ""
+   "en": "Pedicure comes from the Latin \"pedes,\" meaning feet, and \"cure,\" meaning care, so it literally means foot care.\nManicure, done on fingernails, has a similar origin.\nToe separators are often used to spread the toes and paint pedicures neatly, and they also help rest toes squeezed unnaturally by high heels."
   },
   {
    "id": "qid20269/tex1/0",
    "ja": "ラテン語で足を表す「ペデス」と、英語で手入れを表す「キュア」からきていることばです。",
-   "en": ""
+   "en": "It comes from the Latin \"pedes\" (feet) and \"cure\" (care)."
   },
   {
    "id": "qid20269/tqs1/0",
    "ja": "足の爪に施す化粧は？",
-   "en": ""
+   "en": "What's cosmetic care for toenails called?"
   },
   {
    "id": "qid20270/data/2",
@@ -1673,42 +1673,42 @@
   {
    "id": "qid20270/tqst/0",
    "ja": "ストッキングやタイツなどの商品に表示されている「デニール」とは、何の単位か。",
-   "en": ""
+   "en": "What does the \"denier\" shown on stockings and tights measure?"
   },
   {
    "id": "qid20270/tans/0",
    "ja": "繊維の太さ",
-   "en": ""
+   "en": "Fiber thickness"
   },
   {
    "id": "qid20270/tans/1",
    "ja": "生地の厚さ",
-   "en": ""
+   "en": "Fabric thickness"
   },
   {
    "id": "qid20270/tans/2",
    "ja": "色の濃さ",
-   "en": ""
+   "en": "Color depth"
   },
   {
    "id": "qid20270/tans/3",
    "ja": "生地の伸びやすさ",
-   "en": ""
+   "en": "Stretchiness"
   },
   {
    "id": "qid20270/texp/0",
    "ja": "繊維の太さは、断面の直径や外周りなどの長さで表せそうですが、あまりに細くて柔らかいので計測が困難です。そこでデニールという単位が生まれました。\n１デニールは、長さ9000ｍの糸が重さ１ｇのときの太さと定義されますが、実際に9000ｍの長さの糸を用いるのは大変なので、通常は450ｍで重さ0.05ｇとされています。\n長さが同じで重さが２倍なら２デニールとなり、数字が大きくなるほど太くなります。",
-   "en": ""
+   "en": "You might think fiber thickness could be shown by the diameter or circumference of its cross section, but fibers are so thin and soft that they're hard to measure. So the unit denier was created.\n1 denier is defined as the thickness of a thread 9,000m long that weighs 1g, but since using a 9,000m thread is impractical, it's usually measured as 0.05g for 450m.\nIf the length is the same but it's twice as heavy, it's 2 denier, so the bigger the number, the thicker the fiber."
   },
   {
    "id": "qid20270/tex1/0",
    "ja": "「デニール」は重さを指標に繊維の太さを表す単位で、数が大きくなるほど太い繊維を表します。",
-   "en": ""
+   "en": "Denier measures fiber thickness by weight; the bigger the number, the thicker the fiber."
   },
   {
    "id": "qid20270/tqs1/0",
    "ja": "「デニール」とは何の単位？",
-   "en": ""
+   "en": "What does \"denier\" measure?"
   },
   {
    "id": "qid20273/data/2",
@@ -1718,42 +1718,42 @@
   {
    "id": "qid20273/tqst/0",
    "ja": "アルコール飲料を飲んだ際に体内に発生する、悪酔いや二日酔いの原因ともなる物質を何というか。",
-   "en": ""
+   "en": "What's the substance produced in the body when you drink alcohol, which also causes feeling sick and hangovers?"
   },
   {
    "id": "qid20273/tans/0",
    "ja": "アセトアルデヒド",
-   "en": ""
+   "en": "Acetaldehyde"
   },
   {
    "id": "qid20273/tans/1",
    "ja": "イソフラボン",
-   "en": ""
+   "en": "Isoflavone"
   },
   {
    "id": "qid20273/tans/2",
    "ja": "カプサイシン",
-   "en": ""
+   "en": "Capsaicin"
   },
   {
    "id": "qid20273/tans/3",
    "ja": "ポリフェノール",
-   "en": ""
+   "en": "Polyphenol"
   },
   {
    "id": "qid20273/texp/0",
    "ja": "体内でアルコールが分解される過程で、毒性のあるアセトアルデヒドという物質が発生します。そこで、さらにアセトアルデヒドを分解する必要があるのですが、このときに働く酵素の活性の強さは遺伝子によって決まっています。\n活性の弱い人は、毒性のあるアセトアルデヒドの分解が遅いため、すぐに気分が悪くなる、つまり酒に弱い、ということになります。\nまたこの酵素が不活性である人もいて、その場合はアセトアルデヒドが分解されないため、酒が飲めないということになります。\n酒は飲めない人も慣れれば飲めるようになるというものではありませんし、命にかかわることもあるので飲めない人に無理に勧めてはいけません。",
-   "en": ""
+   "en": "As the body breaks down alcohol, a toxic substance called acetaldehyde is produced. It then has to be broken down further, and how active the enzyme that does this is depends on your genes.\nPeople with a weakly active enzyme break down toxic acetaldehyde slowly, so they feel sick quickly; in other words, they can't hold their drink.\nSome people's enzyme is inactive, and since they can't break down acetaldehyde at all, they can't drink.\nPeople who can't drink won't learn to by getting used to it, and it can be life-threatening, so never pressure them to drink."
   },
   {
    "id": "qid20273/tex1/0",
    "ja": "体内でアルコールが分解される過程で、毒性のあるアセトアルデヒドが発生します。",
-   "en": ""
+   "en": "As the body breaks down alcohol, toxic acetaldehyde is produced."
   },
   {
    "id": "qid20273/tqs1/0",
    "ja": "アルコール飲料を飲むことで、体内に発生する物質は？",
-   "en": ""
+   "en": "What substance does drinking alcohol produce in the body?"
   },
   {
    "id": "qid20275/data/2",
@@ -1763,7 +1763,7 @@
   {
    "id": "qid20275/tqst/0",
    "ja": "ロックバンド「ビートルズ」が結成された都市はどこか。",
-   "en": ""
+   "en": "In which city was the rock band The Beatles formed?"
   },
   {
    "id": "qid20275/tans/0",
@@ -1773,37 +1773,37 @@
   {
    "id": "qid20275/tans/1",
    "ja": "53.251383,-3.140784,リバプール",
-   "en": ""
+   "en": "53.251383,-3.140784,Liverpool"
   },
   {
    "id": "qid20275/tans/2",
    "ja": "51.348967,-0.286127,ロンドン",
-   "en": ""
+   "en": "51.348967,-0.286127,London"
   },
   {
    "id": "qid20275/tans/3",
    "ja": "54.426929,-6.06966,ベルファスト",
-   "en": ""
+   "en": "54.426929,-6.06966,Belfast"
   },
   {
    "id": "qid20275/tans/4",
    "ja": "55.797611,-3.364288,エジンバラ",
-   "en": ""
+   "en": "55.797611,-3.364288,Edinburgh"
   },
   {
    "id": "qid20275/texp/0",
    "ja": "リバプールは、ロンドンから鉄道で２時間半ほどのところにある、イングランド北西部にある港町です。\nビートルズはこの町出身の４人の若者によって結成されました。当初はアマチュアバンドとして活動を開始し、やがて、ポール、ジョン、ジョージ、リンゴのメンバーで、1962年に『ラブ・ミー・ドゥ』でデビューをはたしました。その後、イギリスをはじめ全世界で人気を集めることとなります。『ヘルプ』『イエスタデイ』などの代表曲を含む200以上の楽曲を発表した後、1970年に解散、その後は各メンバーそれぞれ独自に活動を展開しました。\n1966年６月の来日時には厳重な警備態勢が敷かれ、公演会場の日本武道館の周りだけでなく会場内にも多数の警官が配されるなど大変な騒ぎになりました。\nビートルズ(The Beatles)というバンド名は、ビート(beat)とカブトムシ(beetle)を組み合わせてつくった語です。",
-   "en": ""
+   "en": "Liverpool is a port city in northwest England, about two and a half hours from London by train.\nThe Beatles were formed by four young men from this city. They started as an amateur band, and with Paul, John, George, and Ringo, debuted in 1962 with \"Love Me Do.\" They went on to win fans in Britain and around the world. After releasing over 200 songs, including classics like \"Help!\" and \"Yesterday,\" they split in 1970, and each member went his own way.\nWhen they came to Japan in June 1966, security was so tight that many police officers were posted not only around the Nippon Budokan venue but inside it too, causing a huge stir.\nThe band name The Beatles combines \"beat\" and \"beetle.\""
   },
   {
    "id": "qid20275/tex1/0",
    "ja": "ビートルズはこの町出身の４人のメンバーによって結成されました。",
-   "en": ""
+   "en": "The Beatles were formed by four members from this city."
   },
   {
    "id": "qid20275/tqs1/0",
    "ja": "「ビートルズ」が結成された都市は？",
-   "en": ""
+   "en": "Where were The Beatles formed?"
   },
   {
    "id": "qid20276/data/2",
@@ -1813,42 +1813,42 @@
   {
    "id": "qid20276/tqst/0",
    "ja": "次にあげるビートルズのメンバーの中で、ドラムスを担当していたのはだれか。",
-   "en": ""
+   "en": "Which of these Beatles played drums?"
   },
   {
    "id": "qid20276/tans/0",
    "ja": "リンゴ=スター",
-   "en": ""
+   "en": "Ringo Starr"
   },
   {
    "id": "qid20276/tans/1",
    "ja": "ジョン=レノン",
-   "en": ""
+   "en": "John Lennon"
   },
   {
    "id": "qid20276/tans/2",
    "ja": "ジョージ=ハリスン",
-   "en": ""
+   "en": "George Harrison"
   },
   {
    "id": "qid20276/tans/3",
    "ja": "ポール=マッカートニー",
-   "en": ""
+   "en": "Paul McCartney"
   },
   {
    "id": "qid20276/texp/0",
    "ja": "ビートルズは、ジョン=レノン(リズムギター)、ジョージ=ハリスン(リードギター)、ポール=マッカートニー(ベース)、リンゴ=スター(ドラムス)、というパートが基本です。\n作詞作曲はジョンとポールが主に担当していましたが、後にジョージも参加するようになりました。結成当初は、リードボーカルを担当するジョンやポールが中心のライブバンドとしての性格が強かったのですが、やがてそれぞれ独自の個性を発揮するようになっていき、解散後の各メンバーのソロ活動へとつながっていきました。",
-   "en": ""
+   "en": "The Beatles' basic lineup was John Lennon (rhythm guitar), George Harrison (lead guitar), Paul McCartney (bass), and Ringo Starr (drums).\nJohn and Paul mainly wrote the songs, and George later joined in. At first they were very much a live band centered on lead vocalists John and Paul, but each gradually showed his own personality, leading to their solo careers after the split."
   },
   {
    "id": "qid20276/tex1/0",
    "ja": "基本的に、ジョンがリズムギター、ジョージがリードギター、ポールはベースで、リンゴはドラムス担当です。",
-   "en": ""
+   "en": "Basically, John played rhythm guitar, George lead guitar, Paul bass, and Ringo drums."
   },
   {
    "id": "qid20276/tqs1/0",
    "ja": "ビートルズのドラムスは？",
-   "en": ""
+   "en": "Who played drums in The Beatles?"
   },
   {
    "id": "qid20277/data/2",
@@ -1858,42 +1858,42 @@
   {
    "id": "qid20277/tqst/0",
    "ja": "ゴルフで、一緒にプレイしている人のティーショット(最初の１打)が、フェアウェイのよい位置をキープした場合、かける声として適切なものはどれか。",
-   "en": ""
+   "en": "In golf, if someone you're playing with hits a tee shot (first stroke) that lands well on the fairway, what's the right thing to call out?"
   },
   {
    "id": "qid20277/tans/0",
    "ja": "ナイスショット！",
-   "en": ""
+   "en": "Nice shot!"
   },
   {
    "id": "qid20277/tans/1",
    "ja": "ナイスリカバー！",
-   "en": ""
+   "en": "Nice recovery!"
   },
   {
    "id": "qid20277/tans/2",
    "ja": "ナイスバーディー！",
-   "en": ""
+   "en": "Nice birdie!"
   },
   {
    "id": "qid20277/tans/3",
    "ja": "ファー！",
-   "en": ""
+   "en": "Fore!"
   },
   {
    "id": "qid20277/texp/0",
    "ja": "ゴルフではそのホールを何打で終えるかが重要ですから、飛距離にかかわらず、次のショットを打ちやすい場所に球が飛んだときなども、ナイスショットと声をかけましょう。\nそのほかに、グリーンに球がのったときのナイスオン、ナイスアプローチ、ナイスタッチ、よいスコアが出たときのナイスパー、ナイスバーディー、といったものがあります。\nプレイの調子がよいときは積極的に声をかけ、雰囲気を盛り上げていくのがよいでしょう。",
-   "en": ""
+   "en": "In golf, what matters is how many strokes you take to finish the hole, so call out \"Nice shot!\" whenever the ball lands somewhere easy to play the next shot from, however far it went.\nOthers include \"Nice on!\" when the ball lands on the green, \"Nice approach!\", \"Nice touch!\", and \"Nice par!\" or \"Nice birdie!\" for a good score.\nWhen play is going well, call out freely and liven up the mood."
   },
   {
    "id": "qid20277/tex1/0",
    "ja": "プレイの調子がよいときは積極的に声をかけ、雰囲気を盛り上げていくのがよいでしょう。",
-   "en": ""
+   "en": "When play is going well, call out freely and liven up the mood."
   },
   {
    "id": "qid20277/tqs1/0",
    "ja": "ティーショットで、よい位置をキープしたときのかけ声として、適しているのは？",
-   "en": ""
+   "en": "What should you call out after a good tee shot?"
   },
   {
    "id": "qid20279/data/2",
@@ -2028,42 +2028,42 @@
   {
    "id": "qid20313/tqst/0",
    "ja": "次の中で「岩盤浴」の施設はどれか。",
-   "en": ""
+   "en": "Which of these is a \"ganbanyoku\" (hot stone bath)?"
   },
   {
    "id": "qid20313/tans/0",
    "ja": "(岩盤浴)",
-   "en": ""
+   "en": "(Hot stone bath)"
   },
   {
    "id": "qid20313/tans/1",
    "ja": "(露天風呂)",
-   "en": ""
+   "en": "(Open-air bath)"
   },
   {
    "id": "qid20313/tans/2",
    "ja": "(サウナ)",
-   "en": ""
+   "en": "(Sauna)"
   },
   {
    "id": "qid20313/tans/3",
    "ja": "(足湯)",
-   "en": ""
+   "en": "(Foot bath)"
   },
   {
    "id": "qid20313/texp/0",
    "ja": "岩盤浴は、40～50℃程度に温められた天然石などの上で横になるサウナ形式の風呂の一種です。発汗が促され、新陳代謝が活発になります。\n天然の岩盤浴では秋田県の玉川温泉がよく知られています。",
-   "en": ""
+   "en": "Ganbanyoku is a kind of sauna-style bath where you lie on natural stones warmed to about 40-50°C. It makes you sweat and boosts your metabolism.\nTamagawa Onsen in Akita Prefecture is well known for natural hot stone baths."
   },
   {
    "id": "qid20313/tex1/0",
    "ja": "岩盤浴は、温められた天然石などの上で横になるサウナ形式の風呂の一種です。",
-   "en": ""
+   "en": "Ganbanyoku is a sauna-style bath where you lie on warmed natural stones."
   },
   {
    "id": "qid20313/tqs1/0",
    "ja": "「岩盤浴」の施設は？",
-   "en": ""
+   "en": "Which is a \"ganbanyoku\"?"
   },
   {
    "id": "qid20318/data/2",
@@ -2108,37 +2108,37 @@
   {
    "id": "qid20321/tqst/0",
    "ja": "次のうち、英語の手紙で「キス」を意味するアルファベットはどれか。",
-   "en": ""
+   "en": "Which letter means \"kiss\" in English letters?"
   },
   {
    "id": "qid20321/tans/0",
    "ja": "Ｘ",
-   "en": ""
+   "en": "X"
   },
   {
    "id": "qid20321/tans/1",
    "ja": "Ａ",
-   "en": ""
+   "en": "A"
   },
   {
    "id": "qid20321/tans/2",
    "ja": "Ｋ",
-   "en": ""
+   "en": "K"
   },
   {
    "id": "qid20321/texp/0",
    "ja": "英語の手紙の最後に書かれているＸは、キスを意味します。\n親愛の情を表すために、個人的な手紙の署名の横に「xxx」と書いたりします。",
-   "en": ""
+   "en": "An X written at the end of a letter in English means a kiss.\nTo show affection, people write \"xxx\" next to their signature on personal letters."
   },
   {
    "id": "qid20321/tex1/0",
    "ja": "英語の手紙などでは、キスを表すときに「Ｘ」が用いられます。",
-   "en": ""
+   "en": "In English letters and the like, \"X\" is used to mean a kiss."
   },
   {
    "id": "qid20321/tqs1/0",
    "ja": "「キス」を意味するアルファベットは？",
-   "en": ""
+   "en": "Which letter means \"kiss\"?"
   },
   {
    "id": "qid20323/data/2",
@@ -2193,42 +2193,42 @@
   {
    "id": "qid20324/tqst/0",
    "ja": "次のカメのうち、「スッポン」はどれか。",
-   "en": ""
+   "en": "Which of these turtles is a softshell turtle?"
   },
   {
    "id": "qid20324/tans/0",
    "ja": "(スッポン)",
-   "en": ""
+   "en": "(Softshell turtle)"
   },
   {
    "id": "qid20324/tans/1",
    "ja": "(リクガメ)",
-   "en": ""
+   "en": "(Tortoise)"
   },
   {
    "id": "qid20324/tans/2",
    "ja": "(ゾウガメ)",
-   "en": ""
+   "en": "(Giant tortoise)"
   },
   {
    "id": "qid20324/tans/3",
    "ja": "(ウミガメ)",
-   "en": ""
+   "en": "(Sea turtle)"
   },
   {
    "id": "qid20324/texp/0",
    "ja": "スッポンは外見的には、鼻先が細長く突き出ている、甲羅の部分に亀甲模様がない、基本的に水生なので水かきが発達している、といった特徴があります。\nリクガメはその名の通り陸生のカメで、歩行に便利なように足が発達しています。ゾウガメはそのリクガメの一種で、リクガメの中で最も大きく、甲羅のてっぺんまでの高さが１ｍを超すものもいます。\nウミガメは泳ぎやすいように水かきが発達しています。砂浜に上陸して産卵をするのはこのウミガメです。",
-   "en": ""
+   "en": "Softshell turtles have a long, pointed snout, no hexagonal pattern on the shell, and well-developed webbed feet since they basically live in water.\nTortoises, as the name suggests, live on land, with legs developed for walking. Giant tortoises are a kind of tortoise and the largest of them; some measure over 1m to the top of the shell.\nSea turtles have well-developed flippers for swimming. They're the ones that come ashore on beaches to lay eggs."
   },
   {
    "id": "qid20324/tex1/0",
    "ja": "スッポンは鼻先が細長く突き出ていることが特徴の一つです。",
-   "en": ""
+   "en": "One feature of softshell turtles is their long, pointed snout."
   },
   {
    "id": "qid20324/tqs1/0",
    "ja": "スッポンはどれ？",
-   "en": ""
+   "en": "Which is the softshell turtle?"
   },
   {
    "id": "qid20325/data/2",
@@ -2238,42 +2238,42 @@
   {
    "id": "qid20325/tqst/0",
    "ja": "次の中で、まつ毛をカールさせる化粧道具はどれか。",
-   "en": ""
+   "en": "Which of these makeup tools curls eyelashes?"
   },
   {
    "id": "qid20325/tans/0",
    "ja": "(ビューラー)",
-   "en": ""
+   "en": "(Eyelash curler)"
   },
   {
    "id": "qid20325/tans/1",
    "ja": "(カーラー)",
-   "en": ""
+   "en": "(Hair curler)"
   },
   {
    "id": "qid20325/tans/2",
    "ja": "(はさみ)",
-   "en": ""
+   "en": "(Scissors)"
   },
   {
    "id": "qid20325/tans/3",
    "ja": "(綿棒)",
-   "en": ""
+   "en": "(Cotton swab)"
   },
   {
    "id": "qid20325/texp/0",
    "ja": "ビューラーは、まつ毛をカールさせるためのメイク道具の一つです。\nまつ毛をはさんだままゆっくりと根元から毛先へとずらしながら、上のほうへ持っていき、まつ毛を上向きにします。\n目を大きく見せたり、自分の理想に近い目の形に見せたりすることができます。",
-   "en": ""
+   "en": "An eyelash curler is a makeup tool for curling eyelashes.\nClamp your lashes and slowly move it from the roots to the tips, lifting upward to turn the lashes up.\nIt can make your eyes look bigger or closer to the shape you want."
   },
   {
    "id": "qid20325/tex1/0",
    "ja": "まつ毛をカールさせるこの道具はビューラーといいます。",
-   "en": ""
+   "en": "This tool that curls eyelashes is called an eyelash curler."
   },
   {
    "id": "qid20325/tqs1/0",
    "ja": "まつ毛をカールさせる化粧道具は？",
-   "en": ""
+   "en": "Which makeup tool curls eyelashes?"
   },
   {
    "id": "qid20327/data/2",
@@ -2283,42 +2283,42 @@
   {
    "id": "qid20327/tqst/0",
    "ja": "まゆ毛を濃く見せたいときに使われるものは、次のうちどれか。",
-   "en": ""
+   "en": "Which of these is used to make your eyebrows look thicker?"
   },
   {
    "id": "qid20327/tans/0",
    "ja": "(アイブロウ)",
-   "en": ""
+   "en": "(Eyebrow pencil)"
   },
   {
    "id": "qid20327/tans/1",
    "ja": "(ビューラー)",
-   "en": ""
+   "en": "(Eyelash curler)"
   },
   {
    "id": "qid20327/tans/2",
    "ja": "(マニキュア)",
-   "en": ""
+   "en": "(Nail polish)"
   },
   {
    "id": "qid20327/tans/3",
    "ja": "(毛抜き)",
-   "en": ""
+   "en": "(Tweezers)"
   },
   {
    "id": "qid20327/texp/0",
    "ja": "アイブロウは、まゆ毛をかいたり、かき足したりするための化粧品です。\nパウダータイプとペンシルタイプのアイブロウがあり、表現したいまゆ毛のイメージによって使い分けたり、両方使ったりして理想の眉毛をかいていきます。",
-   "en": ""
+   "en": "Eyebrow pencils and powders are cosmetics for drawing or filling in eyebrows.\nThere are powder and pencil types; use one or both depending on the look you want to draw your ideal brows."
   },
   {
    "id": "qid20327/tex1/0",
    "ja": "アイブロウは、まゆ毛をかいたり、かき足したりするための化粧品です。",
-   "en": ""
+   "en": "Eyebrow cosmetics are for drawing or filling in eyebrows."
   },
   {
    "id": "qid20327/tqs1/0",
    "ja": "まゆ毛を濃く見せたいときに使うのはどれ？",
-   "en": ""
+   "en": "What's used to make eyebrows look thicker?"
   },
   {
    "id": "qid20328/data/2",
@@ -2328,7 +2328,7 @@
   {
    "id": "qid20328/tqst/0",
    "ja": "この化粧品を何というか。",
-   "en": ""
+   "en": "What's this cosmetic called?"
   },
   {
    "id": "qid20328/tans/0",
@@ -2343,17 +2343,17 @@
   {
    "id": "qid20328/texp/0",
    "ja": "マスカラは、まつ毛を濃く長く見せるために塗り、目の印象を強める効果のある化粧品の一つです。\nマスカラをつける前に、ビューラーを使って、まつ毛をカールさせると、きれいに仕上がります。\nアイメイクが、メイクの重要なポイントとなっている現在、マスカラにも、カールを持続させるカールタイプ、より長く見せるためのロングラッシュタイプ、量を多めに見せるためのボリュームタイプ、水や汗に強いウォータープルーフタイプなど多様な機能が求められています。",
-   "en": ""
+   "en": "Mascara is a cosmetic applied to make eyelashes look thicker and longer, giving the eyes more impact.\nCurling your lashes with an eyelash curler before applying mascara gives a neat finish.\nNow that eye makeup is a key part of makeup, mascara has many functions: curl types that hold the curl, long-lash types to make lashes look longer, volume types to make them look fuller, waterproof types that resist water and sweat, and more."
   },
   {
    "id": "qid20328/tex1/0",
    "ja": "マスカラは、まつ毛を濃く長くみせるために塗り、目の印象を強める効果のある化粧品です。",
-   "en": ""
+   "en": "Mascara is applied to make eyelashes look thicker and longer, giving the eyes more impact."
   },
   {
    "id": "qid20328/tqs1/0",
    "ja": "この化粧品を何という？",
-   "en": ""
+   "en": "What's this cosmetic called?"
   },
   {
    "id": "qid20329/data/2",
@@ -2363,7 +2363,7 @@
   {
    "id": "qid20329/tqst/0",
    "ja": "写真のように、まぶたを中心とした目の周辺に施す化粧を、特に何というか。",
-   "en": ""
+   "en": "What's makeup applied around the eyes, mainly on the eyelids, as in the photo, called?"
   },
   {
    "id": "qid20329/tans/0",
@@ -2378,17 +2378,17 @@
   {
    "id": "qid20329/texp/0",
    "ja": "アイシャドーとは、目元に陰影をつけて立体的に見せるために、まぶたに塗る化粧品です。\nパウダー状やリキッド状のものがあり、ウレタン製のチップやブラシを使って塗ります。",
-   "en": ""
+   "en": "Eye shadow is a cosmetic applied to the eyelids to add shading and make the eyes look more three-dimensional.\nIt comes in powder and liquid forms, applied with a sponge tip or brush."
   },
   {
    "id": "qid20329/tex1/0",
    "ja": "アイシャドーは、目元を立体的に見せるための化粧品です。",
-   "en": ""
+   "en": "Eye shadow is a cosmetic to make the eyes look more three-dimensional."
   },
   {
    "id": "qid20329/tqs1/0",
    "ja": "まぶたを中心とした目の周辺にする化粧は？",
-   "en": ""
+   "en": "What's makeup around the eyes, mainly on the eyelids, called?"
   },
   {
    "id": "qid20330/data/2",
@@ -2398,12 +2398,12 @@
   {
    "id": "qid20330/tqst/0",
    "ja": "フランス語の「ルージュ」。日本では口紅のことをさすが、フランス語では、本来、何を意味することばか。",
-   "en": ""
+   "en": "In Japan, the French word \"rouge\" means lipstick. What did it originally mean in French?"
   },
   {
    "id": "qid20330/tans/0",
    "ja": "赤",
-   "en": ""
+   "en": "Red"
   },
   {
    "id": "qid20330/tans/1",
@@ -2413,7 +2413,7 @@
   {
    "id": "qid20330/tans/2",
    "ja": "化粧",
-   "en": ""
+   "en": "Makeup"
   },
   {
    "id": "qid20330/tans/3",
@@ -2423,17 +2423,17 @@
   {
    "id": "qid20330/texp/0",
    "ja": "最近は、唇を強調する赤い口紅よりも、自然な感じのピンク系やベージュ系などが主流となっていますが、ルージュ(rouge)は、もともとフランス語の「赤」ということばからきています。\nちなみに、フランス語で唇は「レーヴル(l&egreve;vre)」、化粧は「マッキアージュ(maquillage)」、女性は「ファム(femme)」といいます。",
-   "en": ""
+   "en": "Natural pinks and beiges are more popular now than red lipstick that emphasizes the lips, but \"rouge\" comes from the French word for \"red.\"\nIn French, lips are \"levres,\" makeup is \"maquillage,\" and woman is \"femme.\""
   },
   {
    "id": "qid20330/tex1/0",
    "ja": "ルージュ(rouge)は、フランス語の「赤」ということばからきています。",
-   "en": ""
+   "en": "\"Rouge\" comes from the French word for \"red.\""
   },
   {
    "id": "qid20330/tqs1/0",
    "ja": "フランス語の「ルージュ」は、本来どんな意味か？",
-   "en": ""
+   "en": "What did \"rouge\" originally mean in French?"
   },
   {
    "id": "qid20331/data/2",
@@ -2443,42 +2443,42 @@
   {
    "id": "qid20331/tqst/0",
    "ja": "日本において「指輪のサイズ」を表す単位は、次のうちのどれか。",
-   "en": ""
+   "en": "In Japan, which unit is used for ring sizes?"
   },
   {
    "id": "qid20331/tans/0",
    "ja": "号",
-   "en": ""
+   "en": "Go"
   },
   {
    "id": "qid20331/tans/1",
    "ja": "番手",
-   "en": ""
+   "en": "Bante"
   },
   {
    "id": "qid20331/tans/2",
    "ja": "貫",
-   "en": ""
+   "en": "Kan"
   },
   {
    "id": "qid20331/tans/3",
    "ja": "斗",
-   "en": ""
+   "en": "To"
   },
   {
    "id": "qid20331/texp/0",
    "ja": "日本では、指輪のサイズを「号」で表します。\nサイズは、内径13mm、指回り40.8mmを１号として、内径が１mm大きくなると３サイズ大きくなるという規格になっています。つまり、10号は、内径が16mm、指回りは50.3mmになります。\nなお、この表示方法は、日本独自のもので、各国には特有の表示方法があります。サイズはあくまで目安とし、購入するときには実際に指輪をはめてみたほうがよいでしょう。",
-   "en": ""
+   "en": "In Japan, ring sizes are given in \"go.\"\nSize 1 is an inner diameter of 13mm and a finger circumference of 40.8mm, and each 1mm increase in inner diameter goes up 3 sizes. So size 10 has an inner diameter of 16mm and a circumference of 50.3mm.\nThis system is unique to Japan; each country has its own. Sizes are only a guide, so it's best to try a ring on when buying."
   },
   {
    "id": "qid20331/tex1/0",
    "ja": "日本では、指輪のサイズを「号」で表します。",
-   "en": ""
+   "en": "In Japan, ring sizes are given in \"go.\""
   },
   {
    "id": "qid20331/tqs1/0",
    "ja": "指輪のサイズを表す単位は？",
-   "en": ""
+   "en": "What unit is used for ring sizes in Japan?"
   },
   {
    "id": "qid20332/data/2",
@@ -2488,42 +2488,42 @@
   {
    "id": "qid20332/tqst/0",
    "ja": "貴金属店などにおかれている、この道具は何に使うものか。",
-   "en": ""
+   "en": "What's this tool, found in jewelry shops and the like, used for?"
   },
   {
    "id": "qid20332/tans/0",
    "ja": "指輪のサイズを測る",
-   "en": ""
+   "en": "Measuring ring size"
   },
   {
    "id": "qid20332/tans/1",
    "ja": "水に沈め指輪の材質を調べる",
-   "en": ""
+   "en": "Testing a ring's metal in water"
   },
   {
    "id": "qid20332/tans/2",
    "ja": "金の純度を測定する",
-   "en": ""
+   "en": "Measuring gold purity"
   },
   {
    "id": "qid20332/tans/3",
    "ja": "宝石に傷がないか確認する",
-   "en": ""
+   "en": "Checking gems for flaws"
   },
   {
    "id": "qid20332/texp/0",
    "ja": "リングサイズ棒は、持っている指輪のサイズがわからないときに使用する道具です。\n指輪を細い端からさし、止まった部分のラインで指輪のサイズを調べます。指輪のデザインによって、幅が広かったり、太くなったり細くなったりしている場合は、一番幅が広い部分で測ります。\n指の太さを測るための、各サイズのリングが一連になっている道具をリングサイズメジャーといいます。実際にはめてみて自分のサイズを探し出すことができます。\nまた、道具がなくても、細く切った紙を指に巻きつけ一周したところで印をつけ、あとで定規で測ることでサイズを知ることもできます。",
-   "en": ""
+   "en": "A ring mandrel is a tool used when you don't know the size of a ring you have.\nSlide the ring on from the thin end and read the size from the line where it stops. If the ring's band is wide or varies in thickness, measure at the widest part.\nA set of rings in each size for measuring finger thickness is called a ring sizer. You can find your size by actually trying them on.\nWithout tools, you can also wrap a thin strip of paper around your finger, mark where it meets, and measure it with a ruler later."
   },
   {
    "id": "qid20332/tex1/0",
    "ja": "この道具はリングサイズ棒といい、指輪のサイズを測るときに用います。",
-   "en": ""
+   "en": "This tool is a ring mandrel, used to measure ring sizes."
   },
   {
    "id": "qid20332/tqs1/0",
    "ja": "この道具は何に使う？",
-   "en": ""
+   "en": "What's this tool used for?"
   },
   {
    "id": "qid20333/data/2",
@@ -2533,7 +2533,7 @@
   {
    "id": "qid20333/tqst/0",
    "ja": "このように、頭の中央の前から後ろにかけて一直線に髪の毛を残し、左右両脇を剃る髪形を何というか。",
-   "en": ""
+   "en": "What's this hairstyle, with a single strip of hair from front to back down the middle of the head and both sides shaved, called?"
   },
   {
    "id": "qid20333/tans/0",
@@ -2553,17 +2553,17 @@
   {
    "id": "qid20333/texp/0",
    "ja": "モヒカン刈りは、頭の左右を丸刈りにして、中央部分の髪だけを残すニワトリのトサカのように見えるヘアースタイルです。1970年代のパンク・ファッションの一つとして流行しましたが、もともとは、アメリカのハドソン川上流にいたネイティブアメリカンのモヒカン族のヘアースタイルを真似したことからそう呼ばれるようになりました。",
-   "en": ""
+   "en": "The mohawk is a hairstyle with both sides of the head shaved, leaving only the hair in the middle, like a rooster's comb. It was popular as part of 1970s punk fashion, but it got its name from imitating the hairstyle of the Mohawk people, Native Americans of the upper Hudson River in America."
   },
   {
    "id": "qid20333/tex1/0",
    "ja": "1970年代のパンク・ファッションの一つとして流行しました。",
-   "en": ""
+   "en": "It was popular as part of 1970s punk fashion."
   },
   {
    "id": "qid20333/tqs1/0",
    "ja": "頭の中央にのみ髪の毛を残す髪形は？",
-   "en": ""
+   "en": "What's the hairstyle with hair only down the middle called?"
   },
   {
    "id": "qid20334/data/2",
@@ -2573,7 +2573,7 @@
   {
    "id": "qid20334/tqst/0",
    "ja": "ゴルフをグループでプレイするとき、第２打以降を打つ順番は、ゴルフ歴が長い順に打つと決められている。",
-   "en": ""
+   "en": "When playing golf in a group, the order for the 2nd shot onward is set by who has played golf the longest."
   },
   {
    "id": "qid20334/tans/0",
@@ -2583,17 +2583,17 @@
   {
    "id": "qid20334/texp/0",
    "ja": "ゴルフでコースに出るときは、４人程度のグループで回るのが一般的です。\nその際の打順ですが、最初のホールの第１打は、大会などあらかじめ決められている場合以外は、その場でくじ引きなどで決めます。第２打以降はボールがカップから遠い順に打ちます。\n次のホールの第１打を打つ順番は、前のホールで打数が少なかった人からになります。打数が同じときは、前のホールの打順に従います。\nあるホールで最初に第１打を打つ人、つまり前のホールで最も打数が少なかった人をオナー(「名誉」の意)と呼びます。",
-   "en": ""
+   "en": "When going out on a golf course, it's common to play in groups of about four.\nFor the order of play, the first shot on the first hole is decided on the spot by drawing lots or similar, unless it's set in advance, as at a tournament. From the 2nd shot on, the player whose ball is farthest from the hole plays first.\nOn the next hole, the first shots are taken starting with whoever took the fewest strokes on the previous hole. If tied, the order from the previous hole stands.\nThe player who tees off first on a hole, the one with the fewest strokes on the previous hole, is said to have the \"honor.\""
   },
   {
    "id": "qid20334/tex1/0",
    "ja": "第２打以降はボールがカップから遠い順に打ちます。",
-   "en": ""
+   "en": "From the 2nd shot on, the player farthest from the hole plays first."
   },
   {
    "id": "qid20334/tqs1/0",
    "ja": "ゴルフをグループでプレイするとき、第２打以降を打つ順番は、ゴルフ歴が長い順に打つと決められている。",
-   "en": ""
+   "en": "When playing golf in a group, the order for the 2nd shot onward is set by who has played golf the longest."
   },
   {
    "id": "qid20335/data/2",
@@ -2603,7 +2603,7 @@
   {
    "id": "qid20335/tqst/0",
    "ja": "プロトーナメントなどの大会を除くと、ゴルフでは、審判員が一人もいない。",
-   "en": ""
+   "en": "Apart from events like pro tournaments, golf has no referees at all."
   },
   {
    "id": "qid20335/tans/0",
@@ -2613,17 +2613,17 @@
   {
    "id": "qid20335/texp/0",
    "ja": "ゴルフに審判員はいません。プレイヤーの一人一人がルールを重んじて、一緒に回っている人への誠実さとマナーを守ることが基本精神になっています。ゴルフが「紳士のスポーツ」といわれる理由の一つです。\nただし、競技として行われる場合は、競技を管理し、ルールに関して問題が起きた場合に裁定する競技委員が置かれます。",
-   "en": ""
+   "en": "Golf has no referees. The basic spirit is for each player to respect the rules and keep to honesty and good manners toward the others they're playing with. It's one reason golf is called \"the gentleman's sport.\"\nWhen played as a competition, though, there are rules officials who run it and rule on any problems with the rules."
   },
   {
    "id": "qid20335/tex1/0",
    "ja": "ゴルフに審判員はいません。",
-   "en": ""
+   "en": "Golf has no referees."
   },
   {
    "id": "qid20335/tqs1/0",
    "ja": "プロトーナメントなどの大会を除くと、ゴルフでは、審判員が一人もいない。",
-   "en": ""
+   "en": "Apart from events like pro tournaments, golf has no referees at all."
   },
   {
    "id": "qid20337/data/2",
@@ -2633,7 +2633,7 @@
   {
    "id": "qid20337/tqst/0",
    "ja": "ゴルフのクラブを大きく３種類に分けると、ウッド、アイアンと、あと一つは何か。",
-   "en": ""
+   "en": "Golf clubs fall broadly into 3 types: woods, irons, and what?"
   },
   {
    "id": "qid20337/tans/0",
@@ -2653,17 +2653,17 @@
   {
    "id": "qid20337/texp/0",
    "ja": "ゴルフでは、打とうとするボールが置かれている状況はさまざまです。形や機能が異なったクラブを使い分けることによって、できるだけよいスコアを目指すことになります。\nゴルフクラブには大きく分けてウッド、アイアン、パターの３種類があります。\n<img 1R>ウッドとアイアンには、番号がついていて数字が小さいほどボールが遠くに飛びやすいようになっています。\n<img 1R>さらにアイアンの場合は数字が大きいほどボールを高く上げやすくなっています。\n<img 1R>ほかにピッチングウェッジ、アプローチウェッジ、サンドウェッジと呼ばれるアイアンもあり、サンドウェッジはバンカー用として欠かせないクラブです。\n<img 1L>パターはグリーン上でボールを転がすのに使用するクラブです。\nこれらの組み合わせは自由ですが、14本まで持つことができ、一般的にはウッドを３、４本、アイアンを８、９本、パターを１本ということが多いようです。",
-   "en": ""
+   "en": "In golf, the ball you're about to hit can be in all kinds of situations. You aim for the best score you can by choosing among clubs of different shapes and functions.\nGolf clubs fall broadly into 3 types: woods, irons, and putters.\n<img 1R>Woods and irons are numbered; the lower the number, the farther the ball tends to fly.\n<img 1R>With irons, the higher the number, the easier it is to hit the ball high.\n<img 1R>There are also irons called the pitching wedge, approach wedge, and sand wedge, and the sand wedge is essential for bunkers.\n<img 1L>The putter is used to roll the ball on the green.\nYou can combine them freely, up to 14 clubs; commonly, people carry 3 or 4 woods, 8 or 9 irons, and 1 putter."
   },
   {
    "id": "qid20337/tex1/0",
    "ja": "ゴルフクラブには大きく分けてウッド、アイアン、パターの３種類があります。",
-   "en": ""
+   "en": "Golf clubs fall broadly into 3 types: woods, irons, and putters."
   },
   {
    "id": "qid20337/tqs1/0",
    "ja": "ゴルフクラブの種類は、ウッド、アイアンと何？",
-   "en": ""
+   "en": "Golf clubs are woods, irons, and what?"
   },
   {
    "id": "qid20338/data/2",
@@ -2673,7 +2673,7 @@
   {
    "id": "qid20338/tqst/0",
    "ja": "ゴルフで、長距離ホールの第１打など、なるべくボールを遠くまで飛ばしたいときに用いるクラブは、次のうちどれか。",
-   "en": ""
+   "en": "In golf, which club do you use when you want to hit the ball as far as possible, such as the first shot on a long hole?"
   },
   {
    "id": "qid20338/tans/0",
@@ -2698,17 +2698,17 @@
   {
    "id": "qid20338/texp/0",
    "ja": "ゴルフクラブには大きく分けてウッド、アイアン、パターの３種類があります。\nウッドはボールを遠くに飛ばす目的で使用されるクラブです。\n番号がついていて数字が小さいほどボールが遠くに飛びやすいようになっています。\n<img 1R>特に１番ウッドはドライバーと呼ばれ、長い距離のホールでの第１打に使用されます。\n<img 1R>アイアンは距離を打ち分ける目的で使用されるクラブです。\n番号がついていて、小さいほど遠くに飛びやすく、また大きいほど弾道が高くなります。飛距離は番号が一つ違うと約10ヤードの差が出るとされています。\n<img 1R>またグリーンまでの短い距離を打つのに使われるピッチングウェッジ、バンカーから脱出するのに使われるサンドウェッジなどもあります。\n<img 1R>パターはグリーン上で使用するクラブです。",
-   "en": ""
+   "en": "Golf clubs fall broadly into 3 types: woods, irons, and putters.\nWoods are used to hit the ball far.\nThey're numbered; the lower the number, the farther the ball tends to fly.\n<img 1R>The 1-wood in particular is called the driver and is used for the first shot on long holes.\n<img 1R>Irons are used to control distance.\nThey're numbered; lower numbers fly farther, and higher numbers fly higher. Each number is said to differ by about 10 yards.\n<img 1R>There are also the pitching wedge, used for short shots to the green, and the sand wedge, used to get out of bunkers.\n<img 1R>The putter is used on the green."
   },
   {
    "id": "qid20338/tex1/0",
    "ja": "１番ウッドはドライバーと呼ばれ、長い距離のホールでの第１打に使用されます。",
-   "en": ""
+   "en": "The 1-wood is called the driver and is used for the first shot on long holes."
   },
   {
    "id": "qid20338/tqs1/0",
    "ja": "なるべくボールを遠くまで飛ばしたいときに用いるクラブは？",
-   "en": ""
+   "en": "Which club do you use to hit the ball as far as possible?"
   },
   {
    "id": "qid20344/data/2",
@@ -2763,42 +2763,42 @@
   {
    "id": "qid20345/tqst/0",
    "ja": "化粧品の一つ「ファンデーション」のもつ効果として<red>当てはまらない</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> an effect of the cosmetic \"foundation\"?"
   },
   {
    "id": "qid20345/tans/0",
    "ja": "顔の筋肉の疲労を抑える",
-   "en": ""
+   "en": "Reduces facial muscle fatigue"
   },
   {
    "id": "qid20345/tans/1",
    "ja": "紫外線から肌を守る",
-   "en": ""
+   "en": "Protects skin from UV rays"
   },
   {
    "id": "qid20345/tans/2",
    "ja": "毛穴を目立たなくさせる",
-   "en": ""
+   "en": "Makes pores less visible"
   },
   {
    "id": "qid20345/tans/3",
    "ja": "肌のしみ・そばかすを隠す",
-   "en": ""
+   "en": "Hides blemishes and freckles"
   },
   {
    "id": "qid20345/texp/0",
    "ja": "ファンデーションのもともとの意味は「基礎・土台」です。\n顔のしみ、そばかすや毛穴を目立たなくさせ、肌を美しく見せる効果があります。また、それとともに、紫外線などの外界の刺激から肌を守るという大切な役割もあります。",
-   "en": ""
+   "en": "Foundation originally means \"base\" or \"groundwork.\"\nIt makes blemishes, freckles, and pores less visible and makes skin look beautiful. It also has the important role of protecting skin from outside irritants like UV rays."
   },
   {
    "id": "qid20345/tex1/0",
    "ja": "ファンデーションには、顔のしみ、そばかすや毛穴を目立たなくさせるほか、紫外線から肌を守る効果もあります。",
-   "en": ""
+   "en": "Foundation hides blemishes, freckles, and pores, and also protects skin from UV rays."
   },
   {
    "id": "qid20345/tqs1/0",
    "ja": "「ファンデーション」の効果として<red>当てはまらない</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> an effect of foundation?"
   },
   {
    "id": "qid20346/data/2",
@@ -2808,12 +2808,12 @@
   {
    "id": "qid20346/tqst/0",
    "ja": "二日酔い予防に効果があるといわれている「ウコン」は、次のうちどれか。",
-   "en": ""
+   "en": "Which of these is turmeric, said to help prevent hangovers?"
   },
   {
    "id": "qid20346/tans/0",
    "ja": "(ウコン)",
-   "en": ""
+   "en": "(Turmeric)"
   },
   {
    "id": "qid20346/tans/1",
@@ -2823,27 +2823,27 @@
   {
    "id": "qid20346/tans/2",
    "ja": "(ナツメグ)",
-   "en": ""
+   "en": "(Nutmeg)"
   },
   {
    "id": "qid20346/tans/3",
    "ja": "(マスタード)",
-   "en": ""
+   "en": "(Mustard)"
   },
   {
    "id": "qid20346/texp/0",
    "ja": "ウコンは、ショウガ科に属する植物の一種で、その根を粉末にしたスパイスはカレーなどに使われます。ショウガのような風味と、若干の辛みがあるのが特徴です。\nウコンには、胆汁の分泌を促進して、二日酔いの原因となるアセトアルデヒドの排出を促す作用があると考えられています。二日酔いに効くといわれるのはそのためです。",
-   "en": ""
+   "en": "Turmeric is a plant in the ginger family, and the spice made by grinding its root is used in curry and the like. It has a ginger-like flavor and slight heat.\nTurmeric is thought to promote bile secretion and help flush out acetaldehyde, which causes hangovers. That's why it's said to help with hangovers."
   },
   {
    "id": "qid20346/tex1/0",
    "ja": "二日酔いの原因となる成分の排出を促進する作用があると考えられています。",
-   "en": ""
+   "en": "It's thought to help flush out the substance that causes hangovers."
   },
   {
    "id": "qid20346/tqs1/0",
    "ja": "二日酔い予防に効果がある「ウコン」は？",
-   "en": ""
+   "en": "Which is turmeric, said to prevent hangovers?"
   },
   {
    "id": "qid20347/data/2",
@@ -2898,7 +2898,7 @@
   {
    "id": "qid20348/tqst/0",
    "ja": "花札には主に植物や動物が描かれているが、人物が描かれている札もある。",
-   "en": ""
+   "en": "Hanafuda cards mostly show plants and animals, but there's also a card with a person on it."
   },
   {
    "id": "qid20348/tans/0",
@@ -2908,17 +2908,17 @@
   {
    "id": "qid20348/texp/0",
    "ja": "小野道風は平安時代の書家で、藤原佐理、藤原行成とともに三蹟、つまり三人の名書道家、と呼ばれた人です。\n<img 1L>札の絵柄は、柳に飛びつこうとして飛びつけないカエルに、書を学ぶ自身の苦闘する姿を重ねあわせているものだともいわれています。",
-   "en": ""
+   "en": "Ono no Michikaze was a Heian-period calligrapher, counted with Fujiwara no Sukemasa and Fujiwara no Yukinari as the \"Sanseki,\" the three great calligraphers.\n<img 1L>The card's picture of a frog trying and failing to leap onto a willow is said to mirror his own struggle to learn calligraphy."
   },
   {
    "id": "qid20348/tex1/0",
    "ja": "花札には１枚だけ、人物が描かれた札があります。描かれているのは、小野道風です。",
-   "en": ""
+   "en": "Hanafuda has just one card showing a person: Ono no Michikaze."
   },
   {
    "id": "qid20348/tqs1/0",
    "ja": "花札には主に植物や動物が描かれているが、人物が描かれている札もある。",
-   "en": ""
+   "en": "Hanafuda cards mostly show plants and animals, but there's also a card with a person on it."
   },
   {
    "id": "qid20349/data/2",
@@ -3003,42 +3003,42 @@
   {
    "id": "qid20351/tqst/0",
    "ja": "「団塊の世代」とは、主に何年生まれの世代をさすことばか。",
-   "en": ""
+   "en": "Japan's \"dankai generation\" mainly means people born in which years?"
   },
   {
    "id": "qid20351/tans/0",
    "ja": "<x>1937年～1939年",
-   "en": ""
+   "en": "<x>1937-1939"
   },
   {
    "id": "qid20351/tans/1",
    "ja": "<o>1947年～1949年",
-   "en": ""
+   "en": "<o>1947-1949"
   },
   {
    "id": "qid20351/tans/2",
    "ja": "<x>1957年～1959年",
-   "en": ""
+   "en": "<x>1957-1959"
   },
   {
    "id": "qid20351/tans/3",
    "ja": "<x>1967年～1969年",
-   "en": ""
+   "en": "<x>1967-1969"
   },
   {
    "id": "qid20351/texp/0",
    "ja": "主に1947年～1949年生まれの人々によって形成される世代のことを「団塊の世代」と呼びます。このことばは、1976年に発表された堺屋太一の同名の小説に由来し、この世代が支えた戦後の文化、風俗などを象徴することばとしてよく使われます。\nこの世代は2007年～2009年にかけて多くが定年退職を迎えるため、労働力人口の急激な低下によるさまざまな影響が懸念されています。\nベビーブームとは、出生率が急激に上がること、またはその時期のことをいい、日本では団塊の世代にあたる1947年～1949年の第１次、その子どもにあたる1971年～1974年の第２次、計２回があったとされます。第２次ベビーブームの世代は「団塊ジュニア」と呼ばれることもあります。",
-   "en": ""
+   "en": "The generation made up mainly of people born from 1947 to 1949 is called the \"dankai generation\" (the \"lump\" generation). The term comes from Taichi Sakaiya's 1976 novel of the same name, and it's often used to symbolize the postwar culture and customs this generation sustained.\nMany of them retire between 2007 and 2009, raising concerns about the effects of a sudden drop in the workforce.\nA baby boom is a sudden rise in the birth rate, or the period when it happens; Japan had two: the first in 1947-1949, the dankai generation, and the second in 1971-1974, their children. The second baby boom generation is sometimes called \"dankai juniors.\""
   },
   {
    "id": "qid20351/tex1/0",
    "ja": "「団塊の世代」とは、戦後間もない第１次ベビーブームで生まれた世代をさします。",
-   "en": ""
+   "en": "The \"dankai generation\" is the generation born in the first baby boom just after the war."
   },
   {
    "id": "qid20351/tqs1/0",
    "ja": "「団塊の世代」とは、何年生まれをさす？",
-   "en": ""
+   "en": "The \"dankai generation\" means people born when?"
   },
   {
    "id": "qid20352/data/2",
@@ -3048,7 +3048,7 @@
   {
    "id": "qid20352/tqst/0",
    "ja": "「賄賂」は不正なやりとりであるが、現金と小切手でのやりとり以外は、「賄賂」にはならない。",
-   "en": ""
+   "en": "Bribery is an illicit exchange, but only exchanges of cash or checks count as bribes."
   },
   {
    "id": "qid20352/tans/0",
@@ -3058,17 +3058,17 @@
   {
    "id": "qid20352/texp/0",
    "ja": "賄賂として提供されるものには、借金の肩代わり、飲食店などでの接待、地位や役職を与えるような行為など、金銭以外のものもあります。\n手みやげなど、儀礼的な贈り物の範囲を越えてやりとりされるものや行為は、すべて賄賂となりえます。",
-   "en": ""
+   "en": "Things given as bribes include non-monetary things too, like taking over someone's debts, entertaining them at restaurants, and giving them a position or post.\nAnything given or done beyond the scope of courtesy gifts, like a small gift when visiting, can be a bribe."
   },
   {
    "id": "qid20352/tex1/0",
    "ja": "金銭以外でも、儀礼的な贈り物の範囲を越えてやりとりされるものは、賄賂となりえます。",
-   "en": ""
+   "en": "Even non-monetary things given beyond the scope of courtesy gifts can be bribes."
   },
   {
    "id": "qid20352/tqs1/0",
    "ja": "「賄賂」は不正なやりとりであるが、現金と小切手でのやりとり以外は、「賄賂」にはならない。",
-   "en": ""
+   "en": "Bribery is an illicit exchange, but only exchanges of cash or checks count as bribes."
   },
   {
    "id": "qid20353/data/2",
@@ -3078,7 +3078,7 @@
   {
    "id": "qid20353/tqst/0",
    "ja": "大手企業の部長職にある社員が、取引先業者から金品を受け取り、その見返りに、株主の利益に反する行為をした場合、「賄賂罪」が適用される。",
-   "en": ""
+   "en": "In Japan, if a department head at a large company takes money or gifts from a supplier and, in return, acts against the shareholders' interests, the crime of bribery applies."
   },
   {
    "id": "qid20353/tans/0",
@@ -3088,17 +3088,17 @@
   {
    "id": "qid20353/texp/0",
    "ja": "賄賂罪とは、公務員に賄賂を贈り、その見返りに何らかの便宜を図ってもらったときに問われる罪のことです。もらった側の罪を収賄罪、贈った側の罪を贈賄罪といいます。\n受け取った側が公務員ではない場合、賄賂罪は適用されませんが、取引先業者に便宜を図り、それが株主の不利益になったという点で、背任罪が適用されます。背任罪とは、例えば会社の重職にある人が、自分自身や第三者の利益のために、その役職の任務に背く行為をして会社に損害を与えたときに問われる罪のことです。",
-   "en": ""
+   "en": "In Japan, bribery is the crime of giving a bribe to a public official in return for some favor. The receiver's crime is accepting a bribe, and the giver's is offering one.\nIf the receiver isn't a public official, bribery doesn't apply, but breach of trust does, since they did a favor for a supplier to the shareholders' disadvantage. Breach of trust is the crime of, for example, a person in an important company position acting against the duties of their post for their own or a third party's benefit, causing the company a loss."
   },
   {
    "id": "qid20353/tex1/0",
    "ja": "賄賂罪は公務員に適用される罪であり、そのほかの場合は、背任罪が適用されます。",
-   "en": ""
+   "en": "Bribery applies to public officials; in other cases, breach of trust applies."
   },
   {
    "id": "qid20353/tqs1/0",
    "ja": "大手企業の部長職にある社員が、取引先業者から金品を受け取り、その見返りに、株主の利益に反する行為をした場合、「賄賂罪」が適用される。",
-   "en": ""
+   "en": "If a department head at a large company takes money from a supplier and acts against shareholders in return, the crime of bribery applies."
   },
   {
    "id": "qid20354/data/2",
@@ -3153,7 +3153,7 @@
   {
    "id": "qid20356/tqst/0",
    "ja": "忍者の流派、伊賀流の地である「伊賀」は、現在の何県にあるか。",
-   "en": ""
+   "en": "Iga, home of the Iga school of ninja, is in which present-day prefecture?"
   },
   {
    "id": "qid20356/tans/0",
@@ -3178,17 +3178,17 @@
   {
    "id": "qid20356/texp/0",
    "ja": "伊賀は現在の三重県北西部の伊賀市周辺にあたります。\n伊賀忍者は、本能寺の変の際、堺にいた徳川家康が三河国へ戻る、通称「伊賀越え」と呼ばれる逃走を助けたといわれています。",
-   "en": ""
+   "en": "Iga is around Iga City in northwestern Mie Prefecture today.\nIga ninja are said to have helped Tokugawa Ieyasu, who was in Sakai at the time of the Honnoji Incident, escape back to Mikawa Province, a flight known as the \"Iga crossing.\""
   },
   {
    "id": "qid20356/tex1/0",
    "ja": "現在の三重県北西部の伊賀市周辺にあたります。",
-   "en": ""
+   "en": "It's around Iga City in northwestern Mie Prefecture today."
   },
   {
    "id": "qid20356/tqs1/0",
    "ja": "伊賀流の地「伊賀」があったのは現在の何県？",
-   "en": ""
+   "en": "Iga, home of the Iga ninja, is in which prefecture?"
   },
   {
    "id": "qid20357/data/2",
@@ -3198,7 +3198,7 @@
   {
    "id": "qid20357/tqst/0",
    "ja": "忍者の流派、甲賀流の地である「甲賀」は、現在の何県にあるか。",
-   "en": ""
+   "en": "Koka, home of the Koka school of ninja, is in which present-day prefecture?"
   },
   {
    "id": "qid20357/tans/0",
@@ -3223,17 +3223,17 @@
   {
    "id": "qid20357/texp/0",
    "ja": "甲賀は現在の滋賀県南東部の甲賀市周辺にあたります。\n甲賀忍者は、豊臣秀吉の配下で徳川勢の動向を監視するなどの任にあたっていたとの説があります。\nこの説を素材として、徳川と関係が深いとされる伊賀忍者との対立を描く多くの物語が生み出されました。",
-   "en": ""
+   "en": "Koka is around Koka City in southeastern Shiga Prefecture today.\nOne theory says Koka ninja served Toyotomi Hideyoshi, keeping watch on the Tokugawa side.\nBased on this theory, many stories have been written about their rivalry with the Iga ninja, said to be closely tied to the Tokugawa."
   },
   {
    "id": "qid20357/tex1/0",
    "ja": "「甲賀」は、現在の滋賀県甲賀市周辺にあたります。",
-   "en": ""
+   "en": "Koka is around Koka City in Shiga Prefecture today."
   },
   {
    "id": "qid20357/tqs1/0",
    "ja": "甲賀流の地「甲賀」があったのは現在の何県？",
-   "en": ""
+   "en": "Koka, home of the Koka ninja, is in which prefecture?"
   },
   {
    "id": "qid20358/data/2",
@@ -3243,42 +3243,42 @@
   {
    "id": "qid20358/tqst/0",
    "ja": "日本で市販されている一般的なビールのアルコール度数として、最も近いものはどれか。",
-   "en": ""
+   "en": "What's closest to the alcohol content of ordinary beer sold in Japan?"
   },
   {
    "id": "qid20358/tans/0",
    "ja": "<x>約１％",
-   "en": ""
+   "en": "<x>About 1%"
   },
   {
    "id": "qid20358/tans/1",
    "ja": "<o>約５％",
-   "en": ""
+   "en": "<o>About 5%"
   },
   {
    "id": "qid20358/tans/2",
    "ja": "<x>約15％",
-   "en": ""
+   "en": "<x>About 15%"
   },
   {
    "id": "qid20358/tans/3",
    "ja": "<x>約30％",
-   "en": ""
+   "en": "<x>About 30%"
   },
   {
    "id": "qid20358/texp/0",
    "ja": "日本で市販されているビールのアルコール度数は、約５％です。\nそのほかの酒は、それぞれおよそ、ワイン12％、日本酒15％、焼酎25％、ウイスキー40％、ウォッカ40～60％です。\nちなみにポーランド産のウォッカ「スピリタス」は、アルコール度数96％です。アルコールは燃えやすいので、ラベルには、火気に気をつけるよう注意書きがされています。",
-   "en": ""
+   "en": "Beer sold in Japan is about 5% alcohol.\nOther drinks are roughly: wine 12%, sake 15%, shochu 25%, whisky 40%, and vodka 40-60%.\nThe Polish vodka \"Spirytus\" is 96% alcohol. Alcohol catches fire easily, so its label warns you to keep it away from flames."
   },
   {
    "id": "qid20358/tex1/0",
    "ja": "日本で市販されているビールのアルコール度数は、約５％です。",
-   "en": ""
+   "en": "Beer sold in Japan is about 5% alcohol."
   },
   {
    "id": "qid20358/tqs1/0",
    "ja": "一般的なビールのアルコール度数は？",
-   "en": ""
+   "en": "What's the alcohol content of ordinary beer?"
   },
   {
    "id": "qid20359/data/2",
@@ -3323,37 +3323,37 @@
   {
    "id": "qid20360/tqst/0",
    "ja": "スーパーやコンビニの菓子コーナーなどに見られる「食玩」とは、どのようなものをさすか。",
-   "en": ""
+   "en": "What are the \"shokugan\" found in the candy aisles of Japanese supermarkets and convenience stores?"
   },
   {
    "id": "qid20360/tans/0",
    "ja": "菓子につけられるおまけ玩具",
-   "en": ""
+   "en": "Toys that come with candy"
   },
   {
    "id": "qid20360/tans/1",
    "ja": "食べられる素材でつくられている玩具",
-   "en": ""
+   "en": "Toys made of edible materials"
   },
   {
    "id": "qid20360/tans/2",
    "ja": "食品をかたどった玩具",
-   "en": ""
+   "en": "Toys shaped like food"
   },
   {
    "id": "qid20360/texp/0",
    "ja": "食玩とは、菓子などの食品につけられるおまけ玩具、また、そのようにして売られる商品のことをいいます。\n販売促進のため商品におまけをつけるという発想は意外に古く、江戸時代には富山の薬売りが、薬のおまけとして版画や紙風船などを得意先に配っていたそうです。\nまた明治以降、花札の図柄や肖像画などを印刷した「たばこカード」と呼ばれるものが入った紙巻きたばこや、同様のカードが入ったキャラメルなどが発売されました。\n昭和に入ると、玩具がおまけとして付属するようになり、やがてテレビアニメや特撮ヒーローなどのキャラクター玩具のおまけが人気を集め、「食玩」はますます発展しました。\n最近では、大人向けにつくられたコレクション性の高い食玩も登場していて、限定販売のものの中にはネットオークションなどで高額で取り引きされるものもあります。",
-   "en": ""
+   "en": "Shokugan are toys that come as a bonus with candy or other food, or products sold that way.\nThe idea of adding a bonus to promote sales is surprisingly old; in the Edo period, Toyama medicine peddlers reportedly gave their customers woodblock prints and paper balloons as bonuses with medicine.\nFrom the Meiji period on, cigarettes came with \"tobacco cards\" printed with hanafuda designs or portraits, and caramels with similar cards were sold.\nIn the Showa period, toys began to be included as bonuses, and later, character toys from TV anime and tokusatsu heroes became popular, and shokugan grew more and more.\nRecently, highly collectible shokugan made for adults have appeared too, and some limited editions sell for high prices on online auctions."
   },
   {
    "id": "qid20360/tex1/0",
    "ja": "最近では、大人向けにつくられたコレクション性の高い食玩も登場しています。",
-   "en": ""
+   "en": "Recently, highly collectible shokugan made for adults have appeared too."
   },
   {
    "id": "qid20360/tqs1/0",
    "ja": "「食玩」とは、何のこと？",
-   "en": ""
+   "en": "What are \"shokugan\"?"
   },
   {
    "id": "qid20361/data/2",
@@ -3363,42 +3363,42 @@
   {
    "id": "qid20361/tqst/0",
    "ja": "次のうち、「コーヒーの木の実」はどれか。",
-   "en": ""
+   "en": "Which of these is the fruit of the coffee tree?"
   },
   {
    "id": "qid20361/tans/0",
    "ja": "(コーヒー)",
-   "en": ""
+   "en": "(Coffee)"
   },
   {
    "id": "qid20361/tans/1",
    "ja": "(南天)",
-   "en": ""
+   "en": "(Nandina)"
   },
   {
    "id": "qid20361/tans/2",
    "ja": "(ナナカマド)",
-   "en": ""
+   "en": "(Rowan)"
   },
   {
    "id": "qid20361/tans/3",
    "ja": "(ヒイラギ)",
-   "en": ""
+   "en": "(Holly)"
   },
   {
    "id": "qid20361/texp/0",
    "ja": "<img 1R>コーヒーの木は、高さ８ｍほどの常緑樹で、葉は光沢のある細長い卵形です。\n実は葉と茎の接合部周辺に密集し最初は緑色をしていますが、熟すにつれて赤くなるのが特徴です。\nコーヒー豆は、このコーヒーの木の実から取り出した種を乾燥、焙煎したものです。\n<img 1L>ヒイラギは、大きなとげのある葉をもっています。ちなみに鬼が嫌うとして庭木にする習慣もあります。\n<img 1L>南天は、高さ２～３ｍ程度で、日本では庭木として馴染みが深く、茎の先端に赤い実をつけます。また南天の実は、咳を緩和する効果があるとされています。\n<img 1L>ナナカマドは、山などに自生するバラ科の植物です。高さは10ｍ程度にまで伸び、枝先に赤い実が密集してつきます。",
-   "en": ""
+   "en": "<img 1R>The coffee tree is an evergreen about 8m tall, with glossy, long oval leaves.\nIts fruit clusters where the leaves meet the stem; it starts green and turns red as it ripens.\nCoffee beans are the seeds taken from the fruit of this tree, dried and roasted.\n<img 1L>Holly has leaves with big spikes. There's a custom of planting it in gardens because demons are said to hate it.\n<img 1L>Nandina grows about 2-3m tall, is a familiar garden plant in Japan, and bears red berries at the tips of its stems. Its berries are said to ease coughs.\n<img 1L>Rowan is a plant in the rose family that grows wild in the mountains and elsewhere. It grows up to about 10m tall, with dense clusters of red berries at the tips of its branches."
   },
   {
    "id": "qid20361/tex1/0",
    "ja": "葉は光沢のある細長い卵形で、実は熟すにつれて赤くなるのが特徴です。",
-   "en": ""
+   "en": "Its leaves are glossy and long oval, and its fruit turns red as it ripens."
   },
   {
    "id": "qid20361/tqs1/0",
    "ja": "「コーヒーの木の実」はどれ？",
-   "en": ""
+   "en": "Which is the fruit of the coffee tree?"
   },
   {
    "id": "qid20362/data/2",
@@ -3448,37 +3448,37 @@
   {
    "id": "qid20363/tqst/0",
    "ja": "飲食店で「ボトルキープ」とは、どのような意味か。",
-   "en": ""
+   "en": "At bars and restaurants in Japan, what does \"bottle keep\" mean?"
   },
   {
    "id": "qid20363/tans/0",
    "ja": "酒を瓶ごと購入し、飲み終わるまで店に預けておくこと",
-   "en": ""
+   "en": "Buying a whole bottle and having the bar keep it"
   },
   {
    "id": "qid20363/tans/1",
    "ja": "人気の高い酒を、入荷前に予約しておくこと",
-   "en": ""
+   "en": "Reserving a popular liquor before it arrives"
   },
   {
    "id": "qid20363/tans/2",
    "ja": "飲んだ酒の瓶を、記念として持ち帰ること",
-   "en": ""
+   "en": "Taking an empty bottle home as a souvenir"
   },
   {
    "id": "qid20363/texp/0",
    "ja": "ボトルキープは、bottle(瓶)とkeep(取り置く)からつくられた和製英語です。\n取り置かれたボトルをキープボトルと呼んだりもします。\n一杯ずつ注文するよりも割安になるため、その店によく行く人が利用します。ただし、保管期間が店ごとに定められているのが通例で、しばらく行かないと、数か月後には破棄されてしまうこともあるので注意が必要です。",
-   "en": ""
+   "en": "\"Bottle keep\" is Japanese-made English from \"bottle\" and \"keep.\"\nA bottle kept this way is called a \"keep bottle.\"\nIt's cheaper than ordering by the glass, so regulars use it. But each place usually sets a storage period, and if you don't go for a while, it may be thrown out after a few months, so be careful."
   },
   {
    "id": "qid20363/tex1/0",
    "ja": "ボトルキープは、bottle(瓶)とkeep(取り置く)からつくられた和製英語です。",
-   "en": ""
+   "en": "\"Bottle keep\" is Japanese-made English from \"bottle\" and \"keep.\""
   },
   {
    "id": "qid20363/tqs1/0",
    "ja": "「ボトルキープ」とは？",
-   "en": ""
+   "en": "What does \"bottle keep\" mean?"
   },
   {
    "id": "qid20364/data/2",
@@ -3488,42 +3488,42 @@
   {
    "id": "qid20364/tqst/0",
    "ja": "全国の県庁所在地のうち、１世帯あたりの酒類への支出が最も多いのはどこか。",
-   "en": ""
+   "en": "Of Japan's prefectural capitals, which spends the most on alcohol per household?"
   },
   {
    "id": "qid20364/tans/0",
    "ja": "秋田市",
-   "en": ""
+   "en": "Akita"
   },
   {
    "id": "qid20364/tans/1",
    "ja": "さいたま市",
-   "en": ""
+   "en": "Saitama"
   },
   {
    "id": "qid20364/tans/2",
    "ja": "高知市",
-   "en": ""
+   "en": "Kochi"
   },
   {
    "id": "qid20364/tans/3",
    "ja": "那覇市",
-   "en": ""
+   "en": "Naha"
   },
   {
    "id": "qid20364/texp/0",
    "ja": "総務省統計局の「都道府県庁所在市別ランキング」によると、平成16年から18年までの平均で、酒類の購入額が最も多いのは秋田市、次いで新潟市、青森市、金沢市、広島市の順となっています。\nまた酒の種類別に見ると、やはりお国柄が表れるということでしょうか、日本酒(清酒)のトップ２が順に新潟市、秋田市であるのに対し、焼酎は宮崎市、鹿児島市ほか九州勢が５位までを占めています。",
-   "en": ""
+   "en": "According to the Statistics Bureau's \"ranking by prefectural capital,\" averaged over 2004 to 2006, Akita City spends the most on alcohol, followed by Niigata, Aomori, Kanazawa, and Hiroshima.\nBy type, local character shows: the top 2 for sake are Niigata and Akita, while for shochu, Miyazaki, Kagoshima, and other Kyushu cities take the top 5 places."
   },
   {
    "id": "qid20364/tex1/0",
    "ja": "総務省の資料によると、多い順に秋田市、新潟市、青森市となっています。",
-   "en": ""
+   "en": "According to government data, the top three are Akita, Niigata, and Aomori."
   },
   {
    "id": "qid20364/tqs1/0",
    "ja": "１世帯あたりの酒類への支出が、全国で最も多いのは？",
-   "en": ""
+   "en": "Which city spends the most on alcohol per household?"
   },
   {
    "id": "qid20365/data/2",
@@ -3533,42 +3533,42 @@
   {
    "id": "qid20365/tqst/0",
    "ja": "次のうち、深夜料金が昼間の料金よりも安くなる場合があるものはどれか。",
-   "en": ""
+   "en": "In Japan, which of these can sometimes be cheaper late at night than in the daytime?"
   },
   {
    "id": "qid20365/tans/0",
    "ja": "電気",
-   "en": ""
+   "en": "Electricity"
   },
   {
    "id": "qid20365/tans/1",
    "ja": "電車",
-   "en": ""
+   "en": "Trains"
   },
   {
    "id": "qid20365/tans/2",
    "ja": "タクシー",
-   "en": ""
+   "en": "Taxis"
   },
   {
    "id": "qid20365/tans/3",
    "ja": "バス",
-   "en": ""
+   "en": "Buses"
   },
   {
    "id": "qid20365/texp/0",
    "ja": "電車には、深夜料金はありません。\n路線バスの一部には、通常の２倍ほどの運賃で深夜に運行される便があります。\nまたタクシーは、深夜・早朝の時間帯には割増運賃が設定されています。\n電気の場合、深夜帯は電気消費量が全般に少ないことから、使用量の多いことが前提の業務用契約などでは、深夜の料金は昼間よりも安く設定されています。また個人でも、電気温水器などを利用するための電力料金に深夜割引があります。",
-   "en": ""
+   "en": "Trains have no late-night fares.\nSome bus routes run late-night services at about twice the normal fare.\nTaxis charge higher fares late at night and early in the morning.\nWith electricity, overall use is low late at night, so for business contracts that assume heavy use, late-night rates are set lower than daytime ones. Individuals also get late-night discounts on power for things like electric water heaters."
   },
   {
    "id": "qid20365/tex1/0",
    "ja": "電気の場合、業務用契約や電気温水器用の電力料金に深夜割引があります。",
-   "en": ""
+   "en": "Electricity has late-night discounts for business contracts and electric water heaters."
   },
   {
    "id": "qid20365/tqs1/0",
    "ja": "深夜料金が昼間の料金よりも安くなる場合があるのは？",
-   "en": ""
+   "en": "What can be cheaper late at night than in the day?"
   },
   {
    "id": "qid20366/data/2",
@@ -3613,7 +3613,7 @@
   {
    "id": "qid20369/tqst/0",
    "ja": "写真のような、香水を移しかえて携帯するための小型の瓶を何というか。",
-   "en": ""
+   "en": "What's a small bottle like the one in the photo, for carrying perfume, called?"
   },
   {
    "id": "qid20369/tans/0",
@@ -3628,17 +3628,17 @@
   {
    "id": "qid20369/texp/0",
    "ja": "アトマイザーとは、香水を入れるスプレー付きの小さな容器のことです。\nお気に入りの香水を手軽に持ち歩くことができます。\nただし保存容器ではないので、入れた香水は早めに使い切りましょう。",
-   "en": ""
+   "en": "An atomizer is a small container with a spray for perfume.\nIt lets you carry your favorite perfume easily.\nBut it isn't meant for storage, so use up the perfume in it quickly."
   },
   {
    "id": "qid20369/tex1/0",
    "ja": "アトマイザーに移しかえることで、お気に入りの香水を手軽に持ち歩くことができます。",
-   "en": ""
+   "en": "Putting it in an atomizer lets you carry your favorite perfume easily."
   },
   {
    "id": "qid20369/tqs1/0",
    "ja": "香水などに使う小型の瓶を何という？",
-   "en": ""
+   "en": "What's a small perfume bottle called?"
   },
   {
    "id": "qid20370/data/2",
@@ -3738,37 +3738,37 @@
   {
    "id": "qid20372/tqst/0",
    "ja": "次のうち、ボウリングの説明として正しいものはどれか。",
-   "en": ""
+   "en": "Which is true about bowling?"
   },
   {
    "id": "qid20372/tans/0",
    "ja": "もともとは９本のピンで行われていた",
-   "en": ""
+   "en": "It was originally played with 9 pins"
   },
   {
    "id": "qid20372/tans/1",
    "ja": "日本には戦後に初めて伝わった",
-   "en": ""
+   "en": "It first came to Japan after the war"
   },
   {
    "id": "qid20372/tans/2",
    "ja": "１ゲームの最高得点は200点である",
-   "en": ""
+   "en": "The highest score in a game is 200"
   },
   {
    "id": "qid20372/texp/0",
    "ja": "ボウリングの起源は古く、古代エジプトまでさかのぼります。\n現在のゲームに近い形になったのは16世紀ごろですが、当時は宗教的な儀式としても行われており、ピンの数などルールもさまざまでした。\nドイツで宗教改革を行なったマルチン=ルターが、９本のピンをひし形に並べボールで倒すという基本ルール(ナインピンズ)をつくったことにより、人気のスポーツとしてヨーロッパ各国に広がり、さらに17世紀清教徒の移住に伴いアメリカに伝わりました。\nアメリカでは「ナインピンズ」が流行する中、賭け事として行われることも多かったため、当時の政府が「９本のピンをボールで倒すゲーム」を禁止するという事態となりましたが、ピンを１本増やし10ピンにして再び行われるようになりました。\nちなみに、日本には1861年長崎の出島に伝わりました。その後外国人居留地や外国人向けサロンで行われていましたが、一般に広く行われるようになったのは1952年、初の民間商業施設として東京の青山に「東京ボウリングセンター」がオープンしてからのことです。",
-   "en": ""
+   "en": "Bowling has ancient roots, going back to ancient Egypt.\nIt took a form close to today's around the 16th century, but it was also performed as a religious ritual then, and rules like the number of pins varied.\nMartin Luther, who led the Reformation in Germany, set the basic rules of knocking down 9 pins set in a diamond with a ball (ninepins), and it spread across Europe as a popular sport, then reached America with the Puritan settlers in the 17th century.\nAs ninepins boomed in America, it was often played for bets, and the government of the day banned \"games of knocking down 9 pins with a ball,\" but people started playing again with one more pin: 10 pins.\nBowling first came to Japan in 1861, at Dejima in Nagasaki. It was played in foreign settlements and salons for foreigners, but only spread widely in 1952, when Japan's first commercial bowling alley, the \"Tokyo Bowling Center,\" opened in Aoyama, Tokyo."
   },
   {
    "id": "qid20372/tex1/0",
    "ja": "マルチン=ルターが基本ルールをつくったことにより広まりました。",
-   "en": ""
+   "en": "It spread after Martin Luther set its basic rules."
   },
   {
    "id": "qid20372/tqs1/0",
    "ja": "ボウリングについて、正しいのは？",
-   "en": ""
+   "en": "Which is true about bowling?"
   },
   {
    "id": "qid20373/data/2",
@@ -3778,7 +3778,7 @@
   {
    "id": "qid20373/tqst/0",
    "ja": "ボウリングにおいて、各フレームの１投目で10本のピンすべてを倒すことを、何というか。",
-   "en": ""
+   "en": "In bowling, what's it called when you knock down all 10 pins with the first ball of a frame?"
   },
   {
    "id": "qid20373/tans/0",
@@ -3798,17 +3798,17 @@
   {
    "id": "qid20373/texp/0",
    "ja": "ボウリングの１ゲームは、10のフレームで成り立っています。また各フレームにおいては10本のピンを倒すために２回の投球ができます。ただし最後の第10フレームだけは、２投目までに10本倒すと３回目の投球ができます。\n各フレームの１投目で10本すべてのピンを倒すことを「ストライク」といいます。\nボウリングは基本的にはピンをたくさん倒したほうが勝ちという競技なのですが、ストライクのように特別な場合はボーナス点が加算されます。",
-   "en": ""
+   "en": "A game of bowling has 10 frames. In each frame you get 2 balls to knock down the 10 pins. Only in the last, 10th frame, if you knock down all 10 within 2 balls, you get a 3rd.\nKnocking down all 10 pins with the first ball of a frame is called a \"strike.\"\nBasically, whoever knocks down the most pins wins, but special cases like strikes earn bonus points."
   },
   {
    "id": "qid20373/tex1/0",
    "ja": "各フレームの１投目で10本すべてのピンを倒すことを「ストライク」といいます。",
-   "en": ""
+   "en": "Knocking down all 10 pins with the first ball of a frame is called a \"strike.\""
   },
   {
    "id": "qid20373/tqs1/0",
    "ja": "ボウリングで、各フレームの１投目でピンを全部倒すことを何という？",
-   "en": ""
+   "en": "What's knocking down all the pins with the first ball called?"
   },
   {
    "id": "qid20374/data/2",
@@ -3818,37 +3818,37 @@
   {
    "id": "qid20374/tqst/0",
    "ja": "ボウリングにおける「ストライク」を出したときの点数計算について、正しいものはどれか。",
-   "en": ""
+   "en": "Which is correct about scoring a \"strike\" in bowling?"
   },
   {
    "id": "qid20374/tans/0",
    "ja": "<x>プレイする人数によって異なる",
-   "en": ""
+   "en": "<x>It depends on the number of players"
   },
   {
    "id": "qid20374/tans/1",
    "ja": "<x>前に投げた人が倒したピンの本数によって異なる",
-   "en": ""
+   "en": "<x>It depends on the pins the last player knocked down"
   },
   {
    "id": "qid20374/tans/2",
    "ja": "<o>自分の、次の２回の投球で倒したピンの本数によって異なる",
-   "en": ""
+   "en": "<o>It depends on the pins you knock down with your next 2 balls"
   },
   {
    "id": "qid20374/texp/0",
    "ja": "ボウリングで、１投目で10本のピンを全部倒すことを、ストライクといいます。ストライクを出したプレイヤーには、その後の２投分にボーナス点が加算されます。\n例えば、ストライク直後のフレームの２投で９本倒したら合計19点が前のフレームまでの得点に加算されます。ストライク直後の１投がまたストライクの場合は、さらにその次のフレームの１投目を待って計算します。\n最近はコンピューターが自動的に計算してくれるボウリング場も多いので、点数計算で悩むことはまずないと思いますが、計算方法を覚えておくと対戦相手のスコアが予想できるなど楽しみが広がります。",
-   "en": ""
+   "en": "In bowling, knocking down all 10 pins with the first ball is a strike. A player who bowls a strike gets bonus points for their next 2 balls.\nFor example, if you knock down 9 pins with the 2 balls in the frame after a strike, 19 points in total are added to your score so far. If the ball right after a strike is another strike, you wait for the first ball of the following frame to calculate.\nThese days many bowling alleys calculate scores automatically by computer, so scoring is rarely a worry, but knowing how it works lets you predict your opponent's score and adds to the fun."
   },
   {
    "id": "qid20374/tex1/0",
    "ja": "ストライクを出すと、次の２回の投球での得点が加算されます。",
-   "en": ""
+   "en": "A strike adds the score from your next 2 balls."
   },
   {
    "id": "qid20374/tqs1/0",
    "ja": "「ストライク」の点数計算について、正しいのは？",
-   "en": ""
+   "en": "Which is correct about scoring a \"strike\"?"
   },
   {
    "id": "qid20375/data/2",
@@ -3858,42 +3858,42 @@
   {
    "id": "qid20375/tqst/0",
    "ja": "ボウリングにおいて、各フレームの１投目で倒しそこなったピンを、２投目ですべて倒すことを、何というか。",
-   "en": ""
+   "en": "In bowling, what's it called when you knock down all the pins left from the first ball with the second ball of a frame?"
   },
   {
    "id": "qid20375/tans/0",
    "ja": "スペア",
-   "en": ""
+   "en": "Spare"
   },
   {
    "id": "qid20375/tans/1",
    "ja": "セカンド",
-   "en": ""
+   "en": "Second"
   },
   {
    "id": "qid20375/tans/2",
    "ja": "ツヴァイ",
-   "en": ""
+   "en": "Zwei"
   },
   {
    "id": "qid20375/tans/3",
    "ja": "ダブル",
-   "en": ""
+   "en": "Double"
   },
   {
    "id": "qid20375/texp/0",
    "ja": "ボウリングでは、１フレームに２回投球できます。１投目でピンが倒れずに残っていても、２投目で全部倒せば「スペア」となり、次のフレームの１投目で倒した本数が加算されます。\nまた、１投目が１本も倒せないガターだった場合でも、２投目に10本倒せばスペアです。２投目ですから「ストライク」ではないので間違わないようにしましょう。\n残ったピンの位置によっては、非常にスペアが取りにくい場合があります。\n<img 1L>【スネークアイ】\n７番－10番<bc>\n<img 1L>【インザダーク】\n縦に２本残る\n(１番－５番・２番－８番・３番－９番)\n<img 1L>【ビケットフェンス】\n１番－２番－４番－７番・１番－３番－６番－10番\n<img 1L>【リリー】\n５番－７番－10番<bc>\nなどがスペアを取りにくいとされるピンの残り方です。",
-   "en": ""
+   "en": "In bowling, you get 2 balls per frame. Even if pins are left standing after the first ball, knocking them all down with the second is a \"spare,\" and the pins you knock down with the first ball of the next frame are added.\nEven if your first ball is a gutter ball that hits nothing, knocking down all 10 with the second is a spare. It's the second ball, so it's not a \"strike\"; don't mix them up.\nDepending on where the pins are left, a spare can be very hard to get.\n<img 1L>【Snake eyes】\nPins 7-10<bc>\n<img 1L>【Sleeper】\n2 pins one behind the other\n(1-5, 2-8, 3-9)\n<img 1L>【Picket fence】\n1-2-4-7 or 1-3-6-10\n<img 1L>【Lily】\n5-7-10<bc>\nThese are some of the leaves said to be hard to spare."
   },
   {
    "id": "qid20375/tex1/0",
    "ja": "１投目に１本も倒せないガターだった場合でも、２投目に10本倒せばスペアです。",
-   "en": ""
+   "en": "Even if your first ball is a gutter ball, knocking down all 10 with the second is a spare."
   },
   {
    "id": "qid20375/tqs1/0",
    "ja": "ボウリングで、各フレームの２投目でピンをすべて倒すことを何という？",
-   "en": ""
+   "en": "What's knocking down all the pins with the second ball called?"
   },
   {
    "id": "qid20376/data/2",
@@ -3903,42 +3903,42 @@
   {
    "id": "qid20376/tqst/0",
    "ja": "ボウリングで、３回連続ストライクを出すことを、特に何というか。",
-   "en": ""
+   "en": "In bowling, what's 3 strikes in a row especially called?"
   },
   {
    "id": "qid20376/tans/0",
    "ja": "ターキー",
-   "en": ""
+   "en": "Turkey"
   },
   {
    "id": "qid20376/tans/1",
    "ja": "トリオ",
-   "en": ""
+   "en": "Trio"
   },
   {
    "id": "qid20376/tans/2",
    "ja": "サード",
-   "en": ""
+   "en": "Third"
   },
   {
    "id": "qid20376/tans/3",
    "ja": "イーグル",
-   "en": ""
+   "en": "Eagle"
   },
   {
    "id": "qid20376/texp/0",
    "ja": "ボウリングで、３回連続ストライクを出すことを、「トリプル」ともいいます。\n語源については複数の説がありますが、アメリカでボウリングが流行し始めた時代に、あるボウリング場の経営者が、当時の人気メニューであった「七面鳥(ターキー)料理」に目をつけ、客寄せのために３回続けてストライクを出した人に七面鳥をプレゼントしたことからというのが有力です。\n当時は、ボウリング場の設備も今ほど整っていなかったでしょうから、３回連続でストライクを出すのは相当に難しいことだったのでしょう。",
-   "en": ""
+   "en": "In bowling, 3 strikes in a row is also called a \"triple.\"\nThere are several theories about its origin, but the leading one is that when bowling was taking off in America, a bowling alley owner seized on turkey, a popular dish of the time, and gave a turkey to anyone who bowled 3 strikes in a row to attract customers.\nBowling alleys weren't as well equipped then as now, so 3 strikes in a row must have been very hard."
   },
   {
    "id": "qid20376/tex1/0",
    "ja": "「トリプル」ともいいます。",
-   "en": ""
+   "en": "It's also called a \"triple.\""
   },
   {
    "id": "qid20376/tqs1/0",
    "ja": "ボウリングで、３連続でストライクを出すことを？",
-   "en": ""
+   "en": "What's 3 strikes in a row called?"
   },
   {
    "id": "qid20377/data/2",
