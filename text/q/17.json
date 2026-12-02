@@ -1028,42 +1028,42 @@
   {
    "id": "qid15000/tqst/0",
    "ja": "このネクタイの結び方を、何というか。",
-   "en": ""
+   "en": "What's this way of tying a necktie called?"
   },
   {
    "id": "qid15000/tans/0",
    "ja": "プレーンノット",
-   "en": ""
+   "en": "Plain knot"
   },
   {
    "id": "qid15000/tans/1",
    "ja": "ウィンザーノット",
-   "en": ""
+   "en": "Windsor knot"
   },
   {
    "id": "qid15000/tans/2",
    "ja": "ダブルノット",
-   "en": ""
+   "en": "Double knot"
   },
   {
    "id": "qid15000/tans/3",
    "ja": "ハーフウィンザーノット",
-   "en": ""
+   "en": "Half-Windsor"
   },
   {
    "id": "qid15000/texp/0",
    "ja": "ネクタイの結び方を「ノット」といいます。\nその種類は80種類以上ともいわれています。\n<img 1L>このネクタイの結び方はプレーンノットです。プレーンノットはどのようなネクタイ、襟にも適しているので、広く愛用されている結び方です。\n<img 1L>この結び方はダブルノットで、プレーンノットの巻きを２重にします。\n<img 1L>この結び方はウィンザーノットといい、ボリュームのある結び目ができるのが特徴です。\n<img 1L>この結び方はハーフウィンザーノットといい、ウィンザーノットより少し小さい結び目ができます。\nネクタイをつける際は、結んだときに長すぎたり短すぎたりしないように注意しましょう。",
-   "en": ""
+   "en": "A way of tying a necktie is called a \"knot.\"\nThere are said to be over 80 kinds.\n<img 1L>This is the plain knot. It suits any tie and collar, so it's widely used.\n<img 1L>This is the double knot, which wraps the plain knot twice.\n<img 1L>This is the Windsor knot, known for making a full, bulky knot.\n<img 1L>This is the half-Windsor, making a knot a little smaller than the Windsor.\nWhen wearing a tie, make sure it isn't too long or too short once tied."
   },
   {
    "id": "qid15000/tex1/0",
    "ja": "プレーンノットはどのようなネクタイ、襟にも適しているので、広く愛用されている結び方です。",
-   "en": ""
+   "en": "The plain knot suits any tie and collar, so it's widely used."
   },
   {
    "id": "qid15000/tqs1/0",
    "ja": "このネクタイの結び方は？",
-   "en": ""
+   "en": "What's this tie knot?"
   },
   {
    "id": "qid15001/data/2",
@@ -1073,42 +1073,42 @@
   {
    "id": "qid15001/tqst/0",
    "ja": "炭火おこしにおいて、炭に火がいきわたり始めたころにとるべき、適切な行動はどれか。",
-   "en": ""
+   "en": "When lighting charcoal, what's the right thing to do once the fire starts spreading through the charcoal?"
   },
   {
    "id": "qid15001/tans/0",
    "ja": "うちわであおぐ",
-   "en": ""
+   "en": "Fan it"
   },
   {
    "id": "qid15001/tans/1",
    "ja": "大きな布で覆う",
-   "en": ""
+   "en": "Cover it with a cloth"
   },
   {
    "id": "qid15001/tans/2",
    "ja": "土をかける",
-   "en": ""
+   "en": "Pour dirt on it"
   },
   {
    "id": "qid15001/tans/3",
    "ja": "空き缶を放り込む",
-   "en": ""
+   "en": "Throw in an empty can"
   },
   {
    "id": "qid15001/texp/0",
    "ja": "炭を使って火をおこす場合は、多くの空気を送ることが必要になります。\n火種からうまく炭に火が回り始めたときに、うちわなどを使って空気を送ると、火の回りをより早くすることができます。\n火傷を負わないように軍手などを用いて、まわりの物やうちわに火が燃え移らないよう十分注意しながら、強い風を炭の赤くなっている部分に送りましょう。\nまた、空気を送っている反対側にいると、炭が弾けるなどして思わぬけがや火傷を負ってしまうことがあるので、その点にも注意しましょう。",
-   "en": ""
+   "en": "Lighting a charcoal fire takes lots of air.\nOnce the fire starts spreading from the kindling to the charcoal, fanning air in with a fan speeds up the spread.\nWear work gloves to avoid burns, take great care that nothing nearby or the fan catches fire, and send a strong breeze to the glowing parts.\nAlso, standing on the side opposite where you're fanning can lead to unexpected injuries or burns from popping charcoal, so be careful of that too."
   },
   {
    "id": "qid15001/tex1/0",
    "ja": "うちわで空気を送ることで、火の回りを早くすることができます。",
-   "en": ""
+   "en": "Fanning air in speeds up the fire's spread."
   },
   {
    "id": "qid15001/tqs1/0",
    "ja": "炭に火がいきわたり始めたころにとるべき行動は？",
-   "en": ""
+   "en": "What should you do once charcoal starts catching?"
   },
   {
    "id": "qid15003/data/2",
@@ -1118,42 +1118,42 @@
   {
    "id": "qid15003/tqst/0",
    "ja": "飯ごうでの炊飯において、飯ごうの上に棒を押し当てることでわかるのは、どのようなことか。",
-   "en": ""
+   "en": "When cooking rice in a camping pot, what can you tell by pressing a stick on top of the pot?"
   },
   {
    "id": "qid15003/tans/0",
    "ja": "米の炊き加減",
-   "en": ""
+   "en": "How done the rice is"
   },
   {
    "id": "qid15003/tans/1",
    "ja": "飯ごうの耐久消費年数",
-   "en": ""
+   "en": "The pot's lifespan"
   },
   {
    "id": "qid15003/tans/2",
    "ja": "米の品種",
-   "en": ""
+   "en": "The rice variety"
   },
   {
    "id": "qid15003/tans/3",
    "ja": "現地の正確な時刻",
-   "en": ""
+   "en": "The exact local time"
   },
   {
    "id": "qid15003/texp/0",
    "ja": "飯ごうで米を炊いている最中に、炊き加減が知りたい場合は、細長い棒を飯ごうの上部(ふたの部分)にあててみましょう。\nまだ炊きあがっていない場合は、飯ごうの中身が沸騰することによって起こる振動が棒を伝わってきますので、いましばらく待ちます。\n振動が感じられなくなったら、それが炊き上がりの合図です。火傷しないように気をつけて、飯ごうを火からおろしましょう。",
-   "en": ""
+   "en": "To check how done the rice is while cooking it in a camping pot, press a long stick against the top (the lid).\nIf it isn't done, you'll feel the vibration of the contents boiling through the stick, so wait a bit longer.\nWhen you can't feel any vibration, it's done. Take care not to burn yourself as you lift the pot off the fire."
   },
   {
    "id": "qid15003/tex1/0",
    "ja": "飯ごうの上に棒を押し当てると、炊き加減が分かります。",
-   "en": ""
+   "en": "Pressing a stick on top of the pot tells you how done the rice is."
   },
   {
    "id": "qid15003/tqs1/0",
    "ja": "飯ごうの上に棒を置くことで分かるのは？",
-   "en": ""
+   "en": "What does a stick on the pot tell you?"
   },
   {
    "id": "qid15005/data/2",
@@ -1163,7 +1163,7 @@
   {
    "id": "qid15005/tqst/0",
    "ja": "次の映像のうち、より安全とされるハンドル操作はどちらか。",
-   "en": ""
+   "en": "Which of these videos shows the safer way of turning the steering wheel?"
   },
   {
    "id": "qid15005/tans/0",
@@ -1178,17 +1178,17 @@
   {
    "id": "qid15005/texp/0",
    "ja": "車のハンドルは、リラックスした姿勢で握ることが大切です。\n<img 1L>手の位置は、両腕を時計の針に見立てて「９時15分」や「10時10分」になるようにするのがよいとされています。\n<img 1L>これに対して、逆手に握ってハンドルを切る操作方法を、内掛けハンドル、逆手ハンドルなどといいます。\n内掛けハンドルは操作が遅れ、突き指などのけがをする可能性があるため、避けるべきです。\nまた、内掛けハンドルの状態で衝突してハンドル部のエアバッグが開くと、さらなる大けがを負う可能性が高い、ともいわれています。\n正しいハンドル操作を心がけましょう。",
-   "en": ""
+   "en": "It's important to hold the steering wheel in a relaxed posture.\n<img 1L>Picture your arms as clock hands; your hands are best at \"9:15\" or \"10:10.\"\n<img 1L>Turning the wheel with a reversed, underhand grip is called \"inside-hook\" steering.\nIt makes steering slower and can jam your fingers, so it should be avoided.\nIt's also said that if you crash with an inside-hook grip and the airbag opens, you're much more likely to be badly hurt.\nTry to steer the right way."
   },
   {
    "id": "qid15005/tex1/0",
    "ja": "ハンドルを逆手に握る「内掛けハンドル」は突き指などのけがをするおそれがあります。",
-   "en": ""
+   "en": "\"Inside-hook\" steering, gripping the wheel underhand, can jam your fingers."
   },
   {
    "id": "qid15005/tqs1/0",
    "ja": "次の映像のうち、より安全とされるハンドル操作はどちらか。",
-   "en": ""
+   "en": "Which video shows the safer steering?"
   },
   {
    "id": "qid15006/data/2",
@@ -1198,7 +1198,7 @@
   {
    "id": "qid15006/tqst/0",
    "ja": "次の袱紗の包み方のうち、結婚式などの慶事に用いられるのはどちらか。",
-   "en": ""
+   "en": "Which way of wrapping a fukusa cloth is used for happy occasions like weddings?"
   },
   {
    "id": "qid15006/tans/0",
@@ -1213,17 +1213,17 @@
   {
    "id": "qid15006/texp/0",
    "ja": "結婚のお祝いや、葬儀の香典などを贈る場合は、贈る目的にそって祝儀袋や不祝儀袋に納め、袱紗に包んで持参します。\n袱紗の包み方は慶事と弔事によって異なるので、注意が必要です。\n<img 1L>慶事の場合は、祝儀袋を乗せたらまず左側を先に折り、上、下の順で折ったら、右側を重ねて裏へ折り込みます。\n弔事の場合は、不祝儀袋をおいたら右、下、上の順で折り、最後に左側を重ねて裏へ折り込みます。",
-   "en": ""
+   "en": "When giving money for a wedding gift or a funeral, put it in a celebration or condolence envelope to suit the purpose, and carry it wrapped in a fukusa.\nThe wrapping differs for happy and sad occasions, so take care.\n<img 1L>For happy occasions, set the envelope down and fold the left side first, then the top, then the bottom, and finally fold the right side over and tuck it behind.\nFor sad occasions, fold the right, bottom, and top in that order, then fold the left side over last and tuck it behind."
   },
   {
    "id": "qid15006/tex1/0",
    "ja": "慶事の場合の袱紗の包み方は、右側が上にくるようにします。",
-   "en": ""
+   "en": "For happy occasions, wrap the fukusa so the right side ends up on top."
   },
   {
    "id": "qid15006/tqs1/0",
    "ja": "次の袱紗の包み方のうち、結婚式などの慶事に用いられるのはどちらか。",
-   "en": ""
+   "en": "Which fukusa wrapping is for happy occasions like weddings?"
   },
   {
    "id": "qid15007/data/2",
@@ -1233,32 +1233,32 @@
   {
    "id": "qid15007/tqst/0",
    "ja": "次のひもの結び方のうち、「もやい結び」と呼ばれるものはどちらか。",
-   "en": ""
+   "en": "Which of these knots is called the \"bowline\"?"
   },
   {
    "id": "qid15007/tans/0",
    "ja": "<o>(もやい結び)",
-   "en": ""
+   "en": "<o>(Bowline)"
   },
   {
    "id": "qid15007/tans/1",
    "ja": "<x>(８の字結び)",
-   "en": ""
+   "en": "<x>(Figure eight)"
   },
   {
    "id": "qid15007/texp/0",
    "ja": "もやい結びとは、ロープの端に、大きさが広がったり縮まったりしない輪をつくる結び方です。\n<img 1L>ロープの太さに関わらず結びやすく、強固でありながら解きやすいので、船舶作業や登山、レスキューなど、非常に幅広い用途に用いられます。\n<img 1L>この結び方は８の字結びといいます。\nロープにこぶをつくることができるので、ロープが滑り抜けないようにしたいときなどに用いられます。\n結び目が数字の「８」に見えることから、この名前がつけられました。",
-   "en": ""
+   "en": "The bowline makes a loop at the end of a rope that won't grow or shrink.\n<img 1L>It's easy to tie whatever the rope's thickness, strong yet easy to untie, so it's used very widely: on ships, in climbing, in rescue, and more.\n<img 1L>This knot is the figure eight.\nIt makes a knob in the rope, used when you don't want the rope to slip through.\nIt's named for looking like the number \"8.\""
   },
   {
    "id": "qid15007/tex1/0",
    "ja": "もやい結びは、幅広い用途に用いられる結び方です。",
-   "en": ""
+   "en": "The bowline is a knot with a very wide range of uses."
   },
   {
    "id": "qid15007/tqs1/0",
    "ja": "次のひもの結び方のうち、「もやい結び」と呼ばれるものはどちらか。",
-   "en": ""
+   "en": "Which of these knots is called the \"bowline\"?"
   },
   {
    "id": "qid15008/data/2",
@@ -1268,42 +1268,42 @@
   {
    "id": "qid15008/tqst/0",
    "ja": "このコーヒーの抽出法を何というか。",
-   "en": ""
+   "en": "What's this way of brewing coffee called?"
   },
   {
    "id": "qid15008/tans/0",
    "ja": "ドリップ式",
-   "en": ""
+   "en": "Drip"
   },
   {
    "id": "qid15008/tans/1",
    "ja": "サイフォン式",
-   "en": ""
+   "en": "Siphon"
   },
   {
    "id": "qid15008/tans/2",
    "ja": "水出し式",
-   "en": ""
+   "en": "Cold brew"
   },
   {
    "id": "qid15008/tans/3",
    "ja": "直火式",
-   "en": ""
+   "en": "Stovetop"
   },
   {
    "id": "qid15008/texp/0",
    "ja": "ドリップ式は、紙や布で濾すことでコーヒーを抽出する方法です。\nはじめての人でも、簡単に本格的なコーヒーをいれることができる方法として知られています。",
-   "en": ""
+   "en": "Drip brewing extracts coffee by filtering it through paper or cloth.\nIt's known as an easy way even for beginners to make real coffee."
   },
   {
    "id": "qid15008/tex1/0",
    "ja": "ドリップ式は、はじめての人でも簡単に本格的なコーヒーをいれることができます。",
-   "en": ""
+   "en": "With drip brewing, even beginners can easily make real coffee."
   },
   {
    "id": "qid15008/tqs1/0",
    "ja": "このコーヒーの抽出法は？",
-   "en": ""
+   "en": "What's this coffee brewing method?"
   },
   {
    "id": "qid15009/data/2",
@@ -1313,42 +1313,42 @@
   {
    "id": "qid15009/tqst/0",
    "ja": "けん玉の技で、大皿と中皿のあいだで、何度も玉を往復させる技を何というか。",
-   "en": ""
+   "en": "In kendama, what's the trick of bouncing the ball back and forth between the big cup and the middle cup many times called?"
   },
   {
    "id": "qid15009/tans/0",
    "ja": "もしかめ",
-   "en": ""
+   "en": "Moshikame"
   },
   {
    "id": "qid15009/tans/1",
    "ja": "世界一周",
-   "en": ""
+   "en": "Around the World"
   },
   {
    "id": "qid15009/tans/2",
    "ja": "灯台",
-   "en": ""
+   "en": "Lighthouse"
   },
   {
    "id": "qid15009/tans/3",
    "ja": "扇風機",
-   "en": ""
+   "en": "Fan"
   },
   {
    "id": "qid15009/texp/0",
    "ja": "けん玉の技には、それぞれ技の特徴をうまく表現した名前がつけられています。\n<img 1L>「もしかめ」は、玉を大皿と中皿のあいだで何度も往復させる技です。\n「もしもし亀よ亀さんよ」の歌に合わせるように、リズムを取って行うことから、この名前で呼ばれています。\n<img 1L>「世界一周」は玉を、小皿、大皿、中皿の順番で受け、最後にけん先で玉の穴を受ける技です。\n<img 1L>「灯台」は、玉を持って、下げたけんを引き上げて、玉の上に中皿をのせてけんを立て静止させる技です。\n<img 1L>そして「扇風機」は、糸を使って、手の周りでけん玉を何度も回転させてからけんを取り、空中に投げ上げて玉を取り、けん先を玉の穴に入れる技です。",
-   "en": ""
+   "en": "Kendama tricks have names that capture what each one does.\n<img 1L>\"Moshikame\" bounces the ball back and forth between the big and middle cups many times.\nIt's named because you keep the rhythm as if to the song \"Moshi Moshi Kame yo Kame-san yo.\"\n<img 1L>\"Around the World\" catches the ball in the small cup, big cup, then middle cup, and finally on the spike.\n<img 1L>\"Lighthouse\" holds the ball, pulls up the hanging ken, and balances it upright on the ball by its middle cup.\n<img 1L>\"Fan\" spins the kendama around your hand by the string many times, catches the ken, tosses the ball up, and catches it on the spike."
   },
   {
    "id": "qid15009/tex1/0",
    "ja": "「もしもし亀よ亀さんよ」の歌に合わせるように、リズムを取って行うことから、この名前で呼ばれています。",
-   "en": ""
+   "en": "It's named because you keep rhythm as if to the song \"Moshi Moshi Kame yo Kame-san yo.\""
   },
   {
    "id": "qid15009/tqs1/0",
    "ja": "このけん玉の技は？",
-   "en": ""
+   "en": "What's this kendama trick?"
   },
   {
    "id": "qid15010/data/2",
@@ -1358,42 +1358,42 @@
   {
    "id": "qid15010/tqst/0",
    "ja": "このような魚のおろし方を、何というか。",
-   "en": ""
+   "en": "What's this way of filleting a fish called?"
   },
   {
    "id": "qid15010/tans/0",
    "ja": "大名おろし",
-   "en": ""
+   "en": "Daimyo-oroshi"
   },
   {
    "id": "qid15010/tans/1",
    "ja": "ニ枚おろし",
-   "en": ""
+   "en": "Two-piece fillet"
   },
   {
    "id": "qid15010/tans/2",
    "ja": "召しおろし",
-   "en": ""
+   "en": "Meshi-oroshi"
   },
   {
    "id": "qid15010/tans/3",
    "ja": "裁ちおろし",
-   "en": ""
+   "en": "Tachi-oroshi"
   },
   {
    "id": "qid15010/texp/0",
    "ja": "魚のおろし方にはいくつかの種類があり、それぞれ魚によって使い分けられます。\n<img 1L>その中で、上身・中骨・下身の３枚に分けるおろし方を、三枚おろしといいます。\n<img 1L>三枚おろしの中でも、中骨に身を多く残す魚のおろし方を、特に大名おろしといいます。\n大名おろしは、鯖や秋刀魚など、柔らかい魚や長い魚をおろすのに向いているほか、冷凍された魚を半解凍の状態でおろすのにも適しています。\nおいしい身をたくさん残すぜいたくなおろし方、というところからこの名前がつけられました。\n<img 1L>この映像のおろし方は二枚おろしです。片身ずつおろす方法で、骨つきと骨なしの２枚におろします。\n裁ちおろしとは、仕立てたばかりの着物をさす衣服のことばです。\n召しおろしとは、目下の者に与える使い古しの衣服などをさすことばです。",
-   "en": ""
+   "en": "There are several ways to fillet a fish, used depending on the fish.\n<img 1L>Cutting it into three pieces, upper fillet, backbone, and lower fillet, is called the three-piece fillet.\n<img 1L>Among three-piece fillets, the way that leaves a lot of meat on the backbone is called daimyo-oroshi (\"lord's fillet\").\nIt suits soft or long fish like mackerel and saury, and is also good for half-thawed frozen fish.\nIt's named for being a lavish way that leaves plenty of good meat behind.\n<img 1L>The way in this video is the two-piece fillet: cutting one side at a time into a piece with bone and one without.\n\"Tachi-oroshi\" is a clothing word for a newly made kimono.\n\"Meshi-oroshi\" means hand-me-down clothes given to those below you."
   },
   {
    "id": "qid15010/tex1/0",
    "ja": "大名おろしは、柔らかい魚や長い魚をおろすのに用います。",
-   "en": ""
+   "en": "Daimyo-oroshi is used for soft or long fish."
   },
   {
    "id": "qid15010/tqs1/0",
    "ja": "この魚のおろし方は？",
-   "en": ""
+   "en": "What's this way of filleting?"
   },
   {
    "id": "qid15011/data/2",
@@ -1403,7 +1403,7 @@
   {
    "id": "qid15011/tqst/0",
    "ja": "右利きの場合、箸の持ち上げ方の作法として、正しいのはどちらか。",
-   "en": ""
+   "en": "For a right-handed person, which is the correct manners for picking up chopsticks?"
   },
   {
    "id": "qid15011/tans/0",
@@ -1418,17 +1418,17 @@
   {
    "id": "qid15011/texp/0",
    "ja": "日本料理では、箸の扱いに関するマナーが大切とされています。\n<img 1L>箸置きから箸を持ち上げるときは、右利きの場合はまず右手で上から箸を取り上げ、次に左手の親指を上にして箸に添えます。そして、箸にそって右手を箸の下側へまわしてからつかみます。",
-   "en": ""
+   "en": "In Japanese cuisine, manners for handling chopsticks are important.\n<img 1L>When picking chopsticks up from the rest, a right-handed person first lifts them from above with the right hand, then supports them with the left hand, thumb on top, and slides the right hand along and under them to take hold."
   },
   {
    "id": "qid15011/tex1/0",
    "ja": "箸を持ち上げるときは、まず右手で上から箸を取り上げます。",
-   "en": ""
+   "en": "When picking up chopsticks, first lift them from above with your right hand."
   },
   {
    "id": "qid15011/tqs1/0",
    "ja": "右利きの場合、箸の持ち上げ方の作法として、正しいのはどちらか。",
-   "en": ""
+   "en": "For a right-handed person, which is the correct manners for picking up chopsticks?"
   },
   {
    "id": "qid15015/data/2",
@@ -1438,32 +1438,32 @@
   {
    "id": "qid15015/tqst/0",
    "ja": "次のうち、箸使いのマナー違反である「さぐり箸」はどちらか。",
-   "en": ""
+   "en": "Which shows the chopstick manners violation \"saguri-bashi\"?"
   },
   {
    "id": "qid15015/tans/0",
    "ja": "(さぐり箸)",
-   "en": ""
+   "en": "(Saguri-bashi)"
   },
   {
    "id": "qid15015/tans/1",
    "ja": "(迷い箸)",
-   "en": ""
+   "en": "(Mayoi-bashi)"
   },
   {
    "id": "qid15015/texp/0",
    "ja": "日本料理のマナーのポイントは箸の使い方です。\nその中でも嫌い箸(忌み箸)といわれる、見苦しい箸の使い方は、特に嫌われます。\n<img 1L>煮物などを食べる際、底のほうにあるものをさぐり出すようにすることを「さぐり箸」と呼び、マナー違反とされています。\n<img 1L>また、どの料理から食べようかと、器の上で箸先を迷わすことは「迷い箸」と呼び、こちらもマナー違反とされています。\n<img 1L>そのほかにも、器を箸先で引き寄せる「寄せ箸」、\n<img 1L>料理に箸を突き刺す「刺し箸」、\n<img 1L>箸を器の上で横にかける「渡し箸」などが、嫌い箸にあたります。",
-   "en": ""
+   "en": "The key to Japanese table manners is how you use chopsticks.\nUnsightly uses called \"kirai-bashi\" (taboo chopsticks) are especially frowned on.\n<img 1L>Digging around for things at the bottom of a simmered dish is called \"saguri-bashi\" (searching chopsticks) and is bad manners.\n<img 1L>Hovering your chopsticks over the dishes, undecided what to eat, is called \"mayoi-bashi\" (wavering chopsticks), also bad manners.\n<img 1L>Others include \"yose-bashi,\" pulling a dish toward you with chopsticks,\n<img 1L>\"sashi-bashi,\" stabbing food with chopsticks,\n<img 1L>and \"watashi-bashi,\" laying chopsticks across a dish."
   },
   {
    "id": "qid15015/tex1/0",
    "ja": "底のほうにあるものをさぐり出すようにすることを、さぐり箸と呼びます。",
-   "en": ""
+   "en": "Digging around for things at the bottom is called saguri-bashi."
   },
   {
    "id": "qid15015/tqs1/0",
    "ja": "次のうち、箸使いのマナー違反である「さぐり箸」はどちらか。",
-   "en": ""
+   "en": "Which shows the chopstick manners violation \"saguri-bashi\"?"
   },
   {
    "id": "qid15017/data/2",
@@ -1473,42 +1473,42 @@
   {
    "id": "qid15017/tqst/0",
    "ja": "このようなギターの演奏法を何というか。",
-   "en": ""
+   "en": "What's this way of playing guitar called?"
   },
   {
    "id": "qid15017/tans/0",
    "ja": "ボトルネック奏法",
-   "en": ""
+   "en": "Bottleneck"
   },
   {
    "id": "qid15017/tans/1",
    "ja": "ライトハンド奏法",
-   "en": ""
+   "en": "Tapping"
   },
   {
    "id": "qid15017/tans/2",
    "ja": "クラスター奏法",
-   "en": ""
+   "en": "Cluster"
   },
   {
    "id": "qid15017/tans/3",
    "ja": "ヒールアップ奏法",
-   "en": ""
+   "en": "Heel-up"
   },
   {
    "id": "qid15017/texp/0",
    "ja": "ボトルネック奏法とは、スライド・バーを指にはめて行う、ギターの演奏方法です。\n<img 1L>ブルースの演奏などによく用いられ、もともと、酒瓶の首の部分を切り取って使っていたことから、この名前がつきました。\nライトハンド奏法とは、右手でフィンガーボード(ネック上面の板)に指を叩きつけるテクニック・タッピングを駆使して、音を奏でることをいいます。\nクラスター奏法はピアノの、ヒールアップ奏法はドラムの演奏法です。",
-   "en": ""
+   "en": "Bottleneck is a way of playing guitar with a slide bar on your finger.\n<img 1L>It's often used in blues, and it's named for originally using the neck cut off a liquor bottle.\nTapping is playing notes by hammering your fingers onto the fingerboard with your picking hand.\nCluster playing is a piano technique and heel-up a drum technique."
   },
   {
    "id": "qid15017/tex1/0",
    "ja": "指にスライド・バーをはめて行うこのギターの演奏方法を、ボトルネック奏法といいます。",
-   "en": ""
+   "en": "Playing guitar with a slide bar on your finger is called bottleneck."
   },
   {
    "id": "qid15017/tqs1/0",
    "ja": "このギターの演奏法は？",
-   "en": ""
+   "en": "What's this guitar technique?"
   },
   {
    "id": "qid15019/data/2",
@@ -1518,32 +1518,32 @@
   {
    "id": "qid15019/tqst/0",
    "ja": "「サイフォン式」と呼ばれるコーヒーの抽出法はどちらか。",
-   "en": ""
+   "en": "Which way of brewing coffee is called \"siphon\"?"
   },
   {
    "id": "qid15019/tans/0",
    "ja": "<o>(サイフォン式)",
-   "en": ""
+   "en": "<o>(Siphon)"
   },
   {
    "id": "qid15019/tans/1",
    "ja": "<x>(ドリップ式)",
-   "en": ""
+   "en": "<x>(Drip)"
   },
   {
    "id": "qid15019/texp/0",
    "ja": "サイフォン式とは、コーヒーの抽出法の一つです。\n使用する器具は、上部に取りつける漏斗と、下部に取りつけるフラスコからなり、ともにガラス製のものが用いられます。\n<img 1L>沸騰したフラスコ内の湯が空気圧によって漏斗へと上昇し、そこで抽出されたコーヒーが再びフラスコ内に降りてくる、という仕組みになっています。\n<img 1L>ドリップ式に比べるとやや手間がかかりますが、できあがるまでの過程をじっくり楽しめることから、多くの愛好家がいます。",
-   "en": ""
+   "en": "Siphon is one way of brewing coffee.\nThe equipment is a funnel on top and a flask below, both usually glass.\n<img 1L>Air pressure pushes boiling water in the flask up into the funnel, where the coffee brews, then the coffee drops back down into the flask.\n<img 1L>It takes more effort than drip, but many fans love savoring the whole process."
   },
   {
    "id": "qid15019/tex1/0",
    "ja": "サイフォン式は、空気圧を利用したコーヒーの抽出法です。",
-   "en": ""
+   "en": "Siphon is a way of brewing coffee using air pressure."
   },
   {
    "id": "qid15019/tqs1/0",
    "ja": "「サイフォン式」と呼ばれるコーヒーの抽出法はどちらか。",
-   "en": ""
+   "en": "Which way of brewing coffee is called \"siphon\"?"
   },
   {
    "id": "qid15020/data/2",
@@ -1553,42 +1553,42 @@
   {
    "id": "qid15020/tqst/0",
    "ja": "このギターの演奏で用いられているのは、どのコードか。",
-   "en": ""
+   "en": "Which chord is being played on this guitar?"
   },
   {
    "id": "qid15020/tans/0",
    "ja": "Ｃ(シー)",
-   "en": ""
+   "en": "C"
   },
   {
    "id": "qid15020/tans/1",
    "ja": "Ａm(エーマイナー)",
-   "en": ""
+   "en": "Am (A minor)"
   },
   {
    "id": "qid15020/tans/2",
    "ja": "Ｅm(イーマイナー)",
-   "en": ""
+   "en": "Em (E minor)"
   },
   {
    "id": "qid15020/tans/3",
    "ja": "Ｆ<sup>♯</sup>(エフシャープ)",
-   "en": ""
+   "en": "F<sup>♯</sup> (F sharp)"
   },
   {
    "id": "qid15020/texp/0",
    "ja": "ギターにおいて、コードとは和音を意味します。\n和音とは、単音ではなく複数の音を同時に弾くことです。\nメロディーにあわせてコードを弾くことで、音の広がりを感じさせる伴奏をすることができます。\n<img 1L>この映像はＣと呼ばれるコードを用いた演奏で、最も基本的なコードといわれています。\n<img 1L>この映像は、Ａm(エーマイナー)を用いた演奏です。\n<img 1L>この映像は、Ｅm(イーマイナー)を用いた演奏です。\n<img 1L>この映像は、Ｆ<sup>♯</sup>(エフシャープ)を用いた演奏です。",
-   "en": ""
+   "en": "On guitar, a chord means a harmony.\nA harmony is playing several notes at once rather than a single note.\nPlaying chords along with a melody gives an accompaniment with a sense of fullness.\n<img 1L>This video uses the chord called C, said to be the most basic chord.\n<img 1L>This video uses Am (A minor).\n<img 1L>This video uses Em (E minor).\n<img 1L>This video uses F<sup>♯</sup> (F sharp)."
   },
   {
    "id": "qid15020/tex1/0",
    "ja": "Ｃは、ギターの演奏に用いられる基本的なコードの一つです。",
-   "en": ""
+   "en": "C is one of the basic chords used in guitar playing."
   },
   {
    "id": "qid15020/tqs1/0",
    "ja": "このコードは？",
-   "en": ""
+   "en": "What's this chord?"
   },
   {
    "id": "qid15023/data/2",
@@ -1598,12 +1598,12 @@
   {
    "id": "qid15023/tqst/0",
    "ja": "ロックンロールのリズムに乗せて踊る、この映像のダンスを何というか。",
-   "en": ""
+   "en": "What's this dance in the video, danced to a rock and roll beat, called?"
   },
   {
    "id": "qid15023/tans/0",
    "ja": "ツイスト",
-   "en": ""
+   "en": "Twist"
   },
   {
    "id": "qid15023/tans/1",
@@ -1618,22 +1618,22 @@
   {
    "id": "qid15023/tans/3",
    "ja": "メレンゲ",
-   "en": ""
+   "en": "Merengue"
   },
   {
    "id": "qid15023/texp/0",
    "ja": "ツイストは、アメリカで生まれたダンスです。<bc>\n<img 1L>ツイスト(Twist)ということばには、「ねじる」「ひねる」などの意味がありますが、その名の通り、ロックンロールのリズムにあわせ、体をひねって踊るのが特徴です。\n1960年代には日本でも大ブームを巻き起こしました。\n一人でも、ペアでも踊れる自由度の高さから、今も広く愛されているダンスです。\nちなみに、チャールストンは両膝をつけたまま足を激しく外側に跳ね上げるダンス、ジルバはスイングジャズに合わせて踊る社交ダンスの一種、メレンゲは４分の２拍子のリズムをもつペアダンスです。",
-   "en": ""
+   "en": "The twist is a dance born in America.<bc>\n<img 1L>\"Twist\" means to turn or wring, and true to its name, it's danced by twisting your body to a rock and roll beat.\nIt was a huge craze in Japan in the 1960s too.\nYou can dance it alone or in pairs, so it's still widely loved.\nThe Charleston kicks the feet out wildly with the knees together, the jitterbug is a social dance to swing jazz, and the merengue is a pair dance in 2/4 time."
   },
   {
    "id": "qid15023/tex1/0",
    "ja": "このように、腰をひねって踊るダンスを、ツイストといいます。",
-   "en": ""
+   "en": "A dance like this, twisting your hips, is called the twist."
   },
   {
    "id": "qid15023/tqs1/0",
    "ja": "このダンスを何という？",
-   "en": ""
+   "en": "What's this dance?"
   },
   {
    "id": "qid15025/data/2",
@@ -1643,42 +1643,42 @@
   {
    "id": "qid15025/tqst/0",
    "ja": "この映像のようなダンスを何というか。",
-   "en": ""
+   "en": "What's a dance like the one in this video called?"
   },
   {
    "id": "qid15025/tans/0",
    "ja": "モンキーダンス",
-   "en": ""
+   "en": "Monkey"
   },
   {
    "id": "qid15025/tans/1",
    "ja": "スクエアダンス",
-   "en": ""
+   "en": "Square dance"
   },
   {
    "id": "qid15025/tans/2",
    "ja": "ベリーダンス",
-   "en": ""
+   "en": "Belly dance"
   },
   {
    "id": "qid15025/tans/3",
    "ja": "タップダンス",
-   "en": ""
+   "en": "Tap dance"
   },
   {
    "id": "qid15025/texp/0",
    "ja": "モンキーダンスとは、両腕を交互に上下させて踊るダンスです。\nそのユーモラスなようすが、まるで猿を思わせることから、この名前がつきました。\n1960年代に、ディスコを中心に大ブームとなりました。\n特に決まったステップがあるわけではないので、初心者でも楽しめるダンスといえます。\nスクエアダンスは、８人が二人ずつ組になり、四角形を描いて踊るフォークダンスの一種です。\nベリーダンスは、北アフリカや西アジア地方発祥の、腹をくねらせたり、すばやく振ったりして行う女性のダンスです。\nそしてタップダンスは、底に金具を打ちつけた靴の爪先と踵で、床を踏み鳴らして踊るダンスです。",
-   "en": ""
+   "en": "The monkey is a dance of moving your arms up and down in turn.\nIts comical look is like a monkey's, hence the name.\nIt was a big craze in discos in the 1960s.\nThere are no set steps, so even beginners can enjoy it.\nSquare dance is a folk dance of 8 people in 4 pairs dancing in a square.\nBelly dance is a women's dance from North Africa and West Asia, undulating and shaking the belly.\nTap dance is dancing by striking the floor with the toes and heels of shoes with metal plates."
   },
   {
    "id": "qid15025/tex1/0",
    "ja": "まるでサルのような動作をくり返すこのダンスを、モンキーダンスといいます。",
-   "en": ""
+   "en": "This dance, repeating monkey-like moves, is called the monkey."
   },
   {
    "id": "qid15025/tqs1/0",
    "ja": "このダンスを何という？",
-   "en": ""
+   "en": "What's this dance?"
   },
   {
    "id": "qid15026/data/2",
@@ -1688,42 +1688,42 @@
   {
    "id": "qid15026/tqst/0",
    "ja": "この映像のようなダンスのステップを何というか。",
-   "en": ""
+   "en": "What's a dance step like the one in this video called?"
   },
   {
    "id": "qid15026/tans/0",
    "ja": "ムーンウォーク",
-   "en": ""
+   "en": "Moonwalk"
   },
   {
    "id": "qid15026/tans/1",
    "ja": "ピースウォーク",
-   "en": ""
+   "en": "Peace walk"
   },
   {
    "id": "qid15026/tans/2",
    "ja": "ボードウォーク",
-   "en": ""
+   "en": "Boardwalk"
   },
   {
    "id": "qid15026/tans/3",
    "ja": "レールウォーク",
-   "en": ""
+   "en": "Rail walk"
   },
   {
    "id": "qid15026/texp/0",
    "ja": "無重力状態を思わせるような、浮遊感あふれるダンステクニックのことを、ムーンウォークといいます。\n<img 1L>そのようすが、まるで月面を歩いているかのように見えることから、この名前がつきました。\n1980年代に、ロックミュージシャンのマイケル=ジャクソンがステージで披露したことをきっかけに、世界中に広まりました。\nちなみに、ピースウォークは市民らが平和や戦争反対などを訴えて行うパレードのこと、ボードウォークは海岸や森林、湿原などにつくられる板敷きの道のこと、そしてレールウォークは、鉄道会社などが、開業前の鉄道路線の線路上を一般の人に歩いてもらうイベントのことです。",
-   "en": ""
+   "en": "The floating dance technique that looks like zero gravity is called the moonwalk.\n<img 1L>It looks like walking on the moon, hence the name.\nIt spread worldwide in the 1980s after singer Michael Jackson performed it on stage.\nA peace walk is a march by citizens calling for peace or against war, a boardwalk is a plank path built on beaches, in forests, or over marshes, and a rail walk is an event where a railway lets the public walk on the tracks of a line before it opens."
   },
   {
    "id": "qid15026/tex1/0",
    "ja": "無重力状態を思わせるこのダンステクニックを、ムーンウォークといいます。",
-   "en": ""
+   "en": "This dance technique that looks like zero gravity is called the moonwalk."
   },
   {
    "id": "qid15026/tqs1/0",
    "ja": "このステップを何という？",
-   "en": ""
+   "en": "What's this step called?"
   },
   {
    "id": "qid15027/data/2",
@@ -1733,17 +1733,17 @@
   {
    "id": "qid15027/tqst/0",
    "ja": "ヨーヨーにおける、この技の名前を何というか。",
-   "en": ""
+   "en": "What's this yo-yo trick called?"
   },
   {
    "id": "qid15027/tans/0",
    "ja": "ウォーク・ザ・ドッグ",
-   "en": ""
+   "en": "Walk the Dog"
   },
   {
    "id": "qid15027/tans/1",
    "ja": "ループ・ザ・ループ",
-   "en": ""
+   "en": "Loop the Loop"
   },
   {
    "id": "qid15027/tans/2",
@@ -1753,22 +1753,22 @@
   {
    "id": "qid15027/tans/3",
    "ja": "ブレイン・ツイスター",
-   "en": ""
+   "en": "Brain Twister"
   },
   {
    "id": "qid15027/texp/0",
    "ja": "ウォーク・ザ・ドッグは、犬の散歩とも呼ばれる、ヨーヨーの技の一つです。\n<img 1L>ヨーヨーをスリープ(空転している)状態にして床にそっとつけ、床の上を転がらせながら前方に進む技で、最後にストリングス(ひも)を引いてキャッチします。\nそのようすが、まるで犬を散歩させているかのように見えることから、この名前がつけられました。\n<img 1L>ループ・ザ・ループは、ヨーヨーを前方に投げ、戻ってきたヨーヨーをキャッチせず、手首のスナップを利かせてふたたび前に出す技です。\n<img 1L>UFOは、ヨーヨーを斜め下に投げてスリープさせたあと、ストリングスを指で持ち上げて水平に回転させる技です。\n<img 1L>ブレイン・ツイスターは、スリープ状態からヨーヨーのスリット(すき間)にストリングスを入れ、手前に押し上げながら１回転させるという技です。",
-   "en": ""
+   "en": "Walk the Dog is a yo-yo trick.\n<img 1L>You set the yo-yo spinning (sleeping), touch it gently to the floor, let it roll forward across the floor, and finally pull the string to catch it.\nIt looks like walking a dog, hence the name.\n<img 1L>Loop the Loop throws the yo-yo forward and, instead of catching it when it returns, snaps your wrist to send it out again.\n<img 1L>UFO throws the yo-yo down at an angle to sleep, then lifts the string with your finger so it spins horizontally.\n<img 1L>Brain Twister slips the string into the yo-yo's gap while it sleeps and flips it around once while pushing it toward you."
   },
   {
    "id": "qid15027/tex1/0",
    "ja": "ヨーヨーを床につけて転がらせるこの技を、犬を散歩させているかのように見えることからウォーク・ザ・ドッグといいます。",
-   "en": ""
+   "en": "This trick rolls the yo-yo along the floor, looking like walking a dog, hence \"Walk the Dog.\""
   },
   {
    "id": "qid15027/tqs1/0",
    "ja": "この技を何という？",
-   "en": ""
+   "en": "What's this trick called?"
   },
   {
    "id": "qid15028/data/2",
@@ -1778,42 +1778,42 @@
   {
    "id": "qid15028/tqst/0",
    "ja": "「ペン回し」について、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"pen spinning\"?"
   },
   {
    "id": "qid15028/tans/0",
    "ja": "<o>日本人のみが行なっている",
-   "en": ""
+   "en": "<o>Only Japanese people do it"
   },
   {
    "id": "qid15028/tans/1",
    "ja": "<x>さまざまな技がある",
-   "en": ""
+   "en": "<x>It has many tricks"
   },
   {
    "id": "qid15028/tans/2",
    "ja": "<x>20年以上の歴史がある",
-   "en": ""
+   "en": "<x>It's over 20 years old"
   },
   {
    "id": "qid15028/tans/3",
    "ja": "<x>「日本ペン回し協会」がある",
-   "en": ""
+   "en": "<x>Japan has a pen spinning association"
   },
   {
    "id": "qid15028/texp/0",
    "ja": "授業中や仕事中に、ついついやってしまうペン回しですが、2007年に「日本ペン回し協会」が設立されるなど、現在では単なる暇つぶしを超えた広がりを見せています。\nまた、世界規模の大会なども行われており、一つの「競技」として世界中の人々に愛されています。\nスプレッドシングルアクセル、フルーエントソニック、ドラマーリバースなど、簡単なものから高度なものまで、多彩な技があります。",
-   "en": ""
+   "en": "Pen spinning is something people can't help doing in class or at work, but with the founding of the Japan Pen Spinning Association in 2007 and more, it has spread well beyond killing time.\nThere are world-scale tournaments too, and it's loved around the world as a kind of sport.\nThere are all kinds of tricks, from easy to advanced, like the Spread Single Axel, Fluent Sonic, and Drummer Reverse."
   },
   {
    "id": "qid15028/tex1/0",
    "ja": "ペン回しは海外では「Pen Spinning」と呼ばれ、数多くの愛好者がいます。",
-   "en": ""
+   "en": "Pen spinning has many fans around the world."
   },
   {
    "id": "qid15028/tqs1/0",
    "ja": "「ペン回し」について、<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"pen spinning\"?"
   },
   {
    "id": "qid15030/data/2",
@@ -1823,7 +1823,7 @@
   {
    "id": "qid15030/tqst/0",
    "ja": "次のうち、日本酒を注いでもらう際の正しい作法はどちらか。",
-   "en": ""
+   "en": "Which is the correct manners when someone pours you sake?"
   },
   {
    "id": "qid15030/tans/0",
@@ -1838,17 +1838,17 @@
   {
    "id": "qid15030/texp/0",
    "ja": "日本酒を杯で受けるときは、杯を持ち上げて差し出すのが正しい作法です。\n片手で受けたり、杯を置いたまま受けたりするのは、失礼にあたります。",
-   "en": ""
+   "en": "When receiving sake in a cup, the correct manners are to lift the cup and hold it out.\nReceiving it one-handed or leaving the cup on the table is rude."
   },
   {
    "id": "qid15030/tex1/0",
    "ja": "日本酒を受けるときは、杯を両手で持って差し出すのが、正しい作法です。",
-   "en": ""
+   "en": "When receiving sake, hold the cup out in both hands."
   },
   {
    "id": "qid15030/tqs1/0",
    "ja": "次のうち、日本酒を注いでもらう際の正しい作法はどちらか。",
-   "en": ""
+   "en": "Which is the correct manners when someone pours you sake?"
   },
   {
    "id": "qid15034/data/2",
@@ -1858,32 +1858,32 @@
   {
    "id": "qid15034/tqst/0",
    "ja": "神式葬儀の際に行われる「玉串奉奠」について、正しいのはどちらか。",
-   "en": ""
+   "en": "Which is correct for \"tamagushi hoten,\" the offering made at Shinto funerals?"
   },
   {
    "id": "qid15034/tans/0",
    "ja": "<o>正(右回りに回す)",
-   "en": ""
+   "en": "<o>Right (turn clockwise)"
   },
   {
    "id": "qid15034/tans/1",
    "ja": "<x>誤(神主みたいに振る)",
-   "en": ""
+   "en": "<x>Wrong (wave like a priest)"
   },
   {
    "id": "qid15034/texp/0",
    "ja": "玉串奉奠は、神式の祭礼および葬儀で行われる儀式です。\n玉串とは、榊の小枝に紙垂をつけたもので、神と人とのあいだに立って霊威を取り次ぐものとされています。\n<img 1L>玉串を受け取り、玉串案の前に立ったら、おしいただくように一礼した後、右手で根元を手前に回します。\n次に、その手を枝の途中まで移動し、葉先が右、根元が左になるよう90°回転させます。\nそして、右手を手前に回し、玉串の葉先ではなく根元を祭壇に向け、両手を添え玉串案に供えたら、左手、右手の順に手を引きます。\n玉串案に供えた後は、玉串案から２、３歩後退し、遺影に対して、二拝二拍手一拝します。\nこのとき、拍手は音をたてないよう、しのび手で行います。",
-   "en": ""
+   "en": "Tamagushi hoten is a rite at Shinto festivals and funerals.\nA tamagushi is a sakaki branch with paper streamers, said to stand between gods and people and carry spiritual power.\n<img 1L>Take the tamagushi, stand before the offering table, bow while raising it reverently, and turn the base toward you with your right hand.\nNext, move that hand partway up the branch and rotate it 90 degrees so the leaves point right and the base left.\nThen turn it with your right hand so the base, not the leaves, faces the altar, place it on the table with both hands, and withdraw your left hand, then your right.\nAfter offering it, step back 2 or 3 paces and, facing the portrait of the deceased, bow twice, clap twice, and bow once.\nThe claps are done silently, without making a sound."
   },
   {
    "id": "qid15034/tex1/0",
    "ja": "玉串奉奠を行う際には、作法にのっとって玉串を持ち替え、祭壇に供えます。",
-   "en": ""
+   "en": "In tamagushi hoten, you turn the tamagushi by the rules and offer it at the altar."
   },
   {
    "id": "qid15034/tqs1/0",
    "ja": "神式葬儀の際に行われる「玉串奉奠」について、正しいのはどちらか。",
-   "en": ""
+   "en": "Which is correct for \"tamagushi hoten,\" the offering made at Shinto funerals?"
   },
   {
    "id": "qid15035/data/2",
@@ -1893,32 +1893,32 @@
   {
    "id": "qid15035/tqst/0",
    "ja": "和服の着方として、正しいのはどちらか。",
-   "en": ""
+   "en": "Which is the correct way to wear a kimono?"
   },
   {
    "id": "qid15035/tans/0",
    "ja": "<x>左前合わせ",
-   "en": ""
+   "en": "<x>Right over left"
   },
   {
    "id": "qid15035/tans/1",
    "ja": "<o>右前合わせ",
-   "en": ""
+   "en": "<o>Left over right"
   },
   {
    "id": "qid15035/texp/0",
    "ja": "和服は、左側を右側の上に重ねるのが正しい着方です。\nこれに対して、右側を左側の上に重ねる着方を左前といい、着物の着つけを行ううえで、最も避けなければならないこととされています。\nそれは、この左前が死者の装束に用いられるためで、不吉なものとされているからです。\n和服を着る場合は、左前にならないようにくれぐれも注意しましょう。",
-   "en": ""
+   "en": "The correct way to wear a kimono is with the left side over the right.\nWearing the right side over the left is called \"hidari-mae\" and is the one thing to avoid above all when dressing in a kimono.\nThat's because it's how the dead are dressed, so it's considered unlucky.\nWhen you wear a kimono, be very careful not to wear it right over left."
   },
   {
    "id": "qid15035/tex1/0",
    "ja": "和服において、右側を左側の上に重ねる着方は左前といって、不吉なものとされています。",
-   "en": ""
+   "en": "Wearing a kimono right over left is called hidari-mae and is considered unlucky."
   },
   {
    "id": "qid15035/tqs1/0",
    "ja": "和服の着方として、正しいのはどちらか。",
-   "en": ""
+   "en": "Which is the correct way to wear a kimono?"
   },
   {
    "id": "qid15036/data/2",
@@ -1928,32 +1928,32 @@
   {
    "id": "qid15036/tqst/0",
    "ja": "浴衣帯の結び方の一つ「文庫」はどちらか。",
-   "en": ""
+   "en": "Which is the \"bunko,\" one way of tying a yukata obi?"
   },
   {
    "id": "qid15036/tans/0",
    "ja": "<x>貝の口",
-   "en": ""
+   "en": "<x>Kai-no-kuchi"
   },
   {
    "id": "qid15036/tans/1",
    "ja": "<o>文庫",
-   "en": ""
+   "en": "<o>Bunko"
   },
   {
    "id": "qid15036/texp/0",
    "ja": "「文庫」は、浴衣帯の基本的な結び方です。<bc>\n<img 1L>大人から子どもまで、着る人の年齢を問いません。\nもう一方の結び方は「貝の口」といいます。\n<img 1L>浴衣の装いを小粋にし、大人の雰囲気を感じさせる結び方といえるでしょう。",
-   "en": ""
+   "en": "The \"bunko\" is the basic way of tying a yukata obi.<bc>\n<img 1L>It suits wearers of any age, adults and children alike.\nThe other knot is called \"kai-no-kuchi.\"\n<img 1L>It gives a yukata a stylish, grown-up feel."
   },
   {
    "id": "qid15036/tex1/0",
    "ja": "「文庫」は、浴衣帯の結び方の基本とされています。",
-   "en": ""
+   "en": "The \"bunko\" is the basic way of tying a yukata obi."
   },
   {
    "id": "qid15036/tqs1/0",
    "ja": "浴衣帯の結び方の一つ「文庫」はどちらか。",
-   "en": ""
+   "en": "Which is the \"bunko,\" one way of tying a yukata obi?"
   },
   {
    "id": "qid15037/data/2",
@@ -1963,42 +1963,42 @@
   {
    "id": "qid15037/tqst/0",
    "ja": "このようなやりとりを、お笑い用語で何というか。",
-   "en": ""
+   "en": "What's this kind of exchange called in Japanese comedy?"
   },
   {
    "id": "qid15037/tans/0",
    "ja": "ノリツッコミ",
-   "en": ""
+   "en": "Nori-tsukkomi"
   },
   {
    "id": "qid15037/tans/1",
    "ja": "客いじり",
-   "en": ""
+   "en": "Kyaku-ijiri"
   },
   {
    "id": "qid15037/tans/2",
    "ja": "天丼",
-   "en": ""
+   "en": "Tendon"
   },
   {
    "id": "qid15037/tans/3",
    "ja": "形態模写",
-   "en": ""
+   "en": "Keitai-mosha"
   },
   {
    "id": "qid15037/texp/0",
    "ja": "漫才では、ボケ役とツッコミ役に分かれて、観客を笑わせます。\nボケ役が笑いどころを作り出し、それに対してツッコミ役が観客と同じ立場から「なんでだよ！」とツッコミを入れる。\nこのテンポによって、観客を沸かせるわけです。\n通常ツッコミ役は、相方のボケに対してすぐにツッコミを入れるのですが、この映像のように、ボケ役に調子を合わせ、しばらくしてからツッコミを入れることを、特にノリツッコミといいます。",
-   "en": ""
+   "en": "In manzai comedy, one plays the boke (funny one) and the other the tsukkomi (straight one) to make the audience laugh.\nThe boke sets up the joke, and the tsukkomi cuts in from the audience's point of view: \"Why would you do that?!\"\nThat tempo gets the audience going.\nUsually the tsukkomi cuts in right away, but going along with the boke for a while before cutting in, as in this video, is called nori-tsukkomi."
   },
   {
    "id": "qid15037/tex1/0",
    "ja": "漫才やコントなどで、ボケに対してすぐにツッコミを入れず、しばらく調子を合わせてから、ツッコミを入れることを「ノリツッコミ」といいます。",
-   "en": ""
+   "en": "Going along with the boke for a while before cutting in is called \"nori-tsukkomi.\""
   },
   {
    "id": "qid15037/tqs1/0",
    "ja": "このやりとりは？",
-   "en": ""
+   "en": "What's this exchange called?"
   },
   {
    "id": "qid15038/data/2",
@@ -2008,7 +2008,7 @@
   {
    "id": "qid15038/tqst/0",
    "ja": "神式や仏式の儀式の際に用いられる「最敬礼」の角度は、次のうちどちらか。",
-   "en": ""
+   "en": "Which is the angle of \"saikeirei,\" the deepest bow used at Shinto and Buddhist rites?"
   },
   {
    "id": "qid15038/tans/0",
@@ -2023,17 +2023,17 @@
   {
    "id": "qid15038/texp/0",
    "ja": "お辞儀は、体を曲げる角度によって、その意味合いが変わります。\n<img 1L>立礼の場合、直立の姿勢から腰を基点に90°近く体を曲げると最敬礼となります。\n最敬礼は、心から感謝の意を表したいときや謝罪するとき、神前や仏前など儀式的な場面で用います。\n体を曲げる角度が45°ほどだと敬礼となり、敬意を表してあいさつするときなどに用います。\nそして、体を曲げる角度が15°ほどだと会釈となり、相手に対して親しみや謝意などを表します。\nお辞儀は、状況に応じて使い分けるようにしましょう。",
-   "en": ""
+   "en": "A bow's meaning changes with how far you bend.\n<img 1L>Standing, bending from the waist close to 90 degrees is saikeirei, the deepest bow.\nIt's used to express heartfelt thanks, to apologize, and in ceremonies before gods or the Buddha.\nBending about 45 degrees is keirei, used when greeting someone with respect.\nBending about 15 degrees is eshaku, showing friendliness or thanks.\nUse the right bow for the situation."
   },
   {
    "id": "qid15038/tex1/0",
    "ja": "最敬礼は、腰を基点に90°近く体を曲げて行います。",
-   "en": ""
+   "en": "Saikeirei is done by bending from the waist close to 90 degrees."
   },
   {
    "id": "qid15038/tqs1/0",
    "ja": "神式や仏式の儀式の際に用いられる「最敬礼」の角度は、次のうちどちらか。",
-   "en": ""
+   "en": "Which is the angle of \"saikeirei,\" the deepest bow used at Shinto and Buddhist rites?"
   },
   {
    "id": "qid15039/data/2",
@@ -2043,7 +2043,7 @@
   {
    "id": "qid15039/tqst/0",
    "ja": "このように、自動車のヘッドライトのハイビームを点滅させることを何というか。",
-   "en": ""
+   "en": "What's it called when you flash your car's high beams like this?"
   },
   {
    "id": "qid15039/tans/0",
@@ -2063,17 +2063,17 @@
   {
    "id": "qid15039/texp/0",
    "ja": "パッシングとは、ヘッドライトのハイビームを点滅させることをいいます。\n対向車に進路を譲るときや譲ってほしいときなどに、その意思を伝える合図として用います。\nまた、ヘッドライトがハイビームになったまま知らずに走っている対向車に対して、「ハイビームになっていて、まぶしいですよ」という合図を送ることなどにも用いられます。",
-   "en": ""
+   "en": "Flashing your headlights' high beams is called \"passing.\"\nIt's used as a signal to tell oncoming cars you're giving way or want them to give way.\nIt's also used to tell an oncoming driver who doesn't realize their high beams are on, \"Your high beams are on, and they're dazzling.\""
   },
   {
    "id": "qid15039/tex1/0",
    "ja": "ヘッドライトのハイビームを点滅させることを、パッシングといいます。",
-   "en": ""
+   "en": "Flashing your headlights' high beams is called \"passing\" in Japan."
   },
   {
    "id": "qid15039/tqs1/0",
    "ja": "ヘッドライトのハイビームを点滅させることを何という？",
-   "en": ""
+   "en": "What's flashing your high beams called?"
   },
   {
    "id": "qid15040/data/2",
@@ -2083,7 +2083,7 @@
   {
    "id": "qid15040/tqst/0",
    "ja": "運転中に大地震が発生し、車を置いて避難する際の行動として、正しいのはどちらか。",
-   "en": ""
+   "en": "If a big earthquake hits while you're driving and you leave your car to evacuate, which is correct?"
   },
   {
    "id": "qid15040/tans/0",
@@ -2098,17 +2098,17 @@
   {
    "id": "qid15040/texp/0",
    "ja": "車の運転中に大地震にあうと、ハンドルがとられてしまい、運転を続けるのが非常に危険になります。\n運転中に大地震が起きたら、衝突したり、追突されないように注意しつつ速度を落として停止しましょう。\n停止する際は、救急車や消防車などの緊急車両の通行を妨げないように、できるだけ道路外の場所に移動します。\nやむを得ず道路上に停止するときは道路の左端に駐車します。\nそして、車外に出る場合には、窓を閉め、エンジンを切ったら、キーをつけたままにし、ドアロックはしません。\nキーをつけたままにするのは、ドライバーがその場を離れたあと、車を移動させる必要が生じた場合に、第三者でも運転できるようにしておくためです。",
-   "en": ""
+   "en": "If a big earthquake hits while you're driving, the steering gets jerked around and driving on becomes very dangerous.\nSlow down and stop, taking care not to hit anything or get hit from behind.\nWhen stopping, move off the road if you can so you don't block ambulances, fire engines, and other emergency vehicles.\nIf you have no choice but to stop on the road, park at the left edge.\nWhen you get out, close the windows, turn off the engine, leave the key in, and don't lock the doors.\nThe key is left in so that someone else can move the car if it needs moving after the driver has left."
   },
   {
    "id": "qid15040/tex1/0",
    "ja": "大地震の際、車外にでるときは、キーをつけたままにしておきます。",
-   "en": ""
+   "en": "When leaving your car in a big earthquake, leave the key in it."
   },
   {
    "id": "qid15040/tqs1/0",
    "ja": "運転中に大地震が発生し、車を置いて避難する際の行動として、正しいのはどちらか。",
-   "en": ""
+   "en": "If a big earthquake hits while you're driving and you leave your car to evacuate, which is correct?"
   },
   {
    "id": "qid15041/data/2",
@@ -2118,7 +2118,7 @@
   {
    "id": "qid15041/tqst/0",
    "ja": "野菜の切り方の一つ「いちょう切り」はどちらか。",
-   "en": ""
+   "en": "Which is \"ichou-giri,\" a way of cutting vegetables?"
   },
   {
    "id": "qid15041/tans/0",
@@ -2133,17 +2133,17 @@
   {
    "id": "qid15041/texp/0",
    "ja": "いちょう切りとは、円筒状の野菜を半分に切ったものを、さらに半分に切り、それを端から切っていく方法です。\n煮物や汁物をつくるときに向いているほか、薄切りにすれば塩もみなどをする場合にも適しています。\n<img 1L>食材の形がいちょうの葉のようになることから、この名前がつきました。 \nもう一方の映像の切り方は、かつらむきといいます。\n<img 1L>大根、にんじんなどを円筒状に、適当な長さで切り、包丁で薄くむいていきます。\nかつらむきにしたものを細く千切りにすると、刺身のつまができあがります。",
-   "en": ""
+   "en": "Ichou-giri (ginkgo-leaf cut) means cutting a cylindrical vegetable in half, cutting that in half again, then slicing from the end.\nIt's good for simmered dishes and soups, and sliced thin it suits salt-rubbing too.\n<img 1L>The pieces look like ginkgo leaves, hence the name.\nThe cut in the other video is called katsura-muki.\n<img 1L>Daikon, carrots, and so on are cut into cylinders of a suitable length and peeled thinly with a knife.\nCutting katsura-muki sheets into fine strips makes the garnish served with sashimi."
   },
   {
    "id": "qid15041/tex1/0",
    "ja": "円筒状の野菜を半分に切ったものを、さらに半分に切り、端から切っていくことを、いちょう切りといいます。",
-   "en": ""
+   "en": "Cutting a halved cylindrical vegetable in half again and slicing from the end is called ichou-giri."
   },
   {
    "id": "qid15041/tqs1/0",
    "ja": "野菜の切り方の一つ「いちょう切り」はどちらか。",
-   "en": ""
+   "en": "Which is \"ichou-giri,\" a way of cutting vegetables?"
   },
   {
    "id": "qid15042/data/2",
@@ -2153,42 +2153,42 @@
   {
    "id": "qid15042/tqst/0",
    "ja": "このようにして切ったねぎのことを、何というか。",
-   "en": ""
+   "en": "What's leek cut like this called?"
   },
   {
    "id": "qid15042/tans/0",
    "ja": "白髪ねぎ",
-   "en": ""
+   "en": "Shiraga-negi"
   },
   {
    "id": "qid15042/tans/1",
    "ja": "白糸ねぎ",
-   "en": ""
+   "en": "Shiraito-negi"
   },
   {
    "id": "qid15042/tans/2",
    "ja": "白波ねぎ",
-   "en": ""
+   "en": "Shiranami-negi"
   },
   {
    "id": "qid15042/tans/3",
    "ja": "白雪ねぎ",
-   "en": ""
+   "en": "Shirayuki-negi"
   },
   {
    "id": "qid15042/texp/0",
    "ja": "長ねぎを長さ５～６cmに切って芯を取り出し、細く千切りにしたものを水にさらし、そのあと水切りしたものを白髪ねぎといいます。\n<img 1L>めん類の薬味、魚や煮物の天盛りなどに用います。",
-   "en": ""
+   "en": "Long leek cut into 5-6cm lengths with the core removed, cut into fine strips, soaked in water, then drained is called shiraga-negi (\"white hair leek\").\n<img 1L>It's used as a garnish for noodles and on top of fish and simmered dishes."
   },
   {
    "id": "qid15042/tex1/0",
    "ja": "長ねぎを細いせん切りにしたもののことを、白髪ねぎといいます。",
-   "en": ""
+   "en": "Long leek cut into fine strips is called shiraga-negi (\"white hair leek\")."
   },
   {
    "id": "qid15042/tqs1/0",
    "ja": "このようにして切ったねぎを、何という？",
-   "en": ""
+   "en": "What's leek cut like this called?"
   },
   {
    "id": "qid15044/data/2",
@@ -2198,7 +2198,7 @@
   {
    "id": "qid15044/tqst/0",
    "ja": "コントなどに用いられる、この道具を何というか。",
-   "en": ""
+   "en": "What's this prop used in comedy skits called?"
   },
   {
    "id": "qid15044/tans/0",
@@ -2218,17 +2218,17 @@
   {
    "id": "qid15044/texp/0",
    "ja": "はりせんは、じゃばら状に折った厚紙の片方を、扇子のように開いてつくる道具です。\nお笑いコントなどでよく見られ、叩くと大きな音がするのが特徴ですが、見た目ほど、叩かれても痛くはありません。",
-   "en": ""
+   "en": "A harisen is a prop made by folding thick paper accordion-style and opening one end like a folding fan.\nIt's often seen in comedy skits and makes a loud noise when you hit someone, but it doesn't hurt as much as it looks."
   },
   {
    "id": "qid15044/tex1/0",
    "ja": "大きな扇子のような形をしたこの道具を、はりせんといいます。",
-   "en": ""
+   "en": "This prop shaped like a big folding fan is called a harisen."
   },
   {
    "id": "qid15044/tqs1/0",
    "ja": "この道具を何という？",
-   "en": ""
+   "en": "What's this prop called?"
   },
   {
    "id": "qid15045/data/2",
@@ -2278,7 +2278,7 @@
   {
    "id": "qid15047/tqst/0",
    "ja": "薪を使っての火おこしにおいて、より効率がよいのはどちらか。",
-   "en": ""
+   "en": "Which is the more efficient way to start a fire with firewood?"
   },
   {
    "id": "qid15047/tans/0",
@@ -2293,17 +2293,17 @@
   {
    "id": "qid15047/texp/0",
    "ja": "手際よく薪で火をおこすには、手順が大切です。\nまず、かまどの底に、新聞紙やティッシュペーパー、乾いた小枝などの燃えやすいものを置き、その上に積み上げるように、細い薪を置きます。\n次に、最初に置いた新聞紙や小枝に火をつけ、薪に火が点き始めたら、中ぐらいの太さの薪をくべます。そしてその薪に火が回ったら、太い薪をくべます。\nこのように、くべる薪を徐々に太くしていくことがポイントです。\n最初から太い薪をたくさんくべても、火はうまく点かないので注意しましょう。",
-   "en": ""
+   "en": "To light a wood fire smoothly, the order matters.\nFirst, put easily burned things like newspaper, tissues, and dry twigs at the bottom of the stove, and pile thin pieces of wood on top.\nNext, light the newspaper and twigs, and once the wood starts to catch, add medium pieces. When those catch, add thick pieces.\nThe key is to make the wood gradually thicker.\nPiling on lots of thick wood from the start won't light well, so be careful."
   },
   {
    "id": "qid15047/tex1/0",
    "ja": "薪で火をおこす際は、細い薪から順に燃やしていくことが大事です。",
-   "en": ""
+   "en": "When starting a wood fire, it's important to burn thin wood first and work up."
   },
   {
    "id": "qid15047/tqs1/0",
    "ja": "薪を使っての火おこしにおいて、より効率がよいのはどちらか。",
-   "en": ""
+   "en": "Which is the more efficient way to start a fire with firewood?"
   },
   {
    "id": "qid15048/data/2",
@@ -2313,7 +2313,7 @@
   {
    "id": "qid15048/tqst/0",
    "ja": "飯ごうを使った炊飯で、飯ごうを火にかけるときの準備として正しいのはどちらか。",
-   "en": ""
+   "en": "When cooking rice in a hangou mess tin, which is the correct way to prepare before putting it on the fire?"
   },
   {
    "id": "qid15048/tans/0",
@@ -2328,17 +2328,17 @@
   {
    "id": "qid15048/texp/0",
    "ja": "一般的な兵式飯ごうの内ぶたは、おかずを載せる皿として使えるだけでなく、すりきり一杯でちょうど２合になるので、米の量を正確に量るのに便利です。ちなみに、外ぶたは３合です。\n飯ごうで炊飯するとき、この内ぶたをつけて火にかけるケースが多く見られますが、内ぶたをつけたままだと、芯が残ったまま炊き上がったりして、美味しく炊けない場合があります。\n飯ごうでの炊飯の際には、内ぶたは取りはずしておきましょう。",
-   "en": ""
+   "en": "The inner lid of a standard military-style hangou can be used as a plate for side dishes, and a level lidful is exactly 2 go of rice, so it's handy for measuring. The outer lid holds 3 go.\nMany people put the hangou on the fire with this inner lid on, but leaving it on can leave the rice hard in the middle and spoil it.\nRemove the inner lid when cooking rice in a hangou."
   },
   {
    "id": "qid15048/tex1/0",
    "ja": "飯ごうで炊飯する際、内ぶたをはずしておくとおいしく炊くことができます。",
-   "en": ""
+   "en": "Removing the inner lid when cooking rice in a hangou makes it tastier."
   },
   {
    "id": "qid15048/tqs1/0",
    "ja": "飯ごうを使った炊飯で、飯ごうを火にかけるときの準備として正しいのはどちらか。",
-   "en": ""
+   "en": "When cooking rice in a hangou mess tin, which is the correct way to prepare before putting it on the fire?"
   },
   {
    "id": "qid15049/data/2",
@@ -2393,7 +2393,7 @@
   {
    "id": "qid15051/tqst/0",
    "ja": "この映像のようなダンスを何というか。",
-   "en": ""
+   "en": "What's a dance like the one in this video called?"
   },
   {
    "id": "qid15051/tans/0",
@@ -2413,17 +2413,17 @@
   {
    "id": "qid15051/texp/0",
    "ja": "ロボットダンスは、その名の通り、まるでロボットのような動きを取り入れたダンスのことです。\n<img 1L>体の各部位が別々の動きをとるような踊り「ポップ」の一種で、その動きのぎこちなさが、逆に洗練されたアクションとして、見る者に映ります。\n主に、路上でダンスを披露するストリートパフォーマーなどが行います。",
-   "en": ""
+   "en": "The robot dance is, as the name says, a dance using robot-like movements.\n<img 1L>It's a kind of \"popping,\" where each part of the body moves separately, and its stiffness comes across to viewers as a polished action.\nIt's mostly performed by street performers who dance on the street."
   },
   {
    "id": "qid15051/tex1/0",
    "ja": "機械のような動きが特徴のこのダンスを、ロボットダンスといいます。",
-   "en": ""
+   "en": "This dance with its machine-like moves is called the robot dance."
   },
   {
    "id": "qid15051/tqs1/0",
    "ja": "このダンスを何という？",
-   "en": ""
+   "en": "What's this dance?"
   },
   {
    "id": "qid15052/data/2",
@@ -2433,7 +2433,7 @@
   {
    "id": "qid15052/tqst/0",
    "ja": "この映像のようなダンスを何というか。",
-   "en": ""
+   "en": "What's a dance like the one in this video called?"
   },
   {
    "id": "qid15052/tans/0",
@@ -2453,17 +2453,17 @@
   {
    "id": "qid15052/texp/0",
    "ja": "ランニングマンとは、片足を上げ、その足を下ろすと同時にもう片方の足を後ろに引くダンスステップのことです。\n<img 1L>ヒップホップ(アメリカ・ニューヨーク発祥の音楽やダンスなどのスタイル)の基本となるステップの一つで、まるでその場で走っているように見える動作が特徴です。",
-   "en": ""
+   "en": "The running man is a dance step where you raise one foot and, as you bring it down, slide the other foot back.\n<img 1L>It's one of the basic steps of hip-hop (a style of music and dance born in New York, USA), and it looks like running in place."
   },
   {
    "id": "qid15052/tex1/0",
    "ja": "まるで、その場で走っているように見えるこのダンスステップを、ランニングマンといいます。",
-   "en": ""
+   "en": "This step that looks like running in place is called the running man."
   },
   {
    "id": "qid15052/tqs1/0",
    "ja": "このダンスを何という？",
-   "en": ""
+   "en": "What's this dance?"
   },
   {
    "id": "qid16000/data/2",
@@ -2473,12 +2473,12 @@
   {
    "id": "qid16000/texp/0",
    "ja": "<size 85%><center>■祝儀・不祝儀の体裁■</center></size>\n<img 1R>贈り物をするとき、現金を納めた祝儀袋や不祝儀袋、品物を包んだかけ紙に、贈る趣旨と贈り主の名を書きます。\n\nこの表書きは、贈答に際して、品名や数量を記した目録を添える習慣から始まったもので、やがてこれが簡略化され、目録の内容を、直接かけ紙の上に書くようになりました。\n水引の上段に品名、下段に数量を記し、贈り主の氏名は別に短冊に書いて、品物の左下に貼ったり、水引に挟んだりしました。\nその後さらに変遷を重ねて、現在のような形が定着しました。\n\n現金を贈る場合、以前は表書きに金額を記す習慣もありましたが、現在は、中包みや中袋に書くのが一般的です。なお、市販品では、上包みの裏面下部に、記入欄を印刷したものもあります。",
-   "en": ""
+   "en": "<size 85%><center>■Gift Envelope Basics■</center></size>\n<img 1R>When giving a gift, you write the purpose of the gift and the giver's name on the envelope holding the money (for happy or sad occasions) or on the paper wrapping the item.\n\nThis inscription began with the custom of attaching a list of the items and quantities to a gift. Over time it was simplified, and the list was written straight onto the wrapping paper.\nThe item name went above the mizuhiki cord and the quantity below it, and the giver's name was written on a separate paper strip stuck to the lower left of the item or tucked under the cord.\nIt kept changing after that until it settled into today's form.\n\nWhen giving money, people once wrote the amount on the front too, but now it's usually written on the inner wrapper or inner envelope. Some store-bought envelopes have a box printed at the bottom of the back of the outer wrapper."
   },
   {
    "id": "qid16000/tqs1/0",
    "ja": "<size 85%><center>■祝儀・不祝儀の体裁■</center></size>\n<img 1R>贈り物をするとき、現金を納めた祝儀袋や不祝儀袋、品物を包んだかけ紙に、贈る趣旨と贈り主の名を書きます。\n\nこの表書きは、贈答に際して、品名や数量を記した目録を添える習慣から始まったもので、やがてこれが簡略化され、目録の内容を、直接かけ紙の上に書くようになりました。\n水引の上段に品名、下段に数量を記し、贈り主の氏名は別に短冊に書いて、品物の左下に貼ったり、水引に挟んだりしました。\nその後さらに変遷を重ねて、現在のような形が定着しました。\n\n現金を贈る場合、以前は表書きに金額を記す習慣もありましたが、現在は、中包みや中袋に書くのが一般的です。なお、市販品では、上包みの裏面下部に、記入欄を印刷したものもあります。",
-   "en": ""
+   "en": "<size 85%><center>■Gift Envelope Basics■</center></size>\n<img 1R>When giving a gift, you write the purpose of the gift and the giver's name on the envelope holding the money (for happy or sad occasions) or on the paper wrapping the item.\n\nThis inscription began with the custom of attaching a list of the items and quantities to a gift. Over time it was simplified, and the list was written straight onto the wrapping paper.\nThe item name went above the mizuhiki cord and the quantity below it, and the giver's name was written on a separate paper strip stuck to the lower left of the item or tucked under the cord.\nIt kept changing after that until it settled into today's form.\n\nWhen giving money, people once wrote the amount on the front too, but now it's usually written on the inner wrapper or inner envelope. Some store-bought envelopes have a box printed at the bottom of the back of the outer wrapper."
   },
   {
    "id": "qid16001/data/2",
@@ -2488,12 +2488,12 @@
   {
    "id": "qid16001/texp/0",
    "ja": "<size 85%><center>■表書きの書き方■</center></size>\n<img 1R>表書きには、毛筆を使うのが正式で、特に改まった贈答では、墨文字で丁寧にしたためます。\n筆ペンを利用する方法もありますが、フェルトペンやサインペン、万年筆、ボールペンでは、いかにも間に合わせという印象を与えます。\n\n毛筆で書くときは、小筆、墨、硯、水入れを用意します。\n慶事や日常のつきあいなら、濃い墨色で、弔事関係なら、薄墨で書くのがならわしです。\n書体は、格式を重んじる場合や目上の人には楷書が基本で、贈る目的や相手によっては、行書も使われます。",
-   "en": ""
+   "en": "<size 85%><center>■Writing the Inscription■</center></size>\n<img 1R>The formal way to write the inscription is with a brush, and for especially formal gifts you write carefully in ink.\nA brush pen also works, but felt-tip pens, markers, fountain pens, and ballpoints give the impression you made do with whatever was at hand.\n\nTo write with a brush, prepare a small brush, an ink stick, an inkstone, and a water dropper.\nCustom says to use dark ink for celebrations and everyday occasions, and pale ink for anything to do with mourning.\nFor the script, block style is the norm for formal occasions or people above you, and semi-cursive is also used depending on the purpose and the recipient."
   },
   {
    "id": "qid16001/tqs1/0",
    "ja": "<size 85%><center>■表書きの書き方■</center></size>\n<img 1R>表書きには、毛筆を使うのが正式で、特に改まった贈答では、墨文字で丁寧にしたためます。\n筆ペンを利用する方法もありますが、フェルトペンやサインペン、万年筆、ボールペンでは、いかにも間に合わせという印象を与えます。\n\n毛筆で書くときは、小筆、墨、硯、水入れを用意します。\n慶事や日常のつきあいなら、濃い墨色で、弔事関係なら、薄墨で書くのがならわしです。\n書体は、格式を重んじる場合や目上の人には楷書が基本で、贈る目的や相手によっては、行書も使われます。",
-   "en": ""
+   "en": "<size 85%><center>■Writing the Inscription■</center></size>\n<img 1R>The formal way to write the inscription is with a brush, and for especially formal gifts you write carefully in ink.\nA brush pen also works, but felt-tip pens, markers, fountain pens, and ballpoints give the impression you made do with whatever was at hand.\n\nTo write with a brush, prepare a small brush, an ink stick, an inkstone, and a water dropper.\nCustom says to use dark ink for celebrations and everyday occasions, and pale ink for anything to do with mourning.\nFor the script, block style is the norm for formal occasions or people above you, and semi-cursive is also used depending on the purpose and the recipient."
   },
   {
    "id": "qid16002/data/2",
@@ -2503,12 +2503,12 @@
   {
    "id": "qid16002/texp/0",
    "ja": "<size 85%><center>■表書きの文字の配置■</center></size>\n水引を挟んで上段中央に表書きを、下段中央に氏名を書き入れますが、表書きのほうをやや大きめにします。\n\n<img 1L>表書きの字数は、「寿」「御祝」「御霊前」「祝御受賞」「暑中御見舞」などさまざまです。\n一文字なら中央に比較的大きく、二文字なら少し字間をあけて、三文字以上は、文字と余白の関係を考え、字間をつめていきます。\nいずれの場合も、上端から最初の文字までの余白、最後の文字から水引までの余白が、同じになるように調整します。\n\n氏名は四文字が多いのですが、二文字、三文字、五文字、それ以上などいろいろです。\n四文字以上なら字間を均等に、三文字なら、姓と名のあいだに一文字分の余白をおくと落ち着きます。\n下段も、水引から最初の文字までの余白と、最後の文字から下端までの余白が、同じくらいになるよう調節します。",
-   "en": ""
+   "en": "<size 85%><center>■Laying Out the Inscription■</center></size>\nWrite the inscription centered above the mizuhiki cord and your name centered below it, making the inscription a little larger.\n\n<img 1L>Inscriptions vary in length: \"Kotobuki\" (1 character), \"Celebration\" (2), \"Before the spirit\" (3), \"Congratulations on your award\" (4), \"Midsummer greetings\" (5), and so on.\nOne character goes fairly large in the center, two get a little space between them, and three or more are packed closer, keeping the balance of characters and space in mind.\nEither way, adjust it so the space from the top edge to the first character matches the space from the last character to the cord.\n\nNames are most often 4 characters, but they can be 2, 3, 5, or more.\nWith 4 or more, space them evenly; with 3, leaving one character's space between family name and given name looks settled.\nBelow the cord, too, adjust it so the space from the cord to the first character is about the same as from the last character to the bottom edge."
   },
   {
    "id": "qid16002/tqs1/0",
    "ja": "<size 85%><center>■表書きの文字の配置■</center></size>\n水引を挟んで上段中央に表書きを、下段中央に氏名を書き入れますが、表書きのほうをやや大きめにします。\n\n<img 1L>表書きの字数は、「寿」「御祝」「御霊前」「祝御受賞」「暑中御見舞」などさまざまです。\n一文字なら中央に比較的大きく、二文字なら少し字間をあけて、三文字以上は、文字と余白の関係を考え、字間をつめていきます。\nいずれの場合も、上端から最初の文字までの余白、最後の文字から水引までの余白が、同じになるように調整します。\n\n氏名は四文字が多いのですが、二文字、三文字、五文字、それ以上などいろいろです。\n四文字以上なら字間を均等に、三文字なら、姓と名のあいだに一文字分の余白をおくと落ち着きます。\n下段も、水引から最初の文字までの余白と、最後の文字から下端までの余白が、同じくらいになるよう調節します。",
-   "en": ""
+   "en": "<size 85%><center>■Laying Out the Inscription■</center></size>\nWrite the inscription centered above the mizuhiki cord and your name centered below it, making the inscription a little larger.\n\n<img 1L>Inscriptions vary in length: \"Kotobuki\" (1 character), \"Celebration\" (2), \"Before the spirit\" (3), \"Congratulations on your award\" (4), \"Midsummer greetings\" (5), and so on.\nOne character goes fairly large in the center, two get a little space between them, and three or more are packed closer, keeping the balance of characters and space in mind.\nEither way, adjust it so the space from the top edge to the first character matches the space from the last character to the cord.\n\nNames are most often 4 characters, but they can be 2, 3, 5, or more.\nWith 4 or more, space them evenly; with 3, leaving one character's space between family name and given name looks settled.\nBelow the cord, too, adjust it so the space from the cord to the first character is about the same as from the last character to the bottom edge."
   },
   {
    "id": "qid16003/data/2",
@@ -2518,12 +2518,12 @@
   {
    "id": "qid16003/texp/0",
    "ja": "<size 85%><center>■贈り主名の書き方(個人)■</center></size>\n<img 1R>一般的には個人名だけ書くケースがほとんどですが、氏名だけでは判別しにくいと予想される場合は、住所や屋号を記します。宛名を入れるのは親愛の情を表す場合です。親しい人や子どもに対して贈る際に入れます。\n\n【個人名だけを書く場合】\n<img 1L>最も一般的な例です。表書きは大きめに、氏名はやや小さめに、バランスよく書きます。\n\n【贈る人の住所を入れる場合】\n<img 1L>同姓の親戚が多い場合などに書きます。氏名の右肩に、小さめに住所や屋号を書きます。\n\n【短冊に書く場合】\n<img 1L>紙にしぼのある檀紙の包みなどでは、添えられた短冊の上に表書きを書きます。\n\n【宛名を入れる場合】\n<img 1L>親しい人へ贈るときなどに記します。上段の左上部へ、小さめに書きます。",
-   "en": ""
+   "en": "<size 85%><center>■Writing the Giver's Name (Individual)■</center></size>\n<img 1R>Usually you write just your own name, but if that alone might not tell people who you are, add your address or your family's trade name. Adding the recipient's name shows affection, and is done for close friends or children.\n\n【Your name only】\n<img 1L>The most common style. Write the inscription larger and your name a little smaller, keeping them balanced.\n\n【With the giver's address】\n<img 1L>Used when, say, you have many relatives with the same family name. Write your address or trade name small, above and to the right of your name.\n\n【On a paper strip】\n<img 1L>For wrappings of crinkled danshi paper and the like, write the inscription on the attached paper strip.\n\n【With the recipient's name】\n<img 1L>Used when giving to someone close. Write it small at the upper left of the top section."
   },
   {
    "id": "qid16003/tqs1/0",
    "ja": "<size 85%><center>■贈り主名の書き方(個人)■</center></size>\n<img 1R>一般的には個人名だけ書くケースがほとんどですが、氏名だけでは判別しにくいと予想される場合は、住所や屋号を記します。宛名を入れるのは親愛の情を表す場合です。親しい人や子どもに対して贈る際に入れます。\n\n【個人名だけを書く場合】\n<img 1L>最も一般的な例です。表書きは大きめに、氏名はやや小さめに、バランスよく書きます。\n\n【贈る人の住所を入れる場合】\n<img 1L>同姓の親戚が多い場合などに書きます。氏名の右肩に、小さめに住所や屋号を書きます。\n\n【短冊に書く場合】\n<img 1L>紙にしぼのある檀紙の包みなどでは、添えられた短冊の上に表書きを書きます。\n\n【宛名を入れる場合】\n<img 1L>親しい人へ贈るときなどに記します。上段の左上部へ、小さめに書きます。",
-   "en": ""
+   "en": "<size 85%><center>■Writing the Giver's Name (Individual)■</center></size>\n<img 1R>Usually you write just your own name, but if that alone might not tell people who you are, add your address or your family's trade name. Adding the recipient's name shows affection, and is done for close friends or children.\n\n【Your name only】\n<img 1L>The most common style. Write the inscription larger and your name a little smaller, keeping them balanced.\n\n【With the giver's address】\n<img 1L>Used when, say, you have many relatives with the same family name. Write your address or trade name small, above and to the right of your name.\n\n【On a paper strip】\n<img 1L>For wrappings of crinkled danshi paper and the like, write the inscription on the attached paper strip.\n\n【With the recipient's name】\n<img 1L>Used when giving to someone close. Write it small at the upper left of the top section."
   },
   {
    "id": "qid16004/data/2",
