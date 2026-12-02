@@ -8,7 +8,7 @@
   {
    "id": "qid12078/tqst/0",
    "ja": "具を載せたご飯に、牛肉を煮込んだスープをかけてつくる、この料理を何というか。",
-   "en": ""
+   "en": "What's this dish of rice with toppings and a beef broth poured over it called?"
   },
   {
    "id": "qid12078/tans/0",
@@ -23,12 +23,12 @@
   {
    "id": "qid12078/texp/0",
    "ja": "この料理はクッパです。\nクッパは薬味や具を載せたご飯の上に、牛肉を煮込んだ熱いスープをかけて食べます。",
-   "en": ""
+   "en": "This dish is gukbap.\nHot beef broth is poured over rice topped with condiments and other toppings."
   },
   {
    "id": "qid12078/tex1/0",
    "ja": "この料理はクッパです。",
-   "en": ""
+   "en": "This dish is gukbap."
   },
   {
    "id": "qid12078/tqs1/0",
@@ -43,7 +43,7 @@
   {
    "id": "qid12079/tqst/0",
    "ja": "ライスペーパーを用いた「生春巻き」は、どこの国の料理か。",
-   "en": ""
+   "en": "Which country's dish is \"fresh spring rolls,\" made with rice paper?"
   },
   {
    "id": "qid12079/tans/0",
@@ -53,37 +53,37 @@
   {
    "id": "qid12079/tans/1",
    "ja": "<x>39,117,中国",
-   "en": ""
+   "en": "<x>39,117,China"
   },
   {
    "id": "qid12079/tans/2",
    "ja": "<o>21,105,ベトナム",
-   "en": ""
+   "en": "<o>21,105,Vietnam"
   },
   {
    "id": "qid12079/tans/3",
    "ja": "<x>3,102,マレーシア",
-   "en": ""
+   "en": "<x>3,102,Malaysia"
   },
   {
    "id": "qid12079/tans/4",
    "ja": "<x>15,121,フィリピン",
-   "en": ""
+   "en": "<x>15,121,Philippines"
   },
   {
    "id": "qid12079/texp/0",
    "ja": "生春巻きは、ベトナム料理です。\n生野菜や茹でたエビなどを、「ライスペーパー」といわれる、米の粉でつくったシート状の食品で巻いてつくります。",
-   "en": ""
+   "en": "Fresh spring rolls are a Vietnamese dish.\nRaw vegetables, boiled shrimp, and so on are wrapped in \"rice paper,\" sheets made of rice flour."
   },
   {
    "id": "qid12079/tex1/0",
    "ja": "生春巻きは、ベトナム料理です。",
-   "en": ""
+   "en": "Fresh spring rolls are a Vietnamese dish."
   },
   {
    "id": "qid12079/tqs1/0",
    "ja": "「生春巻き」はどこの国の料理？",
-   "en": ""
+   "en": "Where are \"fresh spring rolls\" from?"
   },
   {
    "id": "qid12080/data/2",
@@ -93,7 +93,7 @@
   {
    "id": "qid12080/tqst/0",
    "ja": "フランス料理で食べられる食用カタツムリを何というか。",
-   "en": ""
+   "en": "What are the edible snails eaten in French cuisine called?"
   },
   {
    "id": "qid12080/tans/0",
@@ -108,17 +108,17 @@
   {
    "id": "qid12080/texp/0",
    "ja": "エスカルゴとは、食用カタツムリのことです。\n食用カタツムリは、フランス料理で珍重される食材です。 \n写真は、エスカルゴ料理の一例です。",
-   "en": ""
+   "en": "Escargot means edible snails.\nThey're a prized ingredient in French cuisine.\nThe photo shows one escargot dish."
   },
   {
    "id": "qid12080/tex1/0",
    "ja": "エスカルゴは、フランス料理において珍重される食材です。",
-   "en": ""
+   "en": "Escargot is a prized ingredient in French cuisine."
   },
   {
    "id": "qid12080/tqs1/0",
    "ja": "「食用カタツムリ」を何という？",
-   "en": ""
+   "en": "What are edible snails called?"
   },
   {
    "id": "qid12081/data/2",
@@ -128,7 +128,7 @@
   {
    "id": "qid12081/tqst/0",
    "ja": "「ビシソワーズ」は、どんな野菜を用いたスープか。",
-   "en": ""
+   "en": "What vegetable is \"vichyssoise\" soup made with?"
   },
   {
    "id": "qid12081/tans/0",
@@ -148,22 +148,22 @@
   {
    "id": "qid12081/tans/3",
    "ja": "セロリ",
-   "en": ""
+   "en": "Celery"
   },
   {
    "id": "qid12081/texp/0",
    "ja": "ビシソワーズとは、ジャガイモを用いた冷製クリームスープです。\nその名前には「ビシー風の」という意味があります。\nビシーとは、フランス中部、ロアール川の支流アリエ川に臨む温泉町のことです。",
-   "en": ""
+   "en": "Vichyssoise is a cold cream soup made with potatoes.\nIts name means \"in the style of Vichy.\"\nVichy is a spa town in central France on the Allier, a branch of the Loire."
   },
   {
    "id": "qid12081/tex1/0",
    "ja": "ビシソワーズとは、ジャガイモを用いた冷製クリームスープです。",
-   "en": ""
+   "en": "Vichyssoise is a cold cream soup made with potatoes."
   },
   {
    "id": "qid12081/tqs1/0",
    "ja": "「ビシソワーズ」は、どんな野菜を用いたスープ？",
-   "en": ""
+   "en": "What's \"vichyssoise\" made with?"
   },
   {
    "id": "qid12082/data/2",
@@ -173,17 +173,17 @@
   {
    "id": "qid12082/tqst/0",
    "ja": "薄切りにした生の牛肉を用いるこの料理を何というか。",
-   "en": ""
+   "en": "What's this dish of thin-sliced raw beef called?"
   },
   {
    "id": "qid12082/tans/0",
    "ja": "カルパッチョ",
-   "en": ""
+   "en": "Carpaccio"
   },
   {
    "id": "qid12082/tans/1",
    "ja": "ボンゴレ",
-   "en": ""
+   "en": "Vongole"
   },
   {
    "id": "qid12082/tans/2",
@@ -198,12 +198,12 @@
   {
    "id": "qid12082/texp/0",
    "ja": "写真の料理はカルパッチョというイタリア料理です。\n生の牛肉を薄く削ぎ切りにして、それにオリーブ油などをかけて食べます。\n牛肉の代わりに、魚を用いる場合もあります。",
-   "en": ""
+   "en": "The dish in the photo is carpaccio, an Italian dish.\nRaw beef is sliced very thin and eaten with olive oil and the like poured over it.\nSometimes fish is used instead of beef."
   },
   {
    "id": "qid12082/tex1/0",
    "ja": "写真の料理は、カルパッチョというイタリア料理です。",
-   "en": ""
+   "en": "The dish in the photo is carpaccio, an Italian dish."
   },
   {
    "id": "qid12082/tqs1/0",
@@ -218,82 +218,82 @@
   {
    "id": "qid12083/tqst/0",
    "ja": "次の中から、「スペイン料理」を<red>３つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>3</red> Spanish dishes."
   },
   {
    "id": "qid12083/tans/0",
    "ja": "<o>ガスパチョ",
-   "en": ""
+   "en": "<o>Gazpacho"
   },
   {
    "id": "qid12083/tans/1",
    "ja": "<o>パエーリャ",
-   "en": ""
+   "en": "<o>Paella"
   },
   {
    "id": "qid12083/tans/2",
    "ja": "<o>チョリソ",
-   "en": ""
+   "en": "<o>Chorizo"
   },
   {
    "id": "qid12083/tans/3",
    "ja": "<x>リゾット",
-   "en": ""
+   "en": "<x>Risotto"
   },
   {
    "id": "qid12083/tans/4",
    "ja": "<x>ミネストローネ",
-   "en": ""
+   "en": "<x>Minestrone"
   },
   {
    "id": "qid12083/tans/5",
    "ja": "<x>アイスバイン",
-   "en": ""
+   "en": "<x>Eisbein"
   },
   {
    "id": "qid12083/tans/6",
    "ja": "<x>ザウアークラウト",
-   "en": ""
+   "en": "<x>Sauerkraut"
   },
   {
    "id": "qid12083/tans/7",
    "ja": "<x>ローストビーフ",
-   "en": ""
+   "en": "<x>Roast beef"
   },
   {
    "id": "qid12083/tans/8",
    "ja": "<x>チーズフォンデュ",
-   "en": ""
+   "en": "<x>Cheese<br>fondue"
   },
   {
    "id": "qid12083/tans/9",
    "ja": "<x>ブイヤベース",
-   "en": ""
+   "en": "<x>Bouillabaisse"
   },
   {
    "id": "qid12083/tans/10",
    "ja": "<x>ポトフ",
-   "en": ""
+   "en": "<x>Pot-au-feu"
   },
   {
    "id": "qid12083/tans/11",
    "ja": "<x>フリカッセ",
-   "en": ""
+   "en": "<x>Fricassee"
   },
   {
    "id": "qid12083/texp/0",
    "ja": "挙げられた料理のうち、スペイン料理は、パエーリャ、ガスパチョ、チョリソです。\n<img 1L>パエーリャは、お米や魚介類などを、オリーブ油とサフランを加えて炊き上げた料理、\nガスパチョは、キュウリやトマトなどの野菜を用いた冷たいスープ、\nチョリソは、辛味の強いセミドライソーセージです。",
-   "en": ""
+   "en": "Of these dishes, the Spanish ones are paella, gazpacho, and chorizo.\n<img 1L>Paella is rice and seafood cooked with olive oil and saffron,\ngazpacho is a cold soup of vegetables like cucumber and tomato,\nand chorizo is a spicy semi-dry sausage."
   },
   {
    "id": "qid12083/tex1/0",
    "ja": "スペイン料理は、パエーリャ、ガスパチョ、チョリソです。",
-   "en": ""
+   "en": "The Spanish dishes are paella, gazpacho, and chorizo."
   },
   {
    "id": "qid12083/tqs1/0",
    "ja": "「スペイン料理」はどれ？",
-   "en": ""
+   "en": "Which are \"Spanish dishes\"?"
   },
   {
    "id": "qid12084/data/2",
@@ -303,42 +303,42 @@
   {
    "id": "qid12084/tqst/0",
    "ja": "タマネギ、パセリなどを刻み、マヨネーズと混ぜ合わせてつくる、このソースを何というか。",
-   "en": ""
+   "en": "What's this sauce made of chopped onion, parsley, and so on mixed with mayonnaise called?"
   },
   {
    "id": "qid12084/tans/0",
    "ja": "タルタルソース",
-   "en": ""
+   "en": "Tartar sauce"
   },
   {
    "id": "qid12084/tans/1",
    "ja": "グレービーソース",
-   "en": ""
+   "en": "Gravy"
   },
   {
    "id": "qid12084/tans/2",
    "ja": "デミグラスソース",
-   "en": ""
+   "en": "Demi-glace"
   },
   {
    "id": "qid12084/tans/3",
    "ja": "ベシャメルソース",
-   "en": ""
+   "en": "Bechamel"
   },
   {
    "id": "qid12084/texp/0",
    "ja": "写真のソースは、タルタルソースです。\nタルタルソースは、主に魚や貝、鶏肉などに添えられるソースで、タマネギやパセリ、ゆで卵、ピクルスなどを刻み、マヨネーズと混ぜてつくります。",
-   "en": ""
+   "en": "The sauce in the photo is tartar sauce.\nServed mainly with fish, shellfish, and chicken, it's made by chopping onion, parsley, boiled egg, pickles, and so on and mixing them with mayonnaise."
   },
   {
    "id": "qid12084/tex1/0",
    "ja": "タルタルソースは、主に魚や貝、鶏肉などに添えられます。",
-   "en": ""
+   "en": "Tartar sauce is served mainly with fish, shellfish, and chicken."
   },
   {
    "id": "qid12084/tqs1/0",
    "ja": "このソースを何という？",
-   "en": ""
+   "en": "What's this sauce called?"
   },
   {
    "id": "qid12086/data/2",
@@ -348,12 +348,12 @@
   {
    "id": "qid12086/tqst/0",
    "ja": "「クラムチャウダー」に入っている魚介類は何か。",
-   "en": ""
+   "en": "What seafood goes in \"clam chowder\"?"
   },
   {
    "id": "qid12086/tans/0",
    "ja": "ハマグリ",
-   "en": ""
+   "en": "Clams"
   },
   {
    "id": "qid12086/tans/1",
@@ -368,22 +368,22 @@
   {
    "id": "qid12086/tans/3",
    "ja": "ナマコ",
-   "en": ""
+   "en": "Sea cucumber"
   },
   {
    "id": "qid12086/texp/0",
    "ja": "チャウダーとは、魚介類と野菜を煮込んだ、具だくさんのスープのことです。\nチャウダーの種類の一つ、クラムチャウダーには、主にハマグリやベーコン、野菜などが入っています。",
-   "en": ""
+   "en": "Chowder is a hearty soup of seafood and vegetables stewed together.\nOne kind, clam chowder, mainly has clams, bacon, and vegetables in it."
   },
   {
    "id": "qid12086/tex1/0",
    "ja": "クラムチャウダーには、ハマグリやベーコン、野菜などが入っています。",
-   "en": ""
+   "en": "Clam chowder has clams, bacon, vegetables, and so on in it."
   },
   {
    "id": "qid12086/tqs1/0",
    "ja": "「クラムチャウダー」に入っているのは？",
-   "en": ""
+   "en": "What's in \"clam chowder\"?"
   },
   {
    "id": "qid12087/data/2",
@@ -393,7 +393,7 @@
   {
    "id": "qid12087/tqst/0",
    "ja": "牛肉を使った、このロシアの代表的な料理を何というか。",
-   "en": ""
+   "en": "What's this classic Russian beef dish called?"
   },
   {
    "id": "qid12087/tans/0",
@@ -408,17 +408,17 @@
   {
    "id": "qid12087/texp/0",
    "ja": "写真の料理は、ロシアの代表的な料理の一つ、ビーフストロガノフです。\nビーフストロガノフは、牛肉をサワークリームのソースで煮込んでつくられます。",
-   "en": ""
+   "en": "The dish in the photo is beef stroganoff, a classic Russian dish.\nIt's made by simmering beef in a sour cream sauce."
   },
   {
    "id": "qid12087/tex1/0",
    "ja": "ビーフストロガノフは、牛肉をサワークリームのソースで煮込んでつくられます。",
-   "en": ""
+   "en": "Beef stroganoff is beef simmered in a sour cream sauce."
   },
   {
    "id": "qid12087/tqs1/0",
    "ja": "写真のロシア料理を何という？",
-   "en": ""
+   "en": "What's this Russian dish?"
   },
   {
    "id": "qid12089/data/2",
@@ -428,7 +428,7 @@
   {
    "id": "qid12089/tqst/0",
    "ja": "ビーフンの原料は、「小麦粉」である。",
-   "en": ""
+   "en": "Rice vermicelli (bifun) is made from \"wheat flour.\""
   },
   {
    "id": "qid12089/tans/0",
@@ -438,17 +438,17 @@
   {
    "id": "qid12089/texp/0",
    "ja": "うどんやそうめん、パスタなどは小麦粉からつくられますが、中国発祥の麺、ビーフンはうるち米の粉からつくられます。\nうるち米、というとなじみのない米のように思えますが、ふだん、日本人が主食としている米のことです。",
-   "en": ""
+   "en": "Udon, somen, pasta, and so on are made from wheat flour, but bifun, noodles from China, are made from non-glutinous rice flour.\n\"Non-glutinous rice\" may sound unfamiliar, but it's just the everyday rice Japanese people eat."
   },
   {
    "id": "qid12089/tex1/0",
    "ja": "中国発祥の麺、ビーフンはうるち米の粉からつくられます。",
-   "en": ""
+   "en": "Bifun, noodles from China, are made from non-glutinous rice flour."
   },
   {
    "id": "qid12089/tqs1/0",
    "ja": "ビーフンの原料は、「小麦粉」である。",
-   "en": ""
+   "en": "Rice vermicelli (bifun) is made from \"wheat flour.\""
   },
   {
    "id": "qid12090/data/2",
@@ -458,7 +458,7 @@
   {
    "id": "qid12090/tqst/0",
    "ja": "「力うどん」とは、何が入っているうどんか。",
-   "en": ""
+   "en": "What's in \"chikara udon\" (power udon)?"
   },
   {
    "id": "qid12090/tans/0",
@@ -468,27 +468,27 @@
   {
    "id": "qid12090/tans/1",
    "ja": "油揚げ",
-   "en": ""
+   "en": "Fried tofu"
   },
   {
    "id": "qid12090/tans/2",
    "ja": "生卵",
-   "en": ""
+   "en": "Raw egg"
   },
   {
    "id": "qid12090/texp/0",
    "ja": "力うどんとは、かけうどんに餅を入れたもののことです。\n油揚げを載せるときつねうどん、生卵を落とすと月見うどんになります。",
-   "en": ""
+   "en": "Chikara udon is plain udon in broth with mochi rice cakes added.\nTopped with fried tofu, it's kitsune udon; with a raw egg dropped in, it's tsukimi udon."
   },
   {
    "id": "qid12090/tex1/0",
    "ja": "餅が入ったうどんを「力うどん」といいます。",
-   "en": ""
+   "en": "Udon with mochi in it is called \"chikara udon.\""
   },
   {
    "id": "qid12090/tqs1/0",
    "ja": "「力うどん」に入っているのは？",
-   "en": ""
+   "en": "What's in \"chikara udon\"?"
   },
   {
    "id": "qid12091/data/2",
@@ -498,17 +498,17 @@
   {
    "id": "qid12091/tqst/0",
    "ja": "パスタなどのちょうどいい茹で加減のことを、何というか。",
-   "en": ""
+   "en": "What's the just-right doneness for boiled pasta and the like called?"
   },
   {
    "id": "qid12091/tans/0",
    "ja": "アルデンテ",
-   "en": ""
+   "en": "Al dente"
   },
   {
    "id": "qid12091/tans/1",
    "ja": "ボロネーゼ",
-   "en": ""
+   "en": "Bolognese"
   },
   {
    "id": "qid12091/tans/2",
@@ -523,17 +523,17 @@
   {
    "id": "qid12091/texp/0",
    "ja": "少し歯ごたえの残る、ちょうどいい茹で加減のことを、イタリア語でアルデンテといいます。\n主にパスタの茹で加減において使われることばですが、野菜の茹で加減に用いられる場合もあります。",
-   "en": ""
+   "en": "Boiled just right, with a little bite left, is called \"al dente\" in Italian.\nIt's used mainly for pasta, but sometimes for boiled vegetables too."
   },
   {
    "id": "qid12091/tex1/0",
    "ja": "少し歯ごたえの残る、ちょうどいい茹で加減のことを、アルデンテといいます。",
-   "en": ""
+   "en": "Boiled just right, with a little bite left, is called al dente."
   },
   {
    "id": "qid12091/tqs1/0",
    "ja": "パスタのちょうどいい茹で加減は？",
-   "en": ""
+   "en": "What's just-right pasta called?"
   },
   {
    "id": "qid12092/data/2",
@@ -543,7 +543,7 @@
   {
    "id": "qid12092/tqst/0",
    "ja": "緑茶に、乾燥させた茉莉花で香りをつけた中国茶を何というか。",
-   "en": ""
+   "en": "What's the Chinese tea made by scenting green tea with dried jasmine flowers called?"
   },
   {
    "id": "qid12092/tans/0",
@@ -558,17 +558,17 @@
   {
    "id": "qid12092/texp/0",
    "ja": "茉莉花は、インド原産のジャスミンの一種です。中国の緑茶に、乾燥させた茉莉花の花を加え香りをつけたものを、ジャスミン茶といいます。\n緑茶や紅茶に花の香りを移した中国茶「花茶」の一種です。",
-   "en": ""
+   "en": "Arabian jasmine is a kind of jasmine native to India. Chinese green tea scented with its dried flowers is called jasmine tea.\nIt's a kind of \"flower tea,\" Chinese tea with green or black tea scented by flowers."
   },
   {
    "id": "qid12092/tex1/0",
    "ja": "ジャスミン茶は、緑茶や紅茶に花の香りを移した「花茶」の一種です。",
-   "en": ""
+   "en": "Jasmine tea is a \"flower tea,\" green or black tea scented by flowers."
   },
   {
    "id": "qid12092/tqs1/0",
    "ja": "緑茶に香りをつけた中国茶は？",
-   "en": ""
+   "en": "What Chinese tea is scented green tea?"
   },
   {
    "id": "qid12093/data/2",
@@ -578,42 +578,42 @@
   {
    "id": "qid12093/tqst/0",
    "ja": "次の中から、「世界三大紅茶」と呼ばれる銘柄を<red>３つ</red>すべて選べ。",
-   "en": ""
+   "en": "Choose all <red>3</red> of the \"world's three great black teas.\""
   },
   {
    "id": "qid12093/tans/0",
    "ja": "<o>ダージリン",
-   "en": ""
+   "en": "<o>Darjeeling"
   },
   {
    "id": "qid12093/tans/1",
    "ja": "<o>ウバ",
-   "en": ""
+   "en": "<o>Uva"
   },
   {
    "id": "qid12093/tans/2",
    "ja": "<o>キーマン",
-   "en": ""
+   "en": "<o>Keemun"
   },
   {
    "id": "qid12093/tans/3",
    "ja": "<x>アッサム",
-   "en": ""
+   "en": "<x>Assam"
   },
   {
    "id": "qid12093/tans/4",
    "ja": "<x>ニルギリ",
-   "en": ""
+   "en": "<x>Nilgiri"
   },
   {
    "id": "qid12093/tans/5",
    "ja": "<x>ヌワラエリア",
-   "en": ""
+   "en": "<x>Nuwara Eliya"
   },
   {
    "id": "qid12093/tans/6",
    "ja": "<x>コナ",
-   "en": ""
+   "en": "<x>Kona"
   },
   {
    "id": "qid12093/tans/7",
@@ -623,17 +623,17 @@
   {
    "id": "qid12093/tans/8",
    "ja": "<x>モカ",
-   "en": ""
+   "en": "<x>Mocha"
   },
   {
    "id": "qid12093/tans/9",
    "ja": "<x>マンデリン",
-   "en": ""
+   "en": "<x>Mandheling"
   },
   {
    "id": "qid12093/tans/10",
    "ja": "<x>グアテマラ",
-   "en": ""
+   "en": "<x>Guatemala"
   },
   {
    "id": "qid12093/tans/11",
@@ -643,17 +643,17 @@
   {
    "id": "qid12093/texp/0",
    "ja": "世界三大紅茶と呼ばれるのは、キーマン、ダージリン、ウバです。\nキーマンは中国が産地で、いぶしたような独特の香りで知られます。\nダージリンはインド北東部、ヒマラヤ山脈の山麓を産地とする高級茶です。\nそしてウバはスリランカが産地で、芳醇な味わいが特徴です。",
-   "en": ""
+   "en": "The world's three great black teas are Keemun, Darjeeling, and Uva.\nKeemun comes from China and is known for its unique smoky aroma.\nDarjeeling is a fine tea from the foothills of the Himalayas in northeastern India.\nUva comes from Sri Lanka and is known for its rich flavor."
   },
   {
    "id": "qid12093/tex1/0",
    "ja": "世界三大紅茶と呼ばれるのは、キーマン、ダージリン、ウバです。",
-   "en": ""
+   "en": "The world's three great black teas are Keemun, Darjeeling, and Uva."
   },
   {
    "id": "qid12093/tqs1/0",
    "ja": "「世界三大紅茶」と呼ばれる銘柄はどれ？",
-   "en": ""
+   "en": "Which are the \"three great black teas\"?"
   },
   {
    "id": "qid12094/data/2",
@@ -663,7 +663,7 @@
   {
    "id": "qid12094/tqst/0",
    "ja": "コーヒー豆の銘柄「キリマンジャロ」の産地である「キリマンジャロ山」がある国はどこか。",
-   "en": ""
+   "en": "In which country is \"Mount Kilimanjaro,\" source of \"Kilimanjaro\" coffee beans?"
   },
   {
    "id": "qid12094/tans/0",
@@ -673,12 +673,12 @@
   {
    "id": "qid12094/tans/1",
    "ja": "<x>19,-16,モーリタニア",
-   "en": ""
+   "en": "<x>19,-16,Mauritania"
   },
   {
    "id": "qid12094/tans/2",
    "ja": "<x>9,8,ナイジェリア",
-   "en": ""
+   "en": "<x>9,8,Nigeria"
   },
   {
    "id": "qid12094/tans/3",
@@ -688,22 +688,22 @@
   {
    "id": "qid12094/tans/4",
    "ja": "<x>-22,17,ナミビア",
-   "en": ""
+   "en": "<x>-22,17,Namibia"
   },
   {
    "id": "qid12094/texp/0",
    "ja": "強い酸味が特徴のコーヒー豆「キリマンジャロ」の産地は、アフリカのタンザニアにそびえたつ「キリマンジャロ山」の山麓です。\nキリマンジャロ山はタンザニア北東部にあるアフリカ大陸の最高峰で、山麓でコーヒー栽培が盛んに行われていることで知られています。",
-   "en": ""
+   "en": "\"Kilimanjaro\" coffee, known for its strong acidity, is grown on the slopes of Mount Kilimanjaro, which towers over Tanzania in Africa.\nIn northeastern Tanzania, it's Africa's highest peak and is known for the coffee grown widely on its slopes."
   },
   {
    "id": "qid12094/tex1/0",
    "ja": "キリマンジャロ山は、タンザニア北東部にあるアフリカ大陸の最高峰です。",
-   "en": ""
+   "en": "Mount Kilimanjaro, in northeastern Tanzania, is Africa's highest peak."
   },
   {
    "id": "qid12094/tqs1/0",
    "ja": "「キリマンジャロ山」がある国は？",
-   "en": ""
+   "en": "Where is \"Mount Kilimanjaro\"?"
   },
   {
    "id": "qid12095/data/2",
@@ -713,7 +713,7 @@
   {
    "id": "qid12095/tqst/0",
    "ja": "惣菜や弁当などを買って帰り、それを自宅で食べることを「内食」という。",
-   "en": ""
+   "en": "Buying ready-made dishes or bento and eating them at home is called \"uchishoku\" (eating in)."
   },
   {
    "id": "qid12095/tans/0",
@@ -723,17 +723,17 @@
   {
    "id": "qid12095/texp/0",
    "ja": "惣菜や弁当などを買って帰り、家でする食事のことを、外食に対して「中食」といいます。\nちなみに「内食」は、家庭内で調理して、食事をとることです。",
-   "en": ""
+   "en": "Buying ready-made dishes or bento and eating them at home is called \"nakashoku\" (eating in-between), as opposed to eating out.\n\"Uchishoku\" means cooking and eating at home."
   },
   {
    "id": "qid12095/tex1/0",
    "ja": "買ってきた弁当などを家で食べることを「中食」といいます。",
-   "en": ""
+   "en": "Eating bought bento and the like at home is called \"nakashoku.\""
   },
   {
    "id": "qid12095/tqs1/0",
    "ja": "惣菜や弁当などを買って帰り、それを自宅で食べることを「内食」という。",
-   "en": ""
+   "en": "Buying ready-made dishes or bento and eating them at home is called \"uchishoku\" (eating in)."
   },
   {
    "id": "qid12097/data/2",
@@ -828,42 +828,42 @@
   {
    "id": "qid12099/tqst/0",
    "ja": "大型のゴムボートに乗り、急流を下るこのスポーツを何というか。",
-   "en": ""
+   "en": "What's this sport of riding down rapids in a big rubber raft called?"
   },
   {
    "id": "qid12099/tans/0",
    "ja": "ラフティング",
-   "en": ""
+   "en": "Rafting"
   },
   {
    "id": "qid12099/tans/1",
    "ja": "パラセーリング",
-   "en": ""
+   "en": "Parasailing"
   },
   {
    "id": "qid12099/tans/2",
    "ja": "スキンダイビング",
-   "en": ""
+   "en": "Skin diving"
   },
   {
    "id": "qid12099/tans/3",
    "ja": "キャニオニング",
-   "en": ""
+   "en": "Canyoning"
   },
   {
    "id": "qid12099/texp/0",
    "ja": "写真のスポーツは、ラフティングです。\nラフティングは、大型のゴムボートに乗り、パドルで操船しながら急流を下る、スリルあるレクリエーションスポーツです。\nパラセーリングは、パラシュートを装着して、ロープで自動車やモーターボートで引っ張ってもらい、空中に舞い上がるスポーツ。\nスキンダイビングは、簡単な装備だけで水中に潜るスポーツ。\nキャニオニングは、渓流を歩いたり泳いだりしながら下るスポーツです。",
-   "en": ""
+   "en": "The sport in the photo is rafting.\nRafting is a thrilling recreational sport of riding down rapids in a big rubber raft, steering with paddles.\nParasailing is soaring into the air wearing a parachute while towed by rope behind a car or motorboat.\nSkin diving is diving underwater with just simple gear.\nCanyoning is going down a mountain stream by walking and swimming."
   },
   {
    "id": "qid12099/tex1/0",
    "ja": "ラフティングは、ゴムボートで急流を下るスポーツです。",
-   "en": ""
+   "en": "Rafting is riding down rapids in a rubber raft."
   },
   {
    "id": "qid12099/tqs1/0",
    "ja": "ゴムボートで急流を下る、このスポーツを何という？",
-   "en": ""
+   "en": "What's this rapids sport called?"
   },
   {
    "id": "qid12100/data/2",
@@ -873,42 +873,42 @@
   {
    "id": "qid12100/tqst/0",
    "ja": "スキューバダイビングなどに用いる、このＪ字形の潜水具を何というか。",
-   "en": ""
+   "en": "What's this J-shaped diving gear, used in scuba diving and the like, called?"
   },
   {
    "id": "qid12100/tans/0",
    "ja": "シュノーケル",
-   "en": ""
+   "en": "Snorkel"
   },
   {
    "id": "qid12100/tans/1",
    "ja": "フィン",
-   "en": ""
+   "en": "Fins"
   },
   {
    "id": "qid12100/tans/2",
    "ja": "レギュレータ",
-   "en": ""
+   "en": "Regulator"
   },
   {
    "id": "qid12100/tans/3",
    "ja": "ウエイト",
-   "en": ""
+   "en": "Weights"
   },
   {
    "id": "qid12100/texp/0",
    "ja": "この道具の名前はシュノーケルです。\nＪ字形の管の一方を口にくわえ、もう一方を水面に出すことで、水中での呼吸を可能にします。\nスキューバダイビングや、スキンダイビングなどで、ゴム製潜水衣や足ひれとともに用います。",
-   "en": ""
+   "en": "This gear is called a snorkel.\nYou hold one end of the J-shaped tube in your mouth with the other end above the surface, letting you breathe in the water.\nIt's used with a wetsuit and fins in scuba diving, skin diving, and so on."
   },
   {
    "id": "qid12100/tex1/0",
    "ja": "シュノーケルは、水中での呼吸を可能にする潜水具です。",
-   "en": ""
+   "en": "A snorkel is gear that lets you breathe in the water."
   },
   {
    "id": "qid12100/tqs1/0",
    "ja": "このＪ字形の潜水具を何という？",
-   "en": ""
+   "en": "What's this J-shaped diving gear?"
   },
   {
    "id": "qid12101/data/2",
@@ -918,7 +918,7 @@
   {
    "id": "qid12101/tqst/0",
    "ja": "足ひれをつけて泳ぐことを何というか。",
-   "en": ""
+   "en": "What's swimming with fins on your feet called?"
   },
   {
    "id": "qid12101/tans/0",
@@ -933,17 +933,17 @@
   {
    "id": "qid12101/texp/0",
    "ja": "足ひれをつけて泳ぐことを、フィンスイミングといいます。\n片足ずつ履く足ひれを用いる場合と、両足で履く足ひれを用いる場合があります。\nまた、シュノーケルをつけて水面を泳ぐ「サーフェス」、潜水状態で50ｍを一気に泳ぐ「アプニア」など、フィンスイミングを競技化したものも人気があります。",
-   "en": ""
+   "en": "Swimming with fins on your feet is called fin swimming.\nSome use one fin on each foot, others one fin for both feet.\nCompetitive forms are popular too, like \"surface,\" swimming on top with a snorkel, and \"apnea,\" swimming 50m underwater in one breath."
   },
   {
    "id": "qid12101/tex1/0",
    "ja": "フィンとは、英語で「足ひれ」を意味します。",
-   "en": ""
+   "en": "Fins are worn on the feet to swim faster."
   },
   {
    "id": "qid12101/tqs1/0",
    "ja": "足ひれをつけて泳ぐことを何という？",
-   "en": ""
+   "en": "What's swimming with fins called?"
   },
   {
    "id": "qid12102/data/2",
@@ -953,37 +953,37 @@
   {
    "id": "qid12102/tqst/0",
    "ja": "エクササイズの一つ「ピラティス」の説明として、<red>間違っている</red>のはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of the exercise \"Pilates\"?"
   },
   {
    "id": "qid12102/tans/0",
    "ja": "激しい運動のため、リハビリテーションには向かない",
-   "en": ""
+   "en": "It's too intense for rehabilitation"
   },
   {
    "id": "qid12102/tans/1",
    "ja": "筋力トレーニングとストレッチを組み合わせている",
-   "en": ""
+   "en": "It combines strength training and stretching"
   },
   {
    "id": "qid12102/tans/2",
    "ja": "姿勢の改善や体のバランス強化に効果がある",
-   "en": ""
+   "en": "It helps posture and balance"
   },
   {
    "id": "qid12102/texp/0",
    "ja": "ピラティスとは、筋力トレーニングとストレッチを組み合わせたエクササイズの一つです。\n筋肉の活性化を重視し、ヨガに似たゆったりとした動きと呼吸法で全身を鍛えるのが特徴です。\n姿勢の改善や体のバランス強化、柔軟性の向上に高い効果があるとされています。\nもともと、欧米のダンサーのあいだで強く支持され発展した運動法で、リハビリテーションにも活用されています。",
-   "en": ""
+   "en": "Pilates is an exercise combining strength training and stretching.\nIt focuses on activating the muscles, training the whole body with slow, yoga-like moves and breathing.\nIt's said to work well for improving posture, balance, and flexibility.\nIt developed with strong support among Western dancers and is also used in rehabilitation."
   },
   {
    "id": "qid12102/tex1/0",
    "ja": "ピラティスは、リハビリテーションにも活用されています。",
-   "en": ""
+   "en": "Pilates is also used in rehabilitation."
   },
   {
    "id": "qid12102/tqs1/0",
    "ja": "「ピラティス」について<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"Pilates\"?"
   },
   {
    "id": "qid12103/data/2",
@@ -993,7 +993,7 @@
   {
    "id": "qid12103/tqst/0",
    "ja": "異なる数種類の運動を組み合わせ、それを何度か繰り返すトレーニング法を何というか。",
-   "en": ""
+   "en": "What's a training method that combines several different exercises and repeats them several times called?"
   },
   {
    "id": "qid12103/tans/0",
@@ -1008,17 +1008,17 @@
   {
    "id": "qid12103/texp/0",
    "ja": "異なった数種類の運動を１セットに組み合わせ、それを何回か繰り返す訓練法を、サーキットトレーニングといいます。\n主に、基礎体力の養成を目的に行われるトレーニングです。",
-   "en": ""
+   "en": "A training method that combines several different exercises into one set and repeats it several times is called circuit training.\nIt's done mainly to build basic fitness."
   },
   {
    "id": "qid12103/tex1/0",
    "ja": "サーキットトレーニングは、主に、基礎体力の養成を目的に行われます。",
-   "en": ""
+   "en": "Circuit training is done mainly to build basic fitness."
   },
   {
    "id": "qid12103/tqs1/0",
    "ja": "数種類の運動を組み合わせ、それを繰り返すトレーニング法は？",
-   "en": ""
+   "en": "What training repeats a set of exercises?"
   },
   {
    "id": "qid12104/data/2",
@@ -1073,12 +1073,12 @@
   {
    "id": "qid12105/tqst/0",
    "ja": "ソーセージとは、塩漬けした肉に香辛料を加えてねったものを、何につめて加工するか。",
-   "en": ""
+   "en": "Sausage is salted meat kneaded with spices and stuffed into what?"
   },
   {
    "id": "qid12105/tans/0",
    "ja": "腸",
-   "en": ""
+   "en": "Intestines"
   },
   {
    "id": "qid12105/tans/1",
@@ -1093,22 +1093,22 @@
   {
    "id": "qid12105/tans/3",
    "ja": "血管",
-   "en": ""
+   "en": "Blood vessels"
   },
   {
    "id": "qid12105/texp/0",
    "ja": "ソーセージは、塩漬けした肉に香辛料を加えてねり、ブタやヒツジの腸などにつめて加工したものです。\n腸づめともいいます。\n古代ギリシャや古代ローマで食べられていた肉の塩漬けから発達したと考えられており、材料にする肉の部分や加工のしかたなどによって、いくつもの種類に分けられます。\nウィンナーソーセージ、フランクフルトソーセージ、ボローニャソーセージや、水分の少ないサラミソーセージがよく知られています。",
-   "en": ""
+   "en": "Sausage is salted meat kneaded with spices and stuffed into pig or sheep intestines and the like.\nIt's thought to have developed from the salted meat eaten in ancient Greece and Rome, and there are many kinds depending on the cut of meat and how it's made.\nWell-known kinds include Vienna, Frankfurt, and Bologna sausage, and dry salami."
   },
   {
    "id": "qid12105/tex1/0",
    "ja": "ソーセージは、ブタやヒツジなどの腸に材料をつめこんでつくられます。",
-   "en": ""
+   "en": "Sausage is made by stuffing pig or sheep intestines and the like."
   },
   {
    "id": "qid12105/tqs1/0",
    "ja": "ソーセージは、香辛料を加えた肉をねって、何につめたもの？",
-   "en": ""
+   "en": "Sausage is spiced meat stuffed into what?"
   },
   {
    "id": "qid12106/data/2",
@@ -1118,22 +1118,22 @@
   {
    "id": "qid12106/tqst/0",
    "ja": "帆をつけたサーフボードで、風を受けて海面や湖面を走るこのスポーツのことを何というか。",
-   "en": ""
+   "en": "What's this sport of sailing on the sea or a lake on a surfboard with a sail called?"
   },
   {
    "id": "qid12106/tans/0",
    "ja": "ウィンドサーフィン",
-   "en": ""
+   "en": "Windsurfing"
   },
   {
    "id": "qid12106/tans/1",
    "ja": "シュノーケリング",
-   "en": ""
+   "en": "Snorkeling"
   },
   {
    "id": "qid12106/tans/2",
    "ja": "ラフティング",
-   "en": ""
+   "en": "Rafting"
   },
   {
    "id": "qid12106/tans/3",
@@ -1143,17 +1143,17 @@
   {
    "id": "qid12106/texp/0",
    "ja": "ウィンドサーフィンは、サーフボードにマスト(帆柱)とセール(帆)をつけて、風を受けて海面や湖面を走るスポーツです。ボードセーリングともいいます。\n<img 1L>アメリカで考案され、道具が車でかんたんにもちはこべて、手軽に楽しめることから世界中に広まりました。",
-   "en": ""
+   "en": "Windsurfing is a sport of fixing a mast and sail to a surfboard and sailing on the sea or a lake with the wind. It's also called boardsailing.\n<img 1L>It was invented in America and spread worldwide because the gear is easy to carry by car and it's easy to enjoy."
   },
   {
    "id": "qid12106/tex1/0",
    "ja": "ウィンドサーフィンはアメリカで考案されました。",
-   "en": ""
+   "en": "Windsurfing was invented in America."
   },
   {
    "id": "qid12106/tqs1/0",
    "ja": "帆をつけたサーフボードで水面を走るのは？",
-   "en": ""
+   "en": "What sport sails a surfboard on the water?"
   },
   {
    "id": "qid12107/data/2",
@@ -1163,37 +1163,37 @@
   {
    "id": "qid12107/tqst/0",
    "ja": "ブタについての次の文章で、<red>まちがっている</red>ものはどれか。",
-   "en": ""
+   "en": "Which of these about pigs is <red>NOT</red> true?"
   },
   {
    "id": "qid12107/tans/0",
    "ja": "ブタはイノシシの祖先にあたる",
-   "en": ""
+   "en": "Pigs are the ancestors of wild boars"
   },
   {
    "id": "qid12107/tans/1",
    "ja": "脂肪がせっけんの原料になる",
-   "en": ""
+   "en": "Their fat is used to make soap"
   },
   {
    "id": "qid12107/tans/2",
    "ja": "毛はブラシなどにつかわれる",
-   "en": ""
+   "en": "Their bristles are used for brushes"
   },
   {
    "id": "qid12107/texp/0",
    "ja": "ブタの祖先がイノシシです。イノシシを家畜化したものをブタといいます。\nいまから7000年以上前、人類が定住して農耕生活をするようになって、ヨーロッパとアジアの各地に広く分布していたイノシシを家畜化したのがはじまりとされています。\nブタは食用以外にも、脂肪が薬品、化粧品、せっけんなどの原料として利用されています。\nさらにその皮革は細工物や袋物、毛はブラシなどにつかわれています。また、改良された小型のミニブタが、ペットとしても飼われるようになってきています。",
-   "en": ""
+   "en": "The wild boar is the pig's ancestor. Domesticated wild boars are pigs.\nIt's thought to have begun over 7000 years ago, when people settled down to farm and domesticated the wild boars found widely across Europe and Asia.\nBesides food, pig fat is used to make medicines, cosmetics, and soap.\nTheir leather is used for crafts and bags, and their bristles for brushes. Small bred-down \"micro pigs\" are also kept as pets these days."
   },
   {
    "id": "qid12107/tex1/0",
    "ja": "ブタの祖先がイノシシで、イノシシを家畜化したものをブタといいます。",
-   "en": ""
+   "en": "The wild boar is the pig's ancestor; pigs are domesticated wild boars."
   },
   {
    "id": "qid12107/tqs1/0",
    "ja": "ブタについて<red>まちがっている</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of pigs?"
   },
   {
    "id": "qid12108/data/2",
@@ -1203,7 +1203,7 @@
   {
    "id": "qid12108/tqst/0",
    "ja": "次のうち、石油輸出国機構(OPEC)に加盟している国はどこか。",
-   "en": ""
+   "en": "Which of these countries is a member of OPEC, the Organization of the Petroleum Exporting Countries?"
   },
   {
    "id": "qid12108/tans/0",
@@ -1213,7 +1213,7 @@
   {
    "id": "qid12108/tans/1",
    "ja": "<o>10,-66,ベネズエラ",
-   "en": ""
+   "en": "<o>10,-66,Venezuela"
   },
   {
    "id": "qid12108/tans/2",
@@ -1233,17 +1233,17 @@
   {
    "id": "qid12108/texp/0",
    "ja": "南アメリカ最大の石油産出量を誇る国で、石油輸出国機構(OPEC)に加盟しているのは、ベネズエラです。\n輸出額の８割を石油と石油製品が占めています。",
-   "en": ""
+   "en": "The country with South America's biggest oil output, and a member of OPEC, is Venezuela.\nOil and oil products make up 80% of its exports."
   },
   {
    "id": "qid12108/tex1/0",
    "ja": "ベネズエラは、輸出額の８割を石油と石油製品が占めています。",
-   "en": ""
+   "en": "Oil and oil products make up 80% of Venezuela's exports."
   },
   {
    "id": "qid12108/tqs1/0",
    "ja": "石油輸出国機構に加盟しているのは？",
-   "en": ""
+   "en": "Which country is in OPEC?"
   },
   {
    "id": "qid12109/data/2",
@@ -1253,42 +1253,42 @@
   {
    "id": "qid12109/tqst/0",
    "ja": "メキシコ湾などで発生する、強い熱帯低気圧を何というか。",
-   "en": ""
+   "en": "What's a strong tropical cyclone forming in places like the Gulf of Mexico called?"
   },
   {
    "id": "qid12109/tans/0",
    "ja": "ハリケーン",
-   "en": ""
+   "en": "Hurricane"
   },
   {
    "id": "qid12109/tans/1",
    "ja": "サイクロン",
-   "en": ""
+   "en": "Cyclone"
   },
   {
    "id": "qid12109/tans/2",
    "ja": "シロッコ",
-   "en": ""
+   "en": "Sirocco"
   },
   {
    "id": "qid12109/tans/3",
    "ja": "ミストラル",
-   "en": ""
+   "en": "Mistral"
   },
   {
    "id": "qid12109/texp/0",
    "ja": "メキシコ湾やカリブ海など、東経180度より東の北太平洋と、北大西洋で発生する、最大風速が毎秒32.7ｍ(64ノット)以上に発達した熱帯低気圧を、ハリケーンといいます。\n性質は台風と同じで、暴風雨などにより、大きな被害をもたらすことがあります。\nまた、インド洋やベンガル湾、アラビア海で発生する、発達した熱帯低気圧はサイクロンとよばれます。\nちなみに台風は、北太平洋西部や南シナ海の熱帯の海上で発生し、日本、朝鮮半島、中国、フィリピンなどをおそう熱帯低気圧のうち、風速が毎秒17.2ｍ以上のもの、と定義されています。\nシロッコはサハラ砂漠から地中海へと吹く南東の風、ミストラルは冬のフランスに吹く冷たい北風です。",
-   "en": ""
+   "en": "A tropical cyclone with top winds of 32.7m/s (64 knots) or more forming in the North Atlantic or the North Pacific east of 180 degrees, such as the Gulf of Mexico and the Caribbean, is called a hurricane.\nIt's the same as a typhoon and can do great damage with storms.\nStrong tropical cyclones in the Indian Ocean, Bay of Bengal, and Arabian Sea are called cyclones.\nA typhoon is defined as a tropical cyclone with winds of 17.2m/s or more forming over the western North Pacific or South China Sea and hitting Japan, Korea, China, the Philippines, and so on.\nThe sirocco is a southeast wind blowing from the Sahara to the Mediterranean, and the mistral a cold north wind blowing in France in winter."
   },
   {
    "id": "qid12109/tex1/0",
    "ja": "ハリケーンの性質は台風と同じで、大きな被害をもたらすことがあります。",
-   "en": ""
+   "en": "A hurricane is the same as a typhoon and can do great damage."
   },
   {
    "id": "qid12109/tqs1/0",
    "ja": "メキシコ湾などで発生する、強い熱帯低気圧は？",
-   "en": ""
+   "en": "What's a strong cyclone in the Gulf of Mexico?"
   },
   {
    "id": "qid12110/data/2",
@@ -1298,7 +1298,7 @@
   {
    "id": "qid12110/tqst/0",
    "ja": "次の中で、「南米南部共同市場(MERCOSUR)」に加盟している国はどれか。",
-   "en": ""
+   "en": "Which of these countries is a member of MERCOSUR, the Southern Common Market?"
   },
   {
    "id": "qid12110/tans/0",
@@ -1308,7 +1308,7 @@
   {
    "id": "qid12110/tans/1",
    "ja": "<x>パナマ",
-   "en": ""
+   "en": "<x>Panama"
   },
   {
    "id": "qid12110/tans/2",
@@ -1318,22 +1318,22 @@
   {
    "id": "qid12110/tans/3",
    "ja": "<x>ニカラグア",
-   "en": ""
+   "en": "<x>Nicaragua"
   },
   {
    "id": "qid12110/texp/0",
    "ja": "南米南部共同市場とは、1995年に発足した共同市場のことです。\n域内の関税を撤廃して、対外共通関税を設定することで、財、サービス、労働力の自由市場をつくり、経済発展をめざしています。\n略称はMERCOSURで、その加盟国はブラジル、アルゼンチン、ウルグアイ、パラグアイ、ベネズエラの５か国です。\nそのほか、チリ、ボリビア、ペルー、コロンビア、エクアドルが準加盟国として参加しています。",
-   "en": ""
+   "en": "The Southern Common Market is a common market launched in 1995.\nBy removing tariffs inside and setting a common outside tariff, it aims for economic growth through a free market for goods, services, and labor.\nIts abbreviation is MERCOSUR, and its five members are Brazil, Argentina, Uruguay, Paraguay, and Venezuela.\nChile, Bolivia, Peru, Colombia, and Ecuador take part as associate members."
   },
   {
    "id": "qid12110/tex1/0",
    "ja": "南米南部共同市場加盟国には、ブラジル、アルゼンチン、ウルグアイなどがあります。",
-   "en": ""
+   "en": "MERCOSUR members include Brazil, Argentina, and Uruguay."
   },
   {
    "id": "qid12110/tqs1/0",
    "ja": "「南米南部共同市場」に加盟している国は？",
-   "en": ""
+   "en": "Which is a member of \"MERCOSUR\"?"
   },
   {
    "id": "qid12111/data/2",
@@ -1343,7 +1343,7 @@
   {
    "id": "qid12111/tqst/0",
    "ja": "カナダの首都はどこか。",
-   "en": ""
+   "en": "What's the capital of Canada?"
   },
   {
    "id": "qid12111/tans/0",
@@ -1353,37 +1353,37 @@
   {
    "id": "qid12111/tans/1",
    "ja": "<x>49.4966,-123.2226,バンクーバー",
-   "en": ""
+   "en": "<x>49.4966,-123.2226,Vancouver"
   },
   {
    "id": "qid12111/tans/2",
    "ja": "<x>46.3986,-72.7962,モントリオール",
-   "en": ""
+   "en": "<x>46.3986,-72.7962,Montreal"
   },
   {
    "id": "qid12111/tans/3",
    "ja": "<x>43.7234,-79.4091,トロント",
-   "en": ""
+   "en": "<x>43.7234,-79.4091,Toronto"
   },
   {
    "id": "qid12111/tans/4",
    "ja": "<o>45.5217,-75.8496,オタワ",
-   "en": ""
+   "en": "<o>45.5217,-75.8496,Ottawa"
   },
   {
    "id": "qid12111/texp/0",
    "ja": "カナダは、北アメリカ大陸の北部にある議会制民主主義にもとづく立憲君主制の連邦国家で、首都はオタワです。\nその国土はロシア連邦に次いで世界第２位の広さをもちます。イギリスとフランスの植民地から発展した国で、公用語は英語とフランス語です。",
-   "en": ""
+   "en": "Canada, in northern North America, is a federal constitutional monarchy with a parliamentary democracy; its capital is Ottawa.\nIt's the world's second-largest country after Russia. It grew from British and French colonies, and its official languages are English and French."
   },
   {
    "id": "qid12111/tex1/0",
    "ja": "オタワは、1857年にカナダの首都に定められました。",
-   "en": ""
+   "en": "Ottawa was made Canada's capital in 1857."
   },
   {
    "id": "qid12111/tqs1/0",
    "ja": "カナダの首都は？",
-   "en": ""
+   "en": "What's Canada's capital?"
   },
   {
    "id": "qid12112/data/2",
@@ -1393,7 +1393,7 @@
   {
    "id": "qid12112/tqst/0",
    "ja": "「カリブ海」はどこにあるか。",
-   "en": ""
+   "en": "Where is the \"Caribbean Sea\"?"
   },
   {
    "id": "qid12112/tans/0",
@@ -1403,37 +1403,37 @@
   {
    "id": "qid12112/tans/1",
    "ja": "<x>59,-85,(ハドソン湾)",
-   "en": ""
+   "en": "<x>59,-85,(Hudson Bay)"
   },
   {
    "id": "qid12112/tans/2",
    "ja": "<x>25,-90,(メキシコ湾)",
-   "en": ""
+   "en": "<x>25,-90,(Gulf of Mexico)"
   },
   {
    "id": "qid12112/tans/3",
    "ja": "<x>26,-110,(カリフォルニア湾)",
-   "en": ""
+   "en": "<x>26,-110,(Gulf of California)"
   },
   {
    "id": "qid12112/tans/4",
    "ja": "<o>15,-75,(カリブ海)",
-   "en": ""
+   "en": "<o>15,-75,(Caribbean Sea)"
   },
   {
    "id": "qid12112/texp/0",
    "ja": "カリブ海は、中央アメリカ、メキシコ湾の南東部に広がる海です。\n東と北は西インド諸島、西は中央アメリカ、南は南アメリカ大陸にかこまれた海域で、北西部はユカタン海峡によってメキシコ湾に通じます。\n1914年にパナマ運河が開通したため、石油、砂糖、コーヒーなどを輸出する船舶の太平洋へ通じる航路としても利用されています。\n温暖な気候と美しい風景に恵まれ、観光地として発展しています。",
-   "en": ""
+   "en": "The Caribbean Sea spreads southeast of the Gulf of Mexico, by Central America.\nIt's bounded by the West Indies on the east and north, Central America on the west, and South America on the south, and connects to the Gulf of Mexico in the northwest through the Yucatan Channel.\nSince the Panama Canal opened in 1914, it's also a route to the Pacific for ships exporting oil, sugar, coffee, and more.\nWith its warm climate and beautiful scenery, it has grown as a tourist spot."
   },
   {
    "id": "qid12112/tex1/0",
    "ja": "カリブ海は、中央アメリカ、メキシコ湾の南東部に広がる海です。",
-   "en": ""
+   "en": "The Caribbean Sea spreads southeast of the Gulf of Mexico."
   },
   {
    "id": "qid12112/tqs1/0",
    "ja": "「カリブ海」はどこにある？",
-   "en": ""
+   "en": "Where is the \"Caribbean Sea\"?"
   },
   {
    "id": "qid12113/data/2",
@@ -1443,7 +1443,7 @@
   {
    "id": "qid12113/tqst/0",
    "ja": "次のうち、「ドーバー海峡」はどこにあるか。",
-   "en": ""
+   "en": "Where is the \"Strait of Dover\"?"
   },
   {
    "id": "qid12113/tans/0",
@@ -1453,37 +1453,37 @@
   {
    "id": "qid12113/tans/1",
    "ja": "<o>50,1,(ドーバー海峡)",
-   "en": ""
+   "en": "<o>50,1,(Strait of Dover)"
   },
   {
    "id": "qid12113/tans/2",
    "ja": "<x>35,-5,(ジブラルタル海峡)",
-   "en": ""
+   "en": "<x>35,-5,(Strait of Gibraltar)"
   },
   {
    "id": "qid12113/tans/3",
    "ja": "<x>26,55,(ホルムズ海峡)",
-   "en": ""
+   "en": "<x>26,55,(Strait of Hormuz)"
   },
   {
    "id": "qid12113/tans/4",
    "ja": "<x>40,26,(ダーダネルス海峡)",
-   "en": ""
+   "en": "<x>40,26,(Dardanelles)"
   },
   {
    "id": "qid12113/texp/0",
    "ja": "ドーバー海峡とは、イギリスとフランスのあいだにあり、イギリス海峡と北海をむすぶ海峡です。\nイギリス側のドーバーとフランス側のカレーのあいだはわずか34kmで、1994年に完成したユーロトンネルによってむすばれています。",
-   "en": ""
+   "en": "The Strait of Dover lies between the UK and France, linking the English Channel and the North Sea.\nDover on the British side and Calais on the French side are only 34km apart, joined by the Channel Tunnel, finished in 1994."
   },
   {
    "id": "qid12113/tex1/0",
    "ja": "ドーバー海峡は、イギリスとフランスのあいだにあります。",
-   "en": ""
+   "en": "The Strait of Dover lies between the UK and France."
   },
   {
    "id": "qid12113/tqs1/0",
    "ja": "「ドーバー海峡」はどこ？",
-   "en": ""
+   "en": "Where is the \"Strait of Dover\"?"
   },
   {
    "id": "qid12114/data/2",
@@ -1493,7 +1493,7 @@
   {
    "id": "qid12114/tqst/0",
    "ja": "次にあげる都市のうち、船舶の停泊施設などをもつ「港湾都市」を、<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> \"port cities,\" cities with docking facilities for ships."
   },
   {
    "id": "qid12114/tans/0",
@@ -1503,52 +1503,52 @@
   {
    "id": "qid12114/tans/1",
    "ja": "<o>43,131,ウラジオストク",
-   "en": ""
+   "en": "<o>43,131,Vladivostok"
   },
   {
    "id": "qid12114/tans/2",
    "ja": "<o>34,134,神戸",
-   "en": ""
+   "en": "<o>34,134,Kobe"
   },
   {
    "id": "qid12114/tans/3",
    "ja": "<o>14,120,マニラ",
-   "en": ""
+   "en": "<o>14,120,Manila"
   },
   {
    "id": "qid12114/tans/4",
    "ja": "<x>28,84,カトマンズ",
-   "en": ""
+   "en": "<x>28,84,Kathmandu"
   },
   {
    "id": "qid12114/tans/5",
    "ja": "<x>39,116,北京",
-   "en": ""
+   "en": "<x>39,116,Beijing"
   },
   {
    "id": "qid12114/tans/6",
    "ja": "<x>18,102,ビエンチャン",
-   "en": ""
+   "en": "<x>18,102,Vientiane"
   },
   {
    "id": "qid12114/tans/7",
    "ja": "<x>46,107,ウランバートル",
-   "en": ""
+   "en": "<x>46,107,Ulaanbaatar"
   },
   {
    "id": "qid12114/texp/0",
    "ja": "港湾をもち、その町の経済や産業を主に港がささえている都市を、港湾都市といいます。\n<img 1L>港町と同じような意味ですが、一般的には、近代的な港湾設備をそなえた、規模の大きな港をもつ場合につかわれます。\n<img 1R>日本の代表的な港湾都市としては、神戸市や横浜市が有名です。",
-   "en": ""
+   "en": "A city with a harbor whose economy and industry rest mainly on its port is called a port city.\n<img 1L>It means much the same as \"harbor town,\" but is usually used for big ports with modern facilities.\n<img 1R>Kobe and Yokohama are famous examples of port cities in Japan."
   },
   {
    "id": "qid12114/tex1/0",
    "ja": "神戸、ウラジオストク、マニラなどは、港湾都市として知られています。",
-   "en": ""
+   "en": "Kobe, Vladivostok, and Manila are known as port cities."
   },
   {
    "id": "qid12114/tqs1/0",
    "ja": "「港湾都市」はどこ？",
-   "en": ""
+   "en": "Which are \"port cities\"?"
   },
   {
    "id": "qid12115/data/2",
@@ -1558,7 +1558,7 @@
   {
    "id": "qid12115/tqst/0",
    "ja": "「ニュージーランド」の首都はどこか。",
-   "en": ""
+   "en": "What's the capital of \"New Zealand\"?"
   },
   {
    "id": "qid12115/tans/0",
@@ -1568,37 +1568,37 @@
   {
    "id": "qid12115/tans/1",
    "ja": "<x>-36.8092,174.7705,オークランド",
-   "en": ""
+   "en": "<x>-36.8092,174.7705,Auckland"
   },
   {
    "id": "qid12115/tans/2",
    "ja": "<o>-41.1124,174.7705,ウェリントン",
-   "en": ""
+   "en": "<o>-41.1124,174.7705,Wellington"
   },
   {
    "id": "qid12115/tans/3",
    "ja": "<x>-43.4210,172.5732,クライストチャーチ",
-   "en": ""
+   "en": "<x>-43.4210,172.5732,Christchurch"
   },
   {
    "id": "qid12115/tans/4",
    "ja": "<x>-45.7368,170.4199,ダニーディン",
-   "en": ""
+   "en": "<x>-45.7368,170.4199,Dunedin"
   },
   {
    "id": "qid12115/texp/0",
    "ja": "ニュージーランドは、北島、南島の２つの大きな島と周囲の小島からなる島国で、首都はウェリントンです。\n広大な牧場が多く、酪農や羊毛をとるためのヒツジの放牧がおこなわれています。",
-   "en": ""
+   "en": "New Zealand is an island country of two big islands, the North and South Islands, and small islands around them; its capital is Wellington.\nIt has many vast pastures, with dairy farming and sheep raised for wool."
   },
   {
    "id": "qid12115/tex1/0",
    "ja": "ウェリントンは政治、文化、産業の中心地です。",
-   "en": ""
+   "en": "Wellington is the center of politics, culture, and industry."
   },
   {
    "id": "qid12115/tqs1/0",
    "ja": "「ニュージーランド」の首都は？",
-   "en": ""
+   "en": "What's \"New Zealand's\" capital?"
   },
   {
    "id": "qid12116/data/2",
@@ -1608,7 +1608,7 @@
   {
    "id": "qid12116/tqst/0",
    "ja": "音楽ジャンル「ルンバ」「マンボ」「チャ・チャ・チャ」の発祥地である国はどこか。",
-   "en": ""
+   "en": "Which country is the birthplace of the music styles \"rumba,\" \"mambo,\" and \"cha-cha-cha\"?"
   },
   {
    "id": "qid12116/tans/0",
@@ -1618,37 +1618,37 @@
   {
    "id": "qid12116/tans/1",
    "ja": "<x>19.6011,-99.2285,メキシコ",
-   "en": ""
+   "en": "<x>19.6011,-99.2285,Mexico"
   },
   {
    "id": "qid12116/tans/2",
    "ja": "<o>23,-82,キューバ",
-   "en": ""
+   "en": "<o>23,-82,Cuba"
   },
   {
    "id": "qid12116/tans/3",
    "ja": "<x>0,-78,エクアドル",
-   "en": ""
+   "en": "<x>0,-78,Ecuador"
   },
   {
    "id": "qid12116/tans/4",
    "ja": "<x>-25,-57,パラグアイ",
-   "en": ""
+   "en": "<x>-25,-57,Paraguay"
   },
   {
    "id": "qid12116/texp/0",
    "ja": "ルンバ、マンボ、チャ・チャ・チャは、ともにキューバで生まれた音楽です。\nルンバには、社交ダンスにとり入れられている流行歌としての「ルンバ」と、打楽器などで演奏する民族音楽としての「ルンバ」があります。\nマンボは、ルンバのリズムにジャズの要素をとり入れたもので、４分の４拍子の歯切れのよいリズムが特徴で、こちらも社交ダンスとして定着しています。\nチャ・チャ・チャは、19世紀末にキューバで流行したゆっくりしたダンス音楽「ダンソン」を、20世紀なかばにリズミカルで親しみやすくしたものです。",
-   "en": ""
+   "en": "Rumba, mambo, and cha-cha-cha were all born in Cuba.\nThere's the rumba of popular songs used in ballroom dance, and the rumba of folk music played on drums and percussion.\nMambo added jazz to the rumba rhythm, with a crisp 4/4 beat, and it too has become a ballroom dance.\nCha-cha-cha took the danzon, a slow dance music popular in Cuba in the late 19th century, and made it rhythmic and catchy in the mid-20th century."
   },
   {
    "id": "qid12116/tex1/0",
    "ja": "ルンバ、マンボ、チャ・チャ・チャは、ともにキューバで生まれた音楽です。",
-   "en": ""
+   "en": "Rumba, mambo, and cha-cha-cha were all born in Cuba."
   },
   {
    "id": "qid12116/tqs1/0",
    "ja": "「ルンバ」「マンボ」「チャ・チャ・チャ」の発祥地は？",
-   "en": ""
+   "en": "Where were \"rumba,\" \"mambo,\" and \"cha-cha-cha\" born?"
   },
   {
    "id": "qid12117/data/2",
@@ -1658,7 +1658,7 @@
   {
    "id": "qid12117/tqst/0",
    "ja": "リゾート地「ペナン島」は、どこの国にあるか。",
-   "en": ""
+   "en": "In which country is the resort \"Penang Island\"?"
   },
   {
    "id": "qid12117/tans/0",
@@ -1678,27 +1678,27 @@
   {
    "id": "qid12117/tans/3",
    "ja": "<o>3,102,マレーシア",
-   "en": ""
+   "en": "<o>3,102,Malaysia"
   },
   {
    "id": "qid12117/tans/4",
    "ja": "<x>15,121,フィリピン",
-   "en": ""
+   "en": "<x>15,121,Philippines"
   },
   {
    "id": "qid12117/texp/0",
    "ja": "ペナン島は、マレーシアのマラッカ海峡北側にある島です。\n標高830ｍのペナンヒルからの眺めは美しく、北西部のバツーフェリンギの海岸はリゾート地として知られ、高級ホテルが立ちならびます。",
-   "en": ""
+   "en": "Penang is an island on the northern Strait of Malacca in Malaysia.\nThe view from 830m Penang Hill is beautiful, and the beach at Batu Ferringhi in the northwest is a known resort lined with luxury hotels."
   },
   {
    "id": "qid12117/tex1/0",
    "ja": "マレーシアにあるペナン島は、ペナンヒルからの眺めが美しいリゾート地です。",
-   "en": ""
+   "en": "Malaysia's Penang is a resort with a beautiful view from Penang Hill."
   },
   {
    "id": "qid12117/tqs1/0",
    "ja": "「ペナン島」は、どこの国にある？",
-   "en": ""
+   "en": "In which country is \"Penang\"?"
   },
   {
    "id": "qid12118/data/2",
@@ -1708,7 +1708,7 @@
   {
    "id": "qid12118/tqst/0",
    "ja": "観光・保養都市「マイアミ」があるのは、アメリカのどの州か。",
-   "en": ""
+   "en": "Which U.S. state has the tourist and resort city \"Miami\"?"
   },
   {
    "id": "qid12118/tans/0",
@@ -1718,37 +1718,37 @@
   {
    "id": "qid12118/tans/1",
    "ja": "<x>34.2345,-118.3886,カリフォルニア州",
-   "en": ""
+   "en": "<x>34.2345,-118.3886,California"
   },
   {
    "id": "qid12118/tans/2",
    "ja": "<x>30.4486,-97.7783,テキサス州",
-   "en": ""
+   "en": "<x>30.4486,-97.7783,Texas"
   },
   {
    "id": "qid12118/tans/3",
    "ja": "<o>30.5244,-84.2871,フロリダ州",
-   "en": ""
+   "en": "<o>30.5244,-84.2871,Florida"
   },
   {
    "id": "qid12118/tans/4",
    "ja": "<x>37.6490,-77.3876,バージニア州",
-   "en": ""
+   "en": "<x>37.6490,-77.3876,Virginia"
   },
   {
    "id": "qid12118/texp/0",
    "ja": "マイアミは、アメリカ合衆国南東部、フロリダ州フロリダ半島南東部にある観光・保養都市です。\nビスケーン湾に面した有名な保養地で、マイアミビーチには多くの高級ホテルが立ちならびます。\n港はカリブ海や中南米諸国への玄関口として栄え、キューバなどからの移民も多くみられます。",
-   "en": ""
+   "en": "Miami is a tourist and resort city in the southeast of the Florida peninsula, in the southeastern U.S.\nIt's a famous resort on Biscayne Bay, with many luxury hotels lining Miami Beach.\nIts port thrives as a gateway to the Caribbean and Latin America, and there are many immigrants from Cuba and elsewhere."
   },
   {
    "id": "qid12118/tex1/0",
    "ja": "フロリダ州にあるマイアミは、ビスケーン湾に面した有名な保養地です。",
-   "en": ""
+   "en": "Miami, Florida, is a famous resort on Biscayne Bay."
   },
   {
    "id": "qid12118/tqs1/0",
    "ja": "「マイアミ」があるのは？",
-   "en": ""
+   "en": "Which state has \"Miami\"?"
   },
   {
    "id": "qid12119/data/2",
@@ -1758,42 +1758,42 @@
   {
    "id": "qid12119/tqst/0",
    "ja": "現在、日本と「ワーキングホリデー」の協定をむすんでいる国を、次の中から<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> countries that currently have a \"working holiday\" agreement with Japan."
   },
   {
    "id": "qid12119/tans/0",
    "ja": "<o>オーストラリア",
-   "en": ""
+   "en": "<o>Australia"
   },
   {
    "id": "qid12119/tans/1",
    "ja": "<o>カナダ",
-   "en": ""
+   "en": "<o>Canada"
   },
   {
    "id": "qid12119/tans/2",
    "ja": "<o>韓国",
-   "en": ""
+   "en": "<o>South Korea"
   },
   {
    "id": "qid12119/tans/3",
    "ja": "<x>ギリシャ",
-   "en": ""
+   "en": "<x>Greece"
   },
   {
    "id": "qid12119/tans/4",
    "ja": "<x>ガーナ",
-   "en": ""
+   "en": "<x>Ghana"
   },
   {
    "id": "qid12119/tans/5",
    "ja": "<x>ナイジェリア",
-   "en": ""
+   "en": "<x>Nigeria"
   },
   {
    "id": "qid12119/tans/6",
    "ja": "<x>ロシア",
-   "en": ""
+   "en": "<x>Russia"
   },
   {
    "id": "qid12119/tans/7",
@@ -1803,12 +1803,12 @@
   {
    "id": "qid12119/tans/8",
    "ja": "<x>アルゼンチン",
-   "en": ""
+   "en": "<x>Argentina"
   },
   {
    "id": "qid12119/tans/9",
    "ja": "<x>インド",
-   "en": ""
+   "en": "<x>India"
   },
   {
    "id": "qid12119/tans/10",
@@ -1823,17 +1823,17 @@
   {
    "id": "qid12119/texp/0",
    "ja": "ワーキングホリデーとは、はたらきながらの観光旅行をみとめる制度のことです。\nこれは、政府間でワーキングホリデーの協定がむすばれている国の場合、18～30歳(一部の国は25歳)であれば、はたらきながら１年間の滞在がみとめられるというものです。\n広い国際的視野をもった青少年を育成し、両国間の相互理解、友好関係を促進することを目的としており、日本は、1980年(昭和55年)にオーストラリアとのあいだで実施しました。\n以来、ニュージーランド、カナダ、韓国、フランス、ドイツ、イギリス、アイルランド、デンマークと協定をもうけ、年間約２万人の若者が、この制度を利用しています。",
-   "en": ""
+   "en": "A working holiday is a program that allows tourist travel while working.\nBetween countries with a working holiday agreement, people aged 18-30 (25 for some countries) may stay a year while working.\nIt aims to raise young people with a broad global outlook and to deepen understanding and friendship between countries; Japan started one with Australia in 1980.\nSince then it has made agreements with New Zealand, Canada, South Korea, France, Germany, the UK, Ireland, and Denmark, and about 20,000 young people use it each year."
   },
   {
    "id": "qid12119/tex1/0",
    "ja": "ワーキングホリデーとは、はたらきながらの観光旅行をみとめる制度のことです。",
-   "en": ""
+   "en": "A working holiday is a program that allows tourist travel while working."
   },
   {
    "id": "qid12119/tqs1/0",
    "ja": "日本と「ワーキングホリデー」の協定をむすんでいるのは？",
-   "en": ""
+   "en": "Which have \"working holiday\" deals with Japan?"
   },
   {
    "id": "qid12122/data/2",
@@ -1843,22 +1843,22 @@
   {
    "id": "qid12122/tqst/0",
    "ja": "次の中で、国土が世界最大の湖「カスピ海」に面する国はどれか。",
-   "en": ""
+   "en": "Which of these countries borders the \"Caspian Sea,\" the world's largest lake?"
   },
   {
    "id": "qid12122/tans/0",
    "ja": "<o>イラン",
-   "en": ""
+   "en": "<o>Iran"
   },
   {
    "id": "qid12122/tans/1",
    "ja": "<x>イラク",
-   "en": ""
+   "en": "<x>Iraq"
   },
   {
    "id": "qid12122/tans/2",
    "ja": "<x>クウェート",
-   "en": ""
+   "en": "<x>Kuwait"
   },
   {
    "id": "qid12122/tans/3",
@@ -1868,17 +1868,17 @@
   {
    "id": "qid12122/texp/0",
    "ja": "カスピ海は、ロシア南部、中央アジア西部、イラン北部にかけて広がる塩湖です。\n世界最大の湖で、その面積は日本の総面積とほぼ同じです。\nヨーロッパとアジアの中間にあり、水上交通路として重要な役割をはたしています。\n沿岸にはバクー油田などの油田が多く、南岸のイラン側にはラムサール条約が締結された都市、ラムサールがあります。",
-   "en": ""
+   "en": "The Caspian Sea is a salt lake spreading across southern Russia, western Central Asia, and northern Iran.\nIt's the world's largest lake, about the same area as all of Japan.\nBetween Europe and Asia, it plays a key role as a waterway.\nThere are many oil fields along its shores, like the Baku field, and on the southern, Iranian shore is Ramsar, the city where the Ramsar Convention was signed."
   },
   {
    "id": "qid12122/tex1/0",
    "ja": "世界最大の湖、カスピ海に面する国には、イラン、アゼルバイジャンなどがあります。",
-   "en": ""
+   "en": "Countries on the Caspian, the world's largest lake, include Iran and Azerbaijan."
   },
   {
    "id": "qid12122/tqs1/0",
    "ja": "国土が「カスピ海」に面する国はどれ？",
-   "en": ""
+   "en": "Which country borders the \"Caspian Sea\"?"
   },
   {
    "id": "qid12123/data/2",
@@ -1888,7 +1888,7 @@
   {
    "id": "qid12123/tqst/0",
    "ja": "かつての王の住居であり、現在は国立博物館となっている「トプカプ宮殿」がある国はどこか。",
-   "en": ""
+   "en": "In which country is \"Topkapi Palace,\" once home to the sultans and now a national museum?"
   },
   {
    "id": "qid12123/tans/0",
@@ -1903,7 +1903,7 @@
   {
    "id": "qid12123/tans/2",
    "ja": "<x>32,36,ヨルダン",
-   "en": ""
+   "en": "<x>32,36,Jordan"
   },
   {
    "id": "qid12123/tans/3",
@@ -1913,22 +1913,22 @@
   {
    "id": "qid12123/tans/4",
    "ja": "<x>16,44,イエメン",
-   "en": ""
+   "en": "<x>16,44,Yemen"
   },
   {
    "id": "qid12123/texp/0",
    "ja": "トプカプ宮殿は、トルコの都市イスタンブールにある宮殿です。\nオスマン帝国の歴代の王、スルタンたちが居住していた宮殿で、15世紀に建築がはじまり、その後増改築が重ねられたため、迷宮のようなつくりになっています。\n1924年から国立博物館になり、宝物館には重さ3.26kgという世界最大のエメラルドをはじめ、豪華な宝飾品や細密画などが展示されています。",
-   "en": ""
+   "en": "Topkapi Palace is a palace in Istanbul, Turkey.\nThe sultans of the Ottoman Empire lived there; begun in the 15th century and expanded again and again, it's laid out like a maze.\nIt became a national museum in 1924, and its treasury displays lavish jewels and miniature paintings, including the world's largest emerald at 3.26kg."
   },
   {
    "id": "qid12123/tex1/0",
    "ja": "トルコにあるトプカプ宮殿は、オスマン帝国の歴代の王の居住地でした。",
-   "en": ""
+   "en": "Turkey's Topkapi Palace was home to the Ottoman sultans."
   },
   {
    "id": "qid12123/tqs1/0",
    "ja": "「トプカプ宮殿」がある国は？",
-   "en": ""
+   "en": "Where is \"Topkapi Palace\"?"
   },
   {
    "id": "qid12125/data/2",
@@ -1938,37 +1938,37 @@
   {
    "id": "qid12125/tqst/0",
    "ja": "次の中から、「バルト３国」にふくまれる国を<red>３つ</red>すべてえらべ。",
-   "en": ""
+   "en": "Choose all <red>3</red> of the \"Baltic states.\""
   },
   {
    "id": "qid12125/tans/0",
    "ja": "<o>エストニア",
-   "en": ""
+   "en": "<o>Estonia"
   },
   {
    "id": "qid12125/tans/1",
    "ja": "<o>ラトビア",
-   "en": ""
+   "en": "<o>Latvia"
   },
   {
    "id": "qid12125/tans/2",
    "ja": "<o>リトアニア",
-   "en": ""
+   "en": "<o>Lithuania"
   },
   {
    "id": "qid12125/tans/3",
    "ja": "<x>ベラルーシ",
-   "en": ""
+   "en": "<x>Belarus"
   },
   {
    "id": "qid12125/tans/4",
    "ja": "<x>フィンランド",
-   "en": ""
+   "en": "<x>Finland"
   },
   {
    "id": "qid12125/tans/5",
    "ja": "<x>ポーランド",
-   "en": ""
+   "en": "<x>Poland"
   },
   {
    "id": "qid12125/tans/6",
@@ -1978,42 +1978,42 @@
   {
    "id": "qid12125/tans/7",
    "ja": "<x>モルドバ",
-   "en": ""
+   "en": "<x>Moldova"
   },
   {
    "id": "qid12125/tans/8",
    "ja": "<x>ハンガリー",
-   "en": ""
+   "en": "<x>Hungary"
   },
   {
    "id": "qid12125/tans/9",
    "ja": "<x>ルーマニア",
-   "en": ""
+   "en": "<x>Romania"
   },
   {
    "id": "qid12125/tans/10",
    "ja": "<x>チェコ",
-   "en": ""
+   "en": "<x>Czech Rep."
   },
   {
    "id": "qid12125/tans/11",
    "ja": "<x>スロバキア",
-   "en": ""
+   "en": "<x>Slovakia"
   },
   {
    "id": "qid12125/texp/0",
    "ja": "バルト３国とは、バルト海北東部に面した、エストニア共和国、ラトビア共和国、リトアニア共和国の３か国をさすことばです。\nこれら３国は、ロシア革命後に独立しましたが、1940年にソビエト連邦に編入されました。\nそして、1991年にふたたび独立をはたしました。\n独立後は精密機械などの工業化が進み、ヨーロッパ各国との貿易もさかんにおこなわれています。",
-   "en": ""
+   "en": "The Baltic states are the three countries on the northeastern Baltic Sea: Estonia, Latvia, and Lithuania.\nThey became independent after the Russian Revolution, but were annexed by the Soviet Union in 1940.\nThey became independent again in 1991.\nSince then, industries like precision machinery have grown, and they trade actively with other European countries."
   },
   {
    "id": "qid12125/tex1/0",
    "ja": "エストニア、ラトビア、リトアニアの３か国はバルト３国とよばれています。",
-   "en": ""
+   "en": "Estonia, Latvia, and Lithuania are called the Baltic states."
   },
   {
    "id": "qid12125/tqs1/0",
    "ja": "「バルト３国」にふくまれる国は？",
-   "en": ""
+   "en": "Which are the \"Baltic states\"?"
   },
   {
    "id": "qid12126/data/2",
@@ -2023,37 +2023,37 @@
   {
    "id": "qid12126/tqst/0",
    "ja": "北アフリカにおける「シロッコ」とは、何のことをさすか。",
-   "en": ""
+   "en": "In North Africa, what does \"sirocco\" mean?"
   },
   {
    "id": "qid12126/tans/0",
    "ja": "サハラ砂漠から吹く、乾燥した風",
-   "en": ""
+   "en": "A dry wind blowing from the Sahara"
   },
   {
    "id": "qid12126/tans/1",
    "ja": "砂漠において湧き水がある地域",
-   "en": ""
+   "en": "An area with springs in the desert"
   },
   {
    "id": "qid12126/tans/2",
    "ja": "砂漠地帯にある、かつて川があった痕跡",
-   "en": ""
+   "en": "Traces of an old river in the desert"
   },
   {
    "id": "qid12126/texp/0",
    "ja": "シロッコとは、サハラ砂漠の方から北アフリカ、地中海、南イタリアへと吹く、南または南東の風のことです。\n北アフリカを通過するときは乾燥した熱い風ですが、地中海をわたる際に湿気をふくみ、ヨーロッパ側に霧や雨をもたらします。",
-   "en": ""
+   "en": "The sirocco is a south or southeast wind blowing from the Sahara toward North Africa, the Mediterranean, and southern Italy.\nIt's hot and dry over North Africa, but picks up moisture crossing the Mediterranean and brings fog and rain to Europe."
   },
   {
    "id": "qid12126/tex1/0",
    "ja": "シロッコとは、サハラ砂漠の方から吹く、南または南東の風のことです。",
-   "en": ""
+   "en": "The sirocco is a south or southeast wind blowing from the Sahara."
   },
   {
    "id": "qid12126/tqs1/0",
    "ja": "北アフリカの「シロッコ」とは？",
-   "en": ""
+   "en": "What's the \"sirocco\" in North Africa?"
   },
   {
    "id": "qid12127/data/2",
@@ -2063,7 +2063,7 @@
   {
    "id": "qid12127/tqst/0",
    "ja": "1938年に南アフリカ東岸沖で発見された、この「古代魚」を何というか。",
-   "en": ""
+   "en": "What's this \"ancient fish,\" found off the east coast of South Africa in 1938, called?"
   },
   {
    "id": "qid12127/tans/0",
@@ -2078,17 +2078,17 @@
   {
    "id": "qid12127/texp/0",
    "ja": "イラストの魚は、シーラカンスです。\nシーラカンスは、7000万年ほど前に絶滅したとされていましたが、1938年に南アフリカ東岸沖で生きているシーラカンスが発見されました。\n現在生息する硬骨魚類の中で、もっとも原始的な特徴をもつ魚で、「生きた化石」とよばれています。\nまた、化石種と同じ特徴をもっているため、「古代魚」とよぶ場合もあります。",
-   "en": ""
+   "en": "The fish in the illustration is the coelacanth.\nIt was thought to have died out about 70 million years ago, but a living coelacanth was found off the east coast of South Africa in 1938.\nIt has the most primitive features of any living bony fish and is called a \"living fossil.\"\nSince it has the same features as fossil species, it's also called an \"ancient fish.\""
   },
   {
    "id": "qid12127/tex1/0",
    "ja": "シーラカンスは原始的な特徴をもつ魚で、「生きた化石」とよばれています。",
-   "en": ""
+   "en": "The coelacanth is a primitive fish called a \"living fossil.\""
   },
   {
    "id": "qid12127/tqs1/0",
    "ja": "この「古代魚」を何という？",
-   "en": ""
+   "en": "What's this \"ancient fish\" called?"
   },
   {
    "id": "qid12128/data/2",
@@ -4378,7 +4378,7 @@
   {
    "id": "qid12201/tans/5",
    "ja": "<x>16,44,イエメン",
-   "en": ""
+   "en": "<x>16,44,Yemen"
   },
   {
    "id": "qid12201/tans/6",
@@ -4818,7 +4818,7 @@
   {
    "id": "qid12211/tans/4",
    "ja": "<x>15,121,フィリピン",
-   "en": ""
+   "en": "<x>15,121,Philippines"
   },
   {
    "id": "qid12211/tans/5",

@@ -3763,82 +3763,82 @@
   {
    "id": "qid12058/tqst/0",
    "ja": "次のうち、五大湖と呼ばれる湖を<red>５つ</red>すべて選べ。",
-   "en": ""
+   "en": "Choose all <red>5</red> lakes known as the Great Lakes."
   },
   {
    "id": "qid12058/tans/0",
    "ja": "<o>スペリオル湖",
-   "en": ""
+   "en": "<o>Superior"
   },
   {
    "id": "qid12058/tans/1",
    "ja": "<o>ミシガン湖",
-   "en": ""
+   "en": "<o>Michigan"
   },
   {
    "id": "qid12058/tans/2",
    "ja": "<o>ヒューロン湖",
-   "en": ""
+   "en": "<o>Huron"
   },
   {
    "id": "qid12058/tans/3",
    "ja": "<o>エリー湖",
-   "en": ""
+   "en": "<o>Erie"
   },
   {
    "id": "qid12058/tans/4",
    "ja": "<o>オンタリオ湖",
-   "en": ""
+   "en": "<o>Ontario"
   },
   {
    "id": "qid12058/tans/5",
    "ja": "<x>タンガニーカ湖",
-   "en": ""
+   "en": "<x>Tanganyika"
   },
   {
    "id": "qid12058/tans/6",
    "ja": "<x>チチカカ湖",
-   "en": ""
+   "en": "<x>Titicaca"
   },
   {
    "id": "qid12058/tans/7",
    "ja": "<x>バイカル湖",
-   "en": ""
+   "en": "<x>Baikal"
   },
   {
    "id": "qid12058/tans/8",
    "ja": "<x>ネス湖",
-   "en": ""
+   "en": "<x>Loch Ness"
   },
   {
    "id": "qid12058/tans/9",
    "ja": "<x>レマン湖",
-   "en": ""
+   "en": "<x>Geneva"
   },
   {
    "id": "qid12058/tans/10",
    "ja": "<x>マラカイボ湖",
-   "en": ""
+   "en": "<x>Maracaibo"
   },
   {
    "id": "qid12058/tans/11",
    "ja": "<x>ガリラヤ湖",
-   "en": ""
+   "en": "<x>Galilee"
   },
   {
    "id": "qid12058/texp/0",
    "ja": "五大湖とは、アメリカ合衆国とカナダとの国境に連なる五つの湖をさし、西から順に、スペリオル湖・ミシガン湖・ヒューロン湖・エリー湖・オンタリオ湖です。\n更新世(約170万年前から約１万年前までの期間)に氷河の浸食作用によってできたとされており、運河と川によって大西洋に通じ、湖岸には多くの工業都市が発達しています。",
-   "en": ""
+   "en": "The Great Lakes are the five lakes along the U.S.-Canada border; from west to east: Superior, Michigan, Huron, Erie, and Ontario.\nThey're thought to have been carved by glaciers in the Pleistocene (about 1.7 million to 10,000 years ago); canals and rivers connect them to the Atlantic, and many industrial cities have grown on their shores."
   },
   {
    "id": "qid12058/tex1/0",
    "ja": "五大湖とは、アメリカ合衆国とカナダとの国境に連なる五つの湖のことです。",
-   "en": ""
+   "en": "The Great Lakes are the five lakes along the U.S.-Canada border."
   },
   {
    "id": "qid12058/tqs1/0",
    "ja": "「五大湖」と呼ばれる湖はどれ？",
-   "en": ""
+   "en": "Which are the \"Great Lakes\"?"
   },
   {
    "id": "qid12060/data/2",
@@ -3848,42 +3848,42 @@
   {
    "id": "qid12060/tqst/0",
    "ja": "排水管で、このＵ字形、またはＳ字形の部分のことをトラップと呼ぶが、これは主として何のためにあるものか。",
-   "en": ""
+   "en": "This U- or S-shaped part of a drainpipe is called a \"trap.\" What's it mainly for?"
   },
   {
    "id": "qid12060/tans/0",
    "ja": "汚臭の逆流を防ぐため",
-   "en": ""
+   "en": "To stop bad smells coming back up"
   },
   {
    "id": "qid12060/tans/1",
    "ja": "内部の腐食を防ぐため",
-   "en": ""
+   "en": "To stop the inside rusting"
   },
   {
    "id": "qid12060/tans/2",
    "ja": "流量の調節のため",
-   "en": ""
+   "en": "To control the flow"
   },
   {
    "id": "qid12060/tans/3",
    "ja": "パイプ詰まりを防ぐため",
-   "en": ""
+   "en": "To stop the pipe clogging"
   },
   {
    "id": "qid12060/texp/0",
    "ja": "排水管において、一部Ｕ字形やＳ字形などに曲がっている所をトラップといいます。\nこのトラップに水をためておくことで、排水管からの汚臭の逆流を防いでいるのです。",
-   "en": ""
+   "en": "The part of a drainpipe bent into a U or S shape is called a trap.\nWater sitting in the trap stops bad smells from coming back up the drainpipe."
   },
   {
    "id": "qid12060/tex1/0",
    "ja": "トラップに水をためておくことで、汚臭の逆流を防いでいるのです。",
-   "en": ""
+   "en": "Water sitting in the trap stops bad smells coming back up."
   },
   {
    "id": "qid12060/tqs1/0",
    "ja": "排水管の「トラップ」は何のためにある？",
-   "en": ""
+   "en": "What's a drainpipe \"trap\" for?"
   },
   {
    "id": "qid12061/data/2",
@@ -3893,7 +3893,7 @@
   {
    "id": "qid12061/tqst/0",
    "ja": "現存する両生類の中で、最も大きいのはオオサンショウウオである。",
-   "en": ""
+   "en": "The largest living amphibian is the Japanese giant salamander."
   },
   {
    "id": "qid12061/tans/0",
@@ -3903,17 +3903,17 @@
   {
    "id": "qid12061/texp/0",
    "ja": "現存する両生類中の最大種とされるのはオオサンショウウオで、全長1.4ｍに達するものもいます。\n国の特別天然記念物にも指定されており、岐阜県より西の本州や北九州において、山間の清流に生息しています。\nまた、半分に裂いても生きているといわれることから、「ハンザキ」とも呼ばれます。",
-   "en": ""
+   "en": "The largest living amphibian is said to be the Japanese giant salamander, which can reach 1.4m long.\nIt's a Special Natural Monument and lives in clear mountain streams in Honshu west of Gifu and in northern Kyushu.\nIt's also called \"hanzaki\" (half-split) because it's said to survive even if cut in half."
   },
   {
    "id": "qid12061/tex1/0",
    "ja": "オオサンショウウオは、国の特別天然記念物にも指定されています。",
-   "en": ""
+   "en": "The Japanese giant salamander is also a Special Natural Monument."
   },
   {
    "id": "qid12061/tqs1/0",
    "ja": "現存する両生類の中で、最も大きいのはオオサンショウウオである。",
-   "en": ""
+   "en": "The largest living amphibian is the Japanese giant salamander."
   },
   {
    "id": "qid12062/data/2",
@@ -3923,7 +3923,7 @@
   {
    "id": "qid12062/tqst/0",
    "ja": "カツオの中で、最も体長が大きい種類のものを「カツオノエボシ」という。",
-   "en": ""
+   "en": "The largest kind of bonito is called the \"katsuo-no-eboshi\" (bonito's hat)."
   },
   {
    "id": "qid12062/tans/0",
@@ -3933,17 +3933,17 @@
   {
    "id": "qid12062/texp/0",
    "ja": "カツオノエボシとは、クラゲの一種です。\n\n<img 1L>刺されると激しく痛むので、電気クラゲとも呼ばれています。\nしばしばカツオの群れと一緒に見つかるので、この名前がつきました。",
-   "en": ""
+   "en": "The katsuo-no-eboshi is a kind of jellyfish: the Portuguese man o' war.\n\n<img 1L>Its sting is very painful, so it's also called the \"electric jellyfish.\"\nIt got its Japanese name because it's often found with schools of bonito."
   },
   {
    "id": "qid12062/tex1/0",
    "ja": "カツオノエボシとは、クラゲの一種です。",
-   "en": ""
+   "en": "The katsuo-no-eboshi is a kind of jellyfish, the Portuguese man o' war."
   },
   {
    "id": "qid12062/tqs1/0",
    "ja": "カツオの中で、最も体長が大きい種類のものを「カツオノエボシ」という。",
-   "en": ""
+   "en": "The largest kind of bonito is called the \"katsuo-no-eboshi\" (bonito's hat)."
   },
   {
    "id": "qid12063/data/2",
@@ -3953,7 +3953,7 @@
   {
    "id": "qid12063/tqst/0",
    "ja": "陸ガメの中では最大種である、このカメを何というか。",
-   "en": ""
+   "en": "What's this turtle, the largest of the land tortoises, called?"
   },
   {
    "id": "qid12063/tans/0",
@@ -3968,17 +3968,17 @@
   {
    "id": "qid12063/texp/0",
    "ja": "写真のカメはゾウガメです。\n陸ガメの中では最も大きいカメで、ガラパゴス諸島やインド洋のアルダブラ諸島などに生息します。\nかつて食用として乱獲されていたため、個体数が激減して絶滅の危機に瀕しており、現在は捕獲禁止となっています。",
-   "en": ""
+   "en": "The turtle in the photo is a giant tortoise.\nThe largest of the land tortoises, it lives on the Galapagos Islands, the Aldabra Islands in the Indian Ocean, and elsewhere.\nOnce hunted heavily for food, its numbers fell sharply and it's now endangered, so catching it is banned."
   },
   {
    "id": "qid12063/tex1/0",
    "ja": "ゾウガメは、ガラパゴス諸島やインド洋のアルダブラ諸島などに生息します。",
-   "en": ""
+   "en": "Giant tortoises live on the Galapagos, the Aldabra Islands, and elsewhere."
   },
   {
    "id": "qid12063/tqs1/0",
    "ja": "陸ガメの最大種を何という？",
-   "en": ""
+   "en": "What's the largest land tortoise?"
   },
   {
    "id": "qid12064/data/2",
@@ -3988,42 +3988,42 @@
   {
    "id": "qid12064/tqst/0",
    "ja": "次のうち、「オウムガイ」はどれか。",
-   "en": ""
+   "en": "Which of these is a \"nautilus\"?"
   },
   {
    "id": "qid12064/tans/0",
    "ja": "(オウムガイ)",
-   "en": ""
+   "en": "(Nautilus)"
   },
   {
    "id": "qid12064/tans/1",
    "ja": "(ホラガイ)",
-   "en": ""
+   "en": "(Triton's trumpet)"
   },
   {
    "id": "qid12064/tans/2",
    "ja": "(サクラガイ)",
-   "en": ""
+   "en": "(Cherry shell)"
   },
   {
    "id": "qid12064/tans/3",
    "ja": "(カワニナ)",
-   "en": ""
+   "en": "(River snail)"
   },
   {
    "id": "qid12064/texp/0",
    "ja": "オウムガイは貝やイカ・タコと同じ軟体動物の一つで、古生代に栄えた3500種以上もの化石種が知られますが、現存するのはオウムガイ科の４種のみで「生きた化石」といわれています。\n殻がオウムのくちばしに似ていることから、この名前がつけられました。\n太平洋やインド洋の熱帯海域に分布しています。",
-   "en": ""
+   "en": "The nautilus is a mollusk, like shellfish, squid, and octopus. Over 3500 fossil species from the Paleozoic are known, but only 4 species of the nautilus family live today, so it's called a \"living fossil.\"\nIts Japanese name, \"parrot shell,\" comes from its shell looking like a parrot's beak.\nIt lives in tropical waters of the Pacific and Indian Oceans."
   },
   {
    "id": "qid12064/tex1/0",
    "ja": "オウムガイは「生きた化石」といわれています。",
-   "en": ""
+   "en": "The nautilus is called a \"living fossil.\""
   },
   {
    "id": "qid12064/tqs1/0",
    "ja": "「オウムガイ」はどれ？",
-   "en": ""
+   "en": "Which is the \"nautilus\"?"
   },
   {
    "id": "qid12065/data/2",
@@ -4033,42 +4033,42 @@
   {
    "id": "qid12065/tqst/0",
    "ja": "雄の片方のはさみが著しく大きい、このカニを何というか。",
-   "en": ""
+   "en": "What's this crab, whose male has one hugely oversized claw?"
   },
   {
    "id": "qid12065/tans/0",
    "ja": "シオマネキ",
-   "en": ""
+   "en": "Fiddler crab"
   },
   {
    "id": "qid12065/tans/1",
    "ja": "イワガニ",
-   "en": ""
+   "en": "Rock crab"
   },
   {
    "id": "qid12065/tans/2",
    "ja": "ヘイケガニ",
-   "en": ""
+   "en": "Heike crab"
   },
   {
    "id": "qid12065/tans/3",
    "ja": "タカアシガニ",
-   "en": ""
+   "en": "Spider crab"
   },
   {
    "id": "qid12065/texp/0",
    "ja": "写真のカニを、シオマネキといいます。\n海岸の干潟に生息し、雄の片方のはさみが著しく大きいのが特徴です。\nシオマネキには、このはさみを上下に振る習性があり、その動作が潮を招いているように見えることから、この名前がつけられました。\n紀伊半島より南に広く分布していますが、特に有明海に生息するものが有名です。",
-   "en": ""
+   "en": "The crab in the photo is a fiddler crab.\nIt lives on coastal mudflats, and the male has one hugely oversized claw.\nIt waves this claw up and down, which looks like it's beckoning the tide, so in Japanese it's called \"shiomaneki\" (tide-beckoner).\nIt's found widely south of the Kii Peninsula, and those of the Ariake Sea are especially famous."
   },
   {
    "id": "qid12065/tex1/0",
    "ja": "写真のカニは「シオマネキ」で、紀伊半島より南に広く分布しています。",
-   "en": ""
+   "en": "The crab in the photo is a fiddler crab, found widely south of the Kii Peninsula."
   },
   {
    "id": "qid12065/tqs1/0",
    "ja": "写真のカニを何という？",
-   "en": ""
+   "en": "What's the crab in the photo?"
   },
   {
    "id": "qid12066/data/2",
@@ -4078,42 +4078,42 @@
   {
    "id": "qid12066/tqst/0",
    "ja": "この生物を何というか。",
-   "en": ""
+   "en": "What's this creature called?"
   },
   {
    "id": "qid12066/tans/0",
    "ja": "カブトガニ",
-   "en": ""
+   "en": "Horseshoe crab"
   },
   {
    "id": "qid12066/tans/1",
    "ja": "オウムガイ",
-   "en": ""
+   "en": "Nautilus"
   },
   {
    "id": "qid12066/tans/2",
    "ja": "シャミセンガイ",
-   "en": ""
+   "en": "Lingula"
   },
   {
    "id": "qid12066/tans/3",
    "ja": "トリノアシ",
-   "en": ""
+   "en": "Sea lily"
   },
   {
    "id": "qid12066/texp/0",
    "ja": "写真の生物はカブトガニです。\n名前にカニとついていますが、系統的にはカニよりもクモ類・サソリ類に近く、中生代に栄えた種族の生き残りであることから「生きている化石」と呼ばれます。\n世界で４種現存し、日本にも瀬戸内海・博多湾に１種が分布しています。",
-   "en": ""
+   "en": "The creature in the photo is a horseshoe crab.\nDespite \"crab\" in its name, it's closer to spiders and scorpions than crabs, and as a survivor of a group that flourished in the Mesozoic, it's called a \"living fossil.\"\nFour species live today, and one is found in Japan, in the Seto Inland Sea and Hakata Bay."
   },
   {
    "id": "qid12066/tex1/0",
    "ja": "カブトガニは、カニよりもクモ類・サソリ類に近く、「生きている化石」と呼ばれます。",
-   "en": ""
+   "en": "Horseshoe crabs are closer to spiders and scorpions and are called \"living fossils.\""
   },
   {
    "id": "qid12066/tqs1/0",
    "ja": "この生物を何という？",
-   "en": ""
+   "en": "What's this creature?"
   },
   {
    "id": "qid12068/data/2",
@@ -4123,7 +4123,7 @@
   {
    "id": "qid12068/tqst/0",
    "ja": "次のうち、愛らしい海の生き物「クリオネ」が生息している海はどこか。",
-   "en": ""
+   "en": "In which sea does the lovable sea creature \"Clione\" live?"
   },
   {
    "id": "qid12068/tans/0",
@@ -4133,37 +4133,37 @@
   {
    "id": "qid12068/tans/1",
    "ja": "<o>45,144,オホーツク海",
-   "en": ""
+   "en": "<o>45,144,Sea of Okhotsk"
   },
   {
    "id": "qid12068/tans/2",
    "ja": "<x>35,139,東京湾",
-   "en": ""
+   "en": "<x>35,139,Tokyo Bay"
   },
   {
    "id": "qid12068/tans/3",
    "ja": "<x>34,134,瀬戸内海",
-   "en": ""
+   "en": "<x>34,134,Seto Inland Sea"
   },
   {
    "id": "qid12068/tans/4",
    "ja": "<x>33,130,有明海",
-   "en": ""
+   "en": "<x>33,130,Ariake Sea"
   },
   {
    "id": "qid12068/texp/0",
    "ja": "クリオネとはハダカカメガイの通称で、貝殻をもたない貝の仲間です。\n体長は約２cmで、日本ではオホーツク海沿岸で流氷とともに見られます。\n白く透き通った体にあるはねを動かして泳ぐ、愛らしい姿で知られています。",
-   "en": ""
+   "en": "Clione, the \"sea angel,\" is a kind of shell-less sea snail.\nAbout 2cm long, in Japan it's seen with the drift ice along the coast of the Sea of Okhotsk.\nIt's known for its lovable look, swimming by flapping the wings on its clear white body."
   },
   {
    "id": "qid12068/tex1/0",
    "ja": "クリオネは、オホーツク海沿岸で流氷とともに見られます。",
-   "en": ""
+   "en": "Clione are seen with the drift ice along the Sea of Okhotsk."
   },
   {
    "id": "qid12068/tqs1/0",
    "ja": "「クリオネ」が生息している海は？",
-   "en": ""
+   "en": "Where does \"Clione\" live?"
   },
   {
    "id": "qid12070/data/2",
@@ -4173,7 +4173,7 @@
   {
    "id": "qid12070/tqst/0",
    "ja": "すり鉢とともに用いる、棒状の道具を何というか。",
-   "en": ""
+   "en": "What's the stick-shaped tool used with a suribachi (Japanese mortar) called?"
   },
   {
    "id": "qid12070/tans/0",
@@ -4193,17 +4193,17 @@
   {
    "id": "qid12070/texp/0",
    "ja": "すり鉢とともに使うこの道具は、すりこぎです。\nすり鉢で物をすりつぶすのに用いる棒で、山椒の木でつくったものがよいとされます。",
-   "en": ""
+   "en": "The tool used with a suribachi is a surikogi (pestle).\nIt's a stick for grinding things in the suribachi; ones made of Japanese pepper wood are said to be best."
   },
   {
    "id": "qid12070/tex1/0",
    "ja": "すりこぎは、すり鉢で物をすりつぶすのに用いる棒です。",
-   "en": ""
+   "en": "A surikogi is a stick for grinding things in a suribachi."
   },
   {
    "id": "qid12070/tqs1/0",
    "ja": "すり鉢とともに用いる、棒状の道具は？",
-   "en": ""
+   "en": "What's used with a suribachi?"
   },
   {
    "id": "qid12071/data/2",
@@ -4213,42 +4213,42 @@
   {
    "id": "qid12071/tqst/0",
    "ja": "「つるし切り」という方法で調理される、この魚は何か。",
-   "en": ""
+   "en": "What's this fish, prepared using a method called \"tsurushi-giri\" (hanging cut)?"
   },
   {
    "id": "qid12071/tans/0",
    "ja": "アンコウ",
-   "en": ""
+   "en": "Monkfish"
   },
   {
    "id": "qid12071/tans/1",
    "ja": "チョウザメ",
-   "en": ""
+   "en": "Sturgeon"
   },
   {
    "id": "qid12071/tans/2",
    "ja": "マンボウ",
-   "en": ""
+   "en": "Sunfish"
   },
   {
    "id": "qid12071/tans/3",
    "ja": "ナマズ",
-   "en": ""
+   "en": "Catfish"
   },
   {
    "id": "qid12071/texp/0",
    "ja": "つるし切りとは、アンコウを調理するときに用いられる手法です。\nその手法とは、アンコウのあごを鉤にかけてつるし、胃に水を満たして、皮をはぎ、肉を切り、内臓を取るというものです。\n<img 1L>アンコウは全身が柔らかく弾力に富んでおり、普通の方法ではさばきにくいので、このような調理法がとられます。",
-   "en": ""
+   "en": "Tsurushi-giri is a method used to prepare monkfish.\nThe monkfish is hung by its jaw on a hook, its stomach is filled with water, and then it's skinned, cut up, and the organs removed.\n<img 1L>Monkfish is soft and rubbery all over and hard to cut the usual way, so this method is used."
   },
   {
    "id": "qid12071/tex1/0",
    "ja": "つるし切りは、アンコウを調理するときに用いられる手法です。",
-   "en": ""
+   "en": "Tsurushi-giri is a method used to prepare monkfish."
   },
   {
    "id": "qid12071/tqs1/0",
    "ja": "「つるし切り」で調理される、この魚は？",
-   "en": ""
+   "en": "What fish is prepared by \"tsurushi-giri\"?"
   },
   {
    "id": "qid12072/data/2",
@@ -4258,42 +4258,42 @@
   {
    "id": "qid12072/tqst/0",
    "ja": "「土手鍋」において、鍋の内側に塗られるものは何か。",
-   "en": ""
+   "en": "In \"dote-nabe,\" what's spread on the inside of the pot?"
   },
   {
    "id": "qid12072/tans/0",
    "ja": "味噌",
-   "en": ""
+   "en": "Miso"
   },
   {
    "id": "qid12072/tans/1",
    "ja": "醤油",
-   "en": ""
+   "en": "Soy sauce"
   },
   {
    "id": "qid12072/tans/2",
    "ja": "酢",
-   "en": ""
+   "en": "Vinegar"
   },
   {
    "id": "qid12072/tans/3",
    "ja": "砂糖",
-   "en": ""
+   "en": "Sugar"
   },
   {
    "id": "qid12072/texp/0",
    "ja": "土手鍋とは牡蠣鍋の一種です。\n\n<img 1L>平鍋の内側にぐるりと味噌を塗りつけ、その中にだしや牡蠣、野菜を入れて煮ます。",
-   "en": ""
+   "en": "Dote-nabe is a kind of oyster hot pot.\n\n<img 1L>Miso is spread all around the inside of a shallow pot, and stock, oysters, and vegetables are simmered inside."
   },
   {
    "id": "qid12072/tex1/0",
    "ja": "土手鍋では、平鍋の内側にぐるりと味噌を塗りつけます。",
-   "en": ""
+   "en": "In dote-nabe, miso is spread all around the inside of the pot."
   },
   {
    "id": "qid12072/tqs1/0",
    "ja": "「土手鍋」に塗られるのは？",
-   "en": ""
+   "en": "What's spread in \"dote-nabe\"?"
   },
   {
    "id": "qid12073/data/2",
@@ -4303,42 +4303,42 @@
   {
    "id": "qid12073/tqst/0",
    "ja": "スープなどに浮かせる、賽の目状に切ったパンを油で揚げたり、バターで焼いたりしたものを何というか。",
-   "en": ""
+   "en": "What are cubes of bread fried in oil or toasted in butter and floated in soup called?"
   },
   {
    "id": "qid12073/tans/0",
    "ja": "クルトン",
-   "en": ""
+   "en": "Croutons"
   },
   {
    "id": "qid12073/tans/1",
    "ja": "コンキリエ",
-   "en": ""
+   "en": "Conchiglie"
   },
   {
    "id": "qid12073/tans/2",
    "ja": "ラスク",
-   "en": ""
+   "en": "Rusks"
   },
   {
    "id": "qid12073/tans/3",
    "ja": "アラザン",
-   "en": ""
+   "en": "Dragees"
   },
   {
    "id": "qid12073/texp/0",
    "ja": "パンを賽の目(さいころのような形)に切ってから、油で揚げたり、バターで焼いたりしたものを、クルトンといいます。\nスープなどに浮かせて食べます。\nラスクは、パンやカステラなどを薄く切り、卵白と練りまぜた粉砂糖を塗って焼いた洋菓子のことです。\nコンキリエはショートパスタの一種で、貝殻の形をしたもののことです。\nアラザンは、砂糖とデンプンを混ぜて粒状にし、食用銀粉を付着させたもので、洋菓子のデコレーションに用います。",
-   "en": ""
+   "en": "Bread cut into dice-sized cubes and fried in oil or toasted in butter is called croutons.\nThey're floated in soup and the like.\nRusks are a pastry of thin-sliced bread or sponge cake spread with powdered sugar and egg white and baked.\nConchiglie is a short, shell-shaped pasta.\nDragees are sugar and starch beads coated in edible silver, used to decorate cakes."
   },
   {
    "id": "qid12073/tex1/0",
    "ja": "クルトンは、スープなどに浮かせて食べます。",
-   "en": ""
+   "en": "Croutons are floated in soup and the like."
   },
   {
    "id": "qid12073/tqs1/0",
    "ja": "賽の目状のパンを油で揚げたり、バターで焼いたりしたものは？",
-   "en": ""
+   "en": "What are fried or toasted bread cubes?"
   },
   {
    "id": "qid12074/data/2",
@@ -4348,42 +4348,42 @@
   {
    "id": "qid12074/tqst/0",
    "ja": "酸っぱい味のする、この西洋風の漬物は何か。",
-   "en": ""
+   "en": "What's this sour Western-style pickled food called?"
   },
   {
    "id": "qid12074/tans/0",
    "ja": "ピクルス",
-   "en": ""
+   "en": "Pickles"
   },
   {
    "id": "qid12074/tans/1",
    "ja": "パピルス",
-   "en": ""
+   "en": "Nickels"
   },
   {
    "id": "qid12074/tans/2",
    "ja": "チクルス",
-   "en": ""
+   "en": "Tickles"
   },
   {
    "id": "qid12074/tans/3",
    "ja": "ステルス",
-   "en": ""
+   "en": "Prickles"
   },
   {
    "id": "qid12074/texp/0",
    "ja": "写真の食べ物は、ピクルスです。\n野菜や果実を酢、香辛料などを合わせた汁に漬けてつくる、いわば西洋風の漬物です。",
-   "en": ""
+   "en": "The food in the photo is pickles.\nVegetables or fruit are soaked in vinegar mixed with spices and more: Western-style pickled food."
   },
   {
    "id": "qid12074/tex1/0",
    "ja": "写真の食べ物は、ピクルスです。",
-   "en": ""
+   "en": "The food in the photo is pickles."
   },
   {
    "id": "qid12074/tqs1/0",
    "ja": "写真の食べ物を何という？",
-   "en": ""
+   "en": "What's the food in the photo?"
   },
   {
    "id": "qid12075/data/2",
@@ -4393,7 +4393,7 @@
   {
    "id": "qid12075/tqst/0",
    "ja": "「カマンベールチーズ」の原産国であるヨーロッパの国はどこか。",
-   "en": ""
+   "en": "Which European country is the home of \"Camembert cheese\"?"
   },
   {
    "id": "qid12075/tans/0",
@@ -4403,7 +4403,7 @@
   {
    "id": "qid12075/tans/1",
    "ja": "<x>40,-3,スペイン",
-   "en": ""
+   "en": "<x>40,-3,Spain"
   },
   {
    "id": "qid12075/tans/2",
@@ -4413,7 +4413,7 @@
   {
    "id": "qid12075/tans/3",
    "ja": "<x>52,5,オランダ",
-   "en": ""
+   "en": "<x>52,5,Netherlands"
   },
   {
    "id": "qid12075/tans/4",
@@ -4423,17 +4423,17 @@
   {
    "id": "qid12075/texp/0",
    "ja": "カマンベールチーズは、フランス産のナチュラルチーズです。\n独特の白カビを生やし、熟成させてつくるチーズで、柔らかく、特有の芳香があります。\nその名前は、フランスのノルマンディー地方の地名からつけられました。",
-   "en": ""
+   "en": "Camembert is a natural cheese from France.\nIt's grown with a special white mold and aged, making it soft with a distinct aroma.\nIt's named after a place in Normandy, France."
   },
   {
    "id": "qid12075/tex1/0",
    "ja": "カマンベールチーズは、フランス産のナチュラルチーズです。",
-   "en": ""
+   "en": "Camembert is a natural cheese from France."
   },
   {
    "id": "qid12075/tqs1/0",
    "ja": "「カマンベールチーズ」の原産国は？",
-   "en": ""
+   "en": "Where's \"Camembert cheese\" from?"
   },
   {
    "id": "qid12076/data/2",
@@ -4443,42 +4443,42 @@
   {
    "id": "qid12076/tqst/0",
    "ja": "中国の四川省の特産である、この漬物を何というか。",
-   "en": ""
+   "en": "What's this pickle, a specialty of Sichuan, China, called?"
   },
   {
    "id": "qid12076/tans/0",
    "ja": "ザーサイ",
-   "en": ""
+   "en": "Zha cai"
   },
   {
    "id": "qid12076/tans/1",
    "ja": "アチャール",
-   "en": ""
+   "en": "Achar"
   },
   {
    "id": "qid12076/tans/2",
    "ja": "キムチ",
-   "en": ""
+   "en": "Kimchi"
   },
   {
    "id": "qid12076/tans/3",
    "ja": "キビヤック",
-   "en": ""
+   "en": "Kiviak"
   },
   {
    "id": "qid12076/texp/0",
    "ja": "写真の漬物は、ザーサイといいます。\nザーサイは中国の四川省特産の漬物で、カラシナの変種である「ザーサイ」の根茎を、香辛料や塩などに長期間漬け込んでつくられます。",
-   "en": ""
+   "en": "The pickle in the photo is called zha cai.\nIt's a specialty of Sichuan, China, made by soaking the swollen stem of zha cai, a variety of mustard greens, in spices and salt for a long time."
   },
   {
    "id": "qid12076/tex1/0",
    "ja": "ザーサイは、カラシナの変種である「ザーサイ」の根茎からつくられます。",
-   "en": ""
+   "en": "Zha cai is made from the stem of a variety of mustard greens."
   },
   {
    "id": "qid12076/tqs1/0",
    "ja": "中国四川省の特産である、この漬物は？",
-   "en": ""
+   "en": "What's this Sichuan pickle?"
   },
   {
    "id": "qid12077/data/2",
@@ -4488,7 +4488,7 @@
   {
    "id": "qid12077/tqst/0",
    "ja": "「サムゲタン」といえば、何の肉を用いた料理か。",
-   "en": ""
+   "en": "What meat is used in \"samgyetang\"?"
   },
   {
    "id": "qid12077/tans/0",
@@ -4503,27 +4503,27 @@
   {
    "id": "qid12077/tans/2",
    "ja": "豚肉",
-   "en": ""
+   "en": "Pork"
   },
   {
    "id": "qid12077/tans/3",
    "ja": "羊肉",
-   "en": ""
+   "en": "Mutton"
   },
   {
    "id": "qid12077/texp/0",
    "ja": "サムゲタンは、鶏肉を用いた料理です。\nひな鶏の腹に、もち米やナツメ、朝鮮人参などを詰めて、そのまま水炊きにしてつくります。",
-   "en": ""
+   "en": "Samgyetang is a dish made with chicken.\nA young chicken is stuffed with sticky rice, jujubes, ginseng, and more, and simmered whole."
   },
   {
    "id": "qid12077/tex1/0",
    "ja": "サムゲタンは、鶏肉を用いた料理です。",
-   "en": ""
+   "en": "Samgyetang is a dish made with chicken."
   },
   {
    "id": "qid12077/tqs1/0",
    "ja": "「サムゲタン」は、何の肉を用いた料理？",
-   "en": ""
+   "en": "What meat is in \"samgyetang\"?"
   }
  ]
 }
