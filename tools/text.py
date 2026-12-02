@@ -4,6 +4,8 @@
 
 text/msg/<name>.json   the BMG files in core/message/message.arc (UI, menus, adventure mode), as
                        wbmgt text: \\n is a newline, \\z{...} are the game's control codes and must stay.
+text/layout.json       Japanese text boxes in the screen layouts (.brlyt in the .arc files), one entry per
+                       distinct text (id = the Japanese); translated everywhere that text appears.
 text/q/<nn>.json       the question database (question/Qdb.dat), 100 records per file: the display
                        texts (t* keys) and the source lines. The ruby (r*) and kana (k*) copies of a
                        text get its translation too.
@@ -17,6 +19,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import brlyt  # noqa: E402
 import cx  # noqa: E402
 import pack  # noqa: E402
 from hdpk import Hdpk  # noqa: E402
@@ -24,6 +27,7 @@ from u8 import U8  # noqa: E402
 
 MSG_ARC = "core/message/message.arc"
 QDB = "question/Qdb.dat"
+JAPANESE = re.compile("[\u3040-\u30ff\u4e00-\u9fff]")
 PER_FILE = 100
 # data strings shown to the player: the source / author credit
 SHOWN_DATA = re.compile(r"^(出典|問題作成|監修|協力)")
@@ -115,6 +119,12 @@ def extract(root, out):
             _, msgs, _ = bmg_decode(blob)
             name = os.path.basename(path)[:-4]
             merge(f"{out}/msg/{name}.json", [{"id": i, "ja": t} for i, _, t in msgs if t and t.strip()])
+    seen = {}
+    for rel, path, blob in layouts(files):
+        for t, _ in brlyt.texts(blob).values():
+            if JAPANESE.search(t):
+                seen.setdefault(t, {"id": t, "ja": t})
+    merge(f"{out}/layout.json", list(seen.values()))
     recs = records(files)
     for n in range(0, len(recs), PER_FILE):
         strings = []
@@ -126,6 +136,38 @@ def extract(root, out):
                     if s.strip() and (k[0] == "t" or (k == "data" and SHOWN_DATA.match(s))):
                         strings.append({"id": f"{qid}/{k}/{i}", "ja": s})
         merge(f"{out}/q/{n // PER_FILE:02d}.json", strings)
+
+
+def layouts(files):
+    """(arc path relative to files, path in the arc, brlyt) for every layout."""
+    for d, _, fs in sorted(os.walk(files)):
+        for f in sorted(fs):
+            if f.endswith(".arc"):
+                rel = os.path.relpath(os.path.join(d, f), files)
+                for path, blob in U8(open(os.path.join(d, f), "rb").read()).files.items():
+                    if path.endswith(".brlyt"):
+                        yield rel, path, blob
+
+
+def apply_layouts(files, tr):
+    """{arc path relative to files: new arc} for arcs with Japanese text boxes. Every text box in those
+    layouts gets twice the buffer, since text the game sets at run time (over Japanese placeholder text)
+    is cut to it."""
+    out = {}
+    for rel in sorted({rel for rel, _, _ in layouts(files)}):
+        arc = U8(open(os.path.join(files, rel), "rb").read())
+        changed = False
+        for path, blob in list(arc.files.items()):
+            if not path.endswith(".brlyt"):
+                continue
+            boxes = brlyt.texts(blob)
+            if not any(JAPANESE.search(t) for t, _ in boxes.values()):
+                continue
+            arc.files[path] = brlyt.patch(blob, {n: (tr.get(t), buf * 2) for n, (t, buf) in boxes.items()})
+            changed = True
+        if changed:
+            out[rel] = arc.build()
+    return out
 
 
 def translations(text):

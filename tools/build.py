@@ -37,6 +37,8 @@ def build(disc, out):
     arc = text.apply_msg(open(os.path.join(files, text.MSG_ARC), "rb").read(), tr)
     if arc:
         changed.append(write(out, "files/" + text.MSG_ARC, arc))
+    for rel, blob in text.apply_layouts(files, tr.get("layout.json", {})).items():
+        changed.append(write(out, "files/" + rel, blob))
     q = {}
     for k, v in tr.items():
         if k.startswith("q/"):

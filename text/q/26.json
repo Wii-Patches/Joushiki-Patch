@@ -3,7 +3,7 @@
   {
    "id": "qid20501/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20501/tqst/0",
@@ -48,7 +48,7 @@
   {
    "id": "qid20503/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20503/tqst/0",
@@ -93,7 +93,7 @@
   {
    "id": "qid20505/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20505/tqst/0",
@@ -138,7 +138,7 @@
   {
    "id": "qid20506/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20506/tqst/0",
@@ -178,7 +178,7 @@
   {
    "id": "qid20507/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20507/tqst/0",
@@ -223,7 +223,7 @@
   {
    "id": "qid20508/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20508/tqst/0",
@@ -268,7 +268,7 @@
   {
    "id": "qid20510/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20510/tqst/0",
@@ -313,7 +313,7 @@
   {
    "id": "qid20517/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20517/tqst/0",
@@ -358,7 +358,7 @@
   {
    "id": "qid20518/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20518/tqst/0",
@@ -403,7 +403,7 @@
   {
    "id": "qid20519/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20519/tqst/0",
@@ -443,7 +443,7 @@
   {
    "id": "qid20520/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20520/tqst/0",
@@ -488,7 +488,7 @@
   {
    "id": "qid20521/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20521/tqst/0",
@@ -518,7 +518,7 @@
   {
    "id": "qid20522/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20522/tqst/0",
@@ -563,7 +563,7 @@
   {
    "id": "qid20523/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20523/tqst/0",
@@ -603,52 +603,52 @@
   {
    "id": "qid20524/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20524/tqst/0",
    "ja": "キュウリを使った料理「もろきゅう」は、次のうちどれか。",
-   "en": ""
+   "en": "Which of these is the cucumber dish \"morokyu\"?"
   },
   {
    "id": "qid20524/tans/0",
    "ja": "(もろきゅう)",
-   "en": ""
+   "en": "(Morokyu)"
   },
   {
    "id": "qid20524/tans/1",
    "ja": "(オイキムチ)",
-   "en": ""
+   "en": "(Oi kimchi)"
   },
   {
    "id": "qid20524/tans/2",
    "ja": "(漬け物)",
-   "en": ""
+   "en": "(Tsukemono)"
   },
   {
    "id": "qid20524/tans/3",
    "ja": "(ピクルス)",
-   "en": ""
+   "en": "(Pickles)"
   },
   {
    "id": "qid20524/texp/0",
    "ja": "「もろきゅう」はキュウリにもろみ味噌をつけて食べる料理です。\nもろみ味噌とは、麦、米、大豆などの麹と塩を原料に発酵、熟成させた味噌に似た食品で、ひしお味噌、なめ味噌ともいいます。",
-   "en": ""
+   "en": "\"Morokyu\" is cucumber eaten with moromi miso.\nMoromi miso is a miso-like food made by fermenting and aging koji from barley, rice, or soybeans with salt. It's also called hishio miso or name miso."
   },
   {
    "id": "qid20524/tex1/0",
    "ja": "「もろきゅう」はキュウリにもろみ味噌をつけて食べる料理です。",
-   "en": ""
+   "en": "\"Morokyu\" is cucumber eaten with moromi miso."
   },
   {
    "id": "qid20524/tqs1/0",
    "ja": "「もろきゅう」はどれ？",
-   "en": ""
+   "en": "Which is \"morokyu\"?"
   },
   {
    "id": "qid20525/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20525/tqst/0",
@@ -693,7 +693,7 @@
   {
    "id": "qid20526/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20526/tqst/0",
@@ -738,7 +738,7 @@
   {
    "id": "qid20527/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20527/tqst/0",
@@ -783,7 +783,7 @@
   {
    "id": "qid20528/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20528/tqst/0",
@@ -823,7 +823,7 @@
   {
    "id": "qid20529/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20529/tqst/0",
@@ -868,7 +868,7 @@
   {
    "id": "qid20530/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20530/tqst/0",
@@ -913,7 +913,7 @@
   {
    "id": "qid20531/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20531/tqst/0",
@@ -938,7 +938,7 @@
   {
    "id": "qid20532/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20532/tqst/0",
@@ -963,7 +963,7 @@
   {
    "id": "qid20533/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20533/tqst/0",
@@ -1008,7 +1008,7 @@
   {
    "id": "qid20534/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20534/tqst/0",
@@ -1053,7 +1053,7 @@
   {
    "id": "qid20535/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20535/tqst/0",
@@ -1088,7 +1088,7 @@
   {
    "id": "qid20536/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20536/tqst/0",
@@ -1128,7 +1128,7 @@
   {
    "id": "qid20539/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20539/tqst/0",
@@ -1163,7 +1163,7 @@
   {
    "id": "qid20540/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20540/tqst/0",
@@ -1208,7 +1208,7 @@
   {
    "id": "qid20542/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20542/tqst/0",
@@ -1253,7 +1253,7 @@
   {
    "id": "qid20543/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20543/tqst/0",
@@ -1293,7 +1293,7 @@
   {
    "id": "qid20544/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20544/tqst/0",
@@ -1333,7 +1333,7 @@
   {
    "id": "qid20545/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20545/tqst/0",
@@ -1378,7 +1378,7 @@
   {
    "id": "qid20546/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20546/tqst/0",
@@ -1418,7 +1418,7 @@
   {
    "id": "qid20548/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20548/tqst/0",
@@ -1458,7 +1458,7 @@
   {
    "id": "qid20549/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20549/tqst/0",
@@ -1498,7 +1498,7 @@
   {
    "id": "qid20551/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20551/tqst/0",
@@ -1538,7 +1538,7 @@
   {
    "id": "qid20552/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20552/tqst/0",
@@ -1578,7 +1578,7 @@
   {
    "id": "qid20554/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20554/tqst/0",
@@ -1608,7 +1608,7 @@
   {
    "id": "qid20559/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20559/tqst/0",
@@ -1653,7 +1653,7 @@
   {
    "id": "qid20560/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20560/tqst/0",
@@ -1698,7 +1698,7 @@
   {
    "id": "qid20561/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20561/tqst/0",
@@ -1743,7 +1743,7 @@
   {
    "id": "qid20562/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20562/tqst/0",
@@ -1793,7 +1793,7 @@
   {
    "id": "qid20564/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20564/tqst/0",
@@ -1818,7 +1818,7 @@
   {
    "id": "qid20565/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20565/tqst/0",
@@ -1863,7 +1863,7 @@
   {
    "id": "qid20566/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20566/tqst/0",
@@ -1908,7 +1908,7 @@
   {
    "id": "qid20567/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20567/tqst/0",
@@ -1953,7 +1953,7 @@
   {
    "id": "qid20568/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20568/tqst/0",
@@ -1993,7 +1993,7 @@
   {
    "id": "qid20569/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20569/tqst/0",
@@ -2038,7 +2038,7 @@
   {
    "id": "qid20570/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20570/tqst/0",
@@ -2083,7 +2083,7 @@
   {
    "id": "qid20571/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20571/tqst/0",
@@ -2133,7 +2133,7 @@
   {
    "id": "qid20572/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20572/tqst/0",
@@ -2183,7 +2183,7 @@
   {
    "id": "qid20573/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20573/tqst/0",
@@ -2228,7 +2228,7 @@
   {
    "id": "qid20574/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20574/tqst/0",
@@ -2263,7 +2263,7 @@
   {
    "id": "qid20575/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20575/tqst/0",
@@ -2303,7 +2303,7 @@
   {
    "id": "qid20576/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20576/tqst/0",
@@ -2348,7 +2348,7 @@
   {
    "id": "qid20577/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20577/tqst/0",
@@ -2393,7 +2393,7 @@
   {
    "id": "qid20578/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20578/tqst/0",
@@ -2438,7 +2438,7 @@
   {
    "id": "qid20579/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20579/tqst/0",
@@ -2478,7 +2478,7 @@
   {
    "id": "qid20581/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20581/tqst/0",
@@ -2523,7 +2523,7 @@
   {
    "id": "qid20582/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20582/tqst/0",
@@ -2568,7 +2568,7 @@
   {
    "id": "qid20583/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20583/tqst/0",
@@ -2608,7 +2608,7 @@
   {
    "id": "qid20584/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20584/tqst/0",
@@ -2653,7 +2653,7 @@
   {
    "id": "qid20585/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20585/tqst/0",
@@ -2693,7 +2693,7 @@
   {
    "id": "qid20586/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20586/tqst/0",
@@ -2738,7 +2738,7 @@
   {
    "id": "qid20587/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20587/tqst/0",
@@ -2783,7 +2783,7 @@
   {
    "id": "qid20588/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20588/tqst/0",
@@ -2828,7 +2828,7 @@
   {
    "id": "qid20589/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20589/tqst/0",
@@ -2868,7 +2868,7 @@
   {
    "id": "qid20590/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20590/tqst/0",
@@ -2953,7 +2953,7 @@
   {
    "id": "qid20591/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20591/tqst/0",
@@ -2998,7 +2998,7 @@
   {
    "id": "qid20592/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20592/tqst/0",
@@ -3038,7 +3038,7 @@
   {
    "id": "qid20593/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20593/tqst/0",
@@ -3083,7 +3083,7 @@
   {
    "id": "qid20594/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20594/tqst/0",
@@ -3128,7 +3128,7 @@
   {
    "id": "qid20595/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20595/tqst/0",
@@ -3173,7 +3173,7 @@
   {
    "id": "qid20596/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20596/tqst/0",
@@ -3203,7 +3203,7 @@
   {
    "id": "qid20597/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20597/tqst/0",
@@ -3248,7 +3248,7 @@
   {
    "id": "qid20598/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20598/tqst/0",
@@ -3293,7 +3293,7 @@
   {
    "id": "qid20599/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20599/tqst/0",
@@ -3338,7 +3338,7 @@
   {
    "id": "qid20600/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20600/tqst/0",
@@ -3368,7 +3368,7 @@
   {
    "id": "qid20601/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20601/tqst/0",
@@ -3413,7 +3413,7 @@
   {
    "id": "qid20603/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20603/tqst/0",
@@ -3458,7 +3458,7 @@
   {
    "id": "qid20604/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20604/tqst/0",
@@ -3503,7 +3503,7 @@
   {
    "id": "qid20605/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20605/tqst/0",
@@ -3553,7 +3553,7 @@
   {
    "id": "qid20606/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20606/tqst/0",
@@ -3583,7 +3583,7 @@
   {
    "id": "qid20607/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20607/tqst/0",
@@ -3628,7 +3628,7 @@
   {
    "id": "qid20608/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20608/tqst/0",
@@ -3678,7 +3678,7 @@
   {
    "id": "qid20609/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20609/tqst/0",
@@ -3703,7 +3703,7 @@
   {
    "id": "qid20610/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20610/tqst/0",
@@ -3748,7 +3748,7 @@
   {
    "id": "qid20612/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20612/tqst/0",
@@ -3788,7 +3788,7 @@
   {
    "id": "qid20613/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20613/tqst/0",
@@ -3818,7 +3818,7 @@
   {
    "id": "qid20614/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20614/tqst/0",
@@ -3863,7 +3863,7 @@
   {
    "id": "qid20616/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20616/tqst/0",
@@ -3893,7 +3893,7 @@
   {
    "id": "qid20617/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20617/tqst/0",
@@ -3938,7 +3938,7 @@
   {
    "id": "qid20618/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20618/tqst/0",
@@ -3978,7 +3978,7 @@
   {
    "id": "qid20619/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20619/tqst/0",
@@ -4008,7 +4008,7 @@
   {
    "id": "qid20620/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20620/tqst/0",
@@ -4048,7 +4048,7 @@
   {
    "id": "qid20621/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20621/tqst/0",
@@ -4088,7 +4088,7 @@
   {
    "id": "qid20622/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20622/tqst/0",
@@ -4118,7 +4118,7 @@
   {
    "id": "qid20623/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20623/tqst/0",
@@ -4163,7 +4163,7 @@
   {
    "id": "qid20624/data/2",
    "ja": "問題作成：三省堂",
-   "en": ""
+   "en": "Questions: Sanseido"
   },
   {
    "id": "qid20624/tqst/0",
