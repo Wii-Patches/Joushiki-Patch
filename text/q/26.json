@@ -3463,42 +3463,42 @@
   {
    "id": "qid20604/tqst/0",
    "ja": "打ち上げ花火で「二尺玉」「三尺玉」という場合、二尺・三尺とは何を表しているか。",
-   "en": ""
+   "en": "For aerial fireworks, what does the \"2 shaku\" or \"3 shaku\" in \"2-shaku shell\" or \"3-shaku shell\" measure?"
   },
   {
    "id": "qid20604/tans/0",
    "ja": "打ち上げる玉の直径",
-   "en": ""
+   "en": "Diameter of the launched shell"
   },
   {
    "id": "qid20604/tans/1",
    "ja": "開いた花火の直径",
-   "en": ""
+   "en": "Diameter of the burst"
   },
   {
    "id": "qid20604/tans/2",
    "ja": "花火が開く瞬間の高度",
-   "en": ""
+   "en": "Altitude when it bursts"
   },
   {
    "id": "qid20604/tans/3",
    "ja": "打ち上げるのに必要な筒の長さ",
-   "en": ""
+   "en": "Length of the launch tube"
   },
   {
    "id": "qid20604/texp/0",
    "ja": "打ち上げ花火は、「玉皮」と呼ばれる紙製の半球状の入れ物の内側に「星」といわれる光や色を出す火薬を並べ、それを二つ合わせた中心部に爆発用の「割火薬」と呼ばれる火薬を詰めてつくります。\nこの玉の直径によって、花火の大きさが分類されています。単位には「号」が使われていますが、慣用的に尺貫法の単位「寸」「尺」が使われることも多く、直径が約30cmの10号玉はちょうど一尺ほどなので「尺玉」と呼ばれます。\nちなみに、世界最大の花火は新潟県片貝町で打ち上げる四尺玉といわれています。重さ420kg、開いたときの花火の直径は800ｍになり、ギネスブックにも登録されています。",
-   "en": ""
+   "en": "An aerial firework is made by lining paper hemispheres called \"tamagawa\" with \"stars,\" gunpowder pellets that give off light and color, putting two together, and filling the center with a bursting charge called \"warikayaku.\"\nFireworks are classed by the diameter of this shell. The unit \"go\" is used, but the traditional units \"sun\" and \"shaku\" are also common; a No. 10 shell about 30cm across is about 1 shaku, so it's called a \"shaku-dama.\"\nThe world's largest firework is said to be the 4-shaku shell launched in Katakai, Niigata Prefecture. It weighs 420kg, bursts 800m across, and is listed in the Guinness Book."
   },
   {
    "id": "qid20604/tex1/0",
    "ja": "直径が約30cmの10号玉はちょうど一尺ほどなので「尺玉」と呼ばれます。",
-   "en": ""
+   "en": "A No. 10 shell about 30cm across is about 1 shaku, so it's called a \"shaku-dama.\""
   },
   {
    "id": "qid20604/tqs1/0",
    "ja": "「二尺玉」「三尺玉」の二尺・三尺とは何を表している？",
-   "en": ""
+   "en": "What does the \"shaku\" in \"2-shaku shell\" measure?"
   },
   {
    "id": "qid20605/data/2",
@@ -3508,7 +3508,7 @@
   {
    "id": "qid20605/tqst/0",
    "ja": "喜多方ラーメンで有名な、喜多方市はどこか。",
-   "en": ""
+   "en": "Where is Kitakata City, famous for Kitakata ramen?"
   },
   {
    "id": "qid20605/tans/0",
@@ -3518,37 +3518,37 @@
   {
    "id": "qid20605/tans/1",
    "ja": "<x>33.5322,130.0130,(博多)",
-   "en": ""
+   "en": "<x>33.5322,130.0130,(Hakata)"
   },
   {
    "id": "qid20605/tans/2",
    "ja": "<x>35.1659,136.8972,(名古屋)",
-   "en": ""
+   "en": "<x>35.1659,136.8972,(Nagoya)"
   },
   {
    "id": "qid20605/tans/3",
    "ja": "<o>37.54903,139.6751,(喜多方)",
-   "en": ""
+   "en": "<o>37.54903,139.6751,(Kitakata)"
   },
   {
    "id": "qid20605/tans/4",
    "ja": "<x>40.6306,140.4644,(青森)",
-   "en": ""
+   "en": "<x>40.6306,140.4644,(Aomori)"
   },
   {
    "id": "qid20605/texp/0",
    "ja": "喜多方ラーメンで有名な喜多方市は、福島県北西部に位置する人口５万５千人ほどの観光都市です。\n喜多方ラーメンは、札幌、博多と並び日本三大ラーメンの一つに数えられます。良質の水を使った平打ちで太めのこしのある縮れ麺があっさりした醤油味のスープによく合います。",
-   "en": ""
+   "en": "Kitakata, famous for Kitakata ramen, is a tourist city of about 55,000 people in northwestern Fukushima Prefecture.\nKitakata ramen is counted among Japan's 3 great ramens, along with Sapporo and Hakata. Its flat, thick, chewy, wavy noodles made with high-quality water go well with its light soy sauce soup."
   },
   {
    "id": "qid20605/tex1/0",
    "ja": "喜多方市は、福島県北西部に位置する観光都市です。",
-   "en": ""
+   "en": "Kitakata is a tourist city in northwestern Fukushima Prefecture."
   },
   {
    "id": "qid20605/tqs1/0",
    "ja": "喜多方ラーメンで有名な、喜多方市はどこ？",
-   "en": ""
+   "en": "Where is Kitakata, famous for Kitakata ramen?"
   },
   {
    "id": "qid20606/data/2",
@@ -3558,7 +3558,7 @@
   {
    "id": "qid20606/tqst/0",
    "ja": "ラーメンの具としてなじみ深い「メンマ」の原料は、「メンマ」という植物である。",
-   "en": ""
+   "en": "\"Menma,\" a familiar ramen topping, is made from a plant called \"menma.\""
   },
   {
    "id": "qid20606/tans/0",
@@ -3568,17 +3568,17 @@
   {
    "id": "qid20606/texp/0",
    "ja": "「メンマ」の原料は、「麻竹」という種類の竹のタケノコです。原産地はミャンマーですが、中国などから輸入されるタケノコが用いられます。また、麻竹の竹の皮はチマキを包む皮として用いられます。\nメンマに用いられるタケノコは、いったんゆでて２～４週間かけて自然発酵させたのち天日干しするなどしてつくります。その後、適当な大きさに裁断して味付けしたものが、ラーメンになくてはならない具材の一つである「メンマ」です。\nちなみに、麺類にメンマをのせるのは日本だけで、中国では炒め物に使うのが一般的です。",
-   "en": ""
+   "en": "\"Menma\" is made from the shoots of a kind of bamboo called \"machiku\" (Dendrocalamus latiflorus). It's native to Myanmar, but shoots imported from China and elsewhere are used. Its bamboo sheaths are also used to wrap zongzi rice dumplings.\nThe shoots for menma are boiled, left to ferment naturally for 2 to 4 weeks, then dried in the sun and so on. They're then cut to size and seasoned to make \"menma,\" an essential ramen topping.\nBy the way, only Japan puts menma on noodles; in China it's generally used in stir-fries."
   },
   {
    "id": "qid20606/tex1/0",
    "ja": "「メンマ」の原料は、「麻竹」という種類の竹のタケノコです。",
-   "en": ""
+   "en": "\"Menma\" is made from the shoots of a kind of bamboo called \"machiku.\""
   },
   {
    "id": "qid20606/tqs1/0",
    "ja": "ラーメンの具としてなじみ深い「メンマ」の原料は、「メンマ」という植物である。",
-   "en": ""
+   "en": "\"Menma\" is made from a plant called \"menma.\""
   },
   {
    "id": "qid20607/data/2",
@@ -3633,7 +3633,7 @@
   {
    "id": "qid20608/tqst/0",
    "ja": "味噌ラーメン発祥の地とされている都市はどこか。",
-   "en": ""
+   "en": "Which city is considered the birthplace of miso ramen?"
   },
   {
    "id": "qid20608/tans/0",
@@ -3643,37 +3643,37 @@
   {
    "id": "qid20608/tans/1",
    "ja": "42.6809,141.0000,札幌",
-   "en": ""
+   "en": "42.6809,141.0000,Sapporo"
   },
   {
    "id": "qid20608/tans/2",
    "ja": "37.54903,139.6751,喜多方",
-   "en": ""
+   "en": "37.54903,139.6751,Kitakata"
   },
   {
    "id": "qid20608/tans/3",
    "ja": "33.5322,130.0130,博多",
-   "en": ""
+   "en": "33.5322,130.0130,Hakata"
   },
   {
    "id": "qid20608/tans/4",
    "ja": "33.7798,134.9087,和歌山",
-   "en": ""
+   "en": "33.7798,134.9087,Wakayama"
   },
   {
    "id": "qid20608/texp/0",
    "ja": "味噌ラーメンは、昭和30年代に札幌の一軒のラーメン店で考案されました。\n<img 1L>全国的にはあまり知られていませんでしたが、雑誌などのマスコミで紹介されたことや、昭和40年代に即席麺の味噌ラーメンが発売されて大好評だったことなどから、全国に広く知られるようになりました。",
-   "en": ""
+   "en": "Miso ramen was invented at a ramen shop in Sapporo in the late 1950s.\n<img 1L>It wasn't well known nationwide at first, but it became widely known after being featured in magazines and other media, and after instant miso ramen came out in the late 1960s and was a big hit."
   },
   {
    "id": "qid20608/tex1/0",
    "ja": "味噌ラーメンは、昭和30年代に札幌のラーメン店で考案され、のちに全国へと広まりました。",
-   "en": ""
+   "en": "Miso ramen was invented at a Sapporo ramen shop in the late 1950s and later spread nationwide."
   },
   {
    "id": "qid20608/tqs1/0",
    "ja": "味噌ラーメン発祥の地は？",
-   "en": ""
+   "en": "Where was miso ramen born?"
   },
   {
    "id": "qid20609/data/2",
@@ -3683,22 +3683,22 @@
   {
    "id": "qid20609/tqst/0",
    "ja": "次のうち、実際には存在<red>しない</red>麻雀牌はどれか。",
-   "en": ""
+   "en": "Which of these mahjong tiles does <red>NOT</red> actually exist?"
   },
   {
    "id": "qid20609/texp/0",
    "ja": "麻雀の牌には「数牌」と「字牌」があります。「数牌」には、「筒子」「索子」「萬子」の３種類があり、それぞれ１～９まであります。\n<img 1L>また、「字牌」には、「東南西北」の「風牌」４種類と「白発中」の「三元牌」の３種類、合計７種類があります。「大」という字牌は存在しません。",
-   "en": ""
+   "en": "Mahjong tiles are divided into \"suit tiles\" and \"honor tiles.\" There are 3 suits, \"circles,\" \"bamboo,\" and \"characters,\" each numbered 1 to 9.\n<img 1L>The honor tiles are 4 \"wind tiles,\" East, South, West, and North, and 3 \"dragon tiles,\" White, Green, and Red, for 7 kinds in all. There's no honor tile with the character \"dai\" (big)."
   },
   {
    "id": "qid20609/tex1/0",
    "ja": "字牌には「東南西北」「白発中」の７種類があり、「大」はありません。",
-   "en": ""
+   "en": "The honor tiles are the 7 winds and dragons; there's no \"dai\" tile."
   },
   {
    "id": "qid20609/tqs1/0",
    "ja": "存在<red>しない</red>麻雀牌はどれ？",
-   "en": ""
+   "en": "Which mahjong tile does <red>NOT</red> exist?"
   },
   {
    "id": "qid20610/data/2",
@@ -3708,42 +3708,42 @@
   {
    "id": "qid20610/tqst/0",
    "ja": "麻雀で、この「役」を何というか。",
-   "en": ""
+   "en": "In mahjong, what's this \"yaku\" (scoring hand) called?"
   },
   {
    "id": "qid20610/tans/0",
    "ja": "七対子",
-   "en": ""
+   "en": "Seven Pairs"
   },
   {
    "id": "qid20610/tans/1",
    "ja": "断公九",
-   "en": ""
+   "en": "All Simples"
   },
   {
    "id": "qid20610/tans/2",
    "ja": "九連宝燈",
-   "en": ""
+   "en": "Nine Gates"
   },
   {
    "id": "qid20610/tans/3",
    "ja": "清一色",
-   "en": ""
+   "en": "Full Flush"
   },
   {
    "id": "qid20610/texp/0",
    "ja": "麻雀では、自分の手にある牌が以下の二つの条件を満たしたときにあがることができます。\n・面子という、同じ牌３枚か連続した数字の牌３枚の組を４組\n・雀頭という、同じ牌２枚\nこのとき、どの牌を使って条件を満たしたかによって、さまざまな役が付いていき、役が増えると点数も増えていきます。\nただし、この条件とまったく異なる形であがることができる例外が、二つだけあります。\n一つ目は「七対子」という役で、対子(同じ牌２枚)を７組集めることであがることができます。もう一つは、「国士無双」という役で、字牌７種類を１枚ずつと、筒子、索子、萬子の１と９を１枚ずつ６枚、さらにその13枚のうちのどれかがもう１枚あるという状態であがることができます。",
-   "en": ""
+   "en": "In mahjong, you can win when the tiles in your hand meet these 2 conditions:\n- 4 \"melds,\" each a set of 3 identical tiles or 3 consecutive numbers\n- 1 \"pair\" of 2 identical tiles\nDepending on which tiles you used to meet the conditions, various yaku are added, and more yaku means more points.\nBut there are just 2 exceptions that win with a completely different shape.\nOne is the yaku \"Seven Pairs\" (chiitoitsu), which wins by collecting 7 pairs of identical tiles. The other is \"Thirteen Orphans\" (kokushi musou), which wins with one each of the 7 honor tiles and the 1s and 9s of circles, bamboo, and characters, plus one more of any of those 13."
   },
   {
    "id": "qid20610/tex1/0",
    "ja": "同じ牌２枚を７組集めると、「七対子」という役になります。",
-   "en": ""
+   "en": "Collecting 7 pairs of identical tiles makes the yaku \"Seven Pairs.\""
   },
   {
    "id": "qid20610/tqs1/0",
    "ja": "この「役」は？",
-   "en": ""
+   "en": "What's this \"yaku\"?"
   },
   {
    "id": "qid20612/data/2",
@@ -3753,37 +3753,37 @@
   {
    "id": "qid20612/tqst/0",
    "ja": "紅茶を飲むときに、ミルクと一緒に入れると固まりが出来てしまうものはどれか。",
-   "en": ""
+   "en": "Which of these forms clumps when added to tea along with milk?"
   },
   {
    "id": "qid20612/tans/0",
    "ja": "レモンスライス",
-   "en": ""
+   "en": "Lemon slice"
   },
   {
    "id": "qid20612/tans/1",
    "ja": "イチゴジャム",
-   "en": ""
+   "en": "Strawberry jam"
   },
   {
    "id": "qid20612/tans/2",
    "ja": "ハチミツ",
-   "en": ""
+   "en": "Honey"
   },
   {
    "id": "qid20612/texp/0",
    "ja": "紅茶に入れるときに限らず、ミルクにレモンを入れると、固まってしまいます。\nこれは、ミルクの中に含まれるカゼインというタンパク質がレモンのクエン酸と反応して凝固してしまうからです。",
-   "en": ""
+   "en": "Not just in tea: adding lemon to milk makes it clump.\nThat's because a protein in milk called casein reacts with the citric acid in lemon and curdles."
   },
   {
    "id": "qid20612/tex1/0",
    "ja": "ミルクに含まれるカゼインがレモンのクエン酸と反応し凝固してしまいます。",
-   "en": ""
+   "en": "The casein in milk reacts with the lemon's citric acid and curdles."
   },
   {
    "id": "qid20612/tqs1/0",
    "ja": "ミルクと一緒に入れると固まるのは？",
-   "en": ""
+   "en": "What clumps when added with milk?"
   },
   {
    "id": "qid20613/data/2",
@@ -3793,7 +3793,7 @@
   {
    "id": "qid20613/tqst/0",
    "ja": "一般に、「コーヒースプーン」と「ティースプーン」では、コーヒースプーンのほうが大きい。",
-   "en": ""
+   "en": "Generally, between a \"coffee spoon\" and a \"teaspoon,\" the coffee spoon is bigger."
   },
   {
    "id": "qid20613/tans/0",
@@ -3803,17 +3803,17 @@
   {
    "id": "qid20613/texp/0",
    "ja": "ティースプーン一杯の茶葉は約３ｇで、カップ一杯分の適量となっています。そのため、ティースプーンは茶葉を量る道具としても使えます。\nティースプーンとは別に、ティーキャディースプーンという茶葉を計量する道具もあります。\nまた、ティースプーンのほうがコーヒースプーンより一回り大きく、イギリスの伝統でいえば、ティースプーンは13～13.5cm、コーヒースプーンは12～12.5cmくらいです。",
-   "en": ""
+   "en": "A teaspoon of tea leaves is about 3g, the right amount for one cup. So a teaspoon can also be used to measure tea leaves.\nApart from teaspoons, there are also tea caddy spoons for measuring tea leaves.\nThe teaspoon is a size bigger than the coffee spoon; by British tradition, a teaspoon is about 13 to 13.5cm and a coffee spoon about 12 to 12.5cm."
   },
   {
    "id": "qid20613/tex1/0",
    "ja": "ティースプーンのほうがコーヒースプーンより一回り大きくつくられています。",
-   "en": ""
+   "en": "A teaspoon is made a size bigger than a coffee spoon."
   },
   {
    "id": "qid20613/tqs1/0",
    "ja": "一般に、「コーヒースプーン」と「ティースプーン」では、コーヒースプーンのほうが大きい。",
-   "en": ""
+   "en": "Between a \"coffee spoon\" and a \"teaspoon,\" the coffee spoon is bigger."
   },
   {
    "id": "qid20614/data/2",
@@ -3823,42 +3823,42 @@
   {
    "id": "qid20614/tqst/0",
    "ja": "紅茶を飲むカップとして、広く一般に使われているものは、次のうちどれか。",
-   "en": ""
+   "en": "Which of these cups is widely used for drinking black tea?"
   },
   {
    "id": "qid20614/tans/0",
    "ja": "(ティーカップ)",
-   "en": ""
+   "en": "(Teacup)"
   },
   {
    "id": "qid20614/tans/1",
    "ja": "(コーヒーカップ)",
-   "en": ""
+   "en": "(Coffee cup)"
   },
   {
    "id": "qid20614/tans/2",
    "ja": "(デミタスカップ)",
-   "en": ""
+   "en": "(Demitasse cup)"
   },
   {
    "id": "qid20614/tans/3",
    "ja": "(マグカップ)",
-   "en": ""
+   "en": "(Mug)"
   },
   {
    "id": "qid20614/texp/0",
    "ja": "ティーカップは、紅茶の色を楽しむために内側が白いものが好まれます。\n<img 1R>また、紅茶の香りが広がりやすいように浅い形のものが適しているとされています。\n<img 1L>デミタスカップは、普通のコーヒーカップの半分ほどの容量のカップで、エスプレッソなど、濃いコーヒーを飲むときに使います。デミタスは、フランス語で「半分のカップ」という意味です。",
-   "en": ""
+   "en": "Teacups that are white inside are preferred, to enjoy the tea's color.\n<img 1R>A shallow shape is also said to suit tea, letting its aroma spread easily.\n<img 1L>A demitasse cup holds about half as much as a regular coffee cup, and is used for strong coffee like espresso. \"Demitasse\" is French for \"half cup.\""
   },
   {
    "id": "qid20614/tex1/0",
    "ja": "紅茶には、内側が白く浅い形をしたティーカップが適しています。",
-   "en": ""
+   "en": "A teacup that's white inside and shallow suits black tea."
   },
   {
    "id": "qid20614/tqs1/0",
    "ja": "紅茶を飲むときに使われるのはどれ？",
-   "en": ""
+   "en": "Which is used for drinking black tea?"
   },
   {
    "id": "qid20616/data/2",
@@ -3868,7 +3868,7 @@
   {
    "id": "qid20616/tqst/0",
    "ja": "「オレンジペコー」とは、オレンジの葉を用いた紅茶である。",
-   "en": ""
+   "en": "\"Orange pekoe\" is black tea made with orange leaves."
   },
   {
    "id": "qid20616/tans/0",
@@ -3878,17 +3878,17 @@
   {
    "id": "qid20616/texp/0",
    "ja": "オレンジペコーは紅茶の等級を表すことばで、果物のオレンジとは関係ありません。\n紅茶の等級は、茶葉の大きさと形で決められます。オレンジペコーは、芽や葉をカットせず形状を生かして仕上げたリーフグレイドと呼ばれる等級の分類の中で、若い葉や芽を用いた大きめのものをさします。",
-   "en": ""
+   "en": "Orange pekoe is a term for a grade of black tea, unrelated to the fruit orange.\nTea grades are decided by the size and shape of the leaves. Orange pekoe is a larger grade made with young leaves and buds, within the \"leaf grades,\" finished keeping the shape of the buds and leaves without cutting them."
   },
   {
    "id": "qid20616/tex1/0",
    "ja": "オレンジペコーは紅茶の等級を表すことばで、果物のオレンジとは関係ありません。",
-   "en": ""
+   "en": "Orange pekoe is a tea grade, unrelated to the fruit orange."
   },
   {
    "id": "qid20616/tqs1/0",
    "ja": "「オレンジペコー」とは、オレンジの葉を用いた紅茶である。",
-   "en": ""
+   "en": "\"Orange pekoe\" is black tea made with orange leaves."
   },
   {
    "id": "qid20617/data/2",
@@ -3898,22 +3898,22 @@
   {
    "id": "qid20617/tqst/0",
    "ja": "次のうち、声楽における女声の種類を表すことばはどれか。",
-   "en": ""
+   "en": "Which of these is a type of female voice in vocal music?"
   },
   {
    "id": "qid20617/tans/0",
    "ja": "アルト",
-   "en": ""
+   "en": "Alto"
   },
   {
    "id": "qid20617/tans/1",
    "ja": "テナー ",
-   "en": ""
+   "en": "Tenor"
   },
   {
    "id": "qid20617/tans/2",
    "ja": "バリトン ",
-   "en": ""
+   "en": "Baritone"
   },
   {
    "id": "qid20617/tans/3",
@@ -3923,17 +3923,17 @@
   {
    "id": "qid20617/texp/0",
    "ja": "女声は、ソプラノ、メゾソプラノ、アルトの３種類です。\nソプラノは、声楽で最も高い音域を担当する人や合唱のパートをさします。\nアルトは女声では最低音域です。\nメゾソプラノはソプラノとアルトの中間の声種です。\nなお、男声は、音域の高いほうから、カウンターテナー、テナー、バリトン、バスの４種類です。",
-   "en": ""
+   "en": "There are 3 female voice types: soprano, mezzo-soprano, and alto.\nSoprano is the singer or choir part covering the highest range in vocal music.\nAlto is the lowest female range.\nMezzo-soprano is the voice type between soprano and alto.\nMale voices, from highest range, are of 4 types: countertenor, tenor, baritone, and bass."
   },
   {
    "id": "qid20617/tex1/0",
    "ja": "女声は、高い音域から順にソプラノ、メゾソプラノ、アルトの３種類です。",
-   "en": ""
+   "en": "The 3 female voice types, from highest range, are soprano, mezzo-soprano, and alto."
   },
   {
    "id": "qid20617/tqs1/0",
    "ja": "女声の種類を表すことばは？",
-   "en": ""
+   "en": "Which is a female voice type?"
   },
   {
    "id": "qid20618/data/2",
@@ -3943,37 +3943,37 @@
   {
    "id": "qid20618/tqst/0",
    "ja": "枝豆のゆで方として、<red>正しくない</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> a correct way to boil edamame?"
   },
   {
    "id": "qid20618/tans/0",
    "ja": "<x>沸騰した湯でゆで始める",
-   "en": ""
+   "en": "<x>Start in boiling water"
   },
   {
    "id": "qid20618/tans/1",
    "ja": "<x>塩を入れた湯でゆでる",
-   "en": ""
+   "en": "<x>Boil in salted water"
   },
   {
    "id": "qid20618/tans/2",
    "ja": "<o>ゆで上がったらしばらく冷水にさらしたままにして、熱を取る",
-   "en": ""
+   "en": "<o>Once boiled, leave in cold water a while to cool"
   },
   {
    "id": "qid20618/texp/0",
    "ja": "枝豆をおいしくゆでるためには、たっぷりの湯を使いましょう。湯には塩を入れておくときれいな緑色にゆで上がります。\n３～５分ゆでて、いくつかのさやが開いてきたら固さを確かめましょう。ちょうどよければざるなどにあけて湯を切ります。\nゆで上がったら、色をきれいに仕上げるため、また余熱で火が通りすぎないように、うちわであおいだり、冷水にさっとくぐらせたりして冷ましましょう。\nただし、水に長くつけておくとうま味が逃げてしまいます。",
-   "en": ""
+   "en": "To boil edamame deliciously, use plenty of water. Salting the water makes them boil up a nice green.\nBoil 3 to 5 minutes, and when some pods start opening, check how firm they are. If they're just right, drain them in a colander.\nOnce boiled, cool them by fanning or dipping briefly in cold water, to keep their color nice and stop them overcooking from leftover heat.\nBut leaving them in water a long time makes the flavor escape."
   },
   {
    "id": "qid20618/tex1/0",
    "ja": "ゆで上がった枝豆は、長時間水にさらしてはいけません。",
-   "en": ""
+   "en": "Don't leave boiled edamame in water a long time."
   },
   {
    "id": "qid20618/tqs1/0",
    "ja": "枝豆のゆで方で<red>正しくない</red>ものは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> a correct way to boil edamame?"
   },
   {
    "id": "qid20619/data/2",
@@ -3983,7 +3983,7 @@
   {
    "id": "qid20619/tqst/0",
    "ja": "デジタルカメラのズーム機能の種類「光学ズーム」と「デジタルズーム」。\n倍率を上げても画質が落ちないのは「光学ズーム」である。",
-   "en": ""
+   "en": "Digital cameras have \"optical zoom\" and \"digital zoom.\"\n\"Optical zoom\" doesn't lose image quality when you zoom in."
   },
   {
    "id": "qid20619/tans/0",
@@ -3993,17 +3993,17 @@
   {
    "id": "qid20619/texp/0",
    "ja": "光学ズームとデジタルズームの違いはそのしくみにあります。\n光学ズームではレンズを動かして、その焦点距離を変化させることで像を拡大します。虫眼鏡や望遠鏡で見ているのと同じことですから、画質が劣化するようなことはありません。\nそれに対して、デジタルズームではレンズ自体は動かさないため、撮影された画像自体の大きさは変わりません。写った画像の一部を拡大することで被写体を大きくしているので、画像が荒くなることがあります。\nパソコンなどで小さい画像を画面いっぱいに拡大するとぼやけることがありますがこれと同じことです。",
-   "en": ""
+   "en": "Optical zoom and digital zoom differ in how they work.\nOptical zoom moves the lens, changing its focal length to enlarge the image. It's the same as looking through a magnifying glass or telescope, so image quality doesn't degrade.\nDigital zoom, on the other hand, doesn't move the lens, so the captured image itself doesn't change size. It makes the subject bigger by enlarging part of the image, so the image can get rough.\nIt's the same as when a small image blurs when you enlarge it to fill a computer screen."
   },
   {
    "id": "qid20619/tex1/0",
    "ja": "画質が落ちることがあるのは、画像自体の大きさは変えず、一部を拡大するデジタルズームです。",
-   "en": ""
+   "en": "Digital zoom, which enlarges part of the image without changing its size, can lose quality."
   },
   {
    "id": "qid20619/tqs1/0",
    "ja": "デジタルカメラのズーム機能の種類「光学ズーム」と「デジタルズーム」。\n倍率を上げても画質が落ちないのは「光学ズーム」である。",
-   "en": ""
+   "en": "Digital cameras have \"optical zoom\" and \"digital zoom.\"\n\"Optical zoom\" doesn't lose image quality when you zoom in."
   },
   {
    "id": "qid20620/data/2",
@@ -4013,37 +4013,37 @@
   {
    "id": "qid20620/tqst/0",
    "ja": "カメラの操作ボタンなどにあるこのマークは、一般的にどのような撮影モードを意味しているか。",
-   "en": ""
+   "en": "What shooting mode does this mark on a camera's buttons generally mean?"
   },
   {
    "id": "qid20620/tans/0",
    "ja": "近距離にピントを合わせる",
-   "en": ""
+   "en": "Focusing at close range"
   },
   {
    "id": "qid20620/tans/1",
    "ja": "花や肌を色鮮やかに撮る",
-   "en": ""
+   "en": "Shooting flowers or skin in vivid color"
   },
   {
    "id": "qid20620/tans/2",
    "ja": "動きの少ないものを撮る",
-   "en": ""
+   "en": "Shooting things that barely move"
   },
   {
    "id": "qid20620/texp/0",
    "ja": "このマークはカメラの「マクロモード」という機能を表しています。マクロ撮影の代表的な被写体の一つが花であることから、ほとんどのメーカーがチューリップの絵柄をアイコンとして採用しました。\n「マクロ撮影」とは、花や昆虫などの被写体に近づいて撮影することです。\nこのマクロモードに切り替えることで、より被写体に近づいて撮影することができます。近づくことができる距離は製品によって大きく異なりますが、中には数cmまで近づいて撮影できるものもあります。",
-   "en": ""
+   "en": "This mark stands for a camera's \"macro mode.\" Flowers are a typical macro subject, so almost every maker adopted a tulip icon.\n\"Macro shooting\" means shooting close up to subjects like flowers and insects.\nSwitching to macro mode lets you shoot closer to the subject. How close you can get varies greatly by product, but some can shoot from just a few cm away."
   },
   {
    "id": "qid20620/tex1/0",
    "ja": "このマークは「マクロモード」という機能を表しています。",
-   "en": ""
+   "en": "This mark stands for \"macro mode.\""
   },
   {
    "id": "qid20620/tqs1/0",
    "ja": "このマークは、どんな撮影モードを意味している？",
-   "en": ""
+   "en": "What shooting mode does this mark mean?"
   },
   {
    "id": "qid20621/data/2",
@@ -4053,37 +4053,37 @@
   {
    "id": "qid20621/tqst/0",
    "ja": "写真用語「トリミング」とは、何をすることを意味しているか。",
-   "en": ""
+   "en": "What does the photography term \"trimming\" mean?"
   },
   {
    "id": "qid20621/tans/0",
    "ja": "画像の不要部分を切りとること",
-   "en": ""
+   "en": "Cutting out unneeded parts of an image"
   },
   {
    "id": "qid20621/tans/1",
    "ja": "色調を補正すること",
-   "en": ""
+   "en": "Correcting the color tone"
   },
   {
    "id": "qid20621/tans/2",
    "ja": "明るさを調整すること",
-   "en": ""
+   "en": "Adjusting the brightness"
   },
   {
    "id": "qid20621/texp/0",
    "ja": "<img 1R>写真用語では、焼き付け・引き伸ばしなどを行うときに、不要な部分を切りとって画面を整えることをトリミングといいます。\nデジタルカメラで撮った画像は、パソコンの画像加工用ソフトを使って手軽にトリミングできます。",
-   "en": ""
+   "en": "<img 1R>In photography, trimming means cutting out unneeded parts to tidy the frame when printing or enlarging.\nImages taken with a digital camera can easily be trimmed with image-editing software on a computer."
   },
   {
    "id": "qid20621/tex1/0",
    "ja": "トリミングは、焼き付け・引き伸ばしの際に、よく行われます。",
-   "en": ""
+   "en": "Trimming is often done when printing or enlarging."
   },
   {
    "id": "qid20621/tqs1/0",
    "ja": "「トリミング」とは、どんな意味？",
-   "en": ""
+   "en": "What does \"trimming\" mean?"
   },
   {
    "id": "qid20622/data/2",
@@ -4093,7 +4093,7 @@
   {
    "id": "qid20622/tqst/0",
    "ja": "カメラの撮影機能の一つ「赤目防止機能」は、目に残像が残らないように、弱いフラッシュで撮影する機能である。",
-   "en": ""
+   "en": "A camera's \"red-eye reduction\" feature shoots with a weak flash so no afterimage stays in the eyes."
   },
   {
    "id": "qid20622/tans/0",
@@ -4103,17 +4103,17 @@
   {
    "id": "qid20622/texp/0",
    "ja": "暗いところでフラッシュを使って写真を撮ると、写った人の目が赤くなっていることがあります。この現象が「赤目」です。暗いところでは瞳孔が開いているため、フラッシュの光で目の奥の網膜にある毛細血管が写ってしまうことが原因です。\n<img 1L>このような現象を防ぐために、最近のカメラには「赤目防止機能」が付いています。フラッシュで強い光を発光させる前に弱い光で予備発光を数回行い、瞳孔を収縮させることによって赤目を防止するというものです。",
-   "en": ""
+   "en": "When you take photos with a flash in the dark, the subject's eyes sometimes come out red. This is \"red-eye.\" In the dark the pupils are open, so the flash captures the capillaries of the retina at the back of the eye.\n<img 1L>To prevent this, recent cameras have \"red-eye reduction.\" Before the strong flash, it fires several weak pre-flashes to make the pupils contract, preventing red-eye."
   },
   {
    "id": "qid20622/tex1/0",
    "ja": "赤目防止機能とは、人物の目が赤く写る現象「赤目」を防ぐ機能です。",
-   "en": ""
+   "en": "Red-eye reduction is a feature that prevents \"red-eye,\" where people's eyes come out red."
   },
   {
    "id": "qid20622/tqs1/0",
    "ja": "カメラの撮影機能の一つ「赤目防止機能」は、目に残像が残らないように、弱いフラッシュで撮影する機能である。",
-   "en": ""
+   "en": "\"Red-eye reduction\" shoots with a weak flash so no afterimage stays in the eyes."
   },
   {
    "id": "qid20623/data/2",
@@ -4123,42 +4123,42 @@
   {
    "id": "qid20623/tqst/0",
    "ja": "夜景をバックに人物を撮影するときの方法として、<red>適切でない</red>ものはどれか。",
-   "en": ""
+   "en": "When photographing a person against a night view, which is <red>NOT</red> a suitable method?"
   },
   {
    "id": "qid20623/tans/0",
    "ja": "シャッタースピードを速くする",
-   "en": ""
+   "en": "Use a fast shutter speed"
   },
   {
    "id": "qid20623/tans/1",
    "ja": "なるべく三脚を使用する",
-   "en": ""
+   "en": "Use a tripod if possible"
   },
   {
    "id": "qid20623/tans/2",
    "ja": "フラッシュを使用する",
-   "en": ""
+   "en": "Use the flash"
   },
   {
    "id": "qid20623/tans/3",
    "ja": "人物はできるだけ静止する",
-   "en": ""
+   "en": "Have the person keep as still as possible"
   },
   {
    "id": "qid20623/texp/0",
    "ja": "最近のデジタルカメラには「夜景モード」が付いているものがあります。このモードでは通常の撮影よりシャッタースピードが遅いために、周囲が暗い状態でも夜景を美しく撮影することができます。\nただし、人物も含めて撮影する場合には、フラッシュの発光前後に被写体が動くと画像がぶれるので注意が必要です。\nまた、シャッタースピードが遅い分、カメラを手で持っていると手振れの可能性が高くなりますから、なるべく三脚などで固定して撮影したほうがよいでしょう。",
-   "en": ""
+   "en": "Some recent digital cameras have a \"night scene mode.\" In this mode, the shutter speed is slower than usual, so you can shoot beautiful night views even in dark surroundings.\nBut when including a person, be careful: if the subject moves before or after the flash fires, the image blurs.\nAlso, since the shutter speed is slow, holding the camera by hand makes camera shake more likely, so it's best to fix it on a tripod or the like."
   },
   {
    "id": "qid20623/tex1/0",
    "ja": "シャッタースピードが速すぎる場合、露光時間が足りず夜景を写すことができません。",
-   "en": ""
+   "en": "If the shutter speed is too fast, the exposure is too short to capture the night view."
   },
   {
    "id": "qid20623/tqs1/0",
    "ja": "夜景をバックに人物を写すとき、<red>適切でない</red>のは？",
-   "en": ""
+   "en": "Shooting a person against a night view, which is <red>NOT</red> suitable?"
   },
   {
    "id": "qid20624/data/2",
@@ -4168,42 +4168,42 @@
   {
    "id": "qid20624/tqst/0",
    "ja": "ウイスキーやビールの原料となる「モルト」とは何のことか。",
-   "en": ""
+   "en": "What is \"malt,\" an ingredient of whisky and beer?"
   },
   {
    "id": "qid20624/tans/0",
    "ja": "麦の芽",
-   "en": ""
+   "en": "Sprouted grain"
   },
   {
    "id": "qid20624/tans/1",
    "ja": "麦の穂",
-   "en": ""
+   "en": "Grain ears"
   },
   {
    "id": "qid20624/tans/2",
    "ja": "麦の茎",
-   "en": ""
+   "en": "Grain stalks"
   },
   {
    "id": "qid20624/tans/3",
    "ja": "麦の葉",
-   "en": ""
+   "en": "Grain leaves"
   },
   {
    "id": "qid20624/texp/0",
    "ja": "「モルト」は、ウイスキーやビールの原料として使われる「麦芽」のことです。\n<img 1L>麦に含まれるデンプンはそのままでは発酵しにくいため、一度発芽させることによりデンプンを糖に変える酵素を活性化させてから使います。\n日本で製造されるビールに使用されている麦はほとんどが二条大麦です。二条大麦は穀粒が大きく均一で、デンプンが多いという特徴があります。",
-   "en": ""
+   "en": "\"Malt\" is sprouted barley used as an ingredient of whisky and beer.\n<img 1L>The starch in barley doesn't ferment easily as is, so it's sprouted first to activate enzymes that turn starch into sugar.\nAlmost all the barley used in beer made in Japan is two-row barley, which has large, uniform grains with lots of starch."
   },
   {
    "id": "qid20624/tex1/0",
    "ja": "モルトとは、麦の芽、つまり麦芽のことです。",
-   "en": ""
+   "en": "Malt is sprouted grain, that is, malted barley."
   },
   {
    "id": "qid20624/tqs1/0",
    "ja": "ウイスキーやビールの原料「モルト」とは何？",
-   "en": ""
+   "en": "What is \"malt\"?"
   }
  ]
 }
