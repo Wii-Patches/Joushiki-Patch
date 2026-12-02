@@ -8,42 +8,42 @@
   {
    "id": "qid11957/tqst/0",
    "ja": "ロシア連邦の西部を流れる、ヨーロッパ最長の川を何というか。",
-   "en": ""
+   "en": "What's the longest river in Europe, flowing through western Russia, called?"
   },
   {
    "id": "qid11957/tans/0",
    "ja": "ボルガ川",
-   "en": ""
+   "en": "Volga"
   },
   {
    "id": "qid11957/tans/1",
    "ja": "テムズ川",
-   "en": ""
+   "en": "Thames"
   },
   {
    "id": "qid11957/tans/2",
    "ja": "セーヌ川",
-   "en": ""
+   "en": "Seine"
   },
   {
    "id": "qid11957/tans/3",
    "ja": "ドナウ川",
-   "en": ""
+   "en": "Danube"
   },
   {
    "id": "qid11957/texp/0",
    "ja": "全長約3688km、流域面積138万km<sup>2</sup>と、ロシア連邦の西部を流れるヨーロッパ最長の川は、ボルガ川です。\nモスクワ北西部にあるバルダイ丘陵を水源とし、東ヨーロッパ平原を流れてカスピ海に注ぎます。\nロシアでは「母なるボルガ」とよばれ、水上交通路として歴史的に重要な役割をはたしてきました。\n流域には、いくつもの大きなダムと水力発電所があります。",
-   "en": ""
+   "en": "The longest river in Europe, flowing through western Russia, about 3688km long with a 1.38 million km<sup>2</sup> basin, is the Volga.\nIt rises in the Valdai Hills northwest of Moscow and flows across the East European Plain into the Caspian Sea.\nIn Russia it's called \"Mother Volga\" and has played a key historic role as a waterway.\nThere are several big dams and hydroelectric plants along it."
   },
   {
    "id": "qid11957/tex1/0",
    "ja": "ボルガ川は、ロシアにおいて水上交通路として重要な役割をはたしてきました。",
-   "en": ""
+   "en": "The Volga has played a key role in Russia as a waterway."
   },
   {
    "id": "qid11957/tqs1/0",
    "ja": "ヨーロッパ最長の川は？",
-   "en": ""
+   "en": "What's Europe's longest river?"
   },
   {
    "id": "qid11958/data/2",
@@ -53,7 +53,7 @@
   {
    "id": "qid11958/tqst/0",
    "ja": "モスクワとウラジオストクをむすぶ、ロシア連邦横断鉄道を何というか。",
-   "en": ""
+   "en": "What's the railway crossing Russia between Moscow and Vladivostok called?"
   },
   {
    "id": "qid11958/tans/0",
@@ -73,17 +73,17 @@
   {
    "id": "qid11958/texp/0",
    "ja": "モスクワからシベリアを東西に横断して、日本海に面するウラジオストクにいたるロシア連邦の鉄道を、シベリア鉄道といいます。\n1891年から工事がはじまりましたが、厳寒の中での作業は大変な労苦をともない、流刑者を派遣した時期もありました。\n1916年に約9300km全線が開通したことによりシベリア開発が進み、沿線には都市が生まれました。\n現在は貨物輸送が主体で、旅客列車はモスクワ～ウラジオストク間を約７日間で走ります。",
-   "en": ""
+   "en": "The Russian railway from Moscow across Siberia to Vladivostok on the Sea of Japan is called the Trans-Siberian Railway.\nWork began in 1891, but labor in the bitter cold was grueling, and at times exiles were sent to do it.\nWhen the whole 9300km line opened in 1916, development of Siberia moved ahead and cities grew along the line.\nToday it mostly carries freight; passenger trains take about 7 days from Moscow to Vladivostok."
   },
   {
    "id": "qid11958/tex1/0",
    "ja": "1916年にシベリア鉄道が全線開通したことによりシベリア開発が進みました。",
-   "en": ""
+   "en": "When the Trans-Siberian Railway fully opened in 1916, Siberia's development moved ahead."
   },
   {
    "id": "qid11958/tqs1/0",
    "ja": "ロシア連邦横断鉄道のことを、何という？",
-   "en": ""
+   "en": "What's the railway crossing Russia called?"
   },
   {
    "id": "qid11959/data/2",
@@ -93,7 +93,7 @@
   {
    "id": "qid11959/tqst/0",
    "ja": "ロシア連邦の首都「モスクワ」はどこにあるか。",
-   "en": ""
+   "en": "Where is \"Moscow,\" the capital of Russia?"
   },
   {
    "id": "qid11959/tans/0",
@@ -103,37 +103,37 @@
   {
    "id": "qid11959/tans/1",
    "ja": "<o>56,37,(モスクワ)",
-   "en": ""
+   "en": "<o>56,37,(Moscow)"
   },
   {
    "id": "qid11959/tans/2",
    "ja": "<x>43,67,(タシケント)",
-   "en": ""
+   "en": "<x>43,67,(Tashkent)"
   },
   {
    "id": "qid11959/tans/3",
    "ja": "<x>52.5362,103.9746,(イルクーツク)",
-   "en": ""
+   "en": "<x>52.5362,103.9746,(Irkutsk)"
   },
   {
    "id": "qid11959/tans/4",
    "ja": "<x>50,135,(ハバロフスク)",
-   "en": ""
+   "en": "<x>50,135,(Khabarovsk)"
   },
   {
    "id": "qid11959/texp/0",
    "ja": "ロシア連邦の首都モスクワは、東ヨーロッパ平原の中部にあり、ボルガ川の支流モスクワ川が市内を流れます。\n13世紀にモスクワ公国の首都となったのち、1712年、ピョートル大帝のときに首都がサンクトペテルブルグに移されましたが、1917年のロシア革命を機に、ふたたび首都となりました。\n現在は、ロシアの政治、経済、文化の中心地として発展しており、政府機関がおかれる大クレムリン宮殿、赤の広場など、有名な施設がならびます。",
-   "en": ""
+   "en": "Moscow, Russia's capital, is in the middle of the East European Plain, with the Moskva River, a branch of the Volga, flowing through it.\nIt became capital of the Grand Duchy of Moscow in the 13th century; Peter the Great moved the capital to St. Petersburg in 1712, but it became the capital again after the 1917 Russian Revolution.\nToday it's Russia's center of politics, business, and culture, with famous sites like the Grand Kremlin Palace, home to government offices, and Red Square."
   },
   {
    "id": "qid11959/tex1/0",
    "ja": "ロシア連邦の首都モスクワは、政治、経済、文化の中心地です。",
-   "en": ""
+   "en": "Moscow, Russia's capital, is its center of politics, business, and culture."
   },
   {
    "id": "qid11959/tqs1/0",
    "ja": "「モスクワ」はどこにある？",
-   "en": ""
+   "en": "Where is \"Moscow\"?"
   },
   {
    "id": "qid11960/data/2",
@@ -143,7 +143,7 @@
   {
    "id": "qid11960/tqst/0",
    "ja": "「ドナウの女王」ともよばれる都市「ブダペスト」は、どの国の首都か。",
-   "en": ""
+   "en": "\"Budapest,\" also called the \"Queen of the Danube,\" is the capital of which country?"
   },
   {
    "id": "qid11960/tans/0",
@@ -153,37 +153,37 @@
   {
    "id": "qid11960/tans/1",
    "ja": "<x>52,21,ポーランド",
-   "en": ""
+   "en": "<x>52,21,Poland"
   },
   {
    "id": "qid11960/tans/2",
    "ja": "<o>47,19,ハンガリー",
-   "en": ""
+   "en": "<o>47,19,Hungary"
   },
   {
    "id": "qid11960/tans/3",
    "ja": "<x>44,26,ルーマニア",
-   "en": ""
+   "en": "<x>44,26,Romania"
   },
   {
    "id": "qid11960/tans/4",
    "ja": "<x>43,24,ブルガリア",
-   "en": ""
+   "en": "<x>43,24,Bulgaria"
   },
   {
    "id": "qid11960/texp/0",
    "ja": "ブダペストは、東ヨーロッパ、ハンガリーの中北部にある首都です。\nドナウ川の水運の重要地点で、ハンガリーの政治、経済、文化の中心地でもあります。\n広場や公園が多く、「ドナウの女王」などともよばれる美しい町並みは、観光地としても人気が高いことで知られています。",
-   "en": ""
+   "en": "Budapest is the capital of Hungary, in the north-central part of the country in Eastern Europe.\nIt's a key point for shipping on the Danube and Hungary's center of politics, business, and culture.\nWith many squares and parks, its beautiful streets, called the \"Queen of the Danube,\" are popular with tourists."
   },
   {
    "id": "qid11960/tex1/0",
    "ja": "ハンガリーの首都ブダペストは、ドナウ川の水運の重要地点です。",
-   "en": ""
+   "en": "Hungary's capital Budapest is a key point for shipping on the Danube."
   },
   {
    "id": "qid11960/tqs1/0",
    "ja": "「ブダペスト」は、どの国の首都？",
-   "en": ""
+   "en": "\"Budapest\" is the capital of which country?"
   },
   {
    "id": "qid11963/data/2",
@@ -193,42 +193,42 @@
   {
    "id": "qid11963/tqst/0",
    "ja": "ニュージーランドの先住民を、何というか。",
-   "en": ""
+   "en": "What are the native people of New Zealand called?"
   },
   {
    "id": "qid11963/tans/0",
    "ja": "マオリ族",
-   "en": ""
+   "en": "Maori"
   },
   {
    "id": "qid11963/tans/1",
    "ja": "セム族",
-   "en": ""
+   "en": "Semites"
   },
   {
    "id": "qid11963/tans/2",
    "ja": "チワン族",
-   "en": ""
+   "en": "Zhuang"
   },
   {
    "id": "qid11963/tans/3",
    "ja": "フン族",
-   "en": ""
+   "en": "Huns"
   },
   {
    "id": "qid11963/texp/0",
    "ja": "ニュージーランドの先住民は、マオリ族です。\nポリネシア系に属し、約1000年前、クック諸島やタヒチ方面からニュージーランドに移住してきました。",
-   "en": ""
+   "en": "New Zealand's native people are the Maori.\nThey're Polynesian, and moved to New Zealand from around the Cook Islands and Tahiti about 1000 years ago."
   },
   {
    "id": "qid11963/tex1/0",
    "ja": "マオリ族は、約1000年前、クック諸島などからニュージーランドに移住しました。",
-   "en": ""
+   "en": "The Maori moved to New Zealand from the Cook Islands and nearby about 1000 years ago."
   },
   {
    "id": "qid11963/tqs1/0",
    "ja": "ニュージーランドの先住民は？",
-   "en": ""
+   "en": "Who are New Zealand's native people?"
   },
   {
    "id": "qid11964/data/2",
@@ -238,7 +238,7 @@
   {
    "id": "qid11964/tqst/0",
    "ja": "オーストラリアのクイーンズランド州にある、南半球最大のリゾート地を何というか。",
-   "en": ""
+   "en": "What's the biggest resort in the Southern Hemisphere, in Queensland, Australia, called?"
   },
   {
    "id": "qid11964/tans/0",
@@ -253,17 +253,17 @@
   {
    "id": "qid11964/texp/0",
    "ja": "オーストラリア北東部、クイーンズランド州南東端にある、南半球最大のリゾート地は、ゴールドコーストです。\n年間晴天日が約300日、平均気温約24度という恵まれた気候で、サーフィンやダイビングなどのマリンスポーツを楽しむ人たちであふれています。\n南北につづく海岸に沿って高級ホテルや高層アパートが立ちならび、観光が主要産業となっています。",
-   "en": ""
+   "en": "The biggest resort in the Southern Hemisphere, at the southeastern tip of Queensland in northeastern Australia, is the Gold Coast.\nWith about 300 sunny days a year and an average temperature of about 24 degrees, it's crowded with people enjoying surfing, diving, and other water sports.\nLuxury hotels and high-rises line the coast running north to south, and tourism is the main industry."
   },
   {
    "id": "qid11964/tex1/0",
    "ja": "ゴールドコーストは、マリンスポーツを楽しむ人であふれるリゾート地です。",
-   "en": ""
+   "en": "The Gold Coast is a resort crowded with people enjoying water sports."
   },
   {
    "id": "qid11964/tqs1/0",
    "ja": "南半球最大のリゾート地は？",
-   "en": ""
+   "en": "What's the Southern Hemisphere's biggest resort?"
   },
   {
    "id": "qid11965/data/2",
@@ -273,7 +273,7 @@
   {
    "id": "qid11965/tqst/0",
    "ja": "儀式や演劇の伴奏として演奏される、インドネシアの合奏を何というか。",
-   "en": ""
+   "en": "What's the Indonesian ensemble played to accompany ceremonies and plays called?"
   },
   {
    "id": "qid11965/tans/0",
@@ -283,32 +283,32 @@
   {
    "id": "qid11965/tans/1",
    "ja": "ムックリ",
-   "en": ""
+   "en": "Mukkuri"
   },
   {
    "id": "qid11965/tans/2",
    "ja": "ポリリズム",
-   "en": ""
+   "en": "Polyrhythm"
   },
   {
    "id": "qid11965/tans/3",
    "ja": "バロック",
-   "en": ""
+   "en": "Baroque"
   },
   {
    "id": "qid11965/texp/0",
    "ja": "主に儀式や舞踊、演劇の伴奏として演奏される、インドネシアの伝統的な打楽器を中心とする合奏を、ガムランといいます。\n打楽器が中心で、青銅製の鉄琴サロン、突起のついたゴング(どら)をならべたボナンなどが旋律を担当します。\n地域によって多くのガムランがありますが、ジャワ島とバリ島のものが規模の大きさと芸術性の高さで知られています。",
-   "en": ""
+   "en": "The traditional Indonesian ensemble, mostly percussion, played mainly to accompany ceremonies, dance, and plays, is called gamelan.\nIt's centered on percussion, with instruments like the bronze metallophone saron and the bonang, a row of knobbed gongs, carrying the melody.\nThere are many kinds of gamelan by region, but those of Java and Bali are known for their size and artistry."
   },
   {
    "id": "qid11965/tex1/0",
    "ja": "ガムランは地域によって違いますが、ジャワ島とバリ島のものが特に有名です。",
-   "en": ""
+   "en": "Gamelan varies by region, but Java's and Bali's are especially famous."
   },
   {
    "id": "qid11965/tqs1/0",
    "ja": "インドネシアの合奏は？",
-   "en": ""
+   "en": "What's the Indonesian ensemble?"
   },
   {
    "id": "qid11966/data/2",
@@ -318,7 +318,7 @@
   {
    "id": "qid11966/tqst/0",
    "ja": "この映像のように、花でつくった冠を頭にのせておどる、ハワイの先住民族に伝わる踊りを何というか。",
-   "en": ""
+   "en": "What's the dance of Hawaii's native people, danced wearing a crown of flowers as in this video, called?"
   },
   {
    "id": "qid11966/tans/0",
@@ -333,17 +333,17 @@
   {
    "id": "qid11966/texp/0",
    "ja": "ハワイの先住民族に伝わる踊りを、フラダンスといいます。本来は「フラ」とよびます。\nもともとは、宗教的儀式としておどられていましたが、現在では観光のためのショーダンスとして人気があります。\n<img 1L>おどるときには、スカートのようなパウと、クペという腕輪をつけ、花でつくった冠を頭にのせます。",
-   "en": ""
+   "en": "The dance passed down by Hawaii's native people is the hula dance, properly just called \"hula.\"\nIt was first danced as a religious ritual, but today it's popular as a show dance for tourists.\n<img 1L>Dancers wear a skirt-like pa'u, bracelets called kupe'e, and a crown of flowers on the head."
   },
   {
    "id": "qid11966/tex1/0",
    "ja": "フラダンスは、もともとは宗教的儀式としておどられていました。",
-   "en": ""
+   "en": "The hula was first danced as a religious ritual."
   },
   {
    "id": "qid11966/tqs1/0",
    "ja": "この映像の踊りは？",
-   "en": ""
+   "en": "What's the dance in this video?"
   },
   {
    "id": "qid11967/data/2",
@@ -353,7 +353,7 @@
   {
    "id": "qid11967/tqst/0",
    "ja": "バイオリンやギター、トランペットで構成される楽団「マリアッチ」は、どこの国の楽団か。",
-   "en": ""
+   "en": "\"Mariachi,\" a band of violins, guitars, and trumpets, is from which country?"
   },
   {
    "id": "qid11967/tans/0",
@@ -363,37 +363,37 @@
   {
    "id": "qid11967/tans/1",
    "ja": "<x>45.5217,-75.8496,カナダ",
-   "en": ""
+   "en": "<x>45.5217,-75.8496,Canada"
   },
   {
    "id": "qid11967/tans/2",
    "ja": "<o>21,-100,メキシコ",
-   "en": ""
+   "en": "<o>21,-100,Mexico"
   },
   {
    "id": "qid11967/tans/3",
    "ja": "<x>-11,-77,ペルー",
-   "en": ""
+   "en": "<x>-11,-77,Peru"
   },
   {
    "id": "qid11967/tans/4",
    "ja": "<x>-34,-59,アルゼンチン",
-   "en": ""
+   "en": "<x>-34,-59,Argentina"
   },
   {
    "id": "qid11967/texp/0",
    "ja": "マリアッチは、メキシコのポピュラー音楽を演奏する楽団です。\nバイオリン、数種類のギター、トランペットで構成され、ホテルや酒場、広場、結婚式などで、民俗的な舞曲などを演奏します。\nバイオリンのあまい旋律に、ギターのきざむリズムとトランペットの明るい音色が加わり、その独特の雰囲気はメキシコを象徴するものとなっています。",
-   "en": ""
+   "en": "Mariachi is a band that plays Mexican popular music.\nMade up of violins, several kinds of guitar, and trumpets, it plays folk dance tunes and more at hotels, bars, plazas, and weddings.\nThe sweet melody of the violins, the guitars' strumming rhythm, and the bright trumpets give it a unique feel that has become a symbol of Mexico."
   },
   {
    "id": "qid11967/tex1/0",
    "ja": "マリアッチは、メキシコのポピュラー音楽を演奏する楽団です。",
-   "en": ""
+   "en": "Mariachi is a band that plays Mexican popular music."
   },
   {
    "id": "qid11967/tqs1/0",
    "ja": "「マリアッチ」は、どこの国の楽団？",
-   "en": ""
+   "en": "\"Mariachi\" is from which country?"
   },
   {
    "id": "qid11969/data/2",
@@ -403,82 +403,82 @@
   {
    "id": "qid11969/tqst/0",
    "ja": "次の中から、ヨーロッパの「地中海」に浮かぶ島を<red>３つ</red>えらべ。",
-   "en": ""
+   "en": "Choose the <red>3</red> islands in Europe's \"Mediterranean Sea.\""
   },
   {
    "id": "qid11969/tans/0",
    "ja": "<o>サルデーニャ島",
-   "en": ""
+   "en": "<o>Sardinia"
   },
   {
    "id": "qid11969/tans/1",
    "ja": "<o>シチリア島",
-   "en": ""
+   "en": "<o>Sicily"
   },
   {
    "id": "qid11969/tans/2",
    "ja": "<o>マルタ島",
-   "en": ""
+   "en": "<o>Malta"
   },
   {
    "id": "qid11969/tans/3",
    "ja": "<x>イースター島",
-   "en": ""
+   "en": "<x>Easter Island"
   },
   {
    "id": "qid11969/tans/4",
    "ja": "<x>オアフ島",
-   "en": ""
+   "en": "<x>Oahu"
   },
   {
    "id": "qid11969/tans/5",
    "ja": "<x>グアム島",
-   "en": ""
+   "en": "<x>Guam"
   },
   {
    "id": "qid11969/tans/6",
    "ja": "<x>ティモール島",
-   "en": ""
+   "en": "<x>Timor"
   },
   {
    "id": "qid11969/tans/7",
    "ja": "<x>カリマンタン島",
-   "en": ""
+   "en": "<x>Borneo"
   },
   {
    "id": "qid11969/tans/8",
    "ja": "<x>ガダルカナル島",
-   "en": ""
+   "en": "<x>Guadalcanal"
   },
   {
    "id": "qid11969/tans/9",
    "ja": "<x>ノーフォーク島",
-   "en": ""
+   "en": "<x>Norfolk Island"
   },
   {
    "id": "qid11969/tans/10",
    "ja": "<x>サイパン島",
-   "en": ""
+   "en": "<x>Saipan"
   },
   {
    "id": "qid11969/tans/11",
    "ja": "<x>マン島",
-   "en": ""
+   "en": "<x>Isle of Man"
   },
   {
    "id": "qid11969/texp/0",
    "ja": "地中海は、ヨーロッパ、アフリカ、アジアの３大陸にかこまれた海です。\nイタリア半島、ギリシャ半島などの半島や、サルデーニャ島、シチリア島、マルタ島をはじめ、島が多いことで知られます。\n沿岸地域は典型的な地中海性気候で、風景も美しく、多くの古代遺跡が残されており、たくさんの観光客がおとずれます。",
-   "en": ""
+   "en": "The Mediterranean is a sea surrounded by three continents: Europe, Africa, and Asia.\nIt's known for its peninsulas, like Italy and Greece, and its many islands, like Sardinia, Sicily, and Malta.\nThe coasts have a classic Mediterranean climate, beautiful scenery, and many ancient ruins, drawing lots of tourists."
   },
   {
    "id": "qid11969/tex1/0",
    "ja": "地中海は、サルデーニャ島、シチリア島など、島が多いことで知られています。",
-   "en": ""
+   "en": "The Mediterranean is known for many islands, like Sardinia and Sicily."
   },
   {
    "id": "qid11969/tqs1/0",
    "ja": "「地中海」に浮かぶ島はどれ？",
-   "en": ""
+   "en": "Which islands are in the \"Mediterranean\"?"
   },
   {
    "id": "qid11970/data/2",
@@ -488,7 +488,7 @@
   {
    "id": "qid11970/tqst/0",
    "ja": "世界の海の中でも、塩分濃度の高い海として知られる「紅海」はどこにあるか。",
-   "en": ""
+   "en": "Where is the \"Red Sea,\" known as one of the saltiest seas in the world?"
   },
   {
    "id": "qid11970/tans/0",
@@ -498,37 +498,37 @@
   {
    "id": "qid11970/tans/1",
    "ja": "<x>57,2,(北海)",
-   "en": ""
+   "en": "<x>57,2,(North Sea)"
   },
   {
    "id": "qid11970/tans/2",
    "ja": "<x>57,19,(バルト海)",
-   "en": ""
+   "en": "<x>57,19,(Baltic Sea)"
   },
   {
    "id": "qid11970/tans/3",
    "ja": "<x>43,34,(黒海)",
-   "en": ""
+   "en": "<x>43,34,(Black Sea)"
   },
   {
    "id": "qid11970/tans/4",
    "ja": "<o>21,38,(紅海)",
-   "en": ""
+   "en": "<o>21,38,(Red Sea)"
   },
   {
    "id": "qid11970/texp/0",
    "ja": "紅海は、アフリカ大陸とアラビア半島のあいだにある海です。\n長さ約2300km、幅約350kmと北西から南東にわたって細長く、南東はマンダブ海峡をへてインド洋に、北西はスエズ運河をへて地中海へと通じます。\n乾燥地帯にあるため、水分の蒸発が激しく、流れこむ河川もほとんどないので、世界の海の中でも、塩分濃度の高い海として知られています。\n重要な海上交通路で、1869年にスエズ運河が開通したあとは、とくにペルシア湾岸産の石油の輸送路として利用されています。\n海中の藍藻類の影響で、海面がときどき紅色になることから、この名がつきました。",
-   "en": ""
+   "en": "The Red Sea lies between Africa and the Arabian Peninsula.\nAbout 2300km long and 350km wide, it runs long and narrow from northwest to southeast, connecting to the Indian Ocean through the Bab-el-Mandeb Strait in the southeast and to the Mediterranean through the Suez Canal in the northwest.\nIn a dry region, with heavy evaporation and almost no rivers flowing in, it's known as one of the saltiest seas in the world.\nIt's a key sea route, used especially for shipping Persian Gulf oil since the Suez Canal opened in 1869.\nIt got its name because blue-green algae sometimes turn its surface red."
   },
   {
    "id": "qid11970/tex1/0",
    "ja": "紅海は藍藻類の影響で、海面がときどき紅色になることから、この名がつきました。",
-   "en": ""
+   "en": "The Red Sea got its name because algae sometimes turn its surface red."
   },
   {
    "id": "qid11970/tqs1/0",
    "ja": "「紅海」はどこか？",
-   "en": ""
+   "en": "Where is the \"Red Sea\"?"
   },
   {
    "id": "qid11971/data/2",
@@ -538,7 +538,7 @@
   {
    "id": "qid11971/tqst/0",
    "ja": "ノーベル賞全６部門の授与式は、すべてスウェーデンのストックホルムでおこなわれる。",
-   "en": ""
+   "en": "The award ceremonies for all six Nobel Prize categories are held in Stockholm, Sweden."
   },
   {
    "id": "qid11971/tans/0",
@@ -548,17 +548,17 @@
   {
    "id": "qid11971/texp/0",
    "ja": "ノーベル賞は物理学、化学、生理学・医学、文学、平和、経済学の６部門からなります。\nその授与式は、ほかの５部門がすべてスウェーデンのストックホルムでおこなわれるのに対し、ノーベル平和賞だけは、ノルウェーのオスロでおこなわれます。",
-   "en": ""
+   "en": "The Nobel Prize has six categories: physics, chemistry, physiology or medicine, literature, peace, and economics.\nThe other five are all awarded in Stockholm, Sweden, but only the Nobel Peace Prize is awarded in Oslo, Norway."
   },
   {
    "id": "qid11971/tex1/0",
    "ja": "ノーベル平和賞の授与式のみオスロでおこなわれます。",
-   "en": ""
+   "en": "Only the Nobel Peace Prize is awarded in Oslo."
   },
   {
    "id": "qid11971/tqs1/0",
    "ja": "ノーベル賞全６部門の授与式は、すべてスウェーデンのストックホルムでおこなわれる。",
-   "en": ""
+   "en": "All six Nobel Prizes are awarded in Stockholm, Sweden."
   },
   {
    "id": "qid11972/data/2",
@@ -568,42 +568,42 @@
   {
    "id": "qid11972/tqst/0",
    "ja": "ノーベル物理学賞を受賞したキュリー夫妻が発見した元素は、ポロニウムと何か。",
-   "en": ""
+   "en": "The Curies, Nobel physics winners, discovered polonium and what other element?"
   },
   {
    "id": "qid11972/tans/0",
    "ja": "ラジウム",
-   "en": ""
+   "en": "Radium"
   },
   {
    "id": "qid11972/tans/1",
    "ja": "ウラン",
-   "en": ""
+   "en": "Uranium"
   },
   {
    "id": "qid11972/tans/2",
    "ja": "テクネチウム",
-   "en": ""
+   "en": "Technetium"
   },
   {
    "id": "qid11972/tans/3",
    "ja": "プルトニウム",
-   "en": ""
+   "en": "Plutonium"
   },
   {
    "id": "qid11972/texp/0",
    "ja": "共同で放射性元素の研究をつづけていた夫ピエール、妻マリーのキュリー夫妻は、放射性元素であるポロニウムとラジウムを発見した功績により、1903年にノーベル物理学賞を受賞しました。\nその後マリーは、塩化ラジウムから金属ラジウムをとりだし、その性質を研究した功績によって、1911年にノーベル化学賞も受賞しています。",
-   "en": ""
+   "en": "Pierre and Marie Curie, husband and wife, studied radioactive elements together and won the 1903 Nobel Prize in Physics for discovering the radioactive elements polonium and radium.\nMarie later isolated metallic radium from radium chloride and studied its properties, winning the 1911 Nobel Prize in Chemistry too."
   },
   {
    "id": "qid11972/tex1/0",
    "ja": "夫ピエール、妻マリーのキュリー夫妻は、ポロニウムとラジウムを発見しました。",
-   "en": ""
+   "en": "Pierre and Marie Curie discovered polonium and radium."
   },
   {
    "id": "qid11972/tqs1/0",
    "ja": "キュリー夫妻が発見した元素は、ポロニウムと何？",
-   "en": ""
+   "en": "The Curies found polonium and what?"
   },
   {
    "id": "qid11973/data/2",
@@ -613,42 +613,42 @@
   {
    "id": "qid11973/tqst/0",
    "ja": "2004年に、ケニア出身のワンガリ=マータイが受賞したノーベル賞の部門は何か。",
-   "en": ""
+   "en": "In what category did Kenya's Wangari Maathai win a Nobel Prize in 2004?"
   },
   {
    "id": "qid11973/tans/0",
    "ja": "ノーベル平和賞",
-   "en": ""
+   "en": "Peace"
   },
   {
    "id": "qid11973/tans/1",
    "ja": "ノーベル生理学・医学賞",
-   "en": ""
+   "en": "Physiology or Medicine"
   },
   {
    "id": "qid11973/tans/2",
    "ja": "ノーベル経済学賞",
-   "en": ""
+   "en": "Economics"
   },
   {
    "id": "qid11973/tans/3",
    "ja": "ノーベル文学賞",
-   "en": ""
+   "en": "Literature"
   },
   {
    "id": "qid11973/texp/0",
    "ja": "ケニアの環境活動家、ワンガリ=マータイが受賞したのは、ノーベル平和賞です。\nこれは、長年にわたる環境保護と人権問題への取り組みの功績が評価されたもので、平和賞としては初の環境分野での受賞であり、またアフリカ人女性としてはじめてのノーベル賞受賞となりました。\n日本語の「もったいない」を世界に広める活動もしています。",
-   "en": ""
+   "en": "Kenyan environmental activist Wangari Maathai won the Nobel Peace Prize.\nIt honored her many years of work on environmental protection and human rights; it was the first Peace Prize for the environment and the first Nobel Prize for an African woman.\nShe also worked to spread the Japanese word \"mottainai\" (\"what a waste\") around the world."
   },
   {
    "id": "qid11973/tex1/0",
    "ja": "ワンガリ=マータイは、アフリカ人女性初のノーベル賞受賞者でもあります。",
-   "en": ""
+   "en": "Wangari Maathai was also the first African woman to win a Nobel Prize."
   },
   {
    "id": "qid11973/tqs1/0",
    "ja": "ワンガリ=マータイが受賞したのは？",
-   "en": ""
+   "en": "What did Wangari Maathai win?"
   },
   {
    "id": "qid11974/data/2",
@@ -658,7 +658,7 @@
   {
    "id": "qid11974/tqst/0",
    "ja": "日本人として、最初にノーベル賞を受賞した人物はだれか。",
-   "en": ""
+   "en": "Who was the first Japanese person to win a Nobel Prize?"
   },
   {
    "id": "qid11974/tans/0",
@@ -673,17 +673,17 @@
   {
    "id": "qid11974/texp/0",
    "ja": "1949年にノーベル物理学賞を受賞し、日本人として最初のノーベル賞受賞者となったのは、湯川秀樹です。\nこれは、原子核の中における陽子と中性子をむすびつける素粒子「中間子」の存在を予見した功績によるもので、その後、素粒子論という新しい学問が発展しました。\n湯川のノーベル物理学賞受賞は、第２次世界大戦後の打ちひしがれた日本の社会に大きな自信を、そして、その後の科学の発展に大きな影響をあたえました。",
-   "en": ""
+   "en": "The first Japanese Nobel winner was Hideki Yukawa, who won the Nobel Prize in Physics in 1949.\nIt was for predicting the \"meson,\" a particle binding protons and neutrons in the atomic nucleus, which led to the new field of particle theory.\nYukawa's prize gave great confidence to a Japan crushed after World War II, and greatly influenced later science."
   },
   {
    "id": "qid11974/tex1/0",
    "ja": "湯川秀樹は、1949年にノーベル物理学賞を受賞しました。",
-   "en": ""
+   "en": "Hideki Yukawa won the Nobel Prize in Physics in 1949."
   },
   {
    "id": "qid11974/tqs1/0",
    "ja": "日本人初のノーベル賞受賞者は？",
-   "en": ""
+   "en": "Who was Japan's first Nobel winner?"
   },
   {
    "id": "qid11975/data/2",
@@ -693,12 +693,12 @@
   {
    "id": "qid11975/tqst/0",
    "ja": "日本のノーベル賞受賞者の中で、ノーベル化学賞を受賞している人物は誰か。",
-   "en": ""
+   "en": "Among Japan's Nobel winners, who won the Nobel Prize in Chemistry?"
   },
   {
    "id": "qid11975/tans/0",
    "ja": "<o>田中耕一",
-   "en": ""
+   "en": "<o>Koichi Tanaka"
   },
   {
    "id": "qid11975/tans/1",
@@ -708,7 +708,7 @@
   {
    "id": "qid11975/tans/2",
    "ja": "<x>大江健三郎",
-   "en": ""
+   "en": "<x>Kenzaburo Oe"
   },
   {
    "id": "qid11975/tans/3",
@@ -718,17 +718,17 @@
   {
    "id": "qid11975/texp/0",
    "ja": "ノーベル賞を受賞した日本人は12名です。\n化学賞は福井謙一、白川英樹、野依良治、田中耕一の４名。\n物理学賞は湯川秀樹、朝永振一郎、江崎玲於奈、小柴昌俊の４名。\n文学賞は川端康成、大江健三郎の２名。そして生理学・医学賞は利根川進、平和賞は佐藤栄作となっています。",
-   "en": ""
+   "en": "12 Japanese have won Nobel Prizes.\nChemistry: Kenichi Fukui, Hideki Shirakawa, Ryoji Noyori, and Koichi Tanaka.\nPhysics: Hideki Yukawa, Sin-Itiro Tomonaga, Leo Esaki, and Masatoshi Koshiba.\nLiterature: Yasunari Kawabata and Kenzaburo Oe. Physiology or Medicine: Susumu Tonegawa, and Peace: Eisaku Sato."
   },
   {
    "id": "qid11975/tex1/0",
    "ja": "福井謙一、白川英樹、野依良治、田中耕一の４名が化学賞を受賞しています。",
-   "en": ""
+   "en": "Kenichi Fukui, Hideki Shirakawa, Ryoji Noyori, and Koichi Tanaka won in chemistry."
   },
   {
    "id": "qid11975/tqs1/0",
    "ja": "ノーベル化学賞受賞者は？",
-   "en": ""
+   "en": "Who won the Nobel in Chemistry?"
   },
   {
    "id": "qid11976/data/2",
@@ -748,7 +748,7 @@
   {
    "id": "qid11976/tans/1",
    "ja": "<x>39,-9,ポルトガル",
-   "en": ""
+   "en": "<x>39,-9,Portugal"
   },
   {
    "id": "qid11976/tans/2",
@@ -758,12 +758,12 @@
   {
    "id": "qid11976/tans/3",
    "ja": "<x>47,19,ハンガリー",
-   "en": ""
+   "en": "<x>47,19,Hungary"
   },
   {
    "id": "qid11976/tans/4",
    "ja": "<x>47,7,スイス",
-   "en": ""
+   "en": "<x>47,7,Switzerland"
   },
   {
    "id": "qid11976/texp/0",
@@ -1203,7 +1203,7 @@
   {
    "id": "qid11989/tans/1",
    "ja": "<x>47,103,モンゴル",
-   "en": ""
+   "en": "<x>47,103,Mongolia"
   },
   {
    "id": "qid11989/tans/2",
@@ -1593,7 +1593,7 @@
   {
    "id": "qid11999/tans/2",
    "ja": "<x>36,52,イラン",
-   "en": ""
+   "en": "<x>36,52,Iran"
   },
   {
    "id": "qid11999/tans/3",
@@ -1603,7 +1603,7 @@
   {
    "id": "qid11999/tans/4",
    "ja": "<x>17,96,ミャンマー",
-   "en": ""
+   "en": "<x>17,96,Myanmar"
   },
   {
    "id": "qid11999/texp/0",
@@ -1758,12 +1758,12 @@
   {
    "id": "qid12004/tans/1",
    "ja": "<x>39,-9,ポルトガル",
-   "en": ""
+   "en": "<x>39,-9,Portugal"
   },
   {
    "id": "qid12004/tans/2",
    "ja": "<o>49,2,フランス",
-   "en": ""
+   "en": "<o>49,2,France"
   },
   {
    "id": "qid12004/tans/3",
@@ -1773,7 +1773,7 @@
   {
    "id": "qid12004/tans/4",
    "ja": "<x>40,33,トルコ",
-   "en": ""
+   "en": "<x>40,33,Turkey"
   },
   {
    "id": "qid12004/texp/0",
@@ -1858,7 +1858,7 @@
   {
    "id": "qid12006/tans/1",
    "ja": "<x>45.5217,-75.8496,カナダ",
-   "en": ""
+   "en": "<x>45.5217,-75.8496,Canada"
   },
   {
    "id": "qid12006/tans/2",
@@ -1868,7 +1868,7 @@
   {
    "id": "qid12006/tans/3",
    "ja": "<o>21,-100,メキシコ",
-   "en": ""
+   "en": "<o>21,-100,Mexico"
   },
   {
    "id": "qid12006/tans/4",
@@ -1923,7 +1923,7 @@
   {
    "id": "qid12007/tans/4",
    "ja": "<x>47,19,ハンガリー",
-   "en": ""
+   "en": "<x>47,19,Hungary"
   },
   {
    "id": "qid12007/texp/0",
@@ -2513,7 +2513,7 @@
   {
    "id": "qid12023/tans/3",
    "ja": "<o>21,-100,メキシコ",
-   "en": ""
+   "en": "<o>21,-100,Mexico"
   },
   {
    "id": "qid12023/tans/4",
@@ -2743,7 +2743,7 @@
   {
    "id": "qid12030/tans/1",
    "ja": "<x>52,-1,イギリス",
-   "en": ""
+   "en": "<x>52,-1,UK"
   },
   {
    "id": "qid12030/tans/2",
@@ -2798,7 +2798,7 @@
   {
    "id": "qid12031/tans/2",
    "ja": "<x>52,21,ポーランド",
-   "en": ""
+   "en": "<x>52,21,Poland"
   },
   {
    "id": "qid12031/tans/3",
@@ -2808,7 +2808,7 @@
   {
    "id": "qid12031/tans/4",
    "ja": "<x>47,19,ハンガリー",
-   "en": ""
+   "en": "<x>47,19,Hungary"
   },
   {
    "id": "qid12031/texp/0",
@@ -3188,7 +3188,7 @@
   {
    "id": "qid12040/tans/0",
    "ja": "ウグイス",
-   "en": ""
+   "en": "Bush warbler"
   },
   {
    "id": "qid12040/tans/1",
@@ -3313,7 +3313,7 @@
   {
    "id": "qid12043/tans/0",
    "ja": "カワセミ",
-   "en": ""
+   "en": "Kingfisher"
   },
   {
    "id": "qid12043/tans/1",
@@ -4408,7 +4408,7 @@
   {
    "id": "qid12075/tans/2",
    "ja": "<o>49,2,フランス",
-   "en": ""
+   "en": "<o>49,2,France"
   },
   {
    "id": "qid12075/tans/3",
@@ -4418,7 +4418,7 @@
   {
    "id": "qid12075/tans/4",
    "ja": "<x>42,12,イタリア",
-   "en": ""
+   "en": "<x>42,12,Italy"
   },
   {
    "id": "qid12075/texp/0",
