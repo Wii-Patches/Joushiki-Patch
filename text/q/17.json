@@ -38,42 +38,42 @@
   {
    "id": "qid14000/tqst/0",
    "ja": "次にあげる体操競技のうち、男子と女子、共通しておこなわれるものはどれか。",
-   "en": ""
+   "en": "Which of these gymnastics events is held for both men and women?"
   },
   {
    "id": "qid14000/tans/0",
    "ja": "ゆか",
-   "en": ""
+   "en": "Floor"
   },
   {
    "id": "qid14000/tans/1",
    "ja": "段違い平行棒",
-   "en": ""
+   "en": "Uneven bars"
   },
   {
    "id": "qid14000/tans/2",
    "ja": "つり輪",
-   "en": ""
+   "en": "Rings"
   },
   {
    "id": "qid14000/tans/3",
    "ja": "平均台",
-   "en": ""
+   "en": "Balance beam"
   },
   {
    "id": "qid14000/texp/0",
    "ja": "この４競技の中で、男子と女子で共通しておこなわれるのはゆかです。\nゆかは、12ｍ四方のマットをしき、その上で回転、跳躍、宙返り、静止バランスなどの演技をおこないます。\n演技時間は男子が70秒以内、女子が90秒以内で、決められた競技時間より演技が短すぎても長すぎても減点の対象となります。\nまた、女子の演技には伴奏音楽の使用が義務づけられています。",
-   "en": ""
+   "en": "Of these four events, the one held for both men and women is floor.\nOn a 12m-square mat, gymnasts perform tumbling, leaps, flips, and held balances.\nRoutines last up to 70 seconds for men and 90 seconds for women, with deductions for being too short or too long.\nWomen's routines must be performed to music."
   },
   {
    "id": "qid14000/tex1/0",
    "ja": "体操競技のゆかは、12ｍ四方のマット上で跳躍、宙返りなどの演技をおこないます。",
-   "en": ""
+   "en": "In floor exercise, gymnasts perform leaps and flips on a 12m-square mat."
   },
   {
    "id": "qid14000/tqs1/0",
    "ja": "男子と女子で共通しておこなわれる体操競技は？",
-   "en": ""
+   "en": "Which event is held for both men and women?"
   },
   {
    "id": "qid14001/data/2",
@@ -83,27 +83,27 @@
   {
    "id": "qid14001/tqst/0",
    "ja": "いわゆる「手締め」のうち、「一本締め」は、どのような拍子で手をたたくか。\n(ただし、１回だけ手をたたくものをのぞく)",
-   "en": ""
+   "en": "In \"tejime\" ceremonial clapping, what rhythm do you clap for \"ippon-jime\"?\n(Not counting the version with just one clap.)"
   },
   {
    "id": "qid14001/tans/0",
    "ja": "一本締め",
-   "en": ""
+   "en": "Ippon-jime"
   },
   {
    "id": "qid14001/texp/0",
    "ja": "儀式や宴会などの終わりに、関係者がそろって拍子を合わせて手をたたくことを、手締めといいます。\n一本締めとは、かけ声のあと、３・３・３・１のリズムで行う手締めのことです。\nまた、俗なやり方として、かけ声のあとに、１回だけ手をたたく手締めをさす場合もあります。",
-   "en": ""
+   "en": "Tejime is when everyone at the end of a ceremony or party claps together in rhythm.\nIppon-jime is tejime in a 3-3-3-1 rhythm after a call.\nInformally, it can also mean just one clap after the call."
   },
   {
    "id": "qid14001/tex1/0",
    "ja": "一本締めは、儀式や宴会などの終わりに行われる手締めの一つです。",
-   "en": ""
+   "en": "Ippon-jime is one kind of tejime done at the end of ceremonies and parties."
   },
   {
    "id": "qid14001/tqs1/0",
    "ja": "「一本締め」の動作を再現してください。",
-   "en": ""
+   "en": "Act out \"ippon-jime.\""
   },
   {
    "id": "qid14002/data/2",
@@ -113,27 +113,27 @@
   {
    "id": "qid14002/tqst/0",
    "ja": "いわゆる「手締め」のうち、「三本締め」は、どのような拍子で手をたたくか。",
-   "en": ""
+   "en": "In \"tejime\" ceremonial clapping, what rhythm do you clap for \"sanbon-jime\"?"
   },
   {
    "id": "qid14002/tans/0",
    "ja": "三本締め",
-   "en": ""
+   "en": "Sanbon-jime"
   },
   {
    "id": "qid14002/texp/0",
    "ja": "儀式や宴会などの終わりに、関係者がそろって拍子を合わせて手をたたくことを、手締めといいます。\n三本締めとは、かけ声のあと、３・３・３・１のリズムの手締めを３回くり返すことをさします。",
-   "en": ""
+   "en": "Tejime is when everyone at the end of a ceremony or party claps together in rhythm.\nSanbon-jime is the 3-3-3-1 clapping after a call, repeated 3 times."
   },
   {
    "id": "qid14002/tex1/0",
    "ja": "三本締めは、３・３・３・１の拍子で手をたたき、それを３回くり返します。",
-   "en": ""
+   "en": "Sanbon-jime is clapping 3-3-3-1, repeated 3 times."
   },
   {
    "id": "qid14002/tqs1/0",
    "ja": "「三本締め」の動作を再現してください。",
-   "en": ""
+   "en": "Act out \"sanbon-jime.\""
   },
   {
    "id": "qid14005/data/2",
@@ -143,47 +143,47 @@
   {
    "id": "qid14005/tqst/0",
    "ja": "次にあげる食品の、最も適した保存場所はどこか。",
-   "en": ""
+   "en": "Where's the best place to store each of these foods?"
   },
   {
    "id": "qid14005/tans/0",
    "ja": "牛乳,1",
-   "en": ""
+   "en": "Milk,1"
   },
   {
    "id": "qid14005/tans/1",
    "ja": "イチゴ,1",
-   "en": ""
+   "en": "Strawberries,1"
   },
   {
    "id": "qid14005/tans/2",
    "ja": "ホウレンソウ,1",
-   "en": ""
+   "en": "Spinach,1"
   },
   {
    "id": "qid14005/tans/3",
    "ja": "アイスクリーム,2",
-   "en": ""
+   "en": "Ice cream,2"
   },
   {
    "id": "qid14005/tans/4",
    "ja": "バナナ,3",
-   "en": ""
+   "en": "Bananas,3"
   },
   {
    "id": "qid14005/texp/0",
    "ja": "食品にはそれぞれ適した保存場所があります。\n野菜や果物はそのまま冷蔵庫の冷蔵室に入れればいい、と思われがちですが、バナナなどは、冷やしすぎると色が変わったり、味が落ちたりしてしまうので、常温で保存するのが適しています。\n牛乳は冷蔵室が適しています。\nアイスクリームは、もちろん冷凍室が一番適しています。",
-   "en": ""
+   "en": "Each food has a best place to keep it.\nPeople tend to think fruit and vegetables can just go in the fridge, but bananas change color and lose flavor if too cold, so room temperature is best for them.\nMilk is best in the fridge.\nIce cream is of course best in the freezer."
   },
   {
    "id": "qid14005/tex1/0",
    "ja": "牛乳は冷蔵室、バナナは常温の室内など、食品にはそれぞれ適した保存場所があります。",
-   "en": ""
+   "en": "Each food has its best place: milk in the fridge, bananas at room temperature, and so on."
   },
   {
    "id": "qid14005/tqs1/0",
    "ja": "食品を正しい保存場所へ運んでください。",
-   "en": ""
+   "en": "Put each food in the right place."
   },
   {
    "id": "qid14007/data/2",
@@ -193,57 +193,57 @@
   {
    "id": "qid14007/tqst/0",
    "ja": "右の四角の中の部品を<red>３つ</red>使って、左の「祝儀袋」を完成させよ。",
-   "en": ""
+   "en": "Use <red>3</red> parts from the box on the right to complete the \"celebration envelope\" on the left."
   },
   {
    "id": "qid14007/tans/0",
    "ja": "(黒白のあわび結び),x",
-   "en": ""
+   "en": "(Black-white awabi knot),x"
   },
   {
    "id": "qid14007/tans/1",
    "ja": "(紅白の蝶結び),2",
-   "en": ""
+   "en": "(Red-white bow knot),2"
   },
   {
    "id": "qid14007/tans/2",
    "ja": "(黒白の輪結び),x",
-   "en": ""
+   "en": "(Black-white loop knot),x"
   },
   {
    "id": "qid14007/tans/3",
    "ja": "(御祝),1",
-   "en": ""
+   "en": "(Congratulations),1"
   },
   {
    "id": "qid14007/tans/4",
    "ja": "(御霊前),x",
-   "en": ""
+   "en": "(For the departed),x"
   },
   {
    "id": "qid14007/tans/5",
    "ja": "(御香典),x",
-   "en": ""
+   "en": "(Incense money),x"
   },
   {
    "id": "qid14007/tans/6",
    "ja": "(贈り主名),3",
-   "en": ""
+   "en": "(Sender's name),3"
   },
   {
    "id": "qid14007/texp/0",
    "ja": "慶事に際して現金を贈る場合は、祝儀袋を用います。\n<img 1L>祝儀袋にかける水引は、紅白の蝶結びのものが一般的とされています。\n蝶結びはほどけやすいことから、何度もくり返すようにという意味が込められているといわれます。\n<img 1L>ただし、同じ慶事でも結婚祝いの場合は、くり返すことはよくないという考え方から、結び切りの水引を用います。\n表書きは、中央上に贈る趣旨を書き、中央下に贈り主の名前を書きます。\n<img 1L>「御霊前」「御香典」は葬式などの弔事に贈る不祝儀袋に用います。",
-   "en": ""
+   "en": "When giving money for a happy occasion in Japan, you use a celebration envelope (shugi-bukuro).\n<img 1L>Its mizuhiki cord is usually tied in a red-and-white bow knot.\nA bow comes undone easily, so it's said to carry the wish that the happy event happen again and again.\n<img 1L>But for weddings, since repeating isn't welcome, a cord tied in a firm knot is used.\nOn the front, write the purpose at top center and the sender's name at bottom center.\n<img 1L>\"For the departed\" and \"incense money\" are written on envelopes for funerals and other sad occasions."
   },
   {
    "id": "qid14007/tex1/0",
    "ja": "祝儀袋の水引は、紅白の蝶結びが一般的です。",
-   "en": ""
+   "en": "A celebration envelope's cord is usually a red-and-white bow knot."
   },
   {
    "id": "qid14007/tqs1/0",
    "ja": "「祝儀袋」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"celebration envelope.\""
   },
   {
    "id": "qid14008/data/2",
@@ -253,52 +253,52 @@
   {
    "id": "qid14008/tqst/0",
    "ja": "右の四角の中の部品を<red>４つ</red>使って、左の「宛名を書き入れる場合の祝儀袋」を完成させよ。",
-   "en": ""
+   "en": "Use <red>4</red> parts from the box on the right to complete the \"celebration envelope with the recipient's name\" on the left."
   },
   {
    "id": "qid14008/tans/0",
    "ja": "(紅白の蝶結び),3",
-   "en": ""
+   "en": "(Red-white bow knot),3"
   },
   {
    "id": "qid14008/tans/1",
    "ja": "(黒白の輪結び),x",
-   "en": ""
+   "en": "(Black-white loop knot),x"
   },
   {
    "id": "qid14008/tans/2",
    "ja": "(御祝),2",
-   "en": ""
+   "en": "(Congratulations),2"
   },
   {
    "id": "qid14008/tans/3",
    "ja": "(宛名),1",
-   "en": ""
+   "en": "(Recipient),1"
   },
   {
    "id": "qid14008/tans/4",
    "ja": "(宛名),x",
-   "en": ""
+   "en": "(Recipient),x"
   },
   {
    "id": "qid14008/tans/5",
    "ja": "(贈り主名),4",
-   "en": ""
+   "en": "(Sender's name),4"
   },
   {
    "id": "qid14008/texp/0",
    "ja": "祝儀袋に宛名を入れることは、親しい人や子どもなどに対し、親愛の情を表す意味合いを持ちます。\n<img 1L>宛名は上段の左上部へ、小さめに書き入れます。",
-   "en": ""
+   "en": "Writing the recipient's name on a celebration envelope shows affection, for close friends, children, and so on.\n<img 1L>The recipient's name goes small at the upper left."
   },
   {
    "id": "qid14008/tex1/0",
    "ja": "祝儀袋に宛名を書き入れる場合は、左上部へ小さめに書き入れます。",
-   "en": ""
+   "en": "When adding the recipient's name, write it small at the upper left."
   },
   {
    "id": "qid14008/tqs1/0",
    "ja": "「宛名を書き入れる場合の祝儀袋」を、完成させよ。",
-   "en": ""
+   "en": "Complete the \"celebration envelope with the recipient's name.\""
   },
   {
    "id": "qid14009/data/2",
@@ -308,52 +308,52 @@
   {
    "id": "qid14009/tqst/0",
    "ja": "右の四角の中の部品を<red>５つ</red>使って、左の「３人の連名で贈る場合の祝儀袋」を完成させよ。",
-   "en": ""
+   "en": "Use <red>5</red> parts from the box on the right to complete the \"celebration envelope from 3 people\" on the left."
   },
   {
    "id": "qid14009/tans/0",
    "ja": "(紅白の蝶結び),2",
-   "en": ""
+   "en": "(Red-white bow knot),2"
   },
   {
    "id": "qid14009/tans/1",
    "ja": "(黒白のあわび結び),x",
-   "en": ""
+   "en": "(Black-white awabi knot),x"
   },
   {
    "id": "qid14009/tans/2",
    "ja": "(御祝),1",
-   "en": ""
+   "en": "(Congratulations),1"
   },
   {
    "id": "qid14009/tans/3",
    "ja": "贈り主名１…部長,3",
-   "en": ""
+   "en": "Sender 1: Manager,3"
   },
   {
    "id": "qid14009/tans/4",
    "ja": "贈り主名２…課長,4",
-   "en": ""
+   "en": "Sender 2: Section chief,4"
   },
   {
    "id": "qid14009/tans/5",
    "ja": "贈り主名３…一般社員,5",
-   "en": ""
+   "en": "Sender 3: Staff,5"
   },
   {
    "id": "qid14009/texp/0",
    "ja": "祝儀袋を連名で贈る場合は、贈り主の名前を上位者から\n<img 1R>順に、右から左へと書き記します。\n<img 1R>ただし、宛名を入れて連名にする場合は、この順を逆にしなければなりません。\nこれは、宛名の人を尊重し、宛名が書かれる左側を上位とみなす、という意味のあらわれによるものです。\nもし、贈り主の序列がつけにくいのであれば、五十音順などにするのがよいでしょう。",
-   "en": ""
+   "en": "When several people give a celebration envelope together, write their names in order of rank,\n<img 1R>from right to left.\n<img 1R>But if you also write the recipient's name, reverse the order.\nThis shows respect for the recipient, treating the left side, where their name goes, as the higher side.\nIf the senders are hard to rank, order them by the Japanese syllabary or the like."
   },
   {
    "id": "qid14009/tex1/0",
    "ja": "祝儀袋を連名で贈る場合は、贈り主の名前を上位者から順に右から左へ書きます。",
-   "en": ""
+   "en": "For joint gifts, write names from highest rank, right to left."
   },
   {
    "id": "qid14009/tqs1/0",
    "ja": "「３人の連名で贈る場合の祝儀袋」を、完成させよ。",
-   "en": ""
+   "en": "Complete the \"celebration envelope from 3 people.\""
   },
   {
    "id": "qid14010/data/2",
@@ -363,52 +363,52 @@
   {
    "id": "qid14010/tqst/0",
    "ja": "右の四角の中の部品を<red>３つ</red>使って、左の「神式の葬儀に香典を持参する場合の不祝儀袋」を完成させよ。",
-   "en": ""
+   "en": "Use <red>3</red> parts from the box on the right to complete the \"condolence envelope for a Shinto funeral\" on the left."
   },
   {
    "id": "qid14010/tans/0",
    "ja": "(黒白のあわび結び),2",
-   "en": ""
+   "en": "(Black-white awabi knot),2"
   },
   {
    "id": "qid14010/tans/1",
    "ja": "(紅白のあわび結び),x",
-   "en": ""
+   "en": "(Red-white awabi knot),x"
   },
   {
    "id": "qid14010/tans/2",
    "ja": "(御霊前),1",
-   "en": ""
+   "en": "(For the departed),1"
   },
   {
    "id": "qid14010/tans/3",
    "ja": "(御花料),x",
-   "en": ""
+   "en": "(Flower money),x"
   },
   {
    "id": "qid14010/tans/4",
    "ja": "(贈り主名…○田○夫),3",
-   "en": ""
+   "en": "(Sender: Taro Yamada),3"
   },
   {
    "id": "qid14010/tans/5",
    "ja": "(のし),x",
-   "en": ""
+   "en": "(Noshi),x"
   },
   {
    "id": "qid14010/texp/0",
    "ja": "香典を入れる不祝儀袋は、金額に見合うもの、喪家の宗教にそったものを選びます。\n表書きの一つ「御霊前」はどの宗教に用いてもかまわないとされていますが、仏式の浄土真宗、キリスト教式のプロテスタントでは、「霊」の解釈に相違があるので、避けておくほうが無難です。\n浄土真宗では「御仏前」を用い、プロテスタントでは「御花料」などを用います。\n<img 1L>水引は、双銀や黒白などを用い、「再び繰り返すことを嫌う」という意味で一度結んだら解けない結び切りにします。\nなお、のしは祝儀の贈り物につけるものなので、不祝儀袋にはつけません。",
-   "en": ""
+   "en": "Choose a condolence envelope suited to the amount and the family's religion.\n\"For the departed\" (goreizen) is said to be fine for any religion, but Jodo Shinshu Buddhists and Protestants interpret \"spirit\" differently, so it's safer to avoid it for them.\nJodo Shinshu uses \"Gobutsuzen,\" and Protestants use \"flower money\" (ohanaryo) and the like.\n<img 1L>The cord is silver or black-and-white, tied in a knot that can't be undone, meaning \"may this never happen again.\"\nThe noshi is only for gifts on happy occasions, so it's not put on condolence envelopes."
   },
   {
    "id": "qid14010/tex1/0",
    "ja": "神式の不祝儀袋の表書きとしては、「御霊前」などが一般的に用いられます。",
-   "en": ""
+   "en": "\"For the departed\" is commonly written on Shinto condolence envelopes."
   },
   {
    "id": "qid14010/tqs1/0",
    "ja": "「神式の葬儀に香典を持参する場合の不祝儀袋」を、完成させよ。",
-   "en": ""
+   "en": "Complete the \"condolence envelope for a Shinto funeral.\""
   },
   {
    "id": "qid14011/data/2",
@@ -418,47 +418,47 @@
   {
    "id": "qid14011/tqst/0",
    "ja": "右の四角の中の部品を<red>２つ</red>使って、左の「キリスト教式の葬儀に香典を持参する場合の不祝儀袋」を完成させよ。",
-   "en": ""
+   "en": "Use <red>2</red> parts from the box on the right to complete the \"condolence envelope for a Christian funeral\" on the left."
   },
   {
    "id": "qid14011/tans/0",
    "ja": "(紅白の蝶結び),x",
-   "en": ""
+   "en": "(Red-white bow knot),x"
   },
   {
    "id": "qid14011/tans/1",
    "ja": "(御花料),1",
-   "en": ""
+   "en": "(Flower money),1"
   },
   {
    "id": "qid14011/tans/2",
    "ja": "(玉串料),x",
-   "en": ""
+   "en": "(Tamagushi money),x"
   },
   {
    "id": "qid14011/tans/3",
    "ja": "(贈り主名…○田○夫),2",
-   "en": ""
+   "en": "(Sender: Taro Yamada),2"
   },
   {
    "id": "qid14011/tans/4",
    "ja": "(のし),x",
-   "en": ""
+   "en": "(Noshi),x"
   },
   {
    "id": "qid14011/texp/0",
    "ja": "キリスト教式の不祝儀の表書きとして、最も一般的なの\n<img 1R>が「御花料」です。\n「お花料」「御白花料」と書かれる場合もあります。\nなお、キリスト教の場合、祭壇には生花だけを供えます。仏式や神式のような供え物はしません。",
-   "en": ""
+   "en": "The most common inscription on condolence envelopes for Christian funerals\n<img 1R>is \"flower money\" (ohanaryo).\nIt may also be written \"ohanaryo\" or \"ohakukaryo.\"\nIn Christian funerals, only fresh flowers are placed on the altar; no offerings are made as in Buddhist or Shinto funerals."
   },
   {
    "id": "qid14011/tex1/0",
    "ja": "「御花料」は、キリスト教式の不祝儀の表書きとして、最も一般的とされます。",
-   "en": ""
+   "en": "\"Flower money\" is the most common inscription for Christian condolence envelopes."
   },
   {
    "id": "qid14011/tqs1/0",
    "ja": "「キリスト教式の葬儀に香典を持参する場合の不祝儀袋」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"condolence envelope for a Christian funeral.\""
   },
   {
    "id": "qid14012/data/2",
@@ -468,52 +468,52 @@
   {
    "id": "qid14012/tqst/0",
    "ja": "下の四角の中の部品を<red>３つ</red>使って、トランプのゲーム「ポーカー」における「スリーカードより強く、フラッシュより弱い役」を上に完成させよ。",
-   "en": ""
+   "en": "Use <red>3</red> cards from the box below to make the poker hand that's \"stronger than three of a kind, weaker than a flush\" above."
   },
   {
    "id": "qid14012/tans/0",
    "ja": "(ハートの２),1,2,3",
-   "en": ""
+   "en": "(2 of hearts),1,2,3"
   },
   {
    "id": "qid14012/tans/1",
    "ja": "(ダイヤの３),2,3,1",
-   "en": ""
+   "en": "(3 of diamonds),2,3,1"
   },
   {
    "id": "qid14012/tans/2",
    "ja": "(スペードの５),3,1,2",
-   "en": ""
+   "en": "(5 of spades),3,1,2"
   },
   {
    "id": "qid14012/tans/3",
    "ja": "(ハートのＡ),x",
-   "en": ""
+   "en": "(Ace of hearts),x"
   },
   {
    "id": "qid14012/tans/4",
    "ja": "(ダイヤの４),x",
-   "en": ""
+   "en": "(4 of diamonds),x"
   },
   {
    "id": "qid14012/tans/5",
    "ja": "(クラブのＫ),x",
-   "en": ""
+   "en": "(King of clubs),x"
   },
   {
    "id": "qid14012/texp/0",
    "ja": "ポーカーとは、カード５枚の中で役をつくり、その強弱で勝負が決まる、トランプを使ったゲームの一つです。\n問題文にあるスリーカードとは、５枚の中に同じ数字のカードが３枚ある役をさします。\nフラッシュは５枚すべてを同じスート(スペード、ハートなどのマーク)でそろえる役のことをいいます。\nそして、スリーカードより強く、フラッシュより弱い役をストレートといいます。\nストレートは、２・３・４・５・６のように、５枚すべてが連続した数字の役のことをさします。\nちなみに、同じ数字のカードが２枚あればワンペア、ワンペアが二組あればツーペアとなります。",
-   "en": ""
+   "en": "Poker is a card game where you make a hand from 5 cards, and the hand's strength decides the winner.\nThree of a kind is a hand with 3 cards of the same number among the 5.\nA flush is all 5 cards of the same suit (spades, hearts, and so on).\nThe hand stronger than three of a kind and weaker than a flush is a straight.\nA straight is 5 cards in a row, like 2-3-4-5-6.\nBy the way, 2 cards of the same number is one pair, and two of those is two pair."
   },
   {
    "id": "qid14012/tex1/0",
    "ja": "スリーカードより強く、フラッシュより弱い役は、ストレートです。",
-   "en": ""
+   "en": "The hand stronger than three of a kind and weaker than a flush is a straight."
   },
   {
    "id": "qid14012/tqs1/0",
    "ja": "「ポーカー」で、「スリーカードより強く、フラッシュより弱い役」を作れ。",
-   "en": ""
+   "en": "In poker, make the hand \"stronger than three of a kind, weaker than a flush.\""
   },
   {
    "id": "qid14013/data/2",
@@ -523,52 +523,52 @@
   {
    "id": "qid14013/tqst/0",
    "ja": "下の四角の中にある太陽系の惑星を、太陽に近い順に上に<red>６つ</red>すべて並べよ。",
-   "en": ""
+   "en": "Arrange all <red>6</red> planets in the box below above, in order from closest to the sun."
   },
   {
    "id": "qid14013/tans/0",
    "ja": "水星,1",
-   "en": ""
+   "en": "Mercury,1"
   },
   {
    "id": "qid14013/tans/1",
    "ja": "金星,2",
-   "en": ""
+   "en": "Venus,2"
   },
   {
    "id": "qid14013/tans/2",
    "ja": "火星,3",
-   "en": ""
+   "en": "Mars,3"
   },
   {
    "id": "qid14013/tans/3",
    "ja": "木星,4",
-   "en": ""
+   "en": "Jupiter,4"
   },
   {
    "id": "qid14013/tans/4",
    "ja": "天王星,5",
-   "en": ""
+   "en": "Uranus,5"
   },
   {
    "id": "qid14013/tans/5",
    "ja": "海王星,6",
-   "en": ""
+   "en": "Neptune,6"
   },
   {
    "id": "qid14013/texp/0",
    "ja": "太陽系には、八つの惑星が存在しています。\n<img 1L>その八つとは、太陽に近い順に、水星、金星、地球、火星、木星、土星、天王星、海王星です。\nこのうち、水星、金星、地球、火星を地球型惑星、木星、土星、天王星、海王星を木星型惑星と呼びます。\n直径が最も小さいのは水星で約4900km、最も大きいのは木星で約14万kmで、地球の約11倍にもなります。\nかつては、海王星の外側にある冥王星も、惑星として認められていたのですが、2006年８月に行われた国際天文学連合の総会において、冥王星は惑星でない星(dwarf planets)に位置づけられることになりました。",
-   "en": ""
+   "en": "The solar system has eight planets.\n<img 1L>From closest to the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.\nMercury, Venus, Earth, and Mars are called terrestrial planets, and Jupiter, Saturn, Uranus, and Neptune Jovian planets.\nThe smallest is Mercury, about 4900km across; the largest is Jupiter, about 140,000km, about 11 times Earth.\nPluto, beyond Neptune, was once counted as a planet, but at the International Astronomical Union's assembly in August 2006 it was classed as a dwarf planet instead."
   },
   {
    "id": "qid14013/tex1/0",
    "ja": "太陽系の惑星は、水星、金星、地球、火星、木星、土星、天王星、海王星の順に並んでいます。",
-   "en": ""
+   "en": "The planets go Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
   },
   {
    "id": "qid14013/tqs1/0",
    "ja": "太陽系の惑星を、太陽に近い順に上に並べよ。",
-   "en": ""
+   "en": "Arrange the planets from closest to the sun."
   },
   {
    "id": "qid14014/data/2",
@@ -578,12 +578,12 @@
   {
    "id": "qid14014/tqst/0",
    "ja": "右の四角の中の部品を<red>１つ</red>使って、左の道路標識を「駐車禁止」にせよ。",
-   "en": ""
+   "en": "Use <red>1</red> part from the box on the right to make the road sign on the left \"No Parking.\""
   },
   {
    "id": "qid14014/tans/0",
    "ja": "(＼),1",
-   "en": ""
+   "en": "(＼),1"
   },
   {
    "id": "qid14014/tans/1",
@@ -593,12 +593,12 @@
   {
    "id": "qid14014/tans/2",
    "ja": "(注射器),x",
-   "en": ""
+   "en": "(Syringe),x"
   },
   {
    "id": "qid14014/tans/3",
    "ja": "(車),x",
-   "en": ""
+   "en": "(Car),x"
   },
   {
    "id": "qid14014/tans/4",
@@ -608,17 +608,17 @@
   {
    "id": "qid14014/texp/0",
    "ja": "道路標識には、本標識である案内標識・警戒標識・規制標識・指示標識と、補助標識があります。\n<img 1L>このうち、「駐車禁止」は規制標識にあたります。\n車両の駐車を禁止する区域または道路の区間に設置されます。",
-   "en": ""
+   "en": "Japanese road signs are main signs (guide, warning, regulatory, and instruction signs) plus supplementary signs.\n<img 1L>\"No Parking\" is a regulatory sign.\nIt's set up in areas or stretches of road where parking is banned."
   },
   {
    "id": "qid14014/tex1/0",
    "ja": "「駐車禁止」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"No Parking\" road sign looks like this."
   },
   {
    "id": "qid14014/tqs1/0",
    "ja": "道路標識の「駐車禁止」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"No Parking\" road sign."
   },
   {
    "id": "qid14015/data/2",
@@ -628,47 +628,47 @@
   {
    "id": "qid14015/tqst/0",
    "ja": "右の四角の中の部品を<red>２つ</red>使って、左の道路標識を「追い越しのための右側部分はみ出し通行禁止」にせよ。",
-   "en": ""
+   "en": "Use <red>2</red> parts from the box on the right to make the road sign on the left \"No crossing to the right side to pass.\""
   },
   {
    "id": "qid14015/tans/0",
    "ja": "(追い抜き矢印小),1",
-   "en": ""
+   "en": "(Small passing arrow),1"
   },
   {
    "id": "qid14015/tans/1",
    "ja": "(追い抜き矢印大),2",
-   "en": ""
+   "en": "(Large passing arrow),2"
   },
   {
    "id": "qid14015/tans/2",
    "ja": "(縦長矢印),x",
-   "en": ""
+   "en": "(Long arrow),x"
   },
   {
    "id": "qid14015/tans/3",
    "ja": "(非常口の人),x",
-   "en": ""
+   "en": "(Exit sign man),x"
   },
   {
    "id": "qid14015/tans/4",
    "ja": "(車真上から),x",
-   "en": ""
+   "en": "(Car from above),x"
   },
   {
    "id": "qid14015/texp/0",
    "ja": "道路標識には、案内標識・警戒標識・規制標識・指示標識の４種類があります。\n<img 1L>このうち、「追い越しのための右側部分はみ出し通行禁止」は規制標識にあたります。\n追い越しするために、右側部分にはみ出して通行することを禁止する道路区間に設置されます。",
-   "en": ""
+   "en": "There are four kinds of road signs: guide, warning, regulatory, and instruction.\n<img 1L>\"No crossing to the right side to pass\" is a regulatory sign.\nIt's set up on stretches of road where crossing onto the right side to pass is banned."
   },
   {
    "id": "qid14015/tex1/0",
    "ja": "「追い越しのための右側部分はみ出し通行禁止」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"No crossing to the right side to pass\" sign looks like this."
   },
   {
    "id": "qid14015/tqs1/0",
    "ja": "道路標識の「追い越しのための右側部分はみ出し通行禁止」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"No crossing to the right side to pass\" sign."
   },
   {
    "id": "qid14016/data/2",
@@ -678,47 +678,47 @@
   {
    "id": "qid14016/tqst/0",
    "ja": "右の四角の中の部品を<red>２つ</red>使って、左の道路標識を「すべりやすい」にせよ。",
-   "en": ""
+   "en": "Use <red>2</red> parts from the box on the right to make the road sign on the left \"Slippery Road.\""
   },
   {
    "id": "qid14016/tans/0",
    "ja": "(車),1",
-   "en": ""
+   "en": "(Car),1"
   },
   {
    "id": "qid14016/tans/1",
    "ja": "(わだち),2",
-   "en": ""
+   "en": "(Skid marks),2"
   },
   {
    "id": "qid14016/tans/2",
    "ja": "(スノボ),x",
-   "en": ""
+   "en": "(Snowboard),x"
   },
   {
    "id": "qid14016/tans/3",
    "ja": "(くねくね矢印),x",
-   "en": ""
+   "en": "(Wavy arrow),x"
   },
   {
    "id": "qid14016/tans/4",
    "ja": "(車反転),x",
-   "en": ""
+   "en": "(Flipped car),x"
   },
   {
    "id": "qid14016/texp/0",
    "ja": "道路標識には、案内標識・警戒標識・規制標識・指示標識の４種類があります。\n<img 1L>このうち、「すべりやすい」は警戒標識にあたります。\n路面がすべりやすく、車の運転に注意が必要と認められる場所に設置されます。",
-   "en": ""
+   "en": "There are four kinds of road signs: guide, warning, regulatory, and instruction.\n<img 1L>\"Slippery Road\" is a warning sign.\nIt's set up where the road surface is slippery and drivers need to take care."
   },
   {
    "id": "qid14016/tex1/0",
    "ja": "「すべりやすい」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"Slippery Road\" sign looks like this."
   },
   {
    "id": "qid14016/tqs1/0",
    "ja": "道路標識の「すべりやすい」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"Slippery Road\" sign."
   },
   {
    "id": "qid14017/data/2",
@@ -728,47 +728,47 @@
   {
    "id": "qid14017/tqst/0",
    "ja": "右の四角の中の部品を<red>２つ</red>使って、左の道路標識を「学校、幼稚園、保育所等あり」にせよ。",
-   "en": ""
+   "en": "Use <red>2</red> parts from the box on the right to make the road sign on the left \"School, kindergarten, or nursery ahead.\""
   },
   {
    "id": "qid14017/tans/0",
    "ja": "(兄),1",
-   "en": ""
+   "en": "(Big brother),1"
   },
   {
    "id": "qid14017/tans/1",
    "ja": "(妹),2",
-   "en": ""
+   "en": "(Little sister),2"
   },
   {
    "id": "qid14017/tans/2",
    "ja": "(宇宙人),x",
-   "en": ""
+   "en": "(Alien),x"
   },
   {
    "id": "qid14017/tans/3",
    "ja": "(鉛筆),x",
-   "en": ""
+   "en": "(Pencil),x"
   },
   {
    "id": "qid14017/tans/4",
    "ja": "(その他危険),x",
-   "en": ""
+   "en": "(Other danger),x"
   },
   {
    "id": "qid14017/texp/0",
    "ja": "道路標識には、案内標識・警戒標識・規制標識・指示標識の４種類があります。\n<img 1L>このうち、「学校、幼稚園、保育所等あり」は警戒標識にあたります。\n学校や幼稚園、保育所などがあるため、交通するにあたって注意が必要と認められる場所に設置されます。",
-   "en": ""
+   "en": "There are four kinds of road signs: guide, warning, regulatory, and instruction.\n<img 1L>\"School, kindergarten, or nursery ahead\" is a warning sign.\nIt's set up where there's a school, kindergarten, nursery, or the like and drivers need to take care."
   },
   {
    "id": "qid14017/tex1/0",
    "ja": "「学校、幼稚園、保育所等あり」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"School, kindergarten, or nursery ahead\" sign looks like this."
   },
   {
    "id": "qid14017/tqs1/0",
    "ja": "道路標識の「学校、幼稚園、保育所等あり」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"School ahead\" sign."
   },
   {
    "id": "qid14018/data/2",
@@ -778,17 +778,17 @@
   {
    "id": "qid14018/tqst/0",
    "ja": "右の四角の中の部品を<red>２つ</red>使って、左の道路標識を「落石のおそれあり」にせよ。",
-   "en": ""
+   "en": "Use <red>2</red> parts from the box on the right to make the road sign on the left \"Falling Rocks.\""
   },
   {
    "id": "qid14018/tans/0",
    "ja": "(崖三角),1",
-   "en": ""
+   "en": "(Cliff triangle),1"
   },
   {
    "id": "qid14018/tans/1",
    "ja": "(落石),2",
-   "en": ""
+   "en": "(Falling rocks),2"
   },
   {
    "id": "qid14018/tans/2",
@@ -798,27 +798,27 @@
   {
    "id": "qid14018/tans/3",
    "ja": "(工事),x",
-   "en": ""
+   "en": "(Roadwork),x"
   },
   {
    "id": "qid14018/tans/4",
    "ja": "(鹿),x",
-   "en": ""
+   "en": "(Deer),x"
   },
   {
    "id": "qid14018/texp/0",
    "ja": "道路標識には、本標識である案内標識・警戒標識・規制標識・指示標識と、補助標識があります。\n<img 1L>このうち、「落石のおそれあり」は警戒標識にあたります。\n落石のおそれがあるため、道路を通行する際に注意が必要と認められる場所に設置されます。",
-   "en": ""
+   "en": "Japanese road signs are main signs (guide, warning, regulatory, and instruction signs) plus supplementary signs.\n<img 1L>\"Falling Rocks\" is a warning sign.\nIt's set up where rocks may fall and drivers need to take care."
   },
   {
    "id": "qid14018/tex1/0",
    "ja": "「落石のおそれあり」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"Falling Rocks\" sign looks like this."
   },
   {
    "id": "qid14018/tqs1/0",
    "ja": "道路標識の「落石のおそれあり」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"Falling Rocks\" sign."
   },
   {
    "id": "qid14020/data/2",
@@ -828,7 +828,7 @@
   {
    "id": "qid14020/tqst/0",
    "ja": "右の四角の中の部品を<red>１つ</red>使って、左の道路標識を「最高速度」にせよ。",
-   "en": ""
+   "en": "Use <red>1</red> part from the box on the right to make the road sign on the left \"Maximum Speed.\""
   },
   {
    "id": "qid14020/tans/0",
@@ -843,32 +843,32 @@
   {
    "id": "qid14020/tans/2",
    "ja": "(最高),x",
-   "en": ""
+   "en": "(Maximum),x"
   },
   {
    "id": "qid14020/tans/3",
    "ja": "(バイク),x",
-   "en": ""
+   "en": "(Motorcycle),x"
   },
   {
    "id": "qid14020/tans/4",
    "ja": "(サムアップ),x",
-   "en": ""
+   "en": "(Thumbs up),x"
   },
   {
    "id": "qid14020/texp/0",
    "ja": "道路標識には、本標識である案内標識・警戒標識・規制標識・指示標識と、補助標識があります。\n<img 1L>このうち、「最高速度」は規制標識にあたります。\n車両および路面電車の最高速度が、制限されるべきと認められる場所に設置されます。",
-   "en": ""
+   "en": "Japanese road signs are main signs (guide, warning, regulatory, and instruction signs) plus supplementary signs.\n<img 1L>\"Maximum Speed\" is a regulatory sign.\nIt's set up where the top speed of vehicles and streetcars needs to be limited."
   },
   {
    "id": "qid14020/tex1/0",
    "ja": "「最高速度」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"Maximum Speed\" sign looks like this."
   },
   {
    "id": "qid14020/tqs1/0",
    "ja": "道路標識の「最高速度」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"Maximum Speed\" sign."
   },
   {
    "id": "qid14021/data/2",
@@ -878,7 +878,7 @@
   {
    "id": "qid14021/tqst/0",
    "ja": "右の四角の中の部品を<red>２つ</red>使って、左の道路標識を「最低速度」にせよ。",
-   "en": ""
+   "en": "Use <red>2</red> parts from the box on the right to make the road sign on the left \"Minimum Speed.\""
   },
   {
    "id": "qid14021/tans/0",
@@ -888,37 +888,37 @@
   {
    "id": "qid14021/tans/1",
    "ja": "(アンダーライン),2",
-   "en": ""
+   "en": "(Underline),2"
   },
   {
    "id": "qid14021/tans/2",
    "ja": "(以下),x",
-   "en": ""
+   "en": "(Or less),x"
   },
   {
    "id": "qid14021/tans/3",
    "ja": "(下向き矢印小),x",
-   "en": ""
+   "en": "(Small down arrow),x"
   },
   {
    "id": "qid14021/tans/4",
    "ja": "(かめ),x",
-   "en": ""
+   "en": "(Turtle),x"
   },
   {
    "id": "qid14021/texp/0",
    "ja": "道路標識には、本標識である案内標識・警戒標識・規制標識・指示標識と、補助標識があります。\n<img 1L>このうち、「最低速度」は規制標識にあたります。\n自動車の最低速度が、指定されるべきと認められた場所に設置されます。",
-   "en": ""
+   "en": "Japanese road signs are main signs (guide, warning, regulatory, and instruction signs) plus supplementary signs.\n<img 1L>\"Minimum Speed\" is a regulatory sign.\nIt's set up where a minimum speed for cars needs to be set."
   },
   {
    "id": "qid14021/tex1/0",
    "ja": "「最低速度」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"Minimum Speed\" sign looks like this."
   },
   {
    "id": "qid14021/tqs1/0",
    "ja": "道路標識の「最低速度」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"Minimum Speed\" sign."
   },
   {
    "id": "qid14022/data/2",
@@ -928,47 +928,47 @@
   {
    "id": "qid14022/tqst/0",
    "ja": "右の四角の中の部品を<red>２つ</red>使って、左の道路標識を「通行止め」にせよ。",
-   "en": ""
+   "en": "Use <red>2</red> parts from the box on the right to make the road sign on the left \"Road Closed.\""
   },
   {
    "id": "qid14022/tans/0",
    "ja": "(ななめ線),1",
-   "en": ""
+   "en": "(Diagonal line),1"
   },
   {
    "id": "qid14022/tans/1",
    "ja": "(通行止),2",
-   "en": ""
+   "en": "(Closed),2"
   },
   {
    "id": "qid14022/tans/2",
    "ja": "(その他危険青色),x",
-   "en": ""
+   "en": "(Blue other danger),x"
   },
   {
    "id": "qid14022/tans/3",
    "ja": "(手のひら),x",
-   "en": ""
+   "en": "(Palm),x"
   },
   {
    "id": "qid14022/tans/4",
    "ja": "(どくろ),x",
-   "en": ""
+   "en": "(Skull),x"
   },
   {
    "id": "qid14022/texp/0",
    "ja": "道路標識には、本標識である案内標識・警戒標識・規制標識・指示標識と、補助標識があります。\n<img 1L>このうち、「通行止め」は規制標識にあたります。\n歩行者や車両、路面電車の通行を禁止する区域に設置されます。",
-   "en": ""
+   "en": "Japanese road signs are main signs (guide, warning, regulatory, and instruction signs) plus supplementary signs.\n<img 1L>\"Road Closed\" is a regulatory sign.\nIt's set up in areas closed to pedestrians, vehicles, and streetcars."
   },
   {
    "id": "qid14022/tex1/0",
    "ja": "「通行止め」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"Road Closed\" sign looks like this."
   },
   {
    "id": "qid14022/tqs1/0",
    "ja": "道路標識の「通行止め」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"Road Closed\" sign."
   },
   {
    "id": "qid14023/data/2",
@@ -978,47 +978,47 @@
   {
    "id": "qid14023/tqst/0",
    "ja": "右の四角の中の部品を<red>３つ</red>使って、左の道路標識を「原動機付自転車の右折方法(小回り)」にせよ。",
-   "en": ""
+   "en": "Use <red>3</red> parts from the box on the right to make the road sign on the left \"Right turn method for mopeds (direct).\""
   },
   {
    "id": "qid14023/tans/0",
    "ja": "(原付矢印縦),1",
-   "en": ""
+   "en": "(Moped arrow up),1"
   },
   {
    "id": "qid14023/tans/1",
    "ja": "(原付矢印横),2",
-   "en": ""
+   "en": "(Moped arrow across),2"
   },
   {
    "id": "qid14023/tans/2",
    "ja": "(原付),3",
-   "en": ""
+   "en": "(Moped),3"
   },
   {
    "id": "qid14023/tans/3",
    "ja": "(スクーター),x",
-   "en": ""
+   "en": "(Scooter),x"
   },
   {
    "id": "qid14023/tans/4",
    "ja": "(軽車両),x",
-   "en": ""
+   "en": "(Light vehicle),x"
   },
   {
    "id": "qid14023/texp/0",
    "ja": "道路標識には、本標識である案内標識・警戒標識・規制標識・指示標識と、補助標識があります。\n<img 1L>このうち、「原動機付自転車の右折方法(小回り)」は規制標識にあたります。\n通常、原付、つまり原動機付自転車は、交差点を右折する場合、いったん直進して交差点の向こう側で止まって、交差側の信号が青になってから進行する「二段階右折」を行うことが義務づけられています。\nしかし、この「原動機付自転車の右折方法(小回り)」の標識がある交差点では、二段階右折ではなく、ほかの車両と同様に、道路の中央、または右側の端に寄って右折するように規制されます。",
-   "en": ""
+   "en": "Japanese road signs are main signs (guide, warning, regulatory, and instruction signs) plus supplementary signs.\n<img 1L>\"Right turn method for mopeds (direct)\" is a regulatory sign.\nNormally in Japan, mopeds turning right at an intersection must make a \"two-step right turn\": go straight across, stop on the far side, and go once the cross signal turns green.\nBut at intersections with this sign, mopeds must instead turn right like other vehicles, moving to the center or right edge of the road."
   },
   {
    "id": "qid14023/tex1/0",
    "ja": "「原動機付自転車の右折方法(小回り)」を示す道路標識は、このようになります。",
-   "en": ""
+   "en": "The \"Right turn method for mopeds (direct)\" sign looks like this."
   },
   {
    "id": "qid14023/tqs1/0",
    "ja": "道路標識の「原動機付自転車の右折方法(小回り)」を完成させよ。",
-   "en": ""
+   "en": "Complete the \"Right turn for mopeds (direct)\" sign."
   },
   {
    "id": "qid15000/data/2",
