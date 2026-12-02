@@ -83,7 +83,7 @@
   {
    "id": "11",
    "ja": "\\z{afe,64e333633}表示された漢字の読みを入力\\nして、決定を押すことで答えて\\nいきます。",
-   "en": "\\z{afe,64e333633}Enter the reading of the kanji shown, then press Confirm to answer."
+   "en": "\\z{afe,64e333633}Enter the reading of the kanji shown, then press OK to answer."
   },
   {
    "id": "12",
@@ -98,7 +98,7 @@
   {
    "id": "14",
    "ja": "\\z{afe,64e333537}表示された漢字の読みを入力し、決定を押すことで答えて\\nいきます。",
-   "en": "\\z{afe,64e333537}Enter the reading of the kanji shown, then press Confirm to answer."
+   "en": "\\z{afe,64e333537}Enter the reading of the kanji shown, then press OK to answer."
   },
   {
    "id": "15",

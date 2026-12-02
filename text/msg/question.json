@@ -33,7 +33,7 @@
   {
    "id": "b",
    "ja": "\\z{bff,20182b782d700}全てを、正しいと思う位置に配置したら決定を押してください。",
-   "en": "When everything is where you think it belongs, press Confirm."
+   "en": "When everything is where you think it belongs, press OK."
   },
   {
    "id": "c",
@@ -53,7 +53,7 @@
   {
    "id": "f",
    "ja": "答えの数ぶん選択すると「決定」ボタンが\\n登場します。良いと思ったら決定します。",
-   "en": "When you've chosen as many as there are answers,\\nthe Confirm button appears. Press it when you're sure."
+   "en": "When you've chosen as many as there are answers,\\nthe OK button appears. Press it when you're sure."
   },
   {
    "id": "10",
@@ -78,7 +78,7 @@
   {
    "id": "14",
    "ja": "\\z{bff,20282e082b600}文字を\\z{bff,20182b782d700}全て\\z{13ff,20282c982e382,a482e882e582ad00}入力し\\z{9ff,20182a800}終わったら「\\z{fff,20282,af82c182c482a200}決定」ボタンを\\z{9ff,20182a800}押してください。",
-   "en": "When you've entered all the letters, press \"Confirm.\""
+   "en": "When you've entered all the letters, press \"OK.\""
   },
   {
    "id": "15",
@@ -108,7 +108,7 @@
   {
    "id": "1a",
    "ja": "文字を全て入力し終わったら決定を押してください。",
-   "en": "When you've entered all the letters, press Confirm."
+   "en": "When you've entered all the letters, press OK."
   },
   {
    "id": "1b",
@@ -128,7 +128,7 @@
   {
    "id": "1e",
    "ja": "全員の席を選択すると「決定」ボタンが\\z{11ff,20282c682,a482b682e582a400}登場します。これで\\z{9ff,20182e600}良いと\\z{bff,20182a882e000}思ったら\\z{fff,20282,af82c182c482a200}決定します。",
-   "en": "When everyone has a seat, the Confirm button appears. Press it when you're sure."
+   "en": "When everyone has a seat, the OK button appears. Press it when you're sure."
   },
   {
    "id": "1f",
@@ -148,7 +148,7 @@
   {
    "id": "22",
    "ja": "答えの数ぶん選択すると「決定」ボタンが\\n登場します。良いと思ったら決定します。",
-   "en": "When you've chosen as many as there are answers,\\nthe Confirm button appears. Press it when you're sure."
+   "en": "When you've chosen as many as there are answers,\\nthe OK button appears. Press it when you're sure."
   },
   {
    "id": "23",
@@ -173,7 +173,7 @@
   {
    "id": "27",
    "ja": "答えの数ぶん選択すると「決定」ボタンが\\n登場します。良いと思ったら決定します。",
-   "en": "When you've chosen as many as there are answers,\\nthe Confirm button appears. Press it when you're sure."
+   "en": "When you've chosen as many as there are answers,\\nthe OK button appears. Press it when you're sure."
   },
   {
    "id": "28",

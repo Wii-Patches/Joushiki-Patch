@@ -23,12 +23,12 @@
   {
    "id": "5",
    "ja": "カルテ終了",
-   "en": "Close Chart"
+   "en": "Close"
   },
   {
    "id": "6",
    "ja": "答え方",
-   "en": "How to Answer"
+   "en": "Guide"
   },
   {
    "id": "7",
@@ -108,12 +108,12 @@
   {
    "id": "16",
    "ja": "(呼出禁止)",
-   "en": "(Do Not Call)"
+   "en": "(No Call)"
   },
   {
    "id": "17",
    "ja": "回答率",
-   "en": "Answer Rate"
+   "en": "Rate"
   },
   {
    "id": "18",
@@ -148,7 +148,7 @@
   {
    "id": "1e",
    "ja": "正解へ",
-   "en": "To Answer"
+   "en": "Answer"
   },
   {
    "id": "1f",
@@ -158,7 +158,7 @@
   {
    "id": "20",
    "ja": "映像を見る",
-   "en": "Watch Video"
+   "en": "Video"
   },
   {
    "id": "21",
@@ -168,12 +168,12 @@
   {
    "id": "22",
    "ja": "問題を見る",
-   "en": "View Question"
+   "en": "Question"
   },
   {
    "id": "23",
    "ja": "全国平均",
-   "en": "National Avg."
+   "en": "Nat. Avg"
   },
   {
    "id": "24",
@@ -233,7 +233,7 @@
   {
    "id": "2f",
    "ja": "シールを貼る",
-   "en": "Add a Sticker"
+   "en": "Sticker"
   },
   {
    "id": "30",
@@ -258,12 +258,12 @@
   {
    "id": "34",
    "ja": "総合診断を見る",
-   "en": "See Overall Results"
+   "en": "Overall"
   },
   {
    "id": "35",
    "ja": "詳しく見る",
-   "en": "See Details"
+   "en": "Details"
   },
   {
    "id": "36",
@@ -293,32 +293,32 @@
   {
    "id": "3b",
    "ja": "解 説",
-   "en": "Explanation"
+   "en": "Explain"
   },
   {
    "id": "3c",
    "ja": "解説一覧へ",
-   "en": "To Explanations"
+   "en": "Index"
   },
   {
    "id": "3d",
    "ja": "常識事典へ",
-   "en": "To the Guide"
+   "en": "To Guide"
   },
   {
    "id": "3e",
    "ja": "検索結果へ",
-   "en": "To Search Results"
+   "en": "Results"
   },
   {
    "id": "3f",
    "ja": "覚えた常識へ",
-   "en": "To Learned Facts"
+   "en": "Learned"
   },
   {
    "id": "40",
    "ja": "次の問題",
-   "en": "Next Question"
+   "en": "Next"
   },
   {
    "id": "41",
@@ -328,7 +328,7 @@
   {
    "id": "42",
    "ja": "決　定",
-   "en": "Confirm"
+   "en": "OK"
   },
   {
    "id": "43",
@@ -363,7 +363,7 @@
   {
    "id": "49",
    "ja": "検索中止",
-   "en": "Stop Search"
+   "en": "Stop"
   },
   {
    "id": "4a",
@@ -388,37 +388,37 @@
   {
    "id": "4e",
    "ja": "カルテ終了",
-   "en": "Close Chart"
+   "en": "Close"
   },
   {
    "id": "4f",
    "ja": "文字で探す",
-   "en": "Search by Text"
+   "en": "By Text"
   },
   {
    "id": "50",
    "ja": "地域別で見る",
-   "en": "View by Region"
+   "en": "By Region"
   },
   {
    "id": "51",
    "ja": "出身地で見る",
-   "en": "View by Hometown"
+   "en": "Hometown"
   },
   {
    "id": "52",
    "ja": "男女別で見る",
-   "en": "View by Gender"
+   "en": "By Gender"
   },
   {
    "id": "53",
    "ja": "みんなの成績",
-   "en": "Everyone's Scores"
+   "en": "All Scores"
   },
   {
    "id": "54",
    "ja": "答案を見る",
-   "en": "View Answers"
+   "en": "Answers"
   },
   {
    "id": "55",
@@ -428,7 +428,7 @@
   {
    "id": "56",
    "ja": "検索のしかた",
-   "en": "How to Search"
+   "en": "Search Help"
   },
   {
    "id": "57",
@@ -453,7 +453,7 @@
   {
    "id": "5b",
    "ja": "一覧に戻る",
-   "en": "Back to List"
+   "en": "To List"
   },
   {
    "id": "5c",
@@ -468,12 +468,12 @@
   {
    "id": "5e",
    "ja": "個人選択に戻る",
-   "en": "Back to Player Select"
+   "en": "Player Select"
   },
   {
    "id": "5f",
    "ja": "もくじ に戻る",
-   "en": "Back to Contents"
+   "en": "Contents"
   },
   {
    "id": "60",
@@ -488,37 +488,37 @@
   {
    "id": "62",
    "ja": "家族全員",
-   "en": "Whole Family"
+   "en": "Family"
   },
   {
    "id": "63",
    "ja": "個人",
-   "en": "Individual"
+   "en": "Solo"
   },
   {
    "id": "64",
    "ja": "伝言板に貼る",
-   "en": "Pin to Message Board"
+   "en": "Post"
   },
   {
    "id": "65",
    "ja": "指数詳細",
-   "en": "Score Details"
+   "en": "Details"
   },
   {
    "id": "66",
    "ja": "指数グラフ",
-   "en": "Score Graph"
+   "en": "Graph"
   },
   {
    "id": "67",
    "ja": "覚えた常識",
-   "en": "Learned Facts"
+   "en": "Learned"
   },
   {
    "id": "68",
    "ja": "得意と苦手",
-   "en": "Strengths & Weaknesses"
+   "en": "Strengths"
   }
  ]
 }
