@@ -1,0 +1,134 @@
+{
+ "strings": [
+  {
+   "id": "0",
+   "ja": "家族で常識力",
+   "en": "Family Common Sense"
+  },
+  {
+   "id": "1",
+   "ja": "常識力診断",
+   "en": "Common Sense Check"
+  },
+  {
+   "id": "2",
+   "ja": "裏の常識力チェック",
+   "en": "Hidden Common Sense"
+  },
+  {
+   "id": "3",
+   "ja": "明日使える常識事典",
+   "en": "Handy Common Sense Guide"
+  },
+  {
+   "id": "4",
+   "ja": "全国常識力診断",
+   "en": "Nationwide Check"
+  },
+  {
+   "id": "5",
+   "ja": "もっと",
+   "en": "More"
+  },
+  {
+   "id": "6",
+   "ja": "もくじ",
+   "en": "Contents"
+  },
+  {
+   "id": "7",
+   "ja": "指数詳細",
+   "en": "Score Details"
+  },
+  {
+   "id": "8",
+   "ja": "指数グラフ",
+   "en": "Score Graph"
+  },
+  {
+   "id": "9",
+   "ja": "常識力診断",
+   "en": "Common Sense Check"
+  },
+  {
+   "id": "a",
+   "ja": "ひとりで常識力",
+   "en": "Solo Common Sense"
+  },
+  {
+   "id": "b",
+   "ja": "難読漢字マラソン ベスト３",
+   "en": "Kanji Marathon Top 3"
+  },
+  {
+   "id": "c",
+   "ja": "早解き難読漢字 ベスト３",
+   "en": "Speed Kanji Top 3"
+  },
+  {
+   "id": "d",
+   "ja": "常識の傾向",
+   "en": "Common Sense Trends"
+  },
+  {
+   "id": "e",
+   "ja": "常識力診断",
+   "en": "Common Sense Check"
+  },
+  {
+   "id": "f",
+   "ja": "お楽しみ",
+   "en": "Just for Fun"
+  },
+  {
+   "id": "10",
+   "ja": "お手軽常識力",
+   "en": "Quick Common Sense"
+  },
+  {
+   "id": "11",
+   "ja": "設　定",
+   "en": "Settings"
+  },
+  {
+   "id": "12",
+   "ja": "記　録",
+   "en": "Records"
+  },
+  {
+   "id": "13",
+   "ja": "復 習",
+   "en": "Review"
+  },
+  {
+   "id": "14",
+   "ja": "検索",
+   "en": "Search"
+  },
+  {
+   "id": "15",
+   "ja": "トレーニング",
+   "en": "Training"
+  },
+  {
+   "id": "16",
+   "ja": "得意と苦手",
+   "en": "Strengths & Weaknesses"
+  },
+  {
+   "id": "17",
+   "ja": "はじめに",
+   "en": "Introduction"
+  },
+  {
+   "id": "18",
+   "ja": "全国の裏表",
+   "en": "Across Japan"
+  },
+  {
+   "id": "19",
+   "ja": "地域の選択",
+   "en": "Choose a Region"
+  }
+ ]
+}
