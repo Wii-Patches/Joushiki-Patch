@@ -488,37 +488,37 @@
   {
    "id": "qid20001/tqst/0",
    "ja": "ダーツバーにおいて、「ハウスダーツ」といえば何のことか。",
-   "en": ""
+   "en": "At a darts bar, what are \"house darts\"?"
   },
   {
    "id": "qid20001/tans/0",
    "ja": "貸し出し用の矢",
-   "en": ""
+   "en": "Darts lent out by the bar"
   },
   {
    "id": "qid20001/tans/1",
    "ja": "自分専用の矢",
-   "en": ""
+   "en": "Your own personal darts"
   },
   {
    "id": "qid20001/tans/2",
    "ja": "使用が禁止されている矢",
-   "en": ""
+   "en": "Darts that are banned"
   },
   {
    "id": "qid20001/texp/0",
    "ja": "初心者でも手軽に楽しめるよう、ダーツバーなどの店で貸し出し用に置いてある矢のことをハウスダーツといいます。\n少し慣れてきたら、自分の好みに合った、自分専用のダーツ(マイダーツ)を購入するといいでしょう。さまざまな形や素材のものがありますが、重量感があり、安定して投げられるものを選びましょう。",
-   "en": ""
+   "en": "House darts are darts kept at darts bars and the like to lend out, so even beginners can enjoy the game easily.\nOnce you get a bit more used to it, it's a good idea to buy your own darts that suit you. They come in all shapes and materials, but choose ones with some weight that you can throw steadily."
   },
   {
    "id": "qid20001/tex1/0",
    "ja": "ハウスダーツは、初心者でも手軽に楽しめるように、店で貸し出し用に用意している矢です。",
-   "en": ""
+   "en": "House darts are darts the bar lends out so even beginners can enjoy the game easily."
   },
   {
    "id": "qid20001/tqs1/0",
    "ja": "「ハウスダーツ」とは何のこと？",
-   "en": ""
+   "en": "What are \"house darts\"?"
   },
   {
    "id": "qid20002/data/2",
@@ -528,42 +528,42 @@
   {
    "id": "qid20002/tqst/0",
    "ja": "ダーツボードの中で、最も得点が高い部分はどこか。",
-   "en": ""
+   "en": "Which part of a dartboard scores the most points?"
   },
   {
    "id": "qid20002/tans/0",
    "ja": "小さい赤色部分",
-   "en": ""
+   "en": "The small red part"
   },
   {
    "id": "qid20002/tans/1",
    "ja": "大きめの黒色部分",
-   "en": ""
+   "en": "The larger black part"
   },
   {
    "id": "qid20002/tans/2",
    "ja": "枠外の数字の部分",
-   "en": ""
+   "en": "The numbers outside the ring"
   },
   {
    "id": "qid20002/tans/3",
    "ja": "円の中心部",
-   "en": ""
+   "en": "The center of the circle"
   },
   {
    "id": "qid20002/texp/0",
    "ja": "ダーツで得点が一番高いのは、ボード中心の円(ブル)だと思われがちですが、得点エリア内側の細枠(トリプルエリア)は、書かれた数字(ナンバー)の３倍が得点になるため、１投での最高得点は、20の３倍で60点です。\nちなみに、真ん中の内側の小さい円(ダブルブル)は、50点です。\nそのほか、ボードに書かれた数字がそのまま得点となるシングルエリア、得点エリアの外側の細枠部分の、ナンバーの２倍が得点になるダブルエリアがあります。",
-   "en": ""
+   "en": "People tend to think the circle in the middle of the board (the bull) scores the most, but the thin inner ring of the scoring area (the treble) scores 3 times the number written there, so the highest score with one dart is 3 times 20: 60 points.\nThe small inner circle in the middle (the double bull) is worth 50 points.\nThere are also single areas, which score the number written on the board, and the double ring, the thin outer ring of the scoring area, which scores twice the number."
   },
   {
    "id": "qid20002/tex1/0",
    "ja": "最も高得点なのは、中心ではなく、「20」の内側の細枠で、60点が加算されます。",
-   "en": ""
+   "en": "The highest score isn't the center but the thin inner ring of \"20,\" worth 60 points."
   },
   {
    "id": "qid20002/tqs1/0",
    "ja": "ダーツボードの中で、最も得点が高い部分はどこ？",
-   "en": ""
+   "en": "Which part of a dartboard scores the most points?"
   },
   {
    "id": "qid20003/data/2",
@@ -573,42 +573,42 @@
   {
    "id": "qid20003/tqst/0",
    "ja": "ダーツの矢の先端部分を何というか。",
-   "en": ""
+   "en": "What's the front end of a dart called?"
   },
   {
    "id": "qid20003/tans/0",
    "ja": "ティップ",
-   "en": ""
+   "en": "Tip"
   },
   {
    "id": "qid20003/tans/1",
    "ja": "バレル",
-   "en": ""
+   "en": "Barrel"
   },
   {
    "id": "qid20003/tans/2",
    "ja": "シャフト",
-   "en": ""
+   "en": "Shaft"
   },
   {
    "id": "qid20003/tans/3",
    "ja": "フライト",
-   "en": ""
+   "en": "Flight"
   },
   {
    "id": "qid20003/texp/0",
    "ja": "ダーツの矢は、基本的に四つのパーツで構成されています。それぞれ取り外し、パーツごとに自分好みに改良することができます。\n各部分は先端から、ティップ、バレル、シャフト、フライトと呼ばれています。ティップは、金属やプラスチック製でボードに刺さる部分、バレルは、矢の重心を決める重要な部分、シャフトは全体の長さや重さのバランスを調節する部分、フライトは飛び方を安定させる羽の部分です。",
-   "en": ""
+   "en": "A dart basically has four parts. Each can be removed and customized to your liking.\nFrom the front, they're called the tip, barrel, shaft, and flight. The tip is the metal or plastic part that sticks into the board, the barrel is the important part that sets the dart's center of gravity, the shaft adjusts the overall length and weight balance, and the flight is the \"feathers\" that keep it flying steadily."
   },
   {
    "id": "qid20003/tex1/0",
    "ja": "各部分は先端から、ティップ、バレル、シャフト、フライトと呼ばれています。",
-   "en": ""
+   "en": "From the front, the parts are called the tip, barrel, shaft, and flight."
   },
   {
    "id": "qid20003/tqs1/0",
    "ja": "ダーツの矢の先端部分を何という？",
-   "en": ""
+   "en": "What's the front end of a dart called?"
   },
   {
    "id": "qid20004/data/2",
@@ -618,37 +618,37 @@
   {
    "id": "qid20004/tqst/0",
    "ja": "ダーツのゲームの一種「501」のルールとして、正しいのはどれか。",
-   "en": ""
+   "en": "Which is the rule of the darts game \"501\"?"
   },
   {
    "id": "qid20004/tans/0",
    "ja": "持ち点501点からスタートし、得点をちょうど０点にしたほうが勝ち",
-   "en": ""
+   "en": "Start with 501 and win by reaching exactly 0"
   },
   {
    "id": "qid20004/tans/1",
    "ja": "501本のダーツを、先に投げきったほうが勝ち",
-   "en": ""
+   "en": "First to throw 501 darts wins"
   },
   {
    "id": "qid20004/tans/2",
    "ja": "501人による総当たり戦で、最も勝率が高い人が勝ち",
-   "en": ""
+   "en": "501-player round robin; best record wins"
   },
   {
    "id": "qid20004/texp/0",
    "ja": "501は、とてもポピュラーなダーツゲームです。国際選手権や、日本で行われる公式の選手権などでも採用されています。ゲームは１対１(シングルス)、２対２(ダブルス)、またはチーム対チームで対戦します。\n対戦者がお互いに501点を持ってゲームを開始し、交互にダーツを３本ずつ投げ、その合計得点を持ち点から引いていくというルールで、先に持ち点を０にしたほうが勝者となります。\n非常にシンプル、かつ奥の深いゲームです。",
-   "en": ""
+   "en": "501 is a very popular darts game. It's used at international championships and official championships in Japan too. It can be played one-on-one (singles), two-on-two (doubles), or team against team.\nEach player starts with 501 points and takes turns throwing 3 darts, subtracting the total from their points; the first to bring their points to 0 wins.\nIt's very simple, yet very deep."
   },
   {
    "id": "qid20004/tex1/0",
    "ja": "501は、とてもポピュラーなダーツゲームで、国際選手権などでも採用されています。",
-   "en": ""
+   "en": "501 is a very popular darts game, used even at international championships."
   },
   {
    "id": "qid20004/tqs1/0",
    "ja": "「501」のルールとして、正しいのは？",
-   "en": ""
+   "en": "Which is the rule of \"501\"?"
   },
   {
    "id": "qid20005/data/2",
@@ -658,37 +658,37 @@
   {
    "id": "qid20005/tqst/0",
    "ja": "ダーツバーでダーツを楽しむ際、マナー違反に<red>ならない</red>行為はどれか。",
-   "en": ""
+   "en": "When playing darts at a darts bar, which is <red>NOT</red> bad manners?"
   },
   {
    "id": "qid20005/tans/0",
    "ja": "プレイの合間に酒を飲む",
-   "en": ""
+   "en": "Drinking between turns"
   },
   {
    "id": "qid20005/tans/1",
    "ja": "ダーツを人に向けて投げる",
-   "en": ""
+   "en": "Throwing darts at people"
   },
   {
    "id": "qid20005/tans/2",
    "ja": "投げている人の視界に入る",
-   "en": ""
+   "en": "Getting in the thrower's view"
   },
   {
    "id": "qid20005/texp/0",
    "ja": "ダーツを気軽にできるダーツバーでは、食事や酒を楽しみながらプレイできます。\nダーツを人に向けて投げるのは危険なので、やってはいけないのは当然です。\nほかにも、ダーツボードと投げている人のあいだを横切ったり、視界に入ったりするなどプレイの邪魔をしない、ボードからダーツを抜くときは優しく回しながら抜くなど、気持ちよくダーツを楽しむために守るべきマナーがあります。",
-   "en": ""
+   "en": "At a darts bar, where anyone can play casually, you can enjoy food and drinks while you play.\nThrowing darts at people is dangerous, so of course you must never do it.\nThere are other manners to follow so everyone can enjoy darts, like not crossing between the board and the thrower or getting in their view, and pulling darts out of the board gently with a twist."
   },
   {
    "id": "qid20005/tex1/0",
    "ja": "ダーツバーでは、食事や酒を楽しみながらでもプレイできます。",
-   "en": ""
+   "en": "At a darts bar, you can play while enjoying food and drinks."
   },
   {
    "id": "qid20005/tqs1/0",
    "ja": "ダーツバーで、マナー違反に<red>ならない</red>行為は？",
-   "en": ""
+   "en": "At a darts bar, which is <red>NOT</red> bad manners?"
   },
   {
    "id": "qid20009/data/2",
@@ -698,37 +698,37 @@
   {
    "id": "qid20009/tqst/0",
    "ja": "中央競馬において、競馬場の外で馬券(勝馬投票券)が買える場所を何というか。",
-   "en": ""
+   "en": "In Japanese horse racing, what are the places where you can buy betting tickets outside a racecourse called?"
   },
   {
    "id": "qid20009/tans/0",
    "ja": "ウインズ",
-   "en": ""
+   "en": "WINS"
   },
   {
    "id": "qid20009/tans/1",
    "ja": "ボートピア",
-   "en": ""
+   "en": "Boatpia"
   },
   {
    "id": "qid20009/tans/2",
    "ja": "サテライト",
-   "en": ""
+   "en": "Satellite"
   },
   {
    "id": "qid20009/texp/0",
    "ja": "「ウインズ(WINS)」は、場外勝馬投票券発売所の愛称です。ファンにより親しんでもらうため1987年度につけられました。\n<img 1L>この名称は「Winning Spot」を簡略化したものですが、中央競馬が週末に開催されることから「Weekend in Spot」といった意味も込められています。\nまた、競馬を開催していない競馬場で場外発売を行う場合は「パークウインズ」と称しています。\nちなみに、馬券が初めて場外発売されたのは1948年12月４日、東京銀座でした。\n「ボートピア」は競艇場以外で舟券(勝舟投票券)を発売する施設、「サテライト」は競輪場以外で車券(勝者投票券)を発売する施設の愛称です。",
-   "en": ""
+   "en": "\"WINS\" is the nickname for off-track betting offices. It was given in 1987 to make them more familiar to fans.\n<img 1L>The name is short for \"Winning Spot,\" but since JRA races are held on weekends, it also carries the sense of \"Weekend in Spot.\"\nWhen off-track sales are held at a racecourse with no racing that day, it's called \"Park WINS.\"\nOff-track betting tickets were first sold on December 4, 1948, in Ginza, Tokyo.\n\"Boatpia\" is the nickname for facilities selling boat race tickets away from the course, and \"Satellite\" for facilities selling keirin bicycle race tickets away from the track."
   },
   {
    "id": "qid20009/tex1/0",
    "ja": "馬券は、競馬場のほか、全国35か所のウインズ(場外馬券所)で購入できます。",
-   "en": ""
+   "en": "Betting tickets can be bought at racecourses and at 35 WINS off-track betting offices across Japan."
   },
   {
    "id": "qid20009/tqs1/0",
    "ja": "競馬場以外で馬券が買える場所は？",
-   "en": ""
+   "en": "Where can you buy betting tickets away from the track?"
   },
   {
    "id": "qid20010/data/2",
@@ -738,37 +738,37 @@
   {
    "id": "qid20010/tqst/0",
    "ja": "中央競馬において、馬券(勝馬投票券)は、最低何円から買うことができるか。",
-   "en": ""
+   "en": "In Japanese horse racing, what's the minimum bet?"
   },
   {
    "id": "qid20010/tans/0",
    "ja": "<o>100円",
-   "en": ""
+   "en": "<o>100 yen"
   },
   {
    "id": "qid20010/tans/1",
    "ja": "<x>500円",
-   "en": ""
+   "en": "<x>500 yen"
   },
   {
    "id": "qid20010/tans/2",
    "ja": "<x>1000円",
-   "en": ""
+   "en": "<x>1,000 yen"
   },
   {
    "id": "qid20010/texp/0",
    "ja": "馬券(勝馬投票券)は、最低100円から100円単位で購入でき、的中した場合の払戻金も100円に対していくらになるかという金額を表示しています。\n現在、購入可能な馬券の種類は、単勝・複勝・枠連・馬連・馬単・３連複・３連単・ワイドの８種類です。また、これらに加えて、同一馬番号の単勝と複勝を同じ金額でセット購入できる「応援馬券」もあります。\n最近は競馬場の改築などで雰囲気も明るくなり、家族連れや若い女性なども気軽に競馬を楽しめるようになってきています。",
-   "en": ""
+   "en": "Betting tickets can be bought from a minimum of 100 yen, in units of 100 yen, and payouts are shown as the amount you'd get back for 100 yen if you win.\nThere are currently 8 types of bet: win, place, bracket quinella, quinella, exacta, trio, trifecta, and quinella place. There's also the \"cheer ticket,\" which lets you buy a win and place bet on the same horse for the same amount as a set.\nRacecourses have been rebuilt with a brighter atmosphere in recent years, so families and young women can enjoy racing casually too."
   },
   {
    "id": "qid20010/tex1/0",
    "ja": "最低100円から100円単位で購入できます。",
-   "en": ""
+   "en": "Bets can be made from a minimum of 100 yen, in units of 100 yen."
   },
   {
    "id": "qid20010/tqs1/0",
    "ja": "馬券は、最低何円から買える？",
-   "en": ""
+   "en": "What's the minimum bet?"
   },
   {
    "id": "qid20012/data/2",
@@ -778,37 +778,37 @@
   {
    "id": "qid20012/tqst/0",
    "ja": "中央競馬において「万馬券」といわれるのは、次のうちどれか。",
-   "en": ""
+   "en": "In Japanese horse racing, which is a \"manbaken\" (10,000-yen ticket)?"
   },
   {
    "id": "qid20012/tans/0",
    "ja": "オッズが100倍以上の馬券",
-   "en": ""
+   "en": "A ticket with odds of 100x or more"
   },
   {
    "id": "qid20012/tans/1",
    "ja": "10,000円分購入した馬券",
-   "en": ""
+   "en": "A ticket bought for 10,000 yen"
   },
   {
    "id": "qid20012/tans/2",
    "ja": "10,000人以上が買った馬券",
-   "en": ""
+   "en": "A ticket bought by over 10,000 people"
   },
   {
    "id": "qid20012/texp/0",
    "ja": "勝馬投票券の発売単位は、100円です。万馬券とは、100円購入した投票券でオッズが100倍以上になると、１万円以上の払戻金が得られるところからきている俗称です。\nオッズとは、勝馬投票券が的中した場合の概算払戻率のことをいいます。的中した投票券に対する払戻金は、売上総額からある比率(20％前後)を控除したあとの原資を分けあうことになっています。\n投票が少ない勝馬投票券はオッズが上がるため、的中した場合の払戻金が多くなります。",
-   "en": ""
+   "en": "Betting tickets are sold in units of 100 yen. \"Manbaken\" is a nickname that comes from the fact that a 100-yen ticket with odds of 100x or more pays out 10,000 yen or more.\nOdds are the approximate payout rate if a ticket wins. The payout for winning tickets is shared from the pool left after a certain percentage (about 20%) is deducted from total sales.\nTickets that few people bet on have higher odds, so they pay out more if they win."
   },
   {
    "id": "qid20012/tex1/0",
    "ja": "万馬券とは、100円買ったときに配当金が１万円以上になる馬券のことをいいます。",
-   "en": ""
+   "en": "A manbaken is a ticket that pays out 10,000 yen or more when you bet 100 yen."
   },
   {
    "id": "qid20012/tqs1/0",
    "ja": "中央競馬において「万馬券」といわれるのは？",
-   "en": ""
+   "en": "In Japanese horse racing, what's a \"manbaken\"?"
   },
   {
    "id": "qid20014/data/2",
@@ -818,42 +818,42 @@
   {
    "id": "qid20014/tqst/0",
    "ja": "この馬の毛色は、JRAの分類上、何と呼ばれているか。",
-   "en": ""
+   "en": "Under the JRA's classification, what's this horse's coat color called?"
   },
   {
    "id": "qid20014/tans/0",
    "ja": "青毛",
-   "en": ""
+   "en": "Black"
   },
   {
    "id": "qid20014/tans/1",
    "ja": "白毛",
-   "en": ""
+   "en": "White"
   },
   {
    "id": "qid20014/tans/2",
    "ja": "栗毛",
-   "en": ""
+   "en": "Chestnut"
   },
   {
    "id": "qid20014/tans/3",
    "ja": "芦毛",
-   "en": ""
+   "en": "Gray"
   },
   {
    "id": "qid20014/texp/0",
    "ja": "JRAでは、サラブレッドの毛色を栗毛、栃栗毛、鹿毛、黒鹿毛、青鹿毛、青毛、芦毛、白毛の８種と決めています。\nこれらは、被毛といわれる全身の表面に生えている毛の色と、長毛といわれるたてがみ、尾などの長い毛の色で判断されます。\n「青毛」は、被毛、長毛とも黒い馬です。サラブレッドでは数が少ない種類です。\n「栗毛」は、被毛が黄褐色の馬です。長毛は被毛より濃いものから白っぽいものまでさまざまです。\n「芦毛」は、もともとの被毛の色はさまざまですが、全体に白い毛が混じっている馬です。年齢が進むにつれて白色の度合いが強くなります。\n「白毛」は、被毛、長毛とも白い馬です。サラブレッドとしては非常に珍しく、日本には数頭しかいません。2007年４月１日の阪神競馬場で、ホワイトベッセルという馬が、JRAのレースでの白毛馬の初勝利を挙げました。",
-   "en": ""
+   "en": "The JRA classifies Thoroughbred coat colors into 8 types: chestnut, dark chestnut, bay, dark bay, brown, black, gray, and white.\nThese are judged by the color of the coat covering the body and the color of the long hair of the mane and tail.\n\"Black\" horses have black coats and black long hair. They're rare among Thoroughbreds.\n\"Chestnut\" horses have yellowish-brown coats, with long hair ranging from darker than the coat to whitish.\n\"Gray\" horses can start out any color but have white hairs mixed throughout, getting whiter with age.\n\"White\" horses have white coats and long hair. They're extremely rare among Thoroughbreds, with only a few in Japan. On April 1, 2007, at Hanshin Racecourse, a horse named White Vessel won the first JRA race by a white horse."
   },
   {
    "id": "qid20014/tex1/0",
    "ja": "被毛(体表面を覆う毛)、長毛ともに黒色の馬を、青毛といいます。",
-   "en": ""
+   "en": "A horse whose coat and long hair are both black is called black."
   },
   {
    "id": "qid20014/tqs1/0",
    "ja": "この馬の毛色は？",
-   "en": ""
+   "en": "What's this horse's coat color?"
   },
   {
    "id": "qid20015/data/2",
@@ -863,7 +863,7 @@
   {
    "id": "qid20015/tqst/0",
    "ja": "次のうち、中央競馬で実際にはないレースはどれか。",
-   "en": ""
+   "en": "Which of these JRA races doesn't actually exist?"
   },
   {
    "id": "qid20015/tans/0",
@@ -873,7 +873,7 @@
   {
    "id": "qid20015/tans/1",
    "ja": "<o>天皇賞(夏)",
-   "en": ""
+   "en": "<o>Tenno Sho (Summer)"
   },
   {
    "id": "qid20015/tans/2",
@@ -883,17 +883,17 @@
   {
    "id": "qid20015/texp/0",
    "ja": "天皇賞の歴史は古く、1905年までさかのぼります。当時は全国各地で競馬が開催されていましたが、横浜の日本レースクラブが明治天皇から下賜された「御賞杯」を懸けて競った『エンペラーズカップ』がその前身といわれています。その後、全国各地の競馬場でも「御賞杯」を懸けた同様のレースが開催されていましたが、1937年に各競馬倶楽部が統合されて日本競馬会が誕生したのを機に、『帝室御賞典競走』として春が阪神、秋が東京と、東西で年２回行われることになり、戦争で中断される1944年春まで続きました。\n戦後は1947年春に『平和賞』として復活し、同年秋から現在のレース名である『天皇賞』に改称され、春は京都競馬場、秋は東京競馬場で行われるようになりました。",
-   "en": ""
+   "en": "The Tenno Sho (Emperor's Prize) has a long history going back to 1905. Back then racing was held all over Japan, and its forerunner is said to be the \"Emperor's Cup,\" run by the Nippon Race Club in Yokohama for a cup granted by Emperor Meiji. Similar races for the imperial cup were later held at racecourses across Japan, and when the racing clubs merged into the Japan Racing Association in 1937, it became the \"Imperial Prize Race,\" held twice a year, in spring at Hanshin and in autumn at Tokyo, until it was halted by the war in spring 1944.\nAfter the war it returned in spring 1947 as the \"Peace Prize,\" was renamed the \"Tenno Sho\" from that autumn, and has since been held at Kyoto Racecourse in spring and Tokyo Racecourse in autumn."
   },
   {
    "id": "qid20015/tex1/0",
    "ja": "天皇賞のレースは、春と秋に開催されます。",
-   "en": ""
+   "en": "The Tenno Sho is held in spring and autumn."
   },
   {
    "id": "qid20015/tqs1/0",
    "ja": "実際にはないレースは？",
-   "en": ""
+   "en": "Which race doesn't actually exist?"
   },
   {
    "id": "qid20019/data/2",
@@ -903,37 +903,37 @@
   {
    "id": "qid20019/tqst/0",
    "ja": "日本で、一箱20本入りのたばこの代金300円のうち、税金は何円程度か。",
-   "en": ""
+   "en": "In Japan, of the 300 yen price of a pack of 20 cigarettes, about how much is tax?"
   },
   {
    "id": "qid20019/tans/0",
    "ja": "<x>50円前後",
-   "en": ""
+   "en": "<x>About 50 yen"
   },
   {
    "id": "qid20019/tans/1",
    "ja": "<x>100円前後",
-   "en": ""
+   "en": "<x>About 100 yen"
   },
   {
    "id": "qid20019/tans/2",
    "ja": "<o>150円以上",
-   "en": ""
+   "en": "<o>Over 150 yen"
   },
   {
    "id": "qid20019/texp/0",
    "ja": "たばこ税は、税収の行き先によって４種類に分けられており、それぞれ売値にかかわらず1000本につきいくらと決められています。\n国税は1000本あたり3552円、地方税のうち都道府県税が1000本あたり1074円、市町村税分は1000本あたり3298円、さらにいわゆる旧国鉄などの赤字を補填するために設けられた「たばこ特別税」が1000本あたり820円となっています。\n全部合計すると1000本につき8744円ですから、20本あたりのたばこ税は174.88円となります。\nそしてさらに、５％の消費税がかかりますから、結局300円のたばこを買ったときの税額は消費税分の14.29円を加えて189.17円、割合でいうと約63％が税金ということになるわけです。(2007年９月現在)\nちなみに、ゴールデンバットやエコーなど、「旧３級品」といわれる特に低価格のいくつかの銘柄に関しては、税額が特別に上記の約半分に設定されています。",
-   "en": ""
+   "en": "Tobacco tax is split into 4 types by where the revenue goes, each set as a fixed amount per 1,000 cigarettes regardless of price.\nThe national tax is 3,552 yen per 1,000, the prefectural tax 1,074 yen per 1,000, the municipal tax 3,298 yen per 1,000, and the \"special tobacco tax,\" created to cover the debts of the former national railways and others, 820 yen per 1,000.\nThat totals 8,744 yen per 1,000, so the tobacco tax on 20 cigarettes is 174.88 yen.\nOn top of that comes 5% consumption tax, so with 14.29 yen of consumption tax added, the tax on a 300-yen pack is 189.17 yen, or about 63% of the price. (As of September 2007)\nA few especially cheap brands, the \"former 3rd class\" brands like Golden Bat and Echo, have a special tax rate about half the above."
   },
   {
    "id": "qid20019/tex1/0",
    "ja": "300円のたばこを買ったときの税額は189.17円、割合でいうと約63％になります。",
-   "en": ""
+   "en": "The tax on a 300-yen pack of cigarettes is 189.17 yen, about 63% of the price."
   },
   {
    "id": "qid20019/tqs1/0",
    "ja": "一箱20本入りのたばこの代金300円のうち、税金は何円程度？",
-   "en": ""
+   "en": "Of the 300 yen price of a pack of 20 cigarettes, about how much is tax?"
   },
   {
    "id": "qid20020/data/2",
@@ -943,7 +943,7 @@
   {
    "id": "qid20020/tqst/0",
    "ja": "JTでは、たばこの通信販売を行なっている。",
-   "en": ""
+   "en": "JT (Japan Tobacco) sells cigarettes by mail order."
   },
   {
    "id": "qid20020/tans/0",
@@ -953,17 +953,17 @@
   {
    "id": "qid20020/texp/0",
    "ja": "たばこの販売は許認可制です。たばこの小売業を始めるためには財務大臣の許可が必要になります。\n小売業者は、国内唯一のたばこメーカーであるJTから仕入れるか、財務大臣の認可をうけている大手商社などの特定販売業者を通じて海外たばこメーカーからたばこを仕入れます。",
-   "en": ""
+   "en": "Selling tobacco requires a license. To start a tobacco retail business, you need permission from the Minister of Finance.\nRetailers buy from JT, Japan's only tobacco maker, or buy from foreign tobacco makers through specified dealers, like major trading companies, licensed by the Minister of Finance."
   },
   {
    "id": "qid20020/tex1/0",
    "ja": "JTでは、たばこの通信販売は行なっていません。",
-   "en": ""
+   "en": "JT doesn't sell cigarettes by mail order."
   },
   {
    "id": "qid20020/tqs1/0",
    "ja": "JTでは、たばこの通信販売を行なっている。",
-   "en": ""
+   "en": "JT sells cigarettes by mail order."
   },
   {
    "id": "qid20025/data/2",
@@ -1013,7 +1013,7 @@
   {
    "id": "qid20028/tqst/0",
    "ja": "バーで、客にカクテルやウイスキーなどを提供する職業を何というか。",
-   "en": ""
+   "en": "What's the job of serving customers cocktails, whisky, and so on at a bar called?"
   },
   {
    "id": "qid20028/tans/0",
@@ -1033,17 +1033,17 @@
   {
    "id": "qid20028/texp/0",
    "ja": "カウンター式のバーなどで、カクテルやウイスキーなどを客に提供する職業をバーテンダーといいます。酒のスペシャリストであり、呼び名の中にあるtender(世話をする人)のことばの通り、客の酒に関するさまざまな注文に応えてくれると同時に、話し相手にもなってくれる存在です。また、イギリスではバーマン(barman)という名称が一般的のようです。",
-   "en": ""
+   "en": "The job of serving customers cocktails, whisky, and the like at a counter bar is called bartender. They're liquor specialists, and as the word \"tender\" (one who looks after) suggests, they handle all kinds of drink orders while also being someone to talk to. In Britain, \"barman\" seems to be the more common term."
   },
   {
    "id": "qid20028/tex1/0",
    "ja": "客の酒に関するさまざまな注文に応えてくれると同時に、話し相手にもなってくれる存在です。",
-   "en": ""
+   "en": "They handle all kinds of drink orders while also being someone to talk to."
   },
   {
    "id": "qid20028/tqs1/0",
    "ja": "カクテルやウイスキーなどを提供する職業は？",
-   "en": ""
+   "en": "What's the job of serving cocktails, whisky, and so on called?"
   },
   {
    "id": "qid20029/data/2",
@@ -1053,37 +1053,37 @@
   {
    "id": "qid20029/tqst/0",
    "ja": "次のうち、カクテルで<red>ない</red>のはどれか。",
-   "en": ""
+   "en": "Which of these is <red>NOT</red> a cocktail?"
   },
   {
    "id": "qid20029/tans/0",
    "ja": "バーボン・ウイスキー",
-   "en": ""
+   "en": "Bourbon whiskey"
   },
   {
    "id": "qid20029/tans/1",
    "ja": "レモンチューハイ",
-   "en": ""
+   "en": "Lemon chuhai"
   },
   {
    "id": "qid20029/tans/2",
    "ja": "ビールのジンジャーエール割り",
-   "en": ""
+   "en": "Beer mixed with ginger ale"
   },
   {
    "id": "qid20029/texp/0",
    "ja": "カクテルとは、何種類かの飲み物を混ぜた酒などをいいます。\nビールをジンジャーエールで割ったカクテルをシャンディガフと呼びます。ジンジャーエールのもつほのかな甘さと、ビールのほろ苦さがマッチし、イギリスのパブで古くから飲まれてきました。\nチューハイとは、焼酎を炭酸飲料で割った飲みもののことをいいます。",
-   "en": ""
+   "en": "A cocktail is a drink made by mixing several drinks, such as liquors.\nBeer mixed with ginger ale is a cocktail called a shandygaff. The faint sweetness of the ginger ale goes well with the bitterness of the beer, and it's long been drunk in British pubs.\nChuhai is shochu mixed with a carbonated drink."
   },
   {
    "id": "qid20029/tex1/0",
    "ja": "カクテルとは、何種類かの飲み物を混ぜた酒などのことです。",
-   "en": ""
+   "en": "A cocktail is a drink made by mixing several drinks, such as liquors."
   },
   {
    "id": "qid20029/tqs1/0",
    "ja": "カクテルでないのは？",
-   "en": ""
+   "en": "Which is NOT a cocktail?"
   },
   {
    "id": "qid20030/data/2",
@@ -1093,42 +1093,42 @@
   {
    "id": "qid20030/tqst/0",
    "ja": "次のうち、ジガーと呼ばれるものはどれか。",
-   "en": ""
+   "en": "Which of these is called a \"jigger\"?"
   },
   {
    "id": "qid20030/tans/0",
    "ja": "(ジガー)",
-   "en": ""
+   "en": "(Jigger)"
   },
   {
    "id": "qid20030/tans/1",
    "ja": "(シェイカー)",
-   "en": ""
+   "en": "(Shaker)"
   },
   {
    "id": "qid20030/tans/2",
    "ja": "(スクイーザー)",
-   "en": ""
+   "en": "(Squeezer)"
   },
   {
    "id": "qid20030/tans/3",
    "ja": "(マドラー)",
-   "en": ""
+   "en": "(Muddler)"
   },
   {
    "id": "qid20030/texp/0",
    "ja": "ジガーは、カクテルをつくるときに使う酒の計量器具のことです。多くはステンレス製で、30<ex 5>と45<ex 5>のカップが背中合わせになっているものが一般的です。メジャーカップともいいます。\nシェーカーは、カクテルの材料を混ぜ、一気に冷やすための道具です。一般的なものは、トップ、ストレーナー、ボディーの三つの部分で構成されています。\nスクイーザーは、グレープフルーツやライムなどの柑橘類からジュースを搾るための道具です。強く搾りすぎると皮から油分が出て、苦くなるので、注意が必要です。\nマドラーは、飲み物をかき混ぜるための棒です。",
-   "en": ""
+   "en": "A jigger is a tool for measuring liquor when making cocktails. Most are stainless steel, and the common type has 30<ex 5> and 45<ex 5> cups back to back. It's also called a measuring cup.\nA shaker is a tool for mixing cocktail ingredients and chilling them quickly. The usual kind has three parts: the cap, strainer, and body.\nA squeezer is a tool for squeezing juice from citrus like grapefruit and lime. Squeezing too hard releases oil from the peel and makes it bitter, so be careful.\nA muddler is a stick for stirring drinks."
   },
   {
    "id": "qid20030/tex1/0",
    "ja": "ジガーは、カクテルをつくるときに使う酒の計量器具のことです。",
-   "en": ""
+   "en": "A jigger is a tool for measuring liquor when making cocktails."
   },
   {
    "id": "qid20030/tqs1/0",
    "ja": "「ジガー」はどれ？",
-   "en": ""
+   "en": "Which is the \"jigger\"?"
   },
   {
    "id": "qid20031/data/2",
@@ -1138,42 +1138,42 @@
   {
    "id": "qid20031/tqst/0",
    "ja": "次のグラスのうち、シャンパンベースのカクテルに用いられる「フルート型」と呼ばれるものはどれか。",
-   "en": ""
+   "en": "Which of these glasses is the \"flute\" used for champagne-based cocktails?"
   },
   {
    "id": "qid20031/tans/0",
    "ja": "(シャンパングラス)",
-   "en": ""
+   "en": "(Champagne flute)"
   },
   {
    "id": "qid20031/tans/1",
    "ja": "(コリンズグラス)",
-   "en": ""
+   "en": "(Collins glass)"
   },
   {
    "id": "qid20031/tans/2",
    "ja": "(カクテルグラス)",
-   "en": ""
+   "en": "(Cocktail glass)"
   },
   {
    "id": "qid20031/tans/3",
    "ja": "(ゴブレット)",
-   "en": ""
+   "en": "(Goblet)"
   },
   {
    "id": "qid20031/texp/0",
    "ja": "フルート型とは、細身で背が高いシャンパングラスのことです。口の部分が狭いため炭酸ガスの保存がよく、また、立ちのぼる泡を目で楽しめます。\nこのグラスは、シャンパンベースのブラックベルベットやミモザなどのカクテルにもよく使われます。\n同じシャンパングラスでも、口の部分が広いグラスはソーサー型と呼ばれ、主に、乾杯用や、フラッペ、フローズン・スタイルのカクテルに使われます。",
-   "en": ""
+   "en": "A flute is a tall, slender champagne glass. Its narrow mouth keeps the bubbles in well, and you can enjoy watching them rise.\nIt's also often used for champagne-based cocktails like the Black Velvet and Mimosa.\nChampagne glasses with a wide mouth are called coupes, mainly used for toasts and frappe or frozen-style cocktails."
   },
   {
    "id": "qid20031/tex1/0",
    "ja": "フルート型のシャンパングラスは、発泡性のカクテルに向いています。",
-   "en": ""
+   "en": "Flute champagne glasses are suited to sparkling cocktails."
   },
   {
    "id": "qid20031/tqs1/0",
    "ja": "「フルート型」はどれ？",
-   "en": ""
+   "en": "Which is the \"flute\"?"
   },
   {
    "id": "qid20032/data/2",
@@ -1183,37 +1183,37 @@
   {
    "id": "qid20032/tqst/0",
    "ja": "次のうち、「カクテルの王様」と呼ばれるのはどれか。",
-   "en": ""
+   "en": "Which of these is called \"the king of cocktails\"?"
   },
   {
    "id": "qid20032/tans/0",
    "ja": "マティーニ",
-   "en": ""
+   "en": "Martini"
   },
   {
    "id": "qid20032/tans/1",
    "ja": "マイタイ",
-   "en": ""
+   "en": "Mai Tai"
   },
   {
    "id": "qid20032/tans/2",
    "ja": "マンハッタン",
-   "en": ""
+   "en": "Manhattan"
   },
   {
    "id": "qid20032/texp/0",
    "ja": "マティーニは、ジンベースの辛口のカクテルです。シンプルなレシピながら10人いれば10通りのレシピがあるといわれるように、作り手によってさまざまにアレンジされるため、カクテルの王様と呼ばれています。『００７』でジェームズ=ボンドが好んだカクテルとしても有名です。\nマイタイは、トロピカルカクテルの女王といわれるカクテル、マンハッタンはウイスキーベースの代表的なカクテルです。",
-   "en": ""
+   "en": "The martini is a dry gin-based cocktail. Its recipe is simple, but it's said that 10 people will have 10 recipes, as each maker arranges it their own way, so it's called the king of cocktails. It's also famous as James Bond's favorite cocktail in the \"007\" films.\nThe Mai Tai is called the queen of tropical cocktails, and the Manhattan is a classic whiskey-based cocktail."
   },
   {
    "id": "qid20032/tex1/0",
    "ja": "作り手によってさまざまにアレンジされるため、カクテルの王様と呼ばれています。",
-   "en": ""
+   "en": "It's called the king of cocktails because each maker arranges it their own way."
   },
   {
    "id": "qid20032/tqs1/0",
    "ja": "「カクテルの王様」と呼ばれるのは？",
-   "en": ""
+   "en": "Which is called \"the king of cocktails\"?"
   },
   {
    "id": "qid20033/data/2",
@@ -1223,42 +1223,42 @@
   {
    "id": "qid20033/tqst/0",
    "ja": "「朝焼け」という意味がつけられたメキシコ発祥のカクテル「テキーラサンライズ」はどれか。",
-   "en": ""
+   "en": "Which is the Mexican-born cocktail \"Tequila Sunrise,\" named for the dawn sky?"
   },
   {
    "id": "qid20033/tans/0",
    "ja": "(テキーラサンライズ)",
-   "en": ""
+   "en": "(Tequila Sunrise)"
   },
   {
    "id": "qid20033/tans/1",
    "ja": "(マンハッタン)",
-   "en": ""
+   "en": "(Manhattan)"
   },
   {
    "id": "qid20033/tans/2",
    "ja": "(マティーニ)",
-   "en": ""
+   "en": "(Martini)"
   },
   {
    "id": "qid20033/tans/3",
    "ja": "(ブルーハワイ)",
-   "en": ""
+   "en": "(Blue Hawaii)"
   },
   {
    "id": "qid20033/texp/0",
    "ja": "テキーラサンライズは、グラスの中でテキーラとオレンジジュースを混ぜたあと、グレナデン(ザクロ)シロップを静かに注いでつくります。底に沈んだシロップの赤色とその上の部分のオレンジ色が朝焼けをイメージさせるカクテルです。\nちなみに、オレンジジュースをレモンジュースにかえて、氷とともにミキサーでブレンドしてつくるカクテルはピンク色になり、テキーラサンセットといいます。",
-   "en": ""
+   "en": "A Tequila Sunrise is made by mixing tequila and orange juice in the glass, then gently pouring in grenadine (pomegranate) syrup. The red syrup at the bottom and the orange above it bring a sunrise to mind.\nSwapping the orange juice for lemon juice and blending it with ice makes a pink cocktail called a Tequila Sunset."
   },
   {
    "id": "qid20033/tex1/0",
    "ja": "テキーラとオレンジジュース、グレナデン(ザクロ)シロップからつくられます。",
-   "en": ""
+   "en": "It's made from tequila, orange juice, and grenadine (pomegranate) syrup."
   },
   {
    "id": "qid20033/tqs1/0",
    "ja": "「テキーラサンライズ」はどれ？",
-   "en": ""
+   "en": "Which is the \"Tequila Sunrise\"?"
   },
   {
    "id": "qid20034/data/2",
@@ -1268,12 +1268,12 @@
   {
    "id": "qid20034/tqst/0",
    "ja": "蒸留酒に、薬草、スパイスなどで香味をつけたり、甘味料や着色料を加えたりした酒のことを、何というか。",
-   "en": ""
+   "en": "What's a spirit flavored with herbs, spices, and the like, with sweeteners or colorings added, called?"
   },
   {
    "id": "qid20034/tans/0",
    "ja": "リキュール",
-   "en": ""
+   "en": "Liqueur"
   },
   {
    "id": "qid20034/tans/1",
@@ -1283,22 +1283,22 @@
   {
    "id": "qid20034/tans/2",
    "ja": "ウイスキー",
-   "en": ""
+   "en": "Whisky"
   },
   {
    "id": "qid20034/texp/0",
    "ja": "リキュールとは、蒸留酒に薬草、果実などの香味成分と甘味料や着色料などを入れてつくったものをさします。日本では、エキス分が２度以上あるものをリキュールとしています。\nリキュールは、原料の違いから、ハーブ系・スパイス系・ナッツ系などに分類されます。\n代表的なリキュールは、カンパリオレンジなどで有名なカンパリや、カルーアミルクをつくるときに必要なカルーアコーヒーリキュールなどです。",
-   "en": ""
+   "en": "A liqueur is a spirit made with flavorings like herbs or fruit plus sweeteners and colorings. In Japan, those with 2 degrees or more of extract are classed as liqueurs.\nLiqueurs are grouped by ingredients into herbal, spice, nut, and other types.\nTypical liqueurs include Campari, famous for the Campari Orange, and Kahlua coffee liqueur, needed to make a Kahlua and milk."
   },
   {
    "id": "qid20034/tex1/0",
    "ja": "日本では、エキス分が２度以上あるものをリキュールとしています。",
-   "en": ""
+   "en": "In Japan, those with 2 degrees or more of extract are classed as liqueurs."
   },
   {
    "id": "qid20034/tqs1/0",
    "ja": "蒸留酒に、香味をつけたり、甘味料や着色料を加えたりした酒のことを、何という？",
-   "en": ""
+   "en": "What's a flavored, sweetened spirit called?"
   },
   {
    "id": "qid20035/data/2",
@@ -1308,37 +1308,37 @@
   {
    "id": "qid20035/tqst/0",
    "ja": "次のうち、ウォッカとオレンジジュースでつくるカクテルはどれか。",
-   "en": ""
+   "en": "Which cocktail is made with vodka and orange juice?"
   },
   {
    "id": "qid20035/tans/0",
    "ja": "スクリュードライバー",
-   "en": ""
+   "en": "Screwdriver"
   },
   {
    "id": "qid20035/tans/1",
    "ja": "モスコミュール",
-   "en": ""
+   "en": "Moscow Mule"
   },
   {
    "id": "qid20035/tans/2",
    "ja": "カルーアミルク",
-   "en": ""
+   "en": "Kahlua and milk"
   },
   {
    "id": "qid20035/texp/0",
    "ja": "スクリュードライバーは、ウォッカをオレンジジュースで割ったカクテルです。\n<img 1L>口当たりがよく飲みやすいため、思いがけずに酔ってしまうことがあります。\n油田の労働者たちが、のどの渇きをいやすためにネジ回しで混ぜて飲んだことが名前の由来だといわれています。\n<img 1L>モスコミュールは、ウォッカをジンジャーエールとレモンで割ったカクテルです。\n<img 1L>カルーアミルクは、カルーアというコーヒーリキュールをミルクで割ったカクテルです。",
-   "en": ""
+   "en": "A screwdriver is vodka mixed with orange juice.\n<img 1L>It goes down so smoothly that it can get you drunk before you know it.\nThe name is said to come from oil field workers who stirred it with a screwdriver to quench their thirst.\n<img 1L>A Moscow Mule is vodka mixed with ginger ale and lemon.\n<img 1L>A Kahlua and milk is Kahlua coffee liqueur mixed with milk."
   },
   {
    "id": "qid20035/tex1/0",
    "ja": "油田の労働者たちが、ネジ回しで混ぜて飲んだことが名前の由来だといわれています。",
-   "en": ""
+   "en": "The name is said to come from oil field workers who stirred it with a screwdriver."
   },
   {
    "id": "qid20035/tqs1/0",
    "ja": "ウォッカとオレンジジュースでつくるカクテルは？",
-   "en": ""
+   "en": "Which cocktail is made with vodka and orange juice?"
   },
   {
    "id": "qid20037/data/2",
@@ -1348,42 +1348,42 @@
   {
    "id": "qid20037/tqst/0",
    "ja": "上空で球状に開く打ち上げ花火を、何と呼ぶか。",
-   "en": ""
+   "en": "What are aerial fireworks that burst into a ball shape in the sky called?"
   },
   {
    "id": "qid20037/tans/0",
    "ja": "割物",
-   "en": ""
+   "en": "Warimono"
   },
   {
    "id": "qid20037/tans/1",
    "ja": "型物",
-   "en": ""
+   "en": "Katamono"
   },
   {
    "id": "qid20037/tans/2",
    "ja": "ポカ物",
-   "en": ""
+   "en": "Pokamono"
   },
   {
    "id": "qid20037/tans/3",
    "ja": "張物",
-   "en": ""
+   "en": "Harimono"
   },
   {
    "id": "qid20037/texp/0",
    "ja": "「割物」は、菊の花のように球状に開く打ち上げ花火です。ボールがどこから見ても丸いように、どこから見てもまん丸です。\n「型物」は、土星や蝶、文字などの形を表した打ち上げ花火です。\n「ポカ物」は、上空で玉が割れて、中から小さな「割物」や動きながら音を出す花火などを放出する打ち上げ花火です。\n「張物」は、張り渡したワイヤーに、火薬を詰めた細長い筒を等間隔につるしておき、一斉に点火する仕掛け花火です。次々と落ちていく火の粉が滝のように見えます。",
-   "en": ""
+   "en": "\"Warimono\" are aerial fireworks that open into a ball shape like a chrysanthemum. Just as a ball is round from any angle, they're perfectly round from anywhere.\n\"Katamono\" are aerial fireworks that form shapes like Saturn, butterflies, or letters.\n\"Pokamono\" are aerial fireworks whose shell splits in the sky and releases small warimono or fireworks that move and make noise.\n\"Harimono\" are set pieces where long tubes of gunpowder hang at even intervals from a stretched wire and are lit all at once. The falling sparks look like a waterfall."
   },
   {
    "id": "qid20037/tex1/0",
    "ja": "割物は上空で菊の花のように球状に開きます。",
-   "en": ""
+   "en": "Warimono open into a ball shape in the sky like a chrysanthemum."
   },
   {
    "id": "qid20037/tqs1/0",
    "ja": "球状に開く打ち上げ花火は？",
-   "en": ""
+   "en": "What are fireworks that burst into a ball shape called?"
   },
   {
    "id": "qid20039/data/2",
@@ -1393,7 +1393,7 @@
   {
    "id": "qid20039/tqst/0",
    "ja": "多数の花火の導火線をつなぎ、リズムよく打ち上げていく花火を何というか。",
-   "en": ""
+   "en": "What's the firework display where the fuses of many fireworks are linked and launched in rhythm called?"
   },
   {
    "id": "qid20039/tans/0",
@@ -1408,17 +1408,17 @@
   {
    "id": "qid20039/texp/0",
    "ja": "スターマインは、花火玉を入れた筒を数十本から数百本並べ、つながった導火線によって次々に打ち上げる方法のことです。\n玉の種類や大きさ、色合いの組み合わせ、打ち上げのリズムなどによって、さまざまな種類があり、音楽などと組み合わせた演出をすることもできます。",
-   "en": ""
+   "en": "A \"star mine\" is a method of lining up dozens to hundreds of tubes with fireworks shells and launching them one after another with linked fuses.\nThere are many kinds, depending on the type and size of the shells, the color combinations, and the rhythm of the launches, and they can be choreographed with music."
   },
   {
    "id": "qid20039/tex1/0",
    "ja": "スターマインは、音楽などと組み合わせて演出される連続花火です。",
-   "en": ""
+   "en": "A star mine is a rapid-fire display often choreographed with music."
   },
   {
    "id": "qid20039/tqs1/0",
    "ja": "多数の花火をリズムよく打ち上げていくのは？",
-   "en": ""
+   "en": "What's launching many fireworks in rhythm called?"
   },
   {
    "id": "qid20040/data/2",
@@ -1428,37 +1428,37 @@
   {
    "id": "qid20040/tqst/0",
    "ja": "この写真のような水中花火は、どのように点火しているか。",
-   "en": ""
+   "en": "How are underwater fireworks like the ones in this photo lit?"
   },
   {
    "id": "qid20040/tans/0",
    "ja": "ボートなどで移動しながら、順次花火に点火して投げ込む",
-   "en": ""
+   "en": "Lit and thrown in from a moving boat"
   },
   {
    "id": "qid20040/tans/1",
    "ja": "水の底に花火の筒を沈めておき、濡れても火の消えない導火線に点火する",
-   "en": ""
+   "en": "Sunk in tubes with waterproof fuses"
   },
   {
    "id": "qid20040/tans/2",
    "ja": "点火して上空のヘリコプターから投下する",
-   "en": ""
+   "en": "Lit and dropped from a helicopter"
   },
   {
    "id": "qid20040/texp/0",
    "ja": "水中花火とは、湾内や湖など静かな水面で行われる花火で、水の上にほぼ半円形に花が開きます。\n移動するボートから点火した花火玉を投下する、浮きなどに取り付けた花火玉に点火する、陸上の筒から水面に向かって打ち出すなどの方法で打ち上げられます。",
-   "en": ""
+   "en": "Underwater fireworks are set off on calm water like bays and lakes, and bloom in a near half-circle on the water.\nThey're launched by dropping lit shells from a moving boat, lighting shells attached to floats, or firing them at the water from tubes on land."
   },
   {
    "id": "qid20040/tex1/0",
    "ja": "水中花火とは、湾内や湖など静かな水面で行われる花火で、水の上にほぼ半円形に花が開きます。",
-   "en": ""
+   "en": "Underwater fireworks are set off on calm water like bays and lakes, and bloom in a near half-circle on the water."
   },
   {
    "id": "qid20040/tqs1/0",
    "ja": "水中花火は、どのように点火している？",
-   "en": ""
+   "en": "How are underwater fireworks lit?"
   },
   {
    "id": "qid20041/data/2",
@@ -1468,42 +1468,42 @@
   {
    "id": "qid20041/tqst/0",
    "ja": "花火大会であがる「たまやー」「かぎやー」の掛け声は、何に由来しているか。",
-   "en": ""
+   "en": "Where do the cheers \"Tamaya!\" and \"Kagiya!\" at Japanese firework shows come from?"
   },
   {
    "id": "qid20041/tans/0",
    "ja": "花火屋の屋号",
-   "en": ""
+   "en": "Firework makers' shop names"
   },
   {
    "id": "qid20041/tans/1",
    "ja": "花火の種類",
-   "en": ""
+   "en": "Types of fireworks"
   },
   {
    "id": "qid20041/tans/2",
    "ja": "花火大会の会場の町名",
-   "en": ""
+   "en": "Towns where shows were held"
   },
   {
    "id": "qid20041/tans/3",
    "ja": "花火好きの歌舞伎役者",
-   "en": ""
+   "en": "A kabuki actor who loved fireworks"
   },
   {
    "id": "qid20041/texp/0",
    "ja": "「かぎやー」、「たまやー」の掛け声は、江戸時代の２軒の花火屋の屋号からきています。\n「鍵屋」は日本橋横山町で創業し、その６代目が両国川開き大花火創始の際の花火師を務めました。\n後にのれん分けした両国吉川町「玉屋」が創業すると、上流に「鍵屋」、下流に「玉屋」が船を出し、互いに花火の技を競い合うようになりました。\n掛け声は、観客がよりよいと思うほうの屋号を呼んだことから始まりました。",
-   "en": ""
+   "en": "The cheers \"Kagiya!\" and \"Tamaya!\" come from the shop names of two Edo-period firework makers.\n\"Kagiya\" was founded in Yokoyama-cho, Nihonbashi, and its 6th master was the pyrotechnician when the great Ryogoku river-opening fireworks began.\nLater, when \"Tamaya\" of Ryogoku Yoshikawa-cho branched off from it, Kagiya launched boats upstream and Tamaya downstream, and they competed with their fireworks skills.\nThe cheers began with spectators calling out the name of whichever shop they thought was better."
   },
   {
    "id": "qid20041/tex1/0",
    "ja": "江戸時代の２軒の花火屋の屋号「玉屋」「鍵屋」からきています。",
-   "en": ""
+   "en": "They come from \"Tamaya\" and \"Kagiya,\" the shop names of two Edo-period firework makers."
   },
   {
    "id": "qid20041/tqs1/0",
    "ja": "「たまやー」「かぎやー」の由来は？",
-   "en": ""
+   "en": "Where do \"Tamaya!\" and \"Kagiya!\" come from?"
   },
   {
    "id": "qid20043/data/2",
@@ -2543,7 +2543,7 @@
   {
    "id": "qid20089/tans/2",
    "ja": "ライター",
-   "en": ""
+   "en": "A lighter"
   },
   {
    "id": "qid20089/texp/0",

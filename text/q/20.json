@@ -8,32 +8,32 @@
   {
    "id": "qid17528/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17528/tqst/1",
    "ja": "次の早口言葉の中で、<miiname>さんが、最も得意だと思ったものはどれでしょう。",
-   "en": ""
+   "en": "Which of these tongue twisters did <miiname> think they're best at?"
   },
   {
    "id": "qid17528/tans/0",
    "ja": "隣の客はよく柿食う客だ",
-   "en": ""
+   "en": "She sells seashells by the seashore"
   },
   {
    "id": "qid17528/tans/1",
    "ja": "赤巻紙青巻紙黄巻紙",
-   "en": ""
+   "en": "Red lorry, yellow lorry"
   },
   {
    "id": "qid17528/tans/2",
    "ja": "お綾や親におあやまりなさい",
-   "en": ""
+   "en": "Peter Piper picked a peck of pickled peppers"
   },
   {
    "id": "qid17528/tans/3",
    "ja": "庭に二羽裏庭には二羽鶏がいる",
-   "en": ""
+   "en": "Unique New York"
   },
   {
    "id": "qid17528/texp/0",
@@ -43,17 +43,17 @@
   {
    "id": "qid17528/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17528/tqs1/0",
    "ja": "次の早口言葉の中で、最も得意だと思うものは？",
-   "en": ""
+   "en": "Which of these tongue twisters are you best at?"
   },
   {
    "id": "qid17528/tqs1/1",
    "ja": "次の早口言葉で<miiname>さんが最も得意だと思ったものは？",
-   "en": ""
+   "en": "Which tongue twister is <miiname> best at?"
   },
   {
    "id": "qid17529/data/2",
@@ -63,32 +63,32 @@
   {
    "id": "qid17529/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17529/tqst/1",
    "ja": "<miiname>さんは、家族のだれかに謝りたいことがあるでしょうか。",
-   "en": ""
+   "en": "Is there something <miiname> wants to apologize to someone in the family for?"
   },
   {
    "id": "qid17529/tans/0",
    "ja": "ある",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "qid17529/tans/1",
    "ja": "ない",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "qid17529/tans/2",
    "ja": "あるような、ないような",
-   "en": ""
+   "en": "Sort of, maybe"
   },
   {
    "id": "qid17529/tans/3",
    "ja": "ひみつ",
-   "en": ""
+   "en": "It's a secret"
   },
   {
    "id": "qid17529/texp/0",
@@ -98,17 +98,17 @@
   {
    "id": "qid17529/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17529/tqs1/0",
    "ja": "実は家族のだれかに謝りたいことがある？",
-   "en": ""
+   "en": "Is there something you want to apologize to someone in the family for?"
   },
   {
    "id": "qid17529/tqs1/1",
    "ja": "<miiname>さんは、家族のだれかに謝りたいことがある？",
-   "en": ""
+   "en": "Does <miiname> want to apologize to someone in the family?"
   },
   {
    "id": "qid17530/data/2",
@@ -118,32 +118,32 @@
   {
    "id": "qid17530/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17530/tqst/1",
    "ja": "<miiname>さんは、いつも目玉焼きに何をかけると答えたでしょう。",
-   "en": ""
+   "en": "What did <miiname> say they always put on fried eggs?"
   },
   {
    "id": "qid17530/tans/0",
    "ja": "塩・コショウ",
-   "en": ""
+   "en": "Salt and pepper"
   },
   {
    "id": "qid17530/tans/1",
    "ja": "しょうゆ",
-   "en": ""
+   "en": "Soy sauce"
   },
   {
    "id": "qid17530/tans/2",
    "ja": "ソース",
-   "en": ""
+   "en": "Sauce"
   },
   {
    "id": "qid17530/tans/3",
    "ja": "そのほか",
-   "en": ""
+   "en": "Something else"
   },
   {
    "id": "qid17530/texp/0",
@@ -153,17 +153,17 @@
   {
    "id": "qid17530/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17530/tqs1/0",
    "ja": "目玉焼きには何をかける？",
-   "en": ""
+   "en": "What do you put on fried eggs?"
   },
   {
    "id": "qid17530/tqs1/1",
    "ja": "<miiname>さんは、いつも目玉焼きに何をかける？",
-   "en": ""
+   "en": "What does <miiname> always put on fried eggs?"
   },
   {
    "id": "qid17531/data/2",
@@ -173,32 +173,32 @@
   {
    "id": "qid17531/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17531/tqst/1",
    "ja": "<miiname>さんが家の中でいちばん落ち着くと答えた場所はどこでしょう。",
-   "en": ""
+   "en": "Where did <miiname> say they feel most relaxed at home?"
   },
   {
    "id": "qid17531/tans/0",
    "ja": "寝るところ",
-   "en": ""
+   "en": "Where I sleep"
   },
   {
    "id": "qid17531/tans/1",
    "ja": "風呂",
-   "en": ""
+   "en": "The bath"
   },
   {
    "id": "qid17531/tans/2",
    "ja": "トイレ",
-   "en": ""
+   "en": "The toilet"
   },
   {
    "id": "qid17531/tans/3",
    "ja": "そのほか",
-   "en": ""
+   "en": "Something else"
   },
   {
    "id": "qid17531/texp/0",
@@ -208,17 +208,17 @@
   {
    "id": "qid17531/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17531/tqs1/0",
    "ja": "家の中でいちばん落ち着く場所はどこ？",
-   "en": ""
+   "en": "Where do you feel most relaxed at home?"
   },
   {
    "id": "qid17531/tqs1/1",
    "ja": "<miiname>さんが家の中でいちばん落ち着くのはどこ？",
-   "en": ""
+   "en": "Where does <miiname> feel most relaxed at home?"
   },
   {
    "id": "qid17532/data/2",
@@ -228,32 +228,32 @@
   {
    "id": "qid17532/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17532/tqst/1",
    "ja": "<miiname>さんが風呂に入って最初に洗う場所はどこでしょう。",
-   "en": ""
+   "en": "What does <miiname> wash first in the bath?"
   },
   {
    "id": "qid17532/tans/0",
    "ja": "頭",
-   "en": ""
+   "en": "Hair"
   },
   {
    "id": "qid17532/tans/1",
    "ja": "顔",
-   "en": ""
+   "en": "Face"
   },
   {
    "id": "qid17532/tans/2",
    "ja": "体",
-   "en": ""
+   "en": "Body"
   },
   {
    "id": "qid17532/tans/3",
    "ja": "ひみつ",
-   "en": ""
+   "en": "It's a secret"
   },
   {
    "id": "qid17532/texp/0",
@@ -263,17 +263,17 @@
   {
    "id": "qid17532/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17532/tqs1/0",
    "ja": "風呂に入って最初に洗う場所はどこ？",
-   "en": ""
+   "en": "What do you wash first in the bath?"
   },
   {
    "id": "qid17532/tqs1/1",
    "ja": "<miiname>さんが風呂で最初に洗うのはどこ？",
-   "en": ""
+   "en": "What does <miiname> wash first in the bath?"
   },
   {
    "id": "qid17533/data/2",
@@ -283,32 +283,32 @@
   {
    "id": "qid17533/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17533/tqst/1",
    "ja": "<miiname>さんが遊びに行きたい場所はどこでしょう。",
-   "en": ""
+   "en": "Where would <miiname> like to go for fun?"
   },
   {
    "id": "qid17533/tans/0",
    "ja": "海や山",
-   "en": ""
+   "en": "The sea or mountains"
   },
   {
    "id": "qid17533/tans/1",
    "ja": "遊園地やショッピング",
-   "en": ""
+   "en": "Theme parks or shopping"
   },
   {
    "id": "qid17533/tans/2",
    "ja": "どこか遠くへ",
-   "en": ""
+   "en": "Somewhere far away"
   },
   {
    "id": "qid17533/tans/3",
    "ja": "家でぼーっとする",
-   "en": ""
+   "en": "Stay home and chill"
   },
   {
    "id": "qid17533/texp/0",
@@ -318,17 +318,17 @@
   {
    "id": "qid17533/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17533/tqs1/0",
    "ja": "次のうちから選ぶなら、遊びに行きたい場所はどこ？",
-   "en": ""
+   "en": "Which of these places would you like to go for fun?"
   },
   {
    "id": "qid17533/tqs1/1",
    "ja": "<miiname>さんが遊びに行きたい場所はどこ？",
-   "en": ""
+   "en": "Where would <miiname> like to go for fun?"
   },
   {
    "id": "qid17534/data/2",
@@ -338,32 +338,32 @@
   {
    "id": "qid17534/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17534/tqst/1",
    "ja": "<miiname>さんは100万円もらったら、どうするでしょう。",
-   "en": ""
+   "en": "What would <miiname> do if they were given a million yen?"
   },
   {
    "id": "qid17534/tans/0",
    "ja": "パーッと自分で使ってしまう",
-   "en": ""
+   "en": "Blow it all on myself"
   },
   {
    "id": "qid17534/tans/1",
    "ja": "だれかのために使う",
-   "en": ""
+   "en": "Spend it on someone else"
   },
   {
    "id": "qid17534/tans/2",
    "ja": "貯金する",
-   "en": ""
+   "en": "Save it"
   },
   {
    "id": "qid17534/tans/3",
    "ja": "ひみつ",
-   "en": ""
+   "en": "It's a secret"
   },
   {
    "id": "qid17534/texp/0",
@@ -373,17 +373,17 @@
   {
    "id": "qid17534/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17534/tqs1/0",
    "ja": "100万円もらったら、どうする？",
-   "en": ""
+   "en": "What would you do if you were given a million yen?"
   },
   {
    "id": "qid17534/tqs1/1",
    "ja": "<miiname>さんは100万円もらったら、どうする？",
-   "en": ""
+   "en": "What would <miiname> do with a million yen?"
   },
   {
    "id": "qid17535/data/2",
@@ -393,32 +393,32 @@
   {
    "id": "qid17535/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17535/tqst/1",
    "ja": "<miiname>さんが無人島に１つだけ持っていきたいものはどれでしょう。",
-   "en": ""
+   "en": "What one thing would <miiname> take to a desert island?"
   },
   {
    "id": "qid17535/tans/0",
    "ja": "ライター",
-   "en": ""
+   "en": "A lighter"
   },
   {
    "id": "qid17535/tans/1",
    "ja": "ナイフ",
-   "en": ""
+   "en": "A knife"
   },
   {
    "id": "qid17535/tans/2",
    "ja": "パンツ",
-   "en": ""
+   "en": "Underpants"
   },
   {
    "id": "qid17535/tans/3",
    "ja": "大切な写真",
-   "en": ""
+   "en": "A precious photo"
   },
   {
    "id": "qid17535/texp/0",
@@ -428,17 +428,17 @@
   {
    "id": "qid17535/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17535/tqs1/0",
    "ja": "無人島に１つだけ持っていくとしたら、次のうちどれ？",
-   "en": ""
+   "en": "If you could take one thing to a desert island, which would it be?"
   },
   {
    "id": "qid17535/tqs1/1",
    "ja": "<miiname>さんが無人島に１つだけ持っていきたいのはどれ？",
-   "en": ""
+   "en": "What one thing would <miiname> take to a desert island?"
   },
   {
    "id": "qid17536/data/2",
@@ -448,22 +448,22 @@
   {
    "id": "qid17536/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17536/tqst/1",
    "ja": "とても寒い日に、<miiname>さんがいちばん欲しいと思ったものはどれでしょう。",
-   "en": ""
+   "en": "On a very cold day, what did <miiname> want most?"
   },
   {
    "id": "qid17536/tans/0",
    "ja": "手袋",
-   "en": ""
+   "en": "Gloves"
   },
   {
    "id": "qid17536/tans/1",
    "ja": "マフラー",
-   "en": ""
+   "en": "A scarf"
   },
   {
    "id": "qid17536/tans/2",
@@ -473,7 +473,7 @@
   {
    "id": "qid17536/tans/3",
    "ja": "耳あて",
-   "en": ""
+   "en": "Earmuffs"
   },
   {
    "id": "qid17536/texp/0",
@@ -483,17 +483,17 @@
   {
    "id": "qid17536/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17536/tqs1/0",
    "ja": "とても寒い日に１つだけもらえるなら、次のうちどれ？",
-   "en": ""
+   "en": "If you could have one thing on a very cold day, which would it be?"
   },
   {
    "id": "qid17536/tqs1/1",
    "ja": "とても寒い日に、<miiname>さんがいちばん欲しいと思ったのは？",
-   "en": ""
+   "en": "On a very cold day, what does <miiname> want most?"
   },
   {
    "id": "qid17537/data/2",
@@ -503,32 +503,32 @@
   {
    "id": "qid17537/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17537/tqst/1",
    "ja": "<miiname>さんが、大切な人と一緒に座りたいと思ったのはどこでしょう。",
-   "en": ""
+   "en": "How would <miiname> like to sit with someone special?"
   },
   {
    "id": "qid17537/tans/0",
    "ja": "隣に並んで座る",
-   "en": ""
+   "en": "Side by side"
   },
   {
    "id": "qid17537/tans/1",
    "ja": "正面に向かいあって座る",
-   "en": ""
+   "en": "Face to face"
   },
   {
    "id": "qid17537/tans/2",
    "ja": "背中あわせに座る",
-   "en": ""
+   "en": "Back to back"
   },
   {
    "id": "qid17537/tans/3",
    "ja": "一緒には座れない",
-   "en": ""
+   "en": "Can't sit together"
   },
   {
    "id": "qid17537/texp/0",
@@ -538,17 +538,17 @@
   {
    "id": "qid17537/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17537/tqs1/0",
    "ja": "大切な人と一緒に座るなら、どこ？",
-   "en": ""
+   "en": "How would you sit with someone special?"
   },
   {
    "id": "qid17537/tqs1/1",
    "ja": "<miiname>さんが大切な人と一緒に座りたいと思ったのはどこ？",
-   "en": ""
+   "en": "How would <miiname> sit with someone special?"
   },
   {
    "id": "qid17538/data/2",
@@ -558,32 +558,32 @@
   {
    "id": "qid17538/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17538/tqst/1",
    "ja": "<miiname>さんがいちばん得意と思っているものはどれでしょう。",
-   "en": ""
+   "en": "What does <miiname> think they're best at?"
   },
   {
    "id": "qid17538/tans/0",
    "ja": "勉強すること",
-   "en": ""
+   "en": "Studying"
   },
   {
    "id": "qid17538/tans/1",
    "ja": "体を動かすこと",
-   "en": ""
+   "en": "Sports and exercise"
   },
   {
    "id": "qid17538/tans/2",
    "ja": "歌うことや演奏すること",
-   "en": ""
+   "en": "Singing or playing music"
   },
   {
    "id": "qid17538/tans/3",
    "ja": "絵を描くこと",
-   "en": ""
+   "en": "Drawing"
   },
   {
    "id": "qid17538/texp/0",
@@ -593,17 +593,17 @@
   {
    "id": "qid17538/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17538/tqs1/0",
    "ja": "次のうちから選ぶなら、いちばん得意なものは？",
-   "en": ""
+   "en": "Which of these are you best at?"
   },
   {
    "id": "qid17538/tqs1/1",
    "ja": "<miiname>さんがいちばん得意と思っているのはどれ？",
-   "en": ""
+   "en": "What does <miiname> think they're best at?"
   },
   {
    "id": "qid17539/data/2",
@@ -613,32 +613,32 @@
   {
    "id": "qid17539/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17539/tqst/1",
    "ja": "<miiname>さんがいちばん好きな映画のジャンルはどれでしょう。",
-   "en": ""
+   "en": "What's <miiname>'s favorite movie genre?"
   },
   {
    "id": "qid17539/tans/0",
    "ja": "アクション",
-   "en": ""
+   "en": "Action"
   },
   {
    "id": "qid17539/tans/1",
    "ja": "恋愛",
-   "en": ""
+   "en": "Romance"
   },
   {
    "id": "qid17539/tans/2",
    "ja": "ホラー",
-   "en": ""
+   "en": "Horror"
   },
   {
    "id": "qid17539/tans/3",
    "ja": "コメディ",
-   "en": ""
+   "en": "Comedy"
   },
   {
    "id": "qid17539/texp/0",
@@ -648,17 +648,17 @@
   {
    "id": "qid17539/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17539/tqs1/0",
    "ja": "次のうちから選ぶなら、いちばん好きな映画のジャンルは？",
-   "en": ""
+   "en": "Which of these is your favorite movie genre?"
   },
   {
    "id": "qid17539/tqs1/1",
    "ja": "<miiname>さんがいちばん好きな映画のジャンルはどれ？",
-   "en": ""
+   "en": "What's <miiname>'s favorite movie genre?"
   },
   {
    "id": "qid17540/data/2",
@@ -668,32 +668,32 @@
   {
    "id": "qid17540/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17540/tqst/1",
    "ja": "<miiname>さんは今の自分の体重をどう思っているでしょう。",
-   "en": ""
+   "en": "What does <miiname> think of their current weight?"
   },
   {
    "id": "qid17540/tans/0",
    "ja": "ちょうどよい",
-   "en": ""
+   "en": "Just right"
   },
   {
    "id": "qid17540/tans/1",
    "ja": "太り気味",
-   "en": ""
+   "en": "A bit heavy"
   },
   {
    "id": "qid17540/tans/2",
    "ja": "やせ気味",
-   "en": ""
+   "en": "A bit thin"
   },
   {
    "id": "qid17540/tans/3",
    "ja": "ひみつ",
-   "en": ""
+   "en": "It's a secret"
   },
   {
    "id": "qid17540/texp/0",
@@ -703,17 +703,17 @@
   {
    "id": "qid17540/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17540/tqs1/0",
    "ja": "今の自分の体重をどう思っている？",
-   "en": ""
+   "en": "What do you think of your current weight?"
   },
   {
    "id": "qid17540/tqs1/1",
    "ja": "<miiname>さんは今の自分の体重をどう思っている？",
-   "en": ""
+   "en": "What does <miiname> think of their weight?"
   },
   {
    "id": "qid17541/data/2",
@@ -723,32 +723,32 @@
   {
    "id": "qid17541/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17541/tqst/1",
    "ja": "<miiname>さんは家を引っ越したいと思っているでしょうか。",
-   "en": ""
+   "en": "Does <miiname> want to move house?"
   },
   {
    "id": "qid17541/tans/0",
    "ja": "今のままでよい",
-   "en": ""
+   "en": "I'm happy here"
   },
   {
    "id": "qid17541/tans/1",
    "ja": "もっと都会へ引っ越したい",
-   "en": ""
+   "en": "Move to the city"
   },
   {
    "id": "qid17541/tans/2",
    "ja": "もっと田舎へ引っ越したい",
-   "en": ""
+   "en": "Move to the country"
   },
   {
    "id": "qid17541/tans/3",
    "ja": "海外へ引っ越したい",
-   "en": ""
+   "en": "Move abroad"
   },
   {
    "id": "qid17541/texp/0",
@@ -758,17 +758,17 @@
   {
    "id": "qid17541/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17541/tqs1/0",
    "ja": "家を引っ越してみたい？",
-   "en": ""
+   "en": "Would you like to move house?"
   },
   {
    "id": "qid17541/tqs1/1",
    "ja": "<miiname>さんは家を引っ越したいと思っている？",
-   "en": ""
+   "en": "Does <miiname> want to move house?"
   },
   {
    "id": "qid17542/data/2",
@@ -778,32 +778,32 @@
   {
    "id": "qid17542/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17542/tqst/1",
    "ja": "<miiname>さんは携帯電話のメールを、１日にどれくらい送るでしょう。",
-   "en": ""
+   "en": "How many text messages does <miiname> send a day?"
   },
   {
    "id": "qid17542/tans/0",
    "ja": "10通以上",
-   "en": ""
+   "en": "10 or more"
   },
   {
    "id": "qid17542/tans/1",
    "ja": "９通以下",
-   "en": ""
+   "en": "9 or fewer"
   },
   {
    "id": "qid17542/tans/2",
    "ja": "ほとんど送らない",
-   "en": ""
+   "en": "Hardly any"
   },
   {
    "id": "qid17542/tans/3",
    "ja": "使っていない",
-   "en": ""
+   "en": "Don't use them"
   },
   {
    "id": "qid17542/texp/0",
@@ -813,17 +813,17 @@
   {
    "id": "qid17542/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17542/tqs1/0",
    "ja": "携帯電話のメール、１日にどれくらい送る？",
-   "en": ""
+   "en": "How many text messages do you send a day?"
   },
   {
    "id": "qid17542/tqs1/1",
    "ja": "<miiname>さんは携帯電話のメールを、１日にどれくらい送る？",
-   "en": ""
+   "en": "How many texts does <miiname> send a day?"
   },
   {
    "id": "qid17543/data/2",
@@ -833,22 +833,22 @@
   {
    "id": "qid17543/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17543/tqst/1",
    "ja": "<miiname>さんがいちばん好きなおでんの具はどれでしょう。",
-   "en": ""
+   "en": "What's <miiname>'s favorite oden ingredient?"
   },
   {
    "id": "qid17543/tans/0",
    "ja": "大根",
-   "en": ""
+   "en": "Daikon"
   },
   {
    "id": "qid17543/tans/1",
    "ja": "ちくわ",
-   "en": ""
+   "en": "Chikuwa"
   },
   {
    "id": "qid17543/tans/2",
@@ -868,17 +868,17 @@
   {
    "id": "qid17543/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17543/tqs1/0",
    "ja": "次のうちから選ぶなら、いちばん好きなおでんの具は？",
-   "en": ""
+   "en": "Which of these is your favorite oden ingredient?"
   },
   {
    "id": "qid17543/tqs1/1",
    "ja": "<miiname>さんがいちばん好きなおでんの具はどれ？",
-   "en": ""
+   "en": "What's <miiname>'s favorite oden ingredient?"
   },
   {
    "id": "qid17544/data/2",
@@ -888,32 +888,32 @@
   {
    "id": "qid17544/tqst/0",
    "ja": "<center><miiname>さんに</center>\n<center>質問です。</center>",
-   "en": ""
+   "en": "<center>A question</center>\n<center>for <miiname>.</center>"
   },
   {
    "id": "qid17544/tqst/1",
    "ja": "<miiname>さんがいちばん好きなスポーツはどれでしょう。",
-   "en": ""
+   "en": "What's <miiname>'s favorite sport?"
   },
   {
    "id": "qid17544/tans/0",
    "ja": "野球",
-   "en": ""
+   "en": "Baseball"
   },
   {
    "id": "qid17544/tans/1",
    "ja": "サッカー",
-   "en": ""
+   "en": "Soccer"
   },
   {
    "id": "qid17544/tans/2",
    "ja": "相撲",
-   "en": ""
+   "en": "Sumo"
   },
   {
    "id": "qid17544/tans/3",
    "ja": "ゴルフ",
-   "en": ""
+   "en": "Golf"
   },
   {
    "id": "qid17544/texp/0",
@@ -923,17 +923,17 @@
   {
    "id": "qid17544/tex1/0",
    "ja": "<miiname>さんのこと、ぜひ知っておきましょう。",
-   "en": ""
+   "en": "Be sure to get to know <miiname>."
   },
   {
    "id": "qid17544/tqs1/0",
    "ja": "次のうちから選ぶなら、いちばん好きなスポーツは？",
-   "en": ""
+   "en": "Which of these is your favorite sport?"
   },
   {
    "id": "qid17544/tqs1/1",
    "ja": "<miiname>さんがいちばん好きなスポーツはどれ？",
-   "en": ""
+   "en": "What's <miiname>'s favorite sport?"
   },
   {
    "id": "qid18000/data/2",

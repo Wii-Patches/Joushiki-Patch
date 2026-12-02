@@ -108,17 +108,17 @@
   {
    "id": "qid20384/tans/1",
    "ja": "コーヒー",
-   "en": ""
+   "en": "Coffee"
   },
   {
    "id": "qid20384/tans/2",
    "ja": "紅茶",
-   "en": ""
+   "en": "Black tea"
   },
   {
    "id": "qid20384/tans/3",
    "ja": "緑茶",
-   "en": ""
+   "en": "Green tea"
   },
   {
    "id": "qid20384/texp/0",
@@ -2938,7 +2938,7 @@
   {
    "id": "qid20466/tans/0",
    "ja": "<x>1000円",
-   "en": ""
+   "en": "<x>1,000 yen"
   },
   {
    "id": "qid20466/tans/1",
