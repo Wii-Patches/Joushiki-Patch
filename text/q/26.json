@@ -568,7 +568,7 @@
   {
    "id": "qid20523/tqst/0",
    "ja": "酒の肴などによく用いられる、この食品を何というか。",
-   "en": ""
+   "en": "What's this food, often served as a snack with drinks?"
   },
   {
    "id": "qid20523/tans/0",
@@ -588,17 +588,17 @@
   {
    "id": "qid20523/texp/0",
    "ja": "「かにみそ」とは、カニの甲羅の中にある、茶色や濃い緑色の中腸腺という内臓のことをいいます。酒の肴などとして食べられています。\nカニの「脳みそ」ではなく、見た目が味噌に似てるので、こう呼ばれるようになったようです。",
-   "en": ""
+   "en": "\"Kani miso\" is the brown or dark green organ inside a crab's shell called the midgut gland (hepatopancreas). It's eaten as a snack with drinks and the like.\nIt isn't the crab's \"brain\"; it seems it got the name because it looks like miso."
   },
   {
    "id": "qid20523/tex1/0",
    "ja": "「かにみそ」とは、カニの内臓のことです。",
-   "en": ""
+   "en": "\"Kani miso\" is a crab's internal organs."
   },
   {
    "id": "qid20523/tqs1/0",
    "ja": "この食品は？",
-   "en": ""
+   "en": "What's this food?"
   },
   {
    "id": "qid20524/data/2",
@@ -653,42 +653,42 @@
   {
    "id": "qid20525/tqst/0",
    "ja": "自動車の部分のうち、「ボンネット」と呼ばれるものはどこか。",
-   "en": ""
+   "en": "Which part of a car is called the \"hood\"?"
   },
   {
    "id": "qid20525/tans/0",
    "ja": "C(ボンネット)",
-   "en": ""
+   "en": "C(Hood)"
   },
   {
    "id": "qid20525/tans/1",
    "ja": "D(バンパー)",
-   "en": ""
+   "en": "D(Bumper)"
   },
   {
    "id": "qid20525/tans/2",
    "ja": "A(サンルーフ)",
-   "en": ""
+   "en": "A(Sunroof)"
   },
   {
    "id": "qid20525/tans/3",
    "ja": "B(ドア)",
-   "en": ""
+   "en": "B(Door)"
   },
   {
    "id": "qid20525/texp/0",
    "ja": "「ボンネット」は、車体の前部にあるエンジンルームなどのカバーです。前方から開けるものと、フロントガラス側から開けるものがあります。\n「バンパー」は、車の前後に取り付けられている緩衝装置のことです。自動車が衝突したときの衝撃を吸収する働きがあり、車体と乗員が受けるショックをやわらげてくれます。\n「フロントガラス」は、車の前面にある防風用ガラス。「ウィンドシールド」とも呼ばれています。使用されているガラスは合わせガラスで、衝撃に強く、破損しても破片の飛散が少ないのが特長です。\n「サンルーフ」は、採光と換気のために天井に付けられた開口部です。蓋の部分がガラスや透明な樹脂で出来ているものもあります。",
-   "en": ""
+   "en": "The \"hood\" is the cover over the engine compartment at the front of the car. Some open from the front, and some open from the windshield side.\nA \"bumper\" is a shock absorber attached to the front and back of a car. It absorbs the impact in a collision, softening the shock to the body and passengers.\nThe \"windshield\" is the wind-blocking glass at the front of the car. It's made of laminated glass, which is strong against impacts and scatters few fragments even if broken.\nA \"sunroof\" is an opening in the roof for light and ventilation. Some have a lid made of glass or clear plastic."
   },
   {
    "id": "qid20525/tex1/0",
    "ja": "ボンネットは自動車の前部の、エンジンなどを収容する部分のカバーです。",
-   "en": ""
+   "en": "The hood is the cover over the engine and so on at the front of a car."
   },
   {
    "id": "qid20525/tqs1/0",
    "ja": "「ボンネット」はどこ？",
-   "en": ""
+   "en": "Where is the \"hood\"?"
   },
   {
    "id": "qid20526/data/2",
@@ -698,42 +698,42 @@
   {
    "id": "qid20526/tqst/0",
    "ja": "自動車の部品のうち、「フォグランプ」と呼ばれるのはどれか。",
-   "en": ""
+   "en": "Which car part is called the \"fog light\"?"
   },
   {
    "id": "qid20526/tans/0",
    "ja": "C(フォグランプ)",
-   "en": ""
+   "en": "C(Fog light)"
   },
   {
    "id": "qid20526/tans/1",
    "ja": "A(ドアミラー)",
-   "en": ""
+   "en": "A(Side mirror)"
   },
   {
    "id": "qid20526/tans/2",
    "ja": "B(ヘッドライト)",
-   "en": ""
+   "en": "B(Headlight)"
   },
   {
    "id": "qid20526/tans/3",
    "ja": "D(ウインカー)",
-   "en": ""
+   "en": "D(Turn signal)"
   },
   {
    "id": "qid20526/texp/0",
    "ja": "「フォグランプ」は、霧(フォグ)などで視界が悪くなったときに使用される、ヘッドライトとは別の補助ライトです。通常は前部のバンパーの上や下に取り付けられています。ヘッドライトより近くを照らしますが、光の幅が広く、対向車からも確認しやすくなっています。\n「ヘッドライト」は、車のフロント部についている照明で、夜間の走行や雨で視界が悪いときに点灯します。\n「ウィンカー」は正式名称を「方向指示器(ターンシグナルランプ)」といいます。後方車両や歩行者などに、右折、左折、車線変更を知らせるために点滅させるライトです。フロント、サイド、リヤに取り付けられています。ウィンカーの色は橙色と決められています。",
-   "en": ""
+   "en": "\"Fog lights\" are auxiliary lights, separate from the headlights, used when visibility is poor due to fog and so on. They're usually mounted above or below the front bumper. They light up closer than headlights, but with a wider beam, and are easy for oncoming cars to see.\n\"Headlights\" are the lights on the front of a car, turned on when driving at night or when rain makes visibility poor.\n\"Turn signals,\" officially \"direction indicators,\" are lights that blink to tell vehicles behind and pedestrians that you're turning right or left or changing lanes. They're mounted on the front, sides, and rear. Turn signals are required to be amber."
   },
   {
    "id": "qid20526/tex1/0",
    "ja": "「フォグランプ」は、霧などで視界が悪くなったときに使用される補助ライトです。",
-   "en": ""
+   "en": "\"Fog lights\" are auxiliary lights used when fog and so on make visibility poor."
   },
   {
    "id": "qid20526/tqs1/0",
    "ja": "「フォグランプ」はどれ？",
-   "en": ""
+   "en": "Which is the \"fog light\"?"
   },
   {
    "id": "qid20527/data/2",
@@ -743,42 +743,42 @@
   {
    "id": "qid20527/tqst/0",
    "ja": "車の形状で、「セダンタイプ」と呼ばれるのはどれか。",
-   "en": ""
+   "en": "Which of these car shapes is called a \"sedan\"?"
   },
   {
    "id": "qid20527/tans/0",
    "ja": "(セダン)",
-   "en": ""
+   "en": "(Sedan)"
   },
   {
    "id": "qid20527/tans/1",
    "ja": "(トラック)",
-   "en": ""
+   "en": "(Truck)"
   },
   {
    "id": "qid20527/tans/2",
    "ja": "(ミニバン)",
-   "en": ""
+   "en": "(Minivan)"
   },
   {
    "id": "qid20527/tans/3",
    "ja": "(クーペ)",
-   "en": ""
+   "en": "(Coupe)"
   },
   {
    "id": "qid20527/texp/0",
    "ja": "<img 1R>「セダン」は乗用車の最も代表的な形状です。独立したエンジンルームと独立したトランクのあいだに車室がある３ボックス型が主流となっています。\nまた、日本やアメリカでいう「セダン」は、イギリスでは「サルーン」、ドイツでは「リムジーネ」、フランスでは「ベルリーヌ」と呼ばれます。\n「クーペ」は、もともとフランス語で、「二人乗りの箱馬車」の意味です。本来は二人乗りでツードア、セダンよりやや屋根が小さく、前席主体のスポーティーな乗用車のことですが、４人乗りやフォードアのものもあります。\n「ミニバン」は、車高が高めで、乗車スペースが広く、多人数が乗車できる乗用車です。一般的には、ボンネットがあり、シートが３列で７・８人乗りのものをいいます。",
-   "en": ""
+   "en": "<img 1R>The \"sedan\" is the most typical shape of passenger car. The mainstream is the three-box type, with the cabin between a separate engine compartment and a separate trunk.\nWhat Japan and the US call a \"sedan\" is called a \"saloon\" in the UK, a \"Limousine\" in Germany, and a \"berline\" in France.\n\"Coupe\" is originally French for a two-seat box carriage. It originally meant a sporty two-door, two-seat car with a slightly smaller roof than a sedan, focused on the front seats, but there are also four-seat and four-door ones.\nA \"minivan\" is a passenger car with a high roof and a roomy cabin that can carry many people. Generally it means one with a hood, 3 rows of seats, and room for 7 or 8."
   },
   {
    "id": "qid20527/tex1/0",
    "ja": "セダンは、最も代表的な乗用車の形状です。",
-   "en": ""
+   "en": "The sedan is the most typical shape of passenger car."
   },
   {
    "id": "qid20527/tqs1/0",
    "ja": "「セダンタイプ」はどれ？",
-   "en": ""
+   "en": "Which is a \"sedan\"?"
   },
   {
    "id": "qid20528/data/2",
@@ -788,37 +788,37 @@
   {
    "id": "qid20528/tqst/0",
    "ja": "車の「四輪駆動」の説明として、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"four-wheel drive\" cars?"
   },
   {
    "id": "qid20528/tans/0",
    "ja": "二輪駆動車より燃費がよい",
-   "en": ""
+   "en": "Better fuel economy than two-wheel drive"
   },
   {
    "id": "qid20528/tans/1",
    "ja": "悪路の走行に適している",
-   "en": ""
+   "en": "Suited to driving on rough roads"
   },
   {
    "id": "qid20528/tans/2",
    "ja": "略称は「4WD」である",
-   "en": ""
+   "en": "Abbreviated as \"4WD\""
   },
   {
    "id": "qid20528/texp/0",
    "ja": "四輪駆動とは、文字通り「４輪すべてを駆動させる車」のことです。\n英語の「four-wheel drive」の略から「4WD」、４輪のうちの４輪が駆動することから「４×４(フォーバイフォー)」とも呼ばれています。\n悪路走行にも強く、オフロードや雪道などで力を発揮しますが、駆動系の構造が複雑で、重量と抵抗が増加するため、燃費が二輪駆動車より悪くなるのが普通です。",
-   "en": ""
+   "en": "Four-wheel drive literally means a car that drives all 4 wheels.\nIt's called \"4WD,\" short for \"four-wheel drive,\" and also \"4x4,\" since 4 of its 4 wheels are driven.\nIt's strong on bad roads and shines off-road and on snowy roads, but the drivetrain is complex, adding weight and resistance, so its fuel economy is usually worse than two-wheel drive."
   },
   {
    "id": "qid20528/tex1/0",
    "ja": "駆動系の構造が複雑で、燃費が二輪駆動車より悪くなります。",
-   "en": ""
+   "en": "The drivetrain is complex, so its fuel economy is worse than two-wheel drive."
   },
   {
    "id": "qid20528/tqs1/0",
    "ja": "「四輪駆動」について<red>間違っている</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of \"four-wheel drive\"?"
   },
   {
    "id": "qid20529/data/2",
@@ -828,42 +828,42 @@
   {
    "id": "qid20529/tqst/0",
    "ja": "次のうち、道路運送車両法に定められる「軽自動車(二輪自動車以外で特殊自動車を除く)」の定義に関係が<red>ない</red>規格はどれか。",
-   "en": ""
+   "en": "Which spec is <red>NOT</red> part of Japan's legal definition of a \"kei car\" (light motor vehicle)?"
   },
   {
    "id": "qid20529/tans/0",
    "ja": "車体の重量",
-   "en": ""
+   "en": "Vehicle weight"
   },
   {
    "id": "qid20529/tans/1",
    "ja": "車体の横幅",
-   "en": ""
+   "en": "Vehicle width"
   },
   {
    "id": "qid20529/tans/2",
    "ja": "車体の高さ",
-   "en": ""
+   "en": "Vehicle height"
   },
   {
    "id": "qid20529/tans/3",
    "ja": "エンジンの排気量",
-   "en": ""
+   "en": "Engine displacement"
   },
   {
    "id": "qid20529/texp/0",
    "ja": "軽自動車(二輪自動車以外で特殊自動車を除く)の規格は、道路運送車両法の施行規則で定められており、現在の規格は長さ3.40ｍ以下、幅1.48ｍ以下、高さ2.00ｍ以下、排気量0.660<ex l>(660cc)以下となっています。",
-   "en": ""
+   "en": "The specs for kei cars (excluding two-wheelers and special vehicles) are set by the enforcement regulations of Japan's Road Transport Vehicle Act. The current specs are length up to 3.40m, width up to 1.48m, height up to 2.00m, and displacement up to 0.660<ex l> (660cc)."
   },
   {
    "id": "qid20529/tex1/0",
    "ja": "現在の規格は長さ3.40ｍ以下、幅1.48ｍ以下、高さ2.00ｍ以下、排気量0.660<ex l>(660cc)以下となっています。",
-   "en": ""
+   "en": "The current specs are length up to 3.40m, width up to 1.48m, height up to 2.00m, and displacement up to 0.660<ex l> (660cc)."
   },
   {
    "id": "qid20529/tqs1/0",
    "ja": "「軽自動車(二輪自動車以外で特殊自動車を除く)」の定義に関係が<red>ない</red>のは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> part of the \"kei car\" definition?"
   },
   {
    "id": "qid20530/data/2",
@@ -873,7 +873,7 @@
   {
    "id": "qid20530/tqst/0",
    "ja": "次にあげる単位の中で、「車の燃費」を表しているものはどれか。",
-   "en": ""
+   "en": "Which of these units expresses a car's \"fuel economy\"?"
   },
   {
    "id": "qid20530/tans/0",
@@ -898,17 +898,17 @@
   {
    "id": "qid20530/texp/0",
    "ja": "自動車の性能、特に経済性を測る一つの目安が燃費です。１<ex l>の燃料で何km走れるかを数値で表します。単位はkm/<ex l>です。\n日本では10・15モード法という計測方法が採用されています。これは市街地を想定した10の走行パターンと、郊外を想定した15の走行パターンをテスター上で行うもので、自動車メーカーはこの結果を測定して国土交通省に申告します。",
-   "en": ""
+   "en": "Fuel economy is one measure of a car's performance, especially its economy. It's the number of km it can travel on 1<ex l> of fuel, in units of km/<ex l>.\nJapan uses a measurement method called the 10-15 mode. It runs 10 driving patterns simulating city streets and 15 patterns simulating suburbs on a test bench, and automakers report the results to the Ministry of Land, Infrastructure, Transport and Tourism."
   },
   {
    "id": "qid20530/tex1/0",
    "ja": "車の燃費は、１<ex l>の燃料で何km走れるかを数値で表します。",
-   "en": ""
+   "en": "A car's fuel economy is the number of km it can travel on 1<ex l> of fuel."
   },
   {
    "id": "qid20530/tqs1/0",
    "ja": "「車の燃費」を表す単位は？",
-   "en": ""
+   "en": "Which unit expresses \"fuel economy\"?"
   },
   {
    "id": "qid20531/data/2",
@@ -943,22 +943,22 @@
   {
    "id": "qid20532/tqst/0",
    "ja": "総排気量3000ccのガソリンエンジンをもつ普通乗用車に付けられるナンバープレートは次のうちどれか。",
-   "en": ""
+   "en": "Which license plate goes on a regular passenger car with a 3000cc gasoline engine?"
   },
   {
    "id": "qid20532/texp/0",
    "ja": "「３」は乗車定員10人以下の人の運送に使われる自家用普通乗用車に付けられる番号です。普通乗用車とは大きさが全長12ｍ以下、全幅2.5ｍ以下、全高3.8ｍ以下のものをさします。\nさらに、全長4.7ｍ以下、全幅1.7ｍ以下、全高2.0ｍ以下、さらにガソリンエンジンでは総排気量2000cc以下という、「５」「７」で始まる小型乗用車の規格を一つでも超えた場合にも「３」ナンバーになります。",
-   "en": ""
+   "en": "\"3\" is the number given to private regular passenger cars used to carry up to 10 people. Regular passenger cars are up to 12m long, 2.5m wide, and 3.8m high.\nAlso, a car that exceeds even one of the specs for small passenger cars, which start with \"5\" or \"7\" (length up to 4.7m, width up to 1.7m, height up to 2.0m, and for gasoline engines, displacement up to 2000cc), gets a \"3\" plate."
   },
   {
    "id": "qid20532/tex1/0",
    "ja": "エンジンの排気量が2000ccより大きい普通乗用車は、分類番号が３で始まります。",
-   "en": ""
+   "en": "Regular passenger cars with engines over 2000cc have a classification number starting with 3."
   },
   {
    "id": "qid20532/tqs1/0",
    "ja": "排気量3000ccのガソリンエンジンをもつ普通乗用車のナンバープレートは？",
-   "en": ""
+   "en": "Which plate goes on a car with a 3000cc gasoline engine?"
   },
   {
    "id": "qid20533/data/2",
@@ -968,42 +968,42 @@
   {
    "id": "qid20533/tqst/0",
    "ja": "次の生地のうち、「フェルト」はどれか。",
-   "en": ""
+   "en": "Which of these fabrics is \"felt\"?"
   },
   {
    "id": "qid20533/tans/0",
    "ja": "(フェルト)",
-   "en": ""
+   "en": "(Felt)"
   },
   {
    "id": "qid20533/tans/1",
    "ja": "(キルティング)",
-   "en": ""
+   "en": "(Quilting)"
   },
   {
    "id": "qid20533/tans/2",
    "ja": "(ベルベット)",
-   "en": ""
+   "en": "(Velvet)"
   },
   {
    "id": "qid20533/tans/3",
    "ja": "(デニム)",
-   "en": ""
+   "en": "(Denim)"
   },
   {
    "id": "qid20533/texp/0",
    "ja": "フェルトは、羊毛などの原毛に水分を含ませ熱と圧力をかけ揉み固めたものです。\n通気性・保温力・弾力性に富んでいるため、帽子や敷物などに使われています。\nまた、茶席などで伝統的に使われている緋毛氈も、フェルトの一種です。",
-   "en": ""
+   "en": "Felt is made by wetting raw wool and the like, then applying heat and pressure and kneading it until it binds.\nIt breathes well, keeps heat in, and is springy, so it's used for hats, rugs, and so on.\nThe red felt carpet traditionally used at tea ceremonies is also a kind of felt."
   },
   {
    "id": "qid20533/tex1/0",
    "ja": "フェルトは、羊毛などの原毛に水分を含ませ熱と圧力をかけ揉み固めたものです。",
-   "en": ""
+   "en": "Felt is made by wetting raw wool and applying heat and pressure until it binds."
   },
   {
    "id": "qid20533/tqs1/0",
    "ja": "「フェルト」はどれ？",
-   "en": ""
+   "en": "Which is \"felt\"?"
   },
   {
    "id": "qid20534/data/2",
@@ -1013,42 +1013,42 @@
   {
    "id": "qid20534/tqst/0",
    "ja": "この道具は、何に使うものか。",
-   "en": ""
+   "en": "What is this tool used for?"
   },
   {
    "id": "qid20534/tans/0",
    "ja": "刺繍",
-   "en": ""
+   "en": "Embroidery"
   },
   {
    "id": "qid20534/tans/1",
    "ja": "レース編み",
-   "en": ""
+   "en": "Lacemaking"
   },
   {
    "id": "qid20534/tans/2",
    "ja": "かぎ針編み",
-   "en": ""
+   "en": "Crochet"
   },
   {
    "id": "qid20534/tans/3",
    "ja": "機織り",
-   "en": ""
+   "en": "Weaving"
   },
   {
    "id": "qid20534/texp/0",
    "ja": "刺繍枠は、刺繍をするときに使う道具の一つです。\n刺繍枠を使うと、布をピンと張って作業できるので、縫い縮みの少ないきれいな刺繍をつくることができます。<img 1L>\nもちろん、刺繍枠なしでもできますが、使ったほうがより早く美しく刺すことができ、また作業中の作品の持ち運びにも便利です。",
-   "en": ""
+   "en": "An embroidery hoop is one of the tools used for embroidery.\nWith a hoop, you can work with the fabric pulled taut, so you can make neat embroidery with little puckering.<img 1L>\nOf course you can embroider without one, but using one makes stitching faster and prettier, and makes it easy to carry your work around."
   },
   {
    "id": "qid20534/tex1/0",
    "ja": "これは刺繍をするときに、布をピンと張るために使う枠です。",
-   "en": ""
+   "en": "This is a hoop used to hold fabric taut while embroidering."
   },
   {
    "id": "qid20534/tqs1/0",
    "ja": "この道具は、何に使う？",
-   "en": ""
+   "en": "What is this tool used for?"
   },
   {
    "id": "qid20535/data/2",
@@ -1058,7 +1058,7 @@
   {
    "id": "qid20535/tqst/0",
    "ja": "この写真のように、いくつもの布を合わせて、１枚の布にする手芸のことを何というか。",
-   "en": ""
+   "en": "What's the craft of joining many pieces of fabric into one, like in this photo?"
   },
   {
    "id": "qid20535/tans/0",
@@ -1073,17 +1073,17 @@
   {
    "id": "qid20535/texp/0",
    "ja": "パッチワークとは、さまざまな色、柄、形の小さな布をはぎ合わせて、大きな一つの布をつくる手芸の技法のことです。ヨーロッパで生まれ、アメリカで発展し、ベッドカバーやクッションなどによく使われています。\nパッチは、「接ぎ布、当て布」という意味です。",
-   "en": ""
+   "en": "Patchwork is a craft technique of sewing together small pieces of fabric in various colors, patterns, and shapes to make one large piece. Born in Europe and developed in America, it's often used for bedspreads, cushions, and so on.\nA \"patch\" is a piece of fabric used to mend or cover."
   },
   {
    "id": "qid20535/tex1/0",
    "ja": "さまざまな色や柄の布を合わせて、一つの面をつくる手芸技法を、パッチワークといいます。",
-   "en": ""
+   "en": "The craft of joining fabrics of various colors and patterns into one surface is called patchwork."
   },
   {
    "id": "qid20535/tqs1/0",
    "ja": "いくつもの布を合わせて、１枚の布にする手芸は？",
-   "en": ""
+   "en": "What's the craft of joining many fabrics into one?"
   },
   {
    "id": "qid20536/data/2",
@@ -1093,7 +1093,7 @@
   {
    "id": "qid20536/tqst/0",
    "ja": "版画の木版刷りで、版木に当てた紙を上からこする際に使うこの道具は何というか。",
-   "en": ""
+   "en": "What's this tool, used in woodblock printing to rub the paper laid on the block?"
   },
   {
    "id": "qid20536/tans/0",
@@ -1113,17 +1113,17 @@
   {
    "id": "qid20536/texp/0",
    "ja": "「ばれん」とは、木版刷りで、版木に当てた紙を上からこすり、インクを紙の表面に付着させるのに使う道具です。\n伝統的なものは、和紙でつくった皿形のものの中に芯を入れ竹皮で包んであります。",
-   "en": ""
+   "en": "A \"baren\" is a tool used in woodblock printing to rub the paper laid on the block from above, transferring the ink to the paper's surface.\nTraditional ones have a core placed in a dish-shaped piece made of washi paper, wrapped in bamboo sheath."
   },
   {
    "id": "qid20536/tex1/0",
    "ja": "木版刷りで、版木に当てた紙を上からこする道具を「ばれん」といいます。",
-   "en": ""
+   "en": "The tool used to rub the paper laid on the block in woodblock printing is called a \"baren.\""
   },
   {
    "id": "qid20536/tqs1/0",
    "ja": "木版画に使う、この道具は？",
-   "en": ""
+   "en": "What's this woodblock printing tool?"
   },
   {
    "id": "qid20539/data/2",
@@ -1133,7 +1133,7 @@
   {
    "id": "qid20539/tqst/0",
    "ja": "この道具でレーヨン製の糸を編む手芸のことを、一般に何と呼ぶか。",
-   "en": ""
+   "en": "What's the craft of knitting rayon yarn with this tool generally called?"
   },
   {
    "id": "qid20539/tans/0",
@@ -1148,17 +1148,17 @@
   {
    "id": "qid20539/texp/0",
    "ja": "リリヤンとは、人造絹糸(レーヨン)をメリヤス編みにした手芸・装飾用の糸のことをいいます。ユリの花の「リリー」と糸の「ヤーン」からきています。\n<img 1L>また、この糸でプラスチック製などの小さな筒状の編み機を使って編む手芸のこともリリヤンと呼ばれています。\n子どもが気軽にリリヤンを楽しむために、編み機、編み棒、糸、糸巻きのセットも売られています。",
-   "en": ""
+   "en": "\"Lily yarn\" (riliyan) is a craft and decorative yarn made by knitting artificial silk (rayon) into a tube. The name comes from \"lily,\" the flower, and \"yarn.\"\n<img 1L>The craft of knitting this yarn on a small tube-shaped knitter, often made of plastic, is also called riliyan (like spool knitting).\nSets with a knitter, needle, yarn, and spool are sold so kids can enjoy it easily."
   },
   {
    "id": "qid20539/tex1/0",
    "ja": "この道具で使う、レーヨンをメリヤス編みにした糸のこともまたリリヤンといいます。",
-   "en": ""
+   "en": "The rayon yarn knitted into a tube that's used with this tool is also called riliyan."
   },
   {
    "id": "qid20539/tqs1/0",
    "ja": "この道具でレーヨン製の糸を編む手芸のことを何と呼ぶ？",
-   "en": ""
+   "en": "What's knitting rayon yarn with this tool called?"
   },
   {
    "id": "qid20540/data/2",
@@ -1168,42 +1168,42 @@
   {
    "id": "qid20540/tqst/0",
    "ja": "刺繍の縫い方の一つ、「クロスステッチ」はどれか。",
-   "en": ""
+   "en": "Which is the embroidery stitch called the \"cross stitch\"?"
   },
   {
    "id": "qid20540/tans/0",
    "ja": "(クロスステッチ)",
-   "en": ""
+   "en": "(Cross stitch)"
   },
   {
    "id": "qid20540/tans/1",
    "ja": "(チェーンステッチ)",
-   "en": ""
+   "en": "(Chain stitch)"
   },
   {
    "id": "qid20540/tans/2",
    "ja": "(アウトラインステッチ)",
-   "en": ""
+   "en": "(Outline stitch)"
   },
   {
    "id": "qid20540/tans/3",
    "ja": "(サテンステッチ)",
-   "en": ""
+   "en": "(Satin stitch)"
   },
   {
    "id": "qid20540/texp/0",
    "ja": "クロスステッチは、縫い目が×のように交差する縫い方です。\n<img 1R>チェーンステッチは、小さな輪が連続してチェーンのように見える縫い方です。\n<img 1R>アウトラインステッチは、線を表現する縫い方です。隣り合わせになる糸の重ね方によって太くも細くもできます。\n<img 1R>サテンステッチは、広い面を縫いつぶすのに使われる縫い方です。",
-   "en": ""
+   "en": "Cross stitch is a stitch where the stitches cross like an X.\n<img 1R>Chain stitch is a stitch made of small loops in a row that look like a chain.\n<img 1R>Outline stitch is a stitch for drawing lines. It can be thick or thin depending on how adjacent threads overlap.\n<img 1R>Satin stitch is a stitch used to fill in wide areas."
   },
   {
    "id": "qid20540/tex1/0",
    "ja": "クロスステッチは、縫い目が×のように交差する縫い方です。",
-   "en": ""
+   "en": "Cross stitch is a stitch where the stitches cross like an X."
   },
   {
    "id": "qid20540/tqs1/0",
    "ja": "「クロスステッチ」はどれ？",
-   "en": ""
+   "en": "Which is \"cross stitch\"?"
   },
   {
    "id": "qid20542/data/2",
@@ -1213,42 +1213,42 @@
   {
    "id": "qid20542/tqst/0",
    "ja": "「ワンレン」と呼ばれる髪形は、次のうちどれか。",
-   "en": ""
+   "en": "Which hairstyle is called a \"one-length\"?"
   },
   {
    "id": "qid20542/tans/0",
    "ja": "(ワンレン)",
-   "en": ""
+   "en": "(One-length)"
   },
   {
    "id": "qid20542/tans/1",
    "ja": "(ソバージュ)",
-   "en": ""
+   "en": "(Sauvage perm)"
   },
   {
    "id": "qid20542/tans/2",
    "ja": "(ショート)",
-   "en": ""
+   "en": "(Short)"
   },
   {
    "id": "qid20542/tans/3",
    "ja": "(おかっぱ)",
-   "en": ""
+   "en": "(Bob)"
   },
   {
    "id": "qid20542/texp/0",
    "ja": "ワンレンとは、「ワンレングスカット(one length cut)」の略で、前髪から後ろまで同じ長さに切りそろえたストレートのヘアスタイルです。\n「ワンレン」が流行したのは、1980年代後半～1990年代初頭のバブル期でした。ワンレンロングは、ボディコンとともにそのころのディスコブームを象徴するファッションです。",
-   "en": ""
+   "en": "\"Wanren\" is short for \"one-length cut,\" a straight hairstyle cut to the same length from the bangs to the back.\nIt was in fashion during Japan's bubble era, from the late 1980s to the early 1990s. Long one-length hair, along with bodycon dresses, was the fashion that symbolized the disco boom of the time."
   },
   {
    "id": "qid20542/tex1/0",
    "ja": "ワンレンとは、前髪から後ろまで同じ長さに切りそろえたストレートの髪形です。",
-   "en": ""
+   "en": "A one-length is a straight hairstyle cut to the same length from the bangs to the back."
   },
   {
    "id": "qid20542/tqs1/0",
    "ja": "「ワンレン」の髪形はどれ？",
-   "en": ""
+   "en": "Which is the \"one-length\" hairstyle?"
   },
   {
    "id": "qid20543/data/2",
@@ -1258,7 +1258,7 @@
   {
    "id": "qid20543/tqst/0",
    "ja": "写真のように、髪の毛を縮らせ、丸く刈りそろえた髪形を何というか。",
-   "en": ""
+   "en": "What's the hairstyle with curled hair trimmed into a round shape, like in the photo?"
   },
   {
    "id": "qid20543/tans/0",
@@ -1278,17 +1278,17 @@
   {
    "id": "qid20543/texp/0",
    "ja": "アフロとは、アフロヘア(Afro-hair)の略で、「アフリカ風の髪形」「アフリカ系の髪形」という意味です。髪を大きく膨らませ、丸い形にして、縮れた毛を目立たせるスタイルです。",
-   "en": ""
+   "en": "\"Afro\" is short for Afro hair, meaning an African-style hairstyle. It's a style where the hair is puffed out into a big round shape, showing off its curls."
   },
   {
    "id": "qid20543/tex1/0",
    "ja": "アフロとは、アフロヘアの略で、「アフリカ風の髪形」という意味があります。",
-   "en": ""
+   "en": "\"Afro\" is short for Afro hair, meaning an \"African-style hairstyle.\""
   },
   {
    "id": "qid20543/tqs1/0",
    "ja": "髪の毛を縮らせ、丸く刈りそろえた髪形は？",
-   "en": ""
+   "en": "What's the round, curly hairstyle?"
   },
   {
    "id": "qid20544/data/2",
@@ -1298,7 +1298,7 @@
   {
    "id": "qid20544/tqst/0",
    "ja": "音楽ジャンルの一つ「ロック」は、もともとどのようなことばの略語として生まれたか。",
-   "en": ""
+   "en": "The music genre \"rock\" was originally short for what?"
   },
   {
    "id": "qid20544/tans/0",
@@ -1318,17 +1318,17 @@
   {
    "id": "qid20544/texp/0",
    "ja": "「ロック」は、1950年代のアメリカで誕生したポピュラー音楽であるロックンロール(Rock and RollまたはRock 'n' Roll)の略です。\n「ロックンロール」の名付け親は、1950年代のアメリカにおいて「ラジオ界の帝王」と謳われた白人のDJアラン=フリードとされています。\n「ロック」の音楽的特徴は、「黒人のリズム＆ブルースに白人のカントリーミュージックの要素を加味したもの」といわれています。\nロックが誕生した当時は黒人差別が当たり前だったため、白人には受け入れられませんでした。しかし、アラン=フリードは深夜番組でチャック=ベリーなどの「ブラックミュージック」を流し続け、それが大ヒットし、広く聴かれるようになりました。",
-   "en": ""
+   "en": "\"Rock\" is short for rock and roll (or rock 'n' roll), popular music born in 1950s America.\nThe person credited with naming it \"rock and roll\" is Alan Freed, a white DJ hailed as the \"king of radio\" in 1950s America.\nRock's musical character is said to be \"Black rhythm and blues with elements of white country music added.\"\nWhen rock was born, racial discrimination was common, so whites didn't accept it at first. But Alan Freed kept playing \"Black music\" like Chuck Berry on his late-night show, which became a big hit, and it came to be widely heard."
   },
   {
    "id": "qid20544/tex1/0",
    "ja": "ロックは、1950年代のアメリカで誕生した「ロックンロール」の略です。",
-   "en": ""
+   "en": "Rock is short for \"rock and roll,\" born in 1950s America."
   },
   {
    "id": "qid20544/tqs1/0",
    "ja": "「ロック」は、何ということばの略？",
-   "en": ""
+   "en": "\"Rock\" is short for what?"
   },
   {
    "id": "qid20545/data/2",
@@ -1338,42 +1338,42 @@
   {
    "id": "qid20545/tqst/0",
    "ja": "8000円の商品に「30％OFF」という表示がある場合、いくらになるか。",
-   "en": ""
+   "en": "An item costing 8,000 yen is marked \"30% OFF.\" How much is it?"
   },
   {
    "id": "qid20545/tans/0",
    "ja": "<x>1600円",
-   "en": ""
+   "en": "<x>1,600 yen"
   },
   {
    "id": "qid20545/tans/1",
    "ja": "<x>2400円",
-   "en": ""
+   "en": "<x>2,400 yen"
   },
   {
    "id": "qid20545/tans/2",
    "ja": "<o>5600円",
-   "en": ""
+   "en": "<o>5,600 yen"
   },
   {
    "id": "qid20545/tans/3",
    "ja": "<x>7760円",
-   "en": ""
+   "en": "<x>7,760 yen"
   },
   {
    "id": "qid20545/texp/0",
    "ja": "30％OFFは３割引のことで、数式では0.3と小数で表します。\n売値は、(定価)×(１－割引率)という計算で求められるので、\n8000×(１－0.3)＝8000×0.7＝5600となり、売り値は、5600円です。\nちなみに、中国のお店で「三折(サンヂョァ)」とあったら、定価の三掛け、すなわち「７割引」ということです。",
-   "en": ""
+   "en": "30% off is written as the decimal 0.3 in a formula.\nThe sale price is found with (list price) x (1 - discount rate), so\n8000 x (1 - 0.3) = 8000 x 0.7 = 5600, and the sale price is 5,600 yen.\nBy the way, if a shop in China says \"san zhe\" (3 zhe), it means 30% of the list price, that is, \"70% off.\""
   },
   {
    "id": "qid20545/tex1/0",
    "ja": "30％OFFは３割引のことです。8000円の３割引なので5600円になります。",
-   "en": ""
+   "en": "8,000 yen at 30% off comes to 5,600 yen."
   },
   {
    "id": "qid20545/tqs1/0",
    "ja": "8000円の「30％OFF」はいくら？",
-   "en": ""
+   "en": "How much is 8,000 yen at \"30% OFF\"?"
   },
   {
    "id": "qid20546/data/2",
@@ -1383,7 +1383,7 @@
   {
    "id": "qid20546/tqst/0",
    "ja": "バーゲン会場などでよく見られる「在庫一掃処分」を意味することばといえば何か。",
-   "en": ""
+   "en": "What word, often seen at bargain sales, means \"selling off all stock\"?"
   },
   {
    "id": "qid20546/tans/0",
@@ -1403,17 +1403,17 @@
   {
    "id": "qid20546/texp/0",
    "ja": "「クリアランス」とは、在庫などを一掃することをいいます。\n対象となる商品は、型が古くなった製品や、新品または新品同様の品物だがパッケージに汚れがあるなど外装不良の商品、商品確認のために一度開封されたことがある製品などで、大幅に価格を下げて販売されます。\nこれらは「クリアランス商品」と呼ばれることもあります。\nなお、対象外の商品は「クリアランス除外品」と表示されます。",
-   "en": ""
+   "en": "\"Clearance\" means clearing out stock and the like.\nItems covered include outdated models, new or like-new goods with damaged packaging, and products opened once for inspection, sold at greatly reduced prices.\nThese are sometimes called \"clearance items.\"\nItems not covered are labeled \"excluded from clearance.\""
   },
   {
    "id": "qid20546/tex1/0",
    "ja": "「クリアランス」には、片づける、在庫を一掃する、などの意味があります。",
-   "en": ""
+   "en": "\"Clearance\" means clearing away, or selling off all stock."
   },
   {
    "id": "qid20546/tqs1/0",
    "ja": "「在庫一掃処分」を意味することばは？",
-   "en": ""
+   "en": "What word means \"selling off all stock\"?"
   },
   {
    "id": "qid20548/data/2",
@@ -1423,37 +1423,37 @@
   {
    "id": "qid20548/tqst/0",
    "ja": "日本の百貨店において、主要なバーゲンシーズンとされるのは、いつのことか。",
-   "en": ""
+   "en": "When are the main bargain seasons at Japanese department stores?"
   },
   {
    "id": "qid20548/tans/0",
    "ja": "<o>１月と７月",
-   "en": ""
+   "en": "<o>January and July"
   },
   {
    "id": "qid20548/tans/1",
    "ja": "<x>３月と９月",
-   "en": ""
+   "en": "<x>March and September"
   },
   {
    "id": "qid20548/tans/2",
    "ja": "<x>５月と11月",
-   "en": ""
+   "en": "<x>May and November"
   },
   {
    "id": "qid20548/texp/0",
    "ja": "百貨店の「バーゲンセール」の中でも最大級の規模で開催されるのが「夏」と「冬」です。「夏バーゲン」は、７月初旬～中旬にかけて開催されます。一方、「冬バーゲン」は、初売り・福袋販売を含めて１月２日から２週間ほど開催されるのが一般的です。\nこれらの日程は、ボーナスの支給後でもあるとともに、夏は夏休み前、冬は新しい年の始まりということで消費意欲が高まっているころにあたります。",
-   "en": ""
+   "en": "The largest department store bargain sales are held in \"summer\" and \"winter.\" The summer sale runs from early to mid-July. The winter sale generally runs for about 2 weeks from January 2, including New Year sales and lucky bags.\nThese come right after bonuses are paid, and when people are in a mood to spend: before summer vacation in summer, and at the start of the new year in winter."
   },
   {
    "id": "qid20548/tex1/0",
    "ja": "最大級の規模のバーゲンが開催されるのは「夏」と「冬」です。",
-   "en": ""
+   "en": "The largest bargain sales are held in \"summer\" and \"winter.\""
   },
   {
    "id": "qid20548/tqs1/0",
    "ja": "主要なバーゲンシーズンはいつ？",
-   "en": ""
+   "en": "When are the main bargain seasons?"
   },
   {
    "id": "qid20549/data/2",
@@ -1463,37 +1463,37 @@
   {
    "id": "qid20549/tqst/0",
    "ja": "バーゲンなどでよく聞かれる「決算セール」の説明として、正しいのはどれか。",
-   "en": ""
+   "en": "Which correctly describes a \"kessan sale\" (fiscal year-end sale), often heard of at bargain time?"
   },
   {
    "id": "qid20549/tans/0",
    "ja": "各企業の会計年度末に行う安売り",
-   "en": ""
+   "en": "A sale at the end of a company's fiscal year"
   },
   {
    "id": "qid20549/tans/1",
    "ja": "閉店時間直前に行う安売り",
-   "en": ""
+   "en": "A sale just before closing time"
   },
   {
    "id": "qid20549/tans/2",
    "ja": "女性客のみを対象とした安売り",
-   "en": ""
+   "en": "A sale only for female customers"
   },
   {
    "id": "qid20549/texp/0",
    "ja": "商品在庫がふくれあがることは、経理上好ましいことではありません。\nしたがって、決算が近づくと在庫を減らし、現金化するために「決算セール」などの名称で消費者の購買意欲をかき立てるセールが行われます。\n「決算セール」が３月に多い理由は、多くの企業が４月から新会計年度となるためです。\n扱われる商品は新品ですが、通常価格の１割から３割程度値引きされています。中には半額以下といった破格値の商品もあります。",
-   "en": ""
+   "en": "Bloated inventory is undesirable for accounting.\nSo as financial year-end nears, sales named things like \"kessan sale\" are held to reduce stock and turn it into cash, encouraging shoppers to buy.\nThese sales are common in March because many companies start a new fiscal year in April.\nThe goods are new, discounted about 10 to 30% from regular prices. Some are even half price or less."
   },
   {
    "id": "qid20549/tex1/0",
    "ja": "「決算セール」が３月に多い理由は、多くの企業が４月から新会計年度となるためです。",
-   "en": ""
+   "en": "\"Kessan sales\" are common in March because many companies start a new fiscal year in April."
   },
   {
    "id": "qid20549/tqs1/0",
    "ja": "「決算セール」について、正しいのは？",
-   "en": ""
+   "en": "Which is true of a \"kessan sale\"?"
   },
   {
    "id": "qid20551/data/2",
@@ -1503,7 +1503,7 @@
   {
    "id": "qid20551/tqst/0",
    "ja": "1980年代に大ブームを巻き起こした、この動物の名前を何というか。",
-   "en": ""
+   "en": "What's this animal that caused a huge craze in the 1980s?"
   },
   {
    "id": "qid20551/tans/0",
@@ -1523,17 +1523,17 @@
   {
    "id": "qid20551/texp/0",
    "ja": "エリマキトカゲは、オーストラリア北部からニューギニア南部を中心に生息しているキノボリトカゲ科のは虫類です。\n全長80cm程度で主に樹木の上で生活し、昆虫やクモなどを食べます。\n首には襟巻き状のヒダがあり、求愛のときや敵を威嚇するときにはそのヒダを傘のように広げます。ただし威嚇しても効果がないときは、ヒダを広げたままの状態で後ろ足２本で走って逃げます。\nその何ともいえないユーモラスな走り方をとらえたテレビコマーシャルが1984年に放映され話題となりました。",
-   "en": ""
+   "en": "The frilled lizard is a reptile of the dragon lizard family living mainly from northern Australia to southern New Guinea.\nAbout 80cm long, it lives mainly in trees and eats insects, spiders, and so on.\nIt has a frill around its neck, which it spreads like an umbrella when courting or threatening enemies. If the threat doesn't work, it runs away on its 2 hind legs with the frill still spread.\nA TV commercial capturing its indescribably funny running style aired in 1984 and became a sensation."
   },
   {
    "id": "qid20551/tex1/0",
    "ja": "ユーモラスな走り方をとらえたテレビコマーシャルが1984年に放映され話題となりました。",
-   "en": ""
+   "en": "A TV commercial capturing its funny running style aired in 1984 and became a sensation."
   },
   {
    "id": "qid20551/tqs1/0",
    "ja": "この動物の名前は？",
-   "en": ""
+   "en": "What's this animal?"
   },
   {
    "id": "qid20552/data/2",
@@ -1543,37 +1543,37 @@
   {
    "id": "qid20552/tqst/0",
    "ja": "昭和30年代に流行した、来店した客同士が声を合わせて歌う形態の飲食店を何というか。",
-   "en": ""
+   "en": "What's the kind of eatery, popular in the late 1950s, where customers sang together?"
   },
   {
    "id": "qid20552/tans/0",
    "ja": "歌声喫茶",
-   "en": ""
+   "en": "Utagoe kissa (singing cafe)"
   },
   {
    "id": "qid20552/tans/1",
    "ja": "合唱喫茶",
-   "en": ""
+   "en": "Gassho kissa (choir cafe)"
   },
   {
    "id": "qid20552/tans/2",
    "ja": "コーラス喫茶",
-   "en": ""
+   "en": "Chorus kissa"
   },
   {
    "id": "qid20552/texp/0",
    "ja": "喫茶店で、ピアノやアコーディオンの伴奏で見ず知らずの人たちが仲よく声を合わせて歌うという歌声喫茶は、東京の新宿で発祥し、昭和30年代に全国的なブームを巻き起こしました。",
-   "en": ""
+   "en": "At an utagoe kissa, strangers sang together happily to piano or accordion accompaniment in a coffee shop. It started in Shinjuku, Tokyo, and became a nationwide boom in the late 1950s (the Showa 30s)."
   },
   {
    "id": "qid20552/tex1/0",
    "ja": "歌声喫茶は、見ず知らずの人たちが仲よく声を合わせて歌える喫茶店です。",
-   "en": ""
+   "en": "An utagoe kissa is a coffee shop where strangers can sing together happily."
   },
   {
    "id": "qid20552/tqs1/0",
    "ja": "客同士が一緒に歌う形態の飲食店は？",
-   "en": ""
+   "en": "What's the eatery where customers sing together?"
   },
   {
    "id": "qid20554/data/2",
@@ -1583,7 +1583,7 @@
   {
    "id": "qid20554/tqst/0",
    "ja": "プロ野球で、試合途中の雨でノーゲームとなった場合、チケットは払い戻し可能である。",
-   "en": ""
+   "en": "In pro baseball, if rain makes a game a \"no game\" partway through, tickets can be refunded."
   },
   {
    "id": "qid20554/tans/0",
@@ -1593,17 +1593,17 @@
   {
    "id": "qid20554/texp/0",
    "ja": "プロ野球の試合では、試合中の降雨などの天候不良、球場での事故などによって、試合を続けることが難しいと球審が判断した場合、試合の打ち切りを命じることができます。\n規定回数に達し試合が成立する前に打ち切りになった場合は「ノーゲーム」となり、試合は無効となります。\nノーゲームになった場合、前売り券はもちろん、当日券も払い戻しが可能です。払い戻しを受けられる場所や期間については、球団によって対応が異なります。",
-   "en": ""
+   "en": "In pro baseball, if the home plate umpire judges it hard to continue because of bad weather like rain, an accident at the ballpark, and so on, the umpire can order the game called.\nIf it's called before reaching the required number of innings for an official game, it's a \"no game,\" and the game is void.\nIn a no game, both advance tickets and same-day tickets can be refunded. Where and when refunds are given differs by team."
   },
   {
    "id": "qid20554/tex1/0",
    "ja": "ノーゲームになった場合、前売り券はもちろん、当日券も払い戻しが可能です。",
-   "en": ""
+   "en": "In a no game, both advance tickets and same-day tickets can be refunded."
   },
   {
    "id": "qid20554/tqs1/0",
    "ja": "プロ野球で、試合途中の雨でノーゲームとなった場合、チケットは払い戻し可能である。",
-   "en": ""
+   "en": "If rain makes a game a \"no game,\" tickets can be refunded."
   },
   {
    "id": "qid20559/data/2",
@@ -1613,42 +1613,42 @@
   {
    "id": "qid20559/tqst/0",
    "ja": "居酒屋などで見られる「チューハイ」とは、どのような酒の呼び方を略したものか。",
-   "en": ""
+   "en": "\"Chuhai,\" seen at izakaya and such, is short for what kind of drink?"
   },
   {
    "id": "qid20559/tans/0",
    "ja": "焼酎ハイボール",
-   "en": ""
+   "en": "Shochu highball"
   },
   {
    "id": "qid20559/tans/1",
    "ja": "焼酎一杯",
-   "en": ""
+   "en": "A glass of shochu"
   },
   {
    "id": "qid20559/tans/2",
    "ja": "中ジョッキ一杯",
-   "en": ""
+   "en": "A medium mug"
   },
   {
    "id": "qid20559/tans/3",
    "ja": "中ジョッキハイボール",
-   "en": ""
+   "en": "A medium-mug highball"
   },
   {
    "id": "qid20559/texp/0",
    "ja": "ウイスキーのソーダ割りを「ハイボール」ということから、焼酎のソーダ割りを「焼酎ハイボール」といい、それを略して「酎ハイ」となりました。\n昭和20年代後半に、当時高級だったウイスキーの替わりに焼酎を使い、東京下町の大衆酒場で出されたのが始まりといわれています。その後、果汁やシロップなどを加えて飲みやすくする工夫もされるようになりました。\n現在、缶入りの飲料として売られている「酎ハイ」は、ウォッカやジンなど焼酎以外のアルコールを使用したものや、果汁自体を発酵させたものもあり、酒税法上はリキュールなどに分類されます。",
-   "en": ""
+   "en": "Whisky and soda is called a \"highball,\" so shochu and soda is called a \"shochu highball,\" shortened to \"chuhai.\"\nIt's said to have started in the late 1940s and early 1950s at working-class bars in Tokyo's old town, using shochu in place of whisky, which was expensive then. Later, fruit juice and syrup came to be added to make it easier to drink.\nToday's canned \"chuhai\" may use alcohol other than shochu, like vodka or gin, or fermented fruit juice, and is classed as a liqueur and such under liquor tax law."
   },
   {
    "id": "qid20559/tex1/0",
    "ja": "ウイスキーのソーダ割りを「ハイボール」というので、焼酎のソーダ割りを「焼酎ハイボール」といいます。",
-   "en": ""
+   "en": "Whisky and soda is a \"highball,\" so shochu and soda is a \"shochu highball.\""
   },
   {
    "id": "qid20559/tqs1/0",
    "ja": "「チューハイ」は何の略？",
-   "en": ""
+   "en": "\"Chuhai\" is short for what?"
   },
   {
    "id": "qid20560/data/2",
@@ -1658,42 +1658,42 @@
   {
    "id": "qid20560/tqst/0",
    "ja": "ラーメン店のメニューで「替え玉」とは何のことか。",
-   "en": ""
+   "en": "On a ramen shop menu, what is a \"kaedama\"?"
   },
   {
    "id": "qid20560/tans/0",
    "ja": "麺だけの追加注文",
-   "en": ""
+   "en": "An extra order of just noodles"
   },
   {
    "id": "qid20560/tans/1",
    "ja": "おかわり自由のゆで卵",
-   "en": ""
+   "en": "Free refills of boiled eggs"
   },
   {
    "id": "qid20560/tans/2",
    "ja": "日替わりのメニュー",
-   "en": ""
+   "en": "The daily special"
   },
   {
    "id": "qid20560/tans/3",
    "ja": "各店オリジナルの特注スープ",
-   "en": ""
+   "en": "Each shop's custom original soup"
   },
   {
    "id": "qid20560/texp/0",
    "ja": "「替え玉」は、麺だけを追加で注文しておかわりすることです。\n<img 1R>発祥は博多の長浜地区といわれています。一説によると、長浜のラーメンは市場で働く忙しい人たちのために、すぐに茹で上がる細麺が使われていましたが、伸びやすかったため、一杯分を少なめにして麺だけをおかわりする替え玉が誕生したといいます。\n卓上には紅生姜、ゴマなどの薬味と一緒にラーメンのたれが置かれており、替え玉で味が薄くなっても調整できるようになっています。",
-   "en": ""
+   "en": "A \"kaedama\" is an extra order of just noodles, for a second helping.\n<img 1R>It's said to come from the Nagahama area of Hakata. One theory goes that Nagahama ramen used thin noodles that cooked fast for busy market workers, but they got soggy quickly, so smaller bowls were served and kaedama refills of just noodles were born.\nRamen sauce is set on the table with condiments like red pickled ginger and sesame, so you can adjust the flavor if a kaedama makes it weaker."
   },
   {
    "id": "qid20560/tex1/0",
    "ja": "発祥は博多の長浜地区といわれています。",
-   "en": ""
+   "en": "It's said to come from the Nagahama area of Hakata."
   },
   {
    "id": "qid20560/tqs1/0",
    "ja": "ラーメン店で「替え玉」とは何のこと？",
-   "en": ""
+   "en": "At a ramen shop, what's a \"kaedama\"?"
   },
   {
    "id": "qid20561/data/2",
@@ -1703,42 +1703,42 @@
   {
    "id": "qid20561/tqst/0",
    "ja": "次のうち、「ボーダー柄」はどれか。",
-   "en": ""
+   "en": "Which of these is a \"border\" pattern in Japanese fashion terms?"
   },
   {
    "id": "qid20561/tans/0",
    "ja": "(ボーダー)",
-   "en": ""
+   "en": "(Border)"
   },
   {
    "id": "qid20561/tans/1",
    "ja": "(ストライプ)",
-   "en": ""
+   "en": "(Stripe)"
   },
   {
    "id": "qid20561/tans/2",
    "ja": "(★マーク)",
-   "en": ""
+   "en": "(Stars)"
   },
   {
    "id": "qid20561/tans/3",
    "ja": "(無地)",
-   "en": ""
+   "en": "(Plain)"
   },
   {
    "id": "qid20561/texp/0",
    "ja": "日本でボーダー柄とは、横縞柄の総称です。ボーダーは「辺、境界」などという意味です。\nもともとは布地の端の縞や縁取りの柄などをさしていましたが、現在日本では、布面全体に及ぶ横縞柄のことを呼ぶことが多くなりました。\nちなみに、英語では縦縞と横縞のどちらも「stripe(ストライプ)」といい、特に区別したい場合は「vertical(垂直の)stripes」「horizontal(水平の)stripes」といいます。",
-   "en": ""
+   "en": "In Japan, \"border\" is a general term for horizontal stripe patterns. \"Border\" means an edge or boundary.\nIt originally meant stripes or trim along the edge of fabric, but in Japan today it usually means horizontal stripes over the whole fabric.\nIn English, both vertical and horizontal ones are \"stripes,\" called \"vertical stripes\" and \"horizontal stripes\" when you want to tell them apart."
   },
   {
    "id": "qid20561/tex1/0",
    "ja": "ボーダー柄とは、横縞の柄の総称です。",
-   "en": ""
+   "en": "In Japan, \"border\" is a general term for horizontal stripes."
   },
   {
    "id": "qid20561/tqs1/0",
    "ja": "「ボーダー柄」はどれ？",
-   "en": ""
+   "en": "Which is a \"border\" pattern?"
   },
   {
    "id": "qid20562/data/2",
@@ -1748,7 +1748,7 @@
   {
    "id": "qid20562/tqst/0",
    "ja": "だし汁をつけて食べる、ふわふわとした卵の生地で具はタコのみという、この食べ物はどこの名物か。",
-   "en": ""
+   "en": "This fluffy egg-batter food with only octopus inside is dipped in dashi broth. Where is it a specialty?"
   },
   {
    "id": "qid20562/tans/0",
@@ -1758,37 +1758,37 @@
   {
    "id": "qid20562/tans/1",
    "ja": "34.3300,134.6386,明石",
-   "en": ""
+   "en": "34.3300,134.6386,Akashi"
   },
   {
    "id": "qid20562/tans/2",
    "ja": "34.3591,135.2054,大阪",
-   "en": ""
+   "en": "34.3591,135.2054,Osaka"
   },
   {
    "id": "qid20562/tans/3",
    "ja": "33.5917,130.40222,福岡",
-   "en": ""
+   "en": "33.5917,130.40222,Fukuoka"
   },
   {
    "id": "qid20562/tans/4",
    "ja": "33.8430,132.7657,松山",
-   "en": ""
+   "en": "33.8430,132.7657,Matsuyama"
   },
   {
    "id": "qid20562/texp/0",
    "ja": "卵たっぷりのふわふわとした生地で具はタコのみというシンプルな食べ物が「明石焼き」です。だし汁をつけて食べるのも特徴です。\nその歴史は古く、江戸時代の終わりごろにはつくられていたようです。\nまた、昭和初期、大阪で生まれた「ラヂオ焼き」は生地に肉やこんにゃくを入れて焼いたものでしたが、明石焼きにヒントを得てタコを入れたことがたこ焼きのはじまりといわれています。",
-   "en": ""
+   "en": "\"Akashiyaki\" is a simple food of fluffy, egg-rich batter with only octopus inside. Another feature is that it's eaten dipped in dashi broth.\nIt has a long history and seems to have been made by the end of the Edo period.\nAlso, \"radio-yaki,\" born in Osaka in the early Showa period, was batter cooked with meat or konnyaku, and putting octopus in it, inspired by akashiyaki, is said to be the start of takoyaki."
   },
   {
    "id": "qid20562/tex1/0",
    "ja": "その歴史は古く、江戸時代の終わりごろにはつくられていたようです。",
-   "en": ""
+   "en": "It has a long history and seems to have been made by the end of the Edo period."
   },
   {
    "id": "qid20562/tqs1/0",
    "ja": "だし汁をつけて食べる、この食べ物はどこの名物？",
-   "en": ""
+   "en": "Where is this dashi-dipped food a specialty?"
   },
   {
    "id": "qid20564/data/2",
@@ -1798,22 +1798,22 @@
   {
    "id": "qid20564/tqst/0",
    "ja": "携帯電話の電波の強さを表すことばで、俗に「バリ３」と呼ばれる状態はどれか。",
-   "en": ""
+   "en": "Which cell phone signal state is called \"bari-san\" in slang?"
   },
   {
    "id": "qid20564/texp/0",
    "ja": "携帯電話で、基地局からの電波の強さを示すアンテナマークが、３本全部表示されている、感度が良好な状態を「バリ３」といいます。<img 1L>\n「アンテナがバリバリ３本立ってる」ところから、1990年代に「コギャル」と呼ばれた女子高生たちが使い始めたことばです。",
-   "en": ""
+   "en": "On a cell phone, when the antenna icon showing signal strength from the base station shows all 3 bars, for good reception, it's called \"bari-san\" (full 3).<img 1L>\nFrom \"the antenna standing firmly at 3 bars,\" it was a word started in the 1990s by high school girls called \"kogal.\""
   },
   {
    "id": "qid20564/tex1/0",
    "ja": "電波が強い、アンテナが３本表示されている状態のことです。",
-   "en": ""
+   "en": "It's when the signal is strong and the antenna shows 3 bars."
   },
   {
    "id": "qid20564/tqs1/0",
    "ja": "携帯電話で、俗に「バリ３」と呼ばれる状態はどれ？",
-   "en": ""
+   "en": "Which state is called \"bari-san\"?"
   },
   {
    "id": "qid20565/data/2",
@@ -1823,17 +1823,17 @@
   {
    "id": "qid20565/tqst/0",
    "ja": "俗に「アコギ」と呼ばれる楽器は、次のうちどれか。",
-   "en": ""
+   "en": "Which instrument is called \"akogi\" in slang?"
   },
   {
    "id": "qid20565/tans/0",
    "ja": "(アコースティックギター)",
-   "en": ""
+   "en": "(Acoustic guitar)"
   },
   {
    "id": "qid20565/tans/1",
    "ja": "(エレキギター)",
-   "en": ""
+   "en": "(Electric guitar)"
   },
   {
    "id": "qid20565/tans/2",
@@ -1843,22 +1843,22 @@
   {
    "id": "qid20565/tans/3",
    "ja": "(マンドリン)",
-   "en": ""
+   "en": "(Mandolin)"
   },
   {
    "id": "qid20565/texp/0",
    "ja": "「アコギ」はアコースティックギターを省略した言い方です。\n<img 1L>アコースティックギターは、ボディーを共鳴器としてそのまま演奏するギターです。スチール弦を張ったフォークギターやナイロン弦を張ったクラシックギターなどが代表的なものです。\n<img 1L>「アコギ」と対極をなすのが「エレキ」といわれるエレクトリックギターです。こちらはピックアップと呼ばれる装置で弦の振動を電気信号に変換し、それをアンプなどで増幅して演奏するものです。",
-   "en": ""
+   "en": "\"Akogi\" is short for acoustic guitar.\n<img 1L>An acoustic guitar is played as is, using its body as a resonator. Typical ones are folk guitars with steel strings and classical guitars with nylon strings.\n<img 1L>The opposite of the \"akogi\" is the electric guitar, or \"ereki.\" It uses devices called pickups to turn string vibrations into electric signals, which are amplified by an amp and so on."
   },
   {
    "id": "qid20565/tex1/0",
    "ja": "「アコギ」はアコースティックギターを省略した言い方です。",
-   "en": ""
+   "en": "\"Akogi\" is short for acoustic guitar."
   },
   {
    "id": "qid20565/tqs1/0",
    "ja": "「アコギ」はどれ？",
-   "en": ""
+   "en": "Which is an \"akogi\"?"
   },
   {
    "id": "qid20566/data/2",
@@ -1868,42 +1868,42 @@
   {
    "id": "qid20566/tqst/0",
    "ja": "お笑い用語で「ピン芸人」とは、どのような芸人のことを表すことばか。",
-   "en": ""
+   "en": "In comedy slang, what is a \"pin geinin\"?"
   },
   {
    "id": "qid20566/tans/0",
    "ja": "一人で活動する芸人",
-   "en": ""
+   "en": "A comedian who performs solo"
   },
   {
    "id": "qid20566/tans/1",
    "ja": "ベテラン芸人",
-   "en": ""
+   "en": "A veteran comedian"
   },
   {
    "id": "qid20566/tans/2",
    "ja": "デビューしたての芸人",
-   "en": ""
+   "en": "A newly debuted comedian"
   },
   {
    "id": "qid20566/tans/3",
    "ja": "現在最も人気のある芸人",
-   "en": ""
+   "en": "The most popular comedian now"
   },
   {
    "id": "qid20566/texp/0",
    "ja": "「ピン」ということばは、さいころやカルタの「１の目」のことをいいます。ポルトガル語で「点」という意味のpinta(ピンタ)に由来するとされています。\nこのことから、コンビやトリオを組まずに一人で活動している芸人のことを「ピン芸人」と呼ぶようになりました。\nちなみに「ピン」には一番のもの、最も上等なもの、という意味もあり、「ピンからキリまで」というときの「ピン」もまた、このことばに由来しています。",
-   "en": ""
+   "en": "The word \"pin\" means the \"one\" on dice or karuta cards. It's said to come from pinta, Portuguese for \"dot.\"\nFrom this, comedians who perform alone instead of in a duo or trio came to be called \"pin geinin.\"\n\"Pin\" also means the top or the finest, and the \"pin\" in \"from pin to kiri\" (from best to worst) comes from this word too."
   },
   {
    "id": "qid20566/tex1/0",
    "ja": "ピンはポルトガル語で「点」を表す「pinta」からきています。",
-   "en": ""
+   "en": "\"Pin\" comes from \"pinta,\" Portuguese for \"dot.\""
   },
   {
    "id": "qid20566/tqs1/0",
    "ja": "ピン芸人は、どんな芸人？",
-   "en": ""
+   "en": "What is a \"pin geinin\"?"
   },
   {
    "id": "qid20567/data/2",
@@ -1913,42 +1913,42 @@
   {
    "id": "qid20567/tqst/0",
    "ja": "「アンクルソックス」と呼ばれる靴下は、次のうちどれか。",
-   "en": ""
+   "en": "Which socks are called \"ankle socks\"?"
   },
   {
    "id": "qid20567/tans/0",
    "ja": "くるぶしまで",
-   "en": ""
+   "en": "Up to the ankle bone"
   },
   {
    "id": "qid20567/tans/1",
    "ja": "ひざ上まで",
-   "en": ""
+   "en": "Above the knee"
   },
   {
    "id": "qid20567/tans/2",
    "ja": "ひざ下まで",
-   "en": ""
+   "en": "Below the knee"
   },
   {
    "id": "qid20567/tans/3",
    "ja": "足首まで",
-   "en": ""
+   "en": "Up to the ankle"
   },
   {
    "id": "qid20567/texp/0",
    "ja": "アンクル(ankle)はくるぶしの意味です。アンクルソックスはくるぶしの下までの長さの靴下で、スニーカーをはくときに着用するので、スニーカーソックスとも呼ばれます。",
-   "en": ""
+   "en": "\"Ankle\" refers to the ankle bone here. Ankle socks are socks that come up to just below the ankle bone. They're worn with sneakers, so they're also called sneaker socks."
   },
   {
    "id": "qid20567/tex1/0",
    "ja": "アンクル(ankle)はくるぶしの意味です。",
-   "en": ""
+   "en": "\"Ankle\" refers to the ankle bone."
   },
   {
    "id": "qid20567/tqs1/0",
    "ja": "「アンクルソックス」はどれ？",
-   "en": ""
+   "en": "Which are \"ankle socks\"?"
   },
   {
    "id": "qid20568/data/2",
@@ -1998,42 +1998,42 @@
   {
    "id": "qid20569/tqst/0",
    "ja": "「サボる」ということばは、もともとはどこの国のことばからきているか。",
-   "en": ""
+   "en": "The Japanese slang \"saboru\" (to skip work) comes from which language?"
   },
   {
    "id": "qid20569/tans/0",
    "ja": "フランス語",
-   "en": ""
+   "en": "French"
   },
   {
    "id": "qid20569/tans/1",
    "ja": "ロシア語",
-   "en": ""
+   "en": "Russian"
   },
   {
    "id": "qid20569/tans/2",
    "ja": "スペイン語",
-   "en": ""
+   "en": "Spanish"
   },
   {
    "id": "qid20569/tans/3",
    "ja": "英語",
-   "en": ""
+   "en": "English"
   },
   {
    "id": "qid20569/texp/0",
    "ja": "「サボる」は、「サボタージュ」を略して動詞化したことばです。\nサボタージュとは、かつてフランスの労働者がサボという木靴で作業機械を叩き、労働条件などに不満があることの意志表示をしたことに由来することばで、仕事には従事しているが、意図的に仕事の能率を低下させることをいいます。\nこのことから派生して、日本では一般に怠けることを意味するようになりました。",
-   "en": ""
+   "en": "\"Saboru\" is a verb made by shortening \"sabotage.\"\nSabotage comes from French workers who once struck work machines with wooden shoes called sabots to show their dissatisfaction with working conditions and the like. It means staying on the job but deliberately lowering work efficiency.\nFrom this, in Japan it came to generally mean slacking off."
   },
   {
    "id": "qid20569/tex1/0",
    "ja": "「サボる」は、「サボタージュ」を略して動詞化したことばです。",
-   "en": ""
+   "en": "\"Saboru\" is a verb made by shortening \"sabotage.\""
   },
   {
    "id": "qid20569/tqs1/0",
    "ja": "「サボる」ということばの語源は、何語？",
-   "en": ""
+   "en": "Which language does \"saboru\" come from?"
   },
   {
    "id": "qid20570/data/2",
@@ -2043,42 +2043,42 @@
   {
    "id": "qid20570/tqst/0",
    "ja": "「合コン」とは、どのようなことばの略か。",
-   "en": ""
+   "en": "\"Gokon\" (group blind date) is short for \"goudou\" (joint) plus what?"
   },
   {
    "id": "qid20570/tans/0",
    "ja": "合同 company",
-   "en": ""
+   "en": "Joint + company"
   },
   {
    "id": "qid20570/tans/1",
    "ja": "合同 compartment",
-   "en": ""
+   "en": "Joint + compartment"
   },
   {
    "id": "qid20570/tans/2",
    "ja": "合同 companion",
-   "en": ""
+   "en": "Joint + companion"
   },
   {
    "id": "qid20570/tans/3",
    "ja": "合同 competition",
-   "en": ""
+   "en": "Joint + competition"
   },
   {
    "id": "qid20570/texp/0",
    "ja": "「合コン」は「合同＋コンパ」です。\n「コンパ」は、「会社・仲間」を意味する英語の「company」、あるいはドイツ語「Kompanie」の略といわれます。明治から大正時代につくられた学生ことばで、会費を出し合って飲食する親睦会をいいました。\n現在では、「合コン」は普通異性同士のグループでするコンパのことをいい、学生に限らず、社会人のあいだにも広まっています。",
-   "en": ""
+   "en": "\"Gokon\" is \"goudou\" (joint) + \"konpa.\"\n\"Konpa\" is said to be short for the English \"company,\" meaning a group of companions, or the German \"Kompanie.\" It was student slang from the Meiji to Taisho eras, meaning a get-together where everyone chipped in for food and drink.\nToday \"gokon\" usually means a party between groups of men and women, and it has spread beyond students to working adults."
   },
   {
    "id": "qid20570/tex1/0",
    "ja": "「コンパ」は「会社・仲間」を意味する英語の「company」、あるいはドイツ語「Kompanie」の略といわれます。",
-   "en": ""
+   "en": "\"Konpa\" is said to be short for the English \"company\" or the German \"Kompanie.\""
   },
   {
    "id": "qid20570/tqs1/0",
    "ja": "「合コン」とは何の略？",
-   "en": ""
+   "en": "\"Gokon\" is short for what?"
   },
   {
    "id": "qid20571/data/2",
@@ -2088,7 +2088,7 @@
   {
    "id": "qid20571/tqst/0",
    "ja": "もとは大正時代に生まれたことば「銀ブラ」と、関係の深い場所はどこか。",
-   "en": ""
+   "en": "The word \"Ginbura,\" born in the Taisho era, is closely tied to which place?"
   },
   {
    "id": "qid20571/tans/0",
@@ -2098,37 +2098,37 @@
   {
    "id": "qid20571/tans/1",
    "ja": "35.4219,139.4735,(銀座)",
-   "en": ""
+   "en": "35.4219,139.4735,(Ginza)"
   },
   {
    "id": "qid20571/tans/2",
    "ja": "34.9007,136.5116,(愛知)",
-   "en": ""
+   "en": "34.9007,136.5116,(Aichi)"
   },
   {
    "id": "qid20571/tans/3",
    "ja": "34.6344,135.3525,(京都)",
-   "en": ""
+   "en": "34.6344,135.3525,(Kyoto)"
   },
   {
    "id": "qid20571/tans/4",
    "ja": "34.4273,134.2759,(姫路)",
-   "en": ""
+   "en": "34.4273,134.2759,(Himeji)"
   },
   {
    "id": "qid20571/texp/0",
    "ja": "「銀ブラ」とは大正時代に生まれたことばです。\nもともとは銀座にある高級喫茶店「カフェパウリスタ」で「ブラジルコーヒー」を飲むことをいうことばでした。当時の著名な作家や流行の先端を行くモダンガールやモダンボーイと呼ばれる若者たちが多く訪れていました。\nその後、仕事や買い物などの目的もなく、なんとなく東京のおしゃれな街、銀座をブラブラすることを意味するようになりました。",
-   "en": ""
+   "en": "\"Ginbura\" is a word born in the Taisho era.\nIt originally meant drinking \"Brazilian coffee\" at Cafe Paulista, a high-end coffee shop in Ginza. Famous writers of the time and trendy young people called \"modern girls\" and \"modern boys\" often went there.\nLater it came to mean strolling aimlessly around Ginza, Tokyo's stylish district, without any errand like work or shopping."
   },
   {
    "id": "qid20571/tex1/0",
    "ja": "今では「銀ブラ」とは、東京のおしゃれな街、銀座をなんとなくブラブラすることです。",
-   "en": ""
+   "en": "Today \"Ginbura\" means strolling aimlessly around Ginza, Tokyo's stylish district."
   },
   {
    "id": "qid20571/tqs1/0",
    "ja": "「銀ブラ」と関係の深い場所はどこか？",
-   "en": ""
+   "en": "Which place is \"Ginbura\" tied to?"
   },
   {
    "id": "qid20572/data/2",
@@ -2138,7 +2138,7 @@
   {
    "id": "qid20572/tqst/0",
    "ja": "多くの海水浴客やサーファーでにぎわう「湘南海岸」は、どこにあるか。",
-   "en": ""
+   "en": "Where is the \"Shonan Coast,\" busy with beachgoers and surfers?"
   },
   {
    "id": "qid20572/tans/0",
@@ -2148,37 +2148,37 @@
   {
    "id": "qid20572/tans/1",
    "ja": "35.0710,139.1875,(湘南)",
-   "en": ""
+   "en": "35.0710,139.1875,(Shonan)"
   },
   {
    "id": "qid20572/tans/2",
    "ja": "36.1110,140.3429,(大洗)",
-   "en": ""
+   "en": "36.1110,140.3429,(Oarai)"
   },
   {
    "id": "qid20572/tans/3",
    "ja": "35.241725,140.1154,(九十九里)",
-   "en": ""
+   "en": "35.241725,140.1154,(Kujukuri)"
   },
   {
    "id": "qid20572/tans/4",
    "ja": "34.5242,138.7332,(伊豆白浜)",
-   "en": ""
+   "en": "34.5242,138.7332,(Izu Shirahama)"
   },
   {
    "id": "qid20572/texp/0",
    "ja": "湘南海岸は、神奈川県鎌倉市七里ヶ浜から江ノ島を経て茅ヶ崎市柳島海岸に至る相模湾に面する砂浜地帯です。\n西に富士山、東に江ノ島を有する風光明媚な景勝地であり、サーフィンのスポットとしても全国的に有名で、一年を通してサーファーの姿が見られます。\nまた、釣りの名所としても人気があります。",
-   "en": ""
+   "en": "The Shonan Coast is a stretch of sandy beach facing Sagami Bay, from Shichirigahama in Kamakura, Kanagawa, past Enoshima, to Yanagishima Beach in Chigasaki.\nIt's a scenic spot with Mt. Fuji to the west and Enoshima to the east, and it's nationally famous for surfing, with surfers there all year round.\nIt's also popular for fishing."
   },
   {
    "id": "qid20572/tex1/0",
    "ja": "湘南海岸は神奈川県鎌倉市、藤沢市、茅ヶ崎市にかけての砂浜地帯です。",
-   "en": ""
+   "en": "The Shonan Coast is a stretch of beach across Kamakura, Fujisawa, and Chigasaki in Kanagawa Prefecture."
   },
   {
    "id": "qid20572/tqs1/0",
    "ja": "「湘南海岸」は、どこにある？",
-   "en": ""
+   "en": "Where is the \"Shonan Coast\"?"
   },
   {
    "id": "qid20573/data/2",
@@ -2188,42 +2188,42 @@
   {
    "id": "qid20573/tqst/0",
    "ja": "襟の型の一種「クルーネック」はどれか。",
-   "en": ""
+   "en": "Which is the collar style called a \"crew neck\"?"
   },
   {
    "id": "qid20573/tans/0",
    "ja": "(クルーネック)",
-   "en": ""
+   "en": "(Crew neck)"
   },
   {
    "id": "qid20573/tans/1",
    "ja": "(Ｖネック)",
-   "en": ""
+   "en": "(V-neck)"
   },
   {
    "id": "qid20573/tans/2",
    "ja": "(キーネック)",
-   "en": ""
+   "en": "(Keyhole neck)"
   },
   {
    "id": "qid20573/tans/3",
    "ja": "(ヘンリーネック)",
-   "en": ""
+   "en": "(Henley neck)"
   },
   {
    "id": "qid20573/texp/0",
    "ja": "<img 1R>クルーネックとは、Ｔシャツやセーターなどではとても一般的な、丸い襟のことです。クルーは｢船員｣の意味で、船員の着るセーターにこの形がよく見られることが由来とされています。\nまた、アイビールックによく用いられることから、別名アイビーネックとも呼ばれています。\n<img 1L>ヘンリーネックは、丸首の前の中心を胸の辺まで開けてボタン止めにした襟です。\n<img 1L>キーネックは、襟の前に鍵穴のような形の切り込みを入れた襟のことです。\n<img 1L>Ｖネックは、文字通りＶ字形の襟のことをいいます。",
-   "en": ""
+   "en": "<img 1R>A crew neck is a round neckline that's very common on T-shirts, sweaters, and the like. \"Crew\" means a ship's crew; it's said to come from this shape being common on sweaters worn by sailors.\nIt's often used in the Ivy look, so it's also called an Ivy neck.\n<img 1L>A Henley neck is a round neck with the front center opened to around the chest and fastened with buttons.\n<img 1L>A keyhole neck has a keyhole-shaped slit at the front.\n<img 1L>A V-neck is, as the name says, a V-shaped neckline."
   },
   {
    "id": "qid20573/tex1/0",
    "ja": "「クルーネック」は、首もとが丸く詰まった「丸首」型のことです。",
-   "en": ""
+   "en": "A \"crew neck\" is a close-fitting round neckline."
   },
   {
    "id": "qid20573/tqs1/0",
    "ja": "「クルーネック」はどれ？",
-   "en": ""
+   "en": "Which is a \"crew neck\"?"
   },
   {
    "id": "qid20574/data/2",
@@ -2233,7 +2233,7 @@
   {
    "id": "qid20574/tqst/0",
    "ja": "このセーターのように、丸く、高くなっている襟を、何というか。",
-   "en": ""
+   "en": "What's a round, high collar like on this sweater called?"
   },
   {
    "id": "qid20574/tans/0",
@@ -2248,17 +2248,17 @@
   {
    "id": "qid20574/texp/0",
    "ja": "タートルネックとは、主にセーターに見られる、首に沿って筒状に伸びた襟のことです。\nタートルは亀の意味で、着たときのようすが、亀が甲羅から首を出している姿に似ているので、こう呼ばれるようになりました。\nもともとは、寒い地方や海上における防寒のため、長い襟を引き上げて顔の下半分までを覆って着ていたものです。\n日本では、やはりその姿から「とっくり襟」とも呼ばれます。",
-   "en": ""
+   "en": "A turtleneck is a collar, mainly seen on sweaters, that extends up the neck like a tube.\n\"Turtle\" refers to the animal; it's named this because wearing one looks like a turtle poking its neck out of its shell.\nIt was originally worn in cold regions and at sea to keep warm, pulling the long collar up to cover the lower half of the face.\nIn Japan it's also called a \"tokkuri collar,\" after a sake flask, again for its shape."
   },
   {
    "id": "qid20574/tex1/0",
    "ja": "日本では「とっくり」とも呼ばれますが、最近は英語を使って「タートルネック」と呼ばれることが多くなりました。",
-   "en": ""
+   "en": "In Japan it's also called \"tokkuri,\" but these days the English \"turtleneck\" is used more often."
   },
   {
    "id": "qid20574/tqs1/0",
    "ja": "丸く、高くなっている襟を何という？",
-   "en": ""
+   "en": "What's a round, high collar called?"
   },
   {
    "id": "qid20575/data/2",
@@ -2268,7 +2268,7 @@
   {
    "id": "qid20575/tqst/0",
    "ja": "このような、球の表面に貼った多数の鏡で光を反射させる装飾用具を何というか。",
-   "en": ""
+   "en": "What's this decoration that reflects light with many mirrors stuck on a ball?"
   },
   {
    "id": "qid20575/tans/0",
@@ -2288,17 +2288,17 @@
   {
    "id": "qid20575/texp/0",
    "ja": "ミラーボールは、球の表面に小さな鏡を多数貼った室内装飾用具です。\n天井からつるしたり、背の高いスタンドに置いたりして、回転させながら光を当てるとその反射光が部屋一杯に広がります。\nディスコやクラブで使われたり、舞台の雰囲気づくりにも使われたりします。",
-   "en": ""
+   "en": "A mirror ball is an interior decoration with many small mirrors stuck on the surface of a ball.\nHung from the ceiling or set on a tall stand and rotated while light shines on it, its reflections spread around the whole room.\nThey're used in discos and clubs, and to set the mood on stage."
   },
   {
    "id": "qid20575/tex1/0",
    "ja": "ディスコやクラブで使われたり、舞台の雰囲気づくりにも使われたりします。",
-   "en": ""
+   "en": "They're used in discos and clubs, and to set the mood on stage."
   },
   {
    "id": "qid20575/tqs1/0",
    "ja": "多数の鏡で光を反射させる球状のものは？",
-   "en": ""
+   "en": "What's the ball that reflects light with many mirrors?"
   },
   {
    "id": "qid20576/data/2",
@@ -2308,42 +2308,42 @@
   {
    "id": "qid20576/tqst/0",
    "ja": "「博多ラーメン」は、次のうちどれか。",
-   "en": ""
+   "en": "Which is \"Hakata ramen\"?"
   },
   {
    "id": "qid20576/tans/0",
    "ja": "(博多ラーメン)",
-   "en": ""
+   "en": "(Hakata ramen)"
   },
   {
    "id": "qid20576/tans/1",
    "ja": "(塩ラーメン)",
-   "en": ""
+   "en": "(Salt ramen)"
   },
   {
    "id": "qid20576/tans/2",
    "ja": "(醤油ラーメン)",
-   "en": ""
+   "en": "(Soy sauce ramen)"
   },
   {
    "id": "qid20576/tans/3",
    "ja": "(味噌ラーメン)",
-   "en": ""
+   "en": "(Miso ramen)"
   },
   {
    "id": "qid20576/texp/0",
    "ja": "博多ラーメンのスープは、豚の骨を長時間炊いてつくられるため、髄のゼラチン質が溶け出し、脂も乳化して、白濁した濃厚なスープになります。麺はゆで上がりの早い細麺を使用しています。\n<img 1L>また、細麺は伸びやすいため、麺を早く食べきれるよう少なめにし、麺のみをお代わりする「替え玉」というメニューがあるのが特徴です。\n具として、チャーシュー、刻んだ青葱、白ゴマ、紅生姜などを載せます。",
-   "en": ""
+   "en": "Hakata ramen's soup is made by simmering pork bones for a long time, so the gelatin in the marrow dissolves and the fat emulsifies, making a cloudy white, rich soup. It uses thin noodles that cook fast.\n<img 1L>Thin noodles get soggy easily, so servings are small so they can be eaten quickly, and a feature is the \"kaedama,\" a refill of just noodles.\nToppings include chashu pork, chopped green onion, white sesame, and red pickled ginger."
   },
   {
    "id": "qid20576/tex1/0",
    "ja": "博多ラーメンのスープは、白濁した濃厚なものです。",
-   "en": ""
+   "en": "Hakata ramen's soup is cloudy white and rich."
   },
   {
    "id": "qid20576/tqs1/0",
    "ja": "「博多ラーメン」はどれ？",
-   "en": ""
+   "en": "Which is \"Hakata ramen\"?"
   },
   {
    "id": "qid20577/data/2",
@@ -2363,7 +2363,7 @@
   {
    "id": "qid20577/tans/1",
    "ja": "英語",
-   "en": ""
+   "en": "English"
   },
   {
    "id": "qid20577/tans/2",
@@ -2398,42 +2398,42 @@
   {
    "id": "qid20578/tqst/0",
    "ja": "東京の月島などの名物として知られる「もんじゃ焼き」を食べる際に使われる道具として一般的なものは、次のうちどれか。",
-   "en": ""
+   "en": "What tool is generally used to eat \"monjayaki,\" known as a specialty of Tsukishima in Tokyo and such?"
   },
   {
    "id": "qid20578/tans/0",
    "ja": "(はがし)",
-   "en": ""
+   "en": "(Hagashi)"
   },
   {
    "id": "qid20578/tans/1",
    "ja": "(フォーク)",
-   "en": ""
+   "en": "(Fork)"
   },
   {
    "id": "qid20578/tans/2",
    "ja": "(スプーン)",
-   "en": ""
+   "en": "(Spoon)"
   },
   {
    "id": "qid20578/tans/3",
    "ja": "(つまようじ)",
-   "en": ""
+   "en": "(Toothpick)"
   },
   {
    "id": "qid20578/texp/0",
    "ja": "もんじゃ焼きでは、「はがし」という小さなヘラを使います。\nもんじゃ焼きは、鉄板の上で、キャベツ･切りイカ･あげ玉などの具を炒めて土手をつくり、小麦粉をゆるく溶いて味付けしたたねを流し入れて、たねが透明になったところで一気に混ぜて焼きます。焼き上がったら端から「はがし」でかき取って食べます。\n<img 1L>明治時代、東京の下町の駄菓子屋には、鉄板の焼き台で小麦粉やうどん粉を水で溶いて薄く焼いたものに醤油や蜜をつけて食べるおやつがありました。このとき、子どもたちが鉄板に文字を書いて焼いていたことから｢文字焼き｣と呼ばれていたのが、後に｢もんじゃ焼き｣に転じたといわれています。",
-   "en": ""
+   "en": "Monjayaki is eaten with a small spatula called a \"hagashi.\"\nTo make it, you stir-fry fillings like cabbage, dried squid, and tempura bits on an iron griddle and form a ring, pour a thin, seasoned flour batter into it, and once the batter turns clear, mix everything together and cook it. When it's done, you scrape it from the edges with a \"hagashi\" and eat.\n<img 1L>In the Meiji era, cheap candy shops in Tokyo's old town sold a snack of flour batter cooked thin on an iron griddle and eaten with soy sauce or syrup. Kids would write letters on the griddle with batter, so it was called \"moji-yaki\" (letter cooking), which is said to have later become \"monjayaki.\""
   },
   {
    "id": "qid20578/tex1/0",
    "ja": "「はがし」という小さなヘラを使います。",
-   "en": ""
+   "en": "It's eaten with a small spatula called a \"hagashi.\""
   },
   {
    "id": "qid20578/tqs1/0",
    "ja": "もんじゃ焼きを食べる道具はどれ？",
-   "en": ""
+   "en": "Which tool is used to eat monjayaki?"
   },
   {
    "id": "qid20579/data/2",
@@ -2443,7 +2443,7 @@
   {
    "id": "qid20579/tqst/0",
    "ja": "第２次オイルショックの後、資源を節約する目的で取り入れる試みがなされたファッションを何というか。",
-   "en": ""
+   "en": "After the second oil crisis, what fashion was tried out to save resources?"
   },
   {
    "id": "qid20579/tans/0",
@@ -2463,17 +2463,17 @@
   {
    "id": "qid20579/texp/0",
    "ja": "1979年の第２次オイルショックの際、政府は産油量の減少に対応するため、「冷房は28℃」「エレベーター使用の制限」｢ノーカーデー(車に乗らない日)を設ける」などのエネルギーを節約する対策を打ち出し、国民にも協力を仰ぎました。\nこのとき登場したのが半袖スーツに代表される「省エネルック」でした。当時の大平総理らが着用してアピールしましたが、国民にはあまり普及しませんでした。",
-   "en": ""
+   "en": "During the second oil crisis in 1979, the government responded to reduced oil output with energy-saving measures like \"set air conditioning to 28°C,\" \"limit elevator use,\" and \"hold no-car days,\" and asked the public to cooperate.\nThe \"energy-saving look,\" typified by short-sleeved suits, appeared then. Prime Minister Ohira and others wore it to promote it, but it didn't really catch on with the public."
   },
   {
    "id": "qid20579/tex1/0",
    "ja": "当時の大平総理らが着用してアピールしましたが、国民にはあまり普及しませんでした。",
-   "en": ""
+   "en": "Prime Minister Ohira and others wore it to promote it, but it didn't really catch on with the public."
   },
   {
    "id": "qid20579/tqs1/0",
    "ja": "オイルショックの後の、資源を節約する目的のファッションを何という？",
-   "en": ""
+   "en": "What fashion was tried out to save resources?"
   },
   {
    "id": "qid20581/data/2",
@@ -2483,42 +2483,42 @@
   {
    "id": "qid20581/tqst/0",
    "ja": "若者ことばとして使われる「チェキラ」とは、どのような意味か。",
-   "en": ""
+   "en": "What does the youth slang \"chekira\" mean?"
   },
   {
    "id": "qid20581/tans/0",
    "ja": "注目しよう",
-   "en": ""
+   "en": "Let's pay attention"
   },
   {
    "id": "qid20581/tans/1",
    "ja": "集合しよう",
-   "en": ""
+   "en": "Let's gather"
   },
   {
    "id": "qid20581/tans/2",
    "ja": "予約しよう",
-   "en": ""
+   "en": "Let's reserve"
   },
   {
    "id": "qid20581/tans/3",
    "ja": "購入しよう",
-   "en": ""
+   "en": "Let's buy"
   },
   {
    "id": "qid20581/texp/0",
    "ja": "ラジオ番組でDJが新譜を紹介するときなどに、「注目しよう！」とか「要チェック！」といった意味で「Check it out！」という表現をよく用います。\n「チェキラ」とは、この英語の発音をカタカナにしたことばで、チェックする、調べる、注目する、といった意味で使われます。「チェケラ」という場合もあります。",
-   "en": ""
+   "en": "When radio DJs introduce new releases and such, they often say \"Check it out!\" meaning \"pay attention!\" or \"must check!\"\n\"Chekira\" is this English pronunciation written in katakana, used to mean check, look into, or pay attention to. It's also said \"chekera.\""
   },
   {
    "id": "qid20581/tex1/0",
    "ja": "「チェキラ」は「Check it out！」をカタカナにしたものです。",
-   "en": ""
+   "en": "\"Chekira\" is \"Check it out!\" written in katakana."
   },
   {
    "id": "qid20581/tqs1/0",
    "ja": "「チェキラ」とは、どんな意味？",
-   "en": ""
+   "en": "What does \"chekira\" mean?"
   },
   {
    "id": "qid20582/data/2",
@@ -2573,37 +2573,37 @@
   {
    "id": "qid20583/tqst/0",
    "ja": "フリーズドライについて、<red>間違っている</red>ものはどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of freeze-drying?"
   },
   {
    "id": "qid20583/tans/0",
    "ja": "加熱乾燥時に栄養素の破壊や変性が多く、素材本来の味を損ねる。",
-   "en": ""
+   "en": "Heat drying destroys and alters many nutrients, harming the food's natural flavor."
   },
   {
    "id": "qid20583/tans/1",
    "ja": "凍結させた食品を真空中に置く製法である。",
-   "en": ""
+   "en": "It's a method of putting frozen food in a vacuum."
   },
   {
    "id": "qid20583/tans/2",
    "ja": "長期の保存が可能で、重量も減るので輸送にも有利である。",
-   "en": ""
+   "en": "It keeps a long time and weighs less, which helps with shipping."
   },
   {
    "id": "qid20583/texp/0",
    "ja": "「フリーズドライ」は、-30～-40℃で凍結させた食品を真空中に置き、水を昇華させて取り除く方法です。凍結乾燥法ともいわれます。\n熱を加えることなく低温で処理するため、ビタミンの破壊やタンパク質の変性が少なく、素材本来の色や味・香りを比較的保ったまま乾燥させることができます。長期の保存が可能で、重量も減るので輸送にも有利です。\nスープやみそ汁などの加工製品のほか、食品素材そのものにも利用されています。",
-   "en": ""
+   "en": "\"Freeze-drying\" is a method of putting food frozen at -30 to -40°C in a vacuum and removing the water by sublimation. It's also called lyophilization.\nSince it's processed at low temperature without heat, there's little loss of vitamins or alteration of proteins, and it dries food while keeping much of its natural color, flavor, and aroma. It keeps a long time and weighs less, which helps with shipping.\nIt's used for processed products like soup and miso soup, as well as for ingredients themselves."
   },
   {
    "id": "qid20583/tex1/0",
    "ja": "フリーズドライは熱を加えずに低温で処理するため、素材本来の色や味・香りを比較的保ったまま乾燥させることができます。",
-   "en": ""
+   "en": "Freeze-drying uses low temperature without heat, so it dries food while keeping much of its natural color, flavor, and aroma."
   },
   {
    "id": "qid20583/tqs1/0",
    "ja": "フリーズドライについて、<red>間違っている</red>ものはどれ？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of freeze-drying?"
   },
   {
    "id": "qid20584/data/2",
@@ -2658,37 +2658,37 @@
   {
    "id": "qid20585/tqst/0",
    "ja": "ゴルフの観戦マナーとして、正しいものはどれか。",
-   "en": ""
+   "en": "Which shows correct manners when watching golf?"
   },
   {
    "id": "qid20585/tans/0",
    "ja": "よいショットだったので、大きな拍手を送った。",
-   "en": ""
+   "en": "It was a good shot, so I applauded loudly."
   },
   {
    "id": "qid20585/tans/1",
    "ja": "プレイヤーがいよいよ打つ姿勢をとったので、声援を送った。",
-   "en": ""
+   "en": "The player finally got set to swing, so I cheered."
   },
   {
    "id": "qid20585/tans/2",
    "ja": "携帯電話が鳴ったので、物陰にかくれて小さな声で応答した。",
-   "en": ""
+   "en": "My phone rang, so I hid and answered quietly."
   },
   {
    "id": "qid20585/texp/0",
    "ja": "ゴルフを観戦する際には、プレイヤーの邪魔になるような行為や行動は禁止されています。\n特に、プレイヤーが打とうとする体勢に入ったら声を掛けたり、移動したりせず静かにしなければいけません。\nまた、携帯電話のコース内への持ち込みも原則として禁止されています。\nしかし、打った後に拍手をしたり「ナイスショット」などと声を掛けるのは、プレイヤーにとっても励みになるでしょう。",
-   "en": ""
+   "en": "When watching golf, anything that disturbs the players is prohibited.\nIn particular, once a player gets set to swing, you must stay quiet, not calling out or moving.\nBringing cell phones onto the course is also prohibited in principle.\nBut applauding or calling \"Nice shot!\" after the shot is probably encouraging for the players."
   },
   {
    "id": "qid20585/tex1/0",
    "ja": "ゴルフの観戦では、プレイヤーの邪魔になるような行為や行動は禁止されています。",
-   "en": ""
+   "en": "When watching golf, anything that disturbs the players is prohibited."
   },
   {
    "id": "qid20585/tqs1/0",
    "ja": "ゴルフの観戦マナーとして、正しいものは？",
-   "en": ""
+   "en": "Which shows correct golf-watching manners?"
   },
   {
    "id": "qid20586/data/2",
@@ -2698,17 +2698,17 @@
   {
    "id": "qid20586/tqst/0",
    "ja": "この道具は、どの料理の際に活躍するキッチン用品か。",
-   "en": ""
+   "en": "This kitchen tool is handy when cooking which dish?"
   },
   {
    "id": "qid20586/tans/0",
    "ja": "鍋料理",
-   "en": ""
+   "en": "Hot pot"
   },
   {
    "id": "qid20586/tans/1",
    "ja": "目玉焼き",
-   "en": ""
+   "en": "Fried eggs"
   },
   {
    "id": "qid20586/tans/2",
@@ -2718,22 +2718,22 @@
   {
    "id": "qid20586/tans/3",
    "ja": "野菜炒め",
-   "en": ""
+   "en": "Stir-fried vegetables"
   },
   {
    "id": "qid20586/texp/0",
    "ja": "普通あくを取るには、お玉や目の細かい網杓子を使いますが、余分なものまですくわないように気を遣うものです。\n<img 1L>このブラシはあくや油を吸着しやすい素材で出来ているので、サッとふれるだけで簡単にあくを取り除くことができます。",
-   "en": ""
+   "en": "Usually you skim off scum with a ladle or fine mesh skimmer, but you have to be careful not to scoop out more than you need.\n<img 1L>This brush is made of material that easily absorbs scum and oil, so just a quick touch easily removes the scum."
   },
   {
    "id": "qid20586/tex1/0",
    "ja": "この道具は、鍋料理などのあくを取るために用います。",
-   "en": ""
+   "en": "This tool is used to remove scum from hot pots and the like."
   },
   {
    "id": "qid20586/tqs1/0",
    "ja": "この道具は、どの料理に使う？",
-   "en": ""
+   "en": "Which dish is this tool used for?"
   },
   {
    "id": "qid20587/data/2",
@@ -2743,42 +2743,42 @@
   {
    "id": "qid20587/tqst/0",
    "ja": "この道具はどのようなことをするために開発されたものか。",
-   "en": ""
+   "en": "What was this tool developed for?"
   },
   {
    "id": "qid20587/tans/0",
    "ja": "つぼを押す",
-   "en": ""
+   "en": "Pressing pressure points"
   },
   {
    "id": "qid20587/tans/1",
    "ja": "荷物をひっかける",
-   "en": ""
+   "en": "Hanging bags"
   },
   {
    "id": "qid20587/tans/2",
    "ja": "隙間に落ちたものを拾う",
-   "en": ""
+   "en": "Picking up things dropped in gaps"
   },
   {
    "id": "qid20587/tans/3",
    "ja": "古新聞をしばる",
-   "en": ""
+   "en": "Tying up old newspapers"
   },
   {
    "id": "qid20587/texp/0",
    "ja": "これは背中・腰・肩など手が届きにくく力を加えづらい部位のつぼ押しなどに使用する道具です。\n<img 1L>つぼに先端を当て、引っ張るようにしてしばらく力を加えることで、刺激を与えます。",
-   "en": ""
+   "en": "This is a tool for pressing pressure points on hard-to-reach spots where it's hard to apply force, like the back, lower back, and shoulders.\n<img 1L>You put the tip on a pressure point and apply force for a while by pulling, to stimulate it."
   },
   {
    "id": "qid20587/tex1/0",
    "ja": "この道具は、手が届きづらい体のつぼを押すときに用います。",
-   "en": ""
+   "en": "This tool is used to press pressure points on hard-to-reach parts of the body."
   },
   {
    "id": "qid20587/tqs1/0",
    "ja": "この道具は何のためにつくられた？",
-   "en": ""
+   "en": "What was this tool made for?"
   },
   {
    "id": "qid20588/data/2",
@@ -2788,42 +2788,42 @@
   {
    "id": "qid20588/tqst/0",
    "ja": "このキッチン用品は、何に使うものか。",
-   "en": ""
+   "en": "What is this kitchen tool used for?"
   },
   {
    "id": "qid20588/tans/0",
    "ja": "レモンを搾る",
-   "en": ""
+   "en": "Squeezing lemons"
   },
   {
    "id": "qid20588/tans/1",
    "ja": "餃子を包む",
-   "en": ""
+   "en": "Wrapping gyoza"
   },
   {
    "id": "qid20588/tans/2",
    "ja": "かまぼこを飾り切りにする",
-   "en": ""
+   "en": "Decoratively cutting kamaboko"
   },
   {
    "id": "qid20588/tans/3",
    "ja": "トマトを放射状に切る",
-   "en": ""
+   "en": "Cutting tomatoes into wedges"
   },
   {
    "id": "qid20588/texp/0",
    "ja": "これは、くし切りや薄いスライスにしたレモンを搾るための道具です。\nレモンを搾るための道具には、ほかにも、半分に切ったレモンを突き出た半球部分に押し当てて搾るもの、レモンの果実に直接ねじ込んで搾るものなど、用途やカットの仕方によってさまざまなものがあります。",
-   "en": ""
+   "en": "This is a tool for squeezing lemon wedges or thin slices.\nThere are many other lemon-squeezing tools for different uses and cuts, like ones where you press a lemon half onto a raised dome, and ones you screw directly into the fruit."
   },
   {
    "id": "qid20588/tex1/0",
    "ja": "この道具は、レモンを搾るために用います。",
-   "en": ""
+   "en": "This tool is used for squeezing lemons."
   },
   {
    "id": "qid20588/tqs1/0",
    "ja": "このキッチン用品は何に使う？",
-   "en": ""
+   "en": "What is this kitchen tool used for?"
   },
   {
    "id": "qid20589/data/2",
@@ -2833,37 +2833,37 @@
   {
    "id": "qid20589/tqst/0",
    "ja": "この道具と関係の深いものは、次のうちどれか。",
-   "en": ""
+   "en": "Which of these is this tool closely tied to?"
   },
   {
    "id": "qid20589/tans/0",
    "ja": "ハンドバッグ",
-   "en": ""
+   "en": "Handbags"
   },
   {
    "id": "qid20589/tans/1",
    "ja": "メガネ",
-   "en": ""
+   "en": "Glasses"
   },
   {
    "id": "qid20589/tans/2",
    "ja": "オルゴール",
-   "en": ""
+   "en": "Music boxes"
   },
   {
    "id": "qid20589/texp/0",
    "ja": "パースハンガーとは、携帯用のバッグ掛けのことです。テーブルの端に引っ掛けると、フックにハンドバッグを掛けられるようになります。\n<img 1R>これがあると、外出先でも、バッグの置き場所に困る心配はありません。またオシャレなデザインのものも多く売られています。\nなお、パースはハンドバッグのことです。",
-   "en": ""
+   "en": "A purse hanger is a portable bag hook. Hook it on the edge of a table, and you can hang a handbag from it.\n<img 1R>With one, you never have to worry about where to put your bag when you're out. Many stylish designs are sold, too.\nA \"purse\" here means a handbag."
   },
   {
    "id": "qid20589/tex1/0",
    "ja": "この道具はパースハンガーといい、外出先のテーブルなどにハンドバッグをかけるときに用います。",
-   "en": ""
+   "en": "This tool is a purse hanger, used to hang a handbag on a table and such when you're out."
   },
   {
    "id": "qid20589/tqs1/0",
    "ja": "この道具と関係のあるものは？",
-   "en": ""
+   "en": "What is this tool tied to?"
   },
   {
    "id": "qid20590/data/2",
@@ -2873,82 +2873,82 @@
   {
    "id": "qid20590/tqst/0",
    "ja": "東京を走る環状線「山手線」の駅名を、次の中から<red>６つ</red>選べ。",
-   "en": ""
+   "en": "Choose the <red>6</red> stations on Tokyo's loop line, the \"Yamanote Line.\""
   },
   {
    "id": "qid20590/tans/0",
    "ja": "<o><size 160%>上野</size>",
-   "en": ""
+   "en": "<o><size 160%>Ueno</size>"
   },
   {
    "id": "qid20590/tans/1",
    "ja": "<o><size 160%>秋葉原</size>",
-   "en": ""
+   "en": "<o><size 140%>Akihabara</size>"
   },
   {
    "id": "qid20590/tans/2",
    "ja": "<o><size 160%>渋谷</size>",
-   "en": ""
+   "en": "<o><size 160%>Shibuya</size>"
   },
   {
    "id": "qid20590/tans/3",
    "ja": "<o><size 160%>東京</size>",
-   "en": ""
+   "en": "<o><size 160%>Tokyo</size>"
   },
   {
    "id": "qid20590/tans/4",
    "ja": "<o><size 160%>新橋</size>",
-   "en": ""
+   "en": "<o><size 160%>Shimbashi</size>"
   },
   {
    "id": "qid20590/tans/5",
    "ja": "<o><size 160%>有楽町</size>",
-   "en": ""
+   "en": "<o><size 140%>Yurakucho</size>"
   },
   {
    "id": "qid20590/tans/6",
    "ja": "<x><size 160%>日比谷</size>",
-   "en": ""
+   "en": "<x><size 160%>Hibiya</size>"
   },
   {
    "id": "qid20590/tans/7",
    "ja": "<x><size 160%>銀座</size>",
-   "en": ""
+   "en": "<x><size 160%>Ginza</size>"
   },
   {
    "id": "qid20590/tans/8",
    "ja": "<x><size 160%>浅草</size>",
-   "en": ""
+   "en": "<x><size 160%>Asakusa</size>"
   },
   {
    "id": "qid20590/tans/9",
    "ja": "<x><size 160%>霞ヶ関</size>",
-   "en": ""
+   "en": "<x><size 140%>Kasumigaseki</size>"
   },
   {
    "id": "qid20590/tans/10",
    "ja": "<x><size 160%>六本木</size>",
-   "en": ""
+   "en": "<x><size 140%>Roppongi</size>"
   },
   {
    "id": "qid20590/tans/11",
    "ja": "<x><size 110%>新御茶ノ水</size>",
-   "en": ""
+   "en": "<x><size 110%>Shin-Ochanomizu</size>"
   },
   {
    "id": "qid20590/texp/0",
    "ja": "山手線は東京23区の中心部を環状に運行するＪＲ東日本の運転系統です。品川駅を起点に34.5kmに29の駅があり、およそ60分で１周します。\n環状運転のため、「上り」「下り」という運行方向の区別は使われず、外側の線路を走る時計回りの方向を「外回り」、逆を「内回り」といいます。\nなお、山手線は鉄道路線の名称として使われる場合、品川から新宿を経由して田端までをいいます。路線名としては、田端～東京間は東北本線、東京～品川間は東海道本線となります。\n不正解の駅名は、いずれも都心を走る地下鉄にある駅です。",
-   "en": ""
+   "en": "The Yamanote Line is a JR East service that runs in a loop around central Tokyo's 23 wards. It has 29 stations over 34.5km starting from Shinagawa, and takes about 60 minutes to go around.\nSince it runs in a loop, \"up\" and \"down\" directions aren't used; clockwise on the outer track is \"outer loop,\" and the reverse is \"inner loop.\"\nAs an official railway line name, \"Yamanote Line\" means Shinagawa to Tabata via Shinjuku. Tabata to Tokyo is officially the Tohoku Main Line, and Tokyo to Shinagawa the Tokaido Main Line.\nThe wrong station names are all subway stations in central Tokyo."
   },
   {
    "id": "qid20590/tex1/0",
    "ja": "山手線は東京23区の中心部を環状に運行するＪＲ東日本の運転系統です。",
-   "en": ""
+   "en": "The Yamanote Line is a JR East service that runs in a loop around central Tokyo's 23 wards."
   },
   {
    "id": "qid20590/tqs1/0",
    "ja": "山手線にある駅名は？",
-   "en": ""
+   "en": "Which are Yamanote Line stations?"
   },
   {
    "id": "qid20591/data/2",
@@ -3003,37 +3003,37 @@
   {
    "id": "qid20592/tqst/0",
    "ja": "シャッタースピードに関する説明として、<red>誤っている</red>ものは次のうちどれか。",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of shutter speed?"
   },
   {
    "id": "qid20592/tans/0",
    "ja": "速すぎると手ぶれの原因になる",
-   "en": ""
+   "en": "Too fast causes camera shake"
   },
   {
    "id": "qid20592/tans/1",
    "ja": "遅すぎると白っぽい写真になる",
-   "en": ""
+   "en": "Too slow makes photos washed-out"
   },
   {
    "id": "qid20592/tans/2",
    "ja": "シャッターが開いている時間を表す",
-   "en": ""
+   "en": "It's how long the shutter is open"
   },
   {
    "id": "qid20592/texp/0",
    "ja": "「シャッタースピード」は、カメラのシャッターが開いてフィルムやデジタルカメラの受光部に光が当たっている時間を示しています。単位は秒で、２、１、1/15、1/60、1/250、1/1000などと表示されています。\n光量の少ない夜景などを撮りたいときには、シャッタースピードを遅く(数字を大きく)して光を受ける時間を長くします。ただし、シャッターが開いているあいだにカメラが動くことによって画像がぶれやすいので、カメラを固定して撮影するとよいでしょう。",
-   "en": ""
+   "en": "\"Shutter speed\" is how long the camera's shutter is open, letting light hit the film or a digital camera's sensor. It's measured in seconds and shown as 2, 1, 1/15, 1/60, 1/250, 1/1000, and so on.\nTo shoot dim scenes like night views, you slow the shutter speed (bigger number) to let in light longer. But the image blurs easily if the camera moves while the shutter is open, so it's best to fix the camera in place."
   },
   {
    "id": "qid20592/tex1/0",
    "ja": "シャッタースピードを遅くすると、画像のぶれが起こりやすくなります。",
-   "en": ""
+   "en": "Slowing the shutter speed makes images more likely to blur."
   },
   {
    "id": "qid20592/tqs1/0",
    "ja": "シャッタースピードの説明として、<red>誤っている</red>ものは？",
-   "en": ""
+   "en": "Which is <red>NOT</red> true of shutter speed?"
   },
   {
    "id": "qid20593/data/2",
@@ -3043,42 +3043,42 @@
   {
    "id": "qid20593/tqst/0",
    "ja": "「一眼レフカメラ」は、次のうちどれか。",
-   "en": ""
+   "en": "Which is a \"single-lens reflex (SLR) camera\"?"
   },
   {
    "id": "qid20593/tans/0",
    "ja": "(一眼レフカメラ)",
-   "en": ""
+   "en": "(SLR camera)"
   },
   {
    "id": "qid20593/tans/1",
    "ja": "(コンパクトカメラ)",
-   "en": ""
+   "en": "(Compact camera)"
   },
   {
    "id": "qid20593/tans/2",
    "ja": "(家庭用ビデオカメラ)",
-   "en": ""
+   "en": "(Home video camera)"
   },
   {
    "id": "qid20593/tans/3",
    "ja": "(業務用ビデオカメラ)",
-   "en": ""
+   "en": "(Pro video camera)"
   },
   {
    "id": "qid20593/texp/0",
    "ja": "撮影レンズがファインダー用レンズを兼ねていて、レンズに入る光線を反射鏡でファインダーのピントグラス上に導き、実際に撮影する画像と同一の画像が見られるようにしたカメラを一眼レフカメラと呼びます。\n<img 1L>「一眼レフ」は、レンズが１本なので「一眼」、画像を反射させることを意味する「レフレックス」を略して「レフ」、ということからきています。\n被写体に適した撮影レンズに交換でき、実際の画像を見ながら撮影できるという利点がありますが、構造が複雑な分、大きくて重いという欠点があります。\n<img 1R>一方、コンパクトカメラはファインダーと撮影用のレンズが別々になっています。構造が簡単なので小型で軽量ですが、レンズは交換できません。",
-   "en": ""
+   "en": "An SLR camera's taking lens doubles as the viewfinder lens; a mirror reflects light coming through the lens onto the viewfinder's focusing screen, so you see the same image you'll actually shoot.\n<img 1L>\"Single-lens reflex\" means it has one lens, and \"reflex\" refers to reflecting the image.\nThe advantages are that you can swap in a lens that suits the subject and shoot while seeing the actual image, but the complex structure makes it big and heavy.\n<img 1R>A compact camera, on the other hand, has separate viewfinder and taking lenses. Its simple structure makes it small and light, but the lens can't be changed."
   },
   {
    "id": "qid20593/tex1/0",
    "ja": "一眼レフカメラは、被写体に適した撮影レンズに交換できる利点があります。",
-   "en": ""
+   "en": "An SLR camera has the advantage of interchangeable lenses suited to the subject."
   },
   {
    "id": "qid20593/tqs1/0",
    "ja": "「一眼レフカメラ」はどれ？",
-   "en": ""
+   "en": "Which is an \"SLR camera\"?"
   },
   {
    "id": "qid20594/data/2",
@@ -3088,12 +3088,12 @@
   {
    "id": "qid20594/tqst/0",
    "ja": "これは、次のどの都市の夜景を撮影したものか。",
-   "en": ""
+   "en": "Which of these cities' night views is this?"
   },
   {
    "id": "qid20594/tans/0",
    "ja": "神戸",
-   "en": ""
+   "en": "Kobe"
   },
   {
    "id": "qid20594/tans/1",
@@ -3103,27 +3103,27 @@
   {
    "id": "qid20594/tans/2",
    "ja": "幕張",
-   "en": ""
+   "en": "Makuhari"
   },
   {
    "id": "qid20594/tans/3",
    "ja": "横浜",
-   "en": ""
+   "en": "Yokohama"
   },
   {
    "id": "qid20594/texp/0",
    "ja": "神戸港を一望できる神戸ポートタワーは、鼓を細長くしたような外観が特徴です。世界初のパイプ構造のタワーとしても知られています。\n隣には、帆船の帆と波をかたどった独特な外観の神戸海洋博物館があります。",
-   "en": ""
+   "en": "Kobe Port Tower, overlooking Kobe Port, is known for its shape like a long hourglass drum. It's also known as the world's first tower with a pipe structure.\nNext to it is the Kobe Maritime Museum, with a unique design shaped like a sailing ship's sails and waves."
   },
   {
    "id": "qid20594/tex1/0",
    "ja": "これは、神戸ポートタワーと神戸海洋博物館が特徴的な神戸港の夜景です。",
-   "en": ""
+   "en": "This is Kobe Port at night, marked by Kobe Port Tower and the Kobe Maritime Museum."
   },
   {
    "id": "qid20594/tqs1/0",
    "ja": "これは、どの都市の夜景？",
-   "en": ""
+   "en": "Which city's night view is this?"
   },
   {
    "id": "qid20595/data/2",
@@ -3133,42 +3133,42 @@
   {
    "id": "qid20595/tqst/0",
    "ja": "これは、次のどの都市の夜景を撮影したものか。",
-   "en": ""
+   "en": "Which of these cities' night views is this?"
   },
   {
    "id": "qid20595/tans/0",
    "ja": "横浜",
-   "en": ""
+   "en": "Yokohama"
   },
   {
    "id": "qid20595/tans/1",
    "ja": "神戸",
-   "en": ""
+   "en": "Kobe"
   },
   {
    "id": "qid20595/tans/2",
    "ja": "函館",
-   "en": ""
+   "en": "Hakodate"
   },
   {
    "id": "qid20595/tans/3",
    "ja": "小樽",
-   "en": ""
+   "en": "Otaru"
   },
   {
    "id": "qid20595/texp/0",
    "ja": "横浜ベイエリアは、1983年にスタートした土地区画整理事業「みなとみらい21」が進むにつれ大きく景観が変わりました。\nみなとみらい地区の象徴ともいえる横浜ランドマークタワーは日本一高いビルです。その隣には３棟が連続しているデザインが特徴的なクイーンズスクエア横浜があります。\n右に見える観覧車コスモクロック21は、1989年の建造当時は、直径・全長ともに世界一の大きさでした。\nなお、「みなとみらい21」の事業は2010年に完了する予定です。",
-   "en": ""
+   "en": "The Yokohama Bay Area's scenery changed greatly as the \"Minato Mirai 21\" redevelopment project, started in 1983, progressed.\nYokohama Landmark Tower, a symbol of Minato Mirai, is the tallest building in Japan. Next to it is Queen's Square Yokohama, known for its design of 3 connected towers.\nThe Cosmo Clock 21 Ferris wheel on the right was the world's largest in both diameter and height when built in 1989.\nThe \"Minato Mirai 21\" project is set to be completed in 2010."
   },
   {
    "id": "qid20595/tex1/0",
    "ja": "これは、みなとみらい21の開発によって大きく景観の変わった横浜ベイエリアの夜景です。",
-   "en": ""
+   "en": "This is Yokohama's Bay Area at night, its scenery greatly changed by the Minato Mirai 21 development."
   },
   {
    "id": "qid20595/tqs1/0",
    "ja": "これは、どの都市の夜景？",
-   "en": ""
+   "en": "Which city's night view is this?"
   },
   {
    "id": "qid20596/data/2",
@@ -3178,7 +3178,7 @@
   {
    "id": "qid20596/tqst/0",
    "ja": "「ひれ酒」とは、魚のひれを焼酎に漬け込んで、冷暗所で長期間寝かせたものである。",
-   "en": ""
+   "en": "\"Hirezake\" is fish fins soaked in shochu and aged for a long time in a cool, dark place."
   },
   {
    "id": "qid20596/tans/0",
@@ -3188,17 +3188,17 @@
   {
    "id": "qid20596/texp/0",
    "ja": "干した魚のひれを炙り、温めた酒の中に入れたものを「ひれ酒」といいます。軽く焦げ目のついたひれの香りを楽しむ酒で、フグのひれを用いたものが有名です。\nほかにもタイやエイ、北海道ではサケのひれ酒もあります。",
-   "en": ""
+   "en": "\"Hirezake\" is dried fish fins, grilled and put in hot sake. It's enjoyed for the aroma of the lightly charred fins, and the one made with fugu fins is famous.\nThere are also sea bream and stingray versions, and in Hokkaido, salmon fin sake."
   },
   {
    "id": "qid20596/tex1/0",
    "ja": "干した魚のひれを炙り、温めた酒の中に入れたものを「ひれ酒」といいます。",
-   "en": ""
+   "en": "\"Hirezake\" is dried fish fins, grilled and put in hot sake."
   },
   {
    "id": "qid20596/tqs1/0",
    "ja": "「ひれ酒」とは、魚のひれを焼酎に漬け込んで、冷暗所で長期間寝かせたものである。",
-   "en": ""
+   "en": "\"Hirezake\" is fish fins soaked in shochu and aged for a long time."
   },
   {
    "id": "qid20597/data/2",
@@ -3208,42 +3208,42 @@
   {
    "id": "qid20597/tqst/0",
    "ja": "「アツカン」とは、どのような酒のことか。",
-   "en": ""
+   "en": "What kind of sake is \"atsukan\"?"
   },
   {
    "id": "qid20597/tans/0",
    "ja": "高めの温度に温めた日本酒",
-   "en": ""
+   "en": "Sake warmed to a high temperature"
   },
   {
    "id": "qid20597/tans/1",
    "ja": "缶入りの冷たい日本酒",
-   "en": ""
+   "en": "Cold sake in a can"
   },
   {
    "id": "qid20597/tans/2",
    "ja": "温かい湯で薄めた日本酒",
-   "en": ""
+   "en": "Sake diluted with hot water"
   },
   {
    "id": "qid20597/tans/3",
    "ja": "悪漢が好んだといわれる日本酒",
-   "en": ""
+   "en": "Sake said to be loved by villains"
   },
   {
    "id": "qid20597/texp/0",
    "ja": "日本酒を温めること、また温めた日本酒のことを「燗」といい、その温度が高めのときは「熱燗」、ぬるめに熱した場合は「温燗」といいます。\n55℃くらいを熱燗、約45℃で温燗、というのがだいたいの目安です。\n酒の温度はあくまで好みですが、熱しすぎると風味が損なわれてしまいますので気をつけましょう。",
-   "en": ""
+   "en": "Warming sake, or warmed sake, is called \"kan.\" When it's warmed high, it's \"atsukan\" (hot kan), and when warmed lightly, \"nurukan\" (lukewarm kan).\nAs a rough guide, about 55°C is atsukan, and about 45°C is nurukan.\nSake temperature is a matter of taste, but be careful: heating it too much ruins the flavor."
   },
   {
    "id": "qid20597/tex1/0",
    "ja": "アツカンは、「熱燗」と書きます。「燗」は温めた酒で、「熱燗」は、高い温度に温めた酒です。",
-   "en": ""
+   "en": "\"Kan\" is warmed sake, and \"atsukan\" is sake warmed to a high temperature."
   },
   {
    "id": "qid20597/tqs1/0",
    "ja": "「アツカン」とは何？",
-   "en": ""
+   "en": "What is \"atsukan\"?"
   },
   {
    "id": "qid20598/data/2",
@@ -3298,42 +3298,42 @@
   {
    "id": "qid20599/tqst/0",
    "ja": "ファストフード店のメニューに見られる「コールスロー」とは何か。",
-   "en": ""
+   "en": "What's \"coleslaw,\" seen on fast food menus?"
   },
   {
    "id": "qid20599/tans/0",
    "ja": "キャベツのサラダ",
-   "en": ""
+   "en": "Cabbage salad"
   },
   {
    "id": "qid20599/tans/1",
    "ja": "冷たい飲み物",
-   "en": ""
+   "en": "A cold drink"
   },
   {
    "id": "qid20599/tans/2",
    "ja": "店員を呼ぶシステム",
-   "en": ""
+   "en": "A system for calling staff"
   },
   {
    "id": "qid20599/tans/3",
    "ja": "調理に時間がかかる料理",
-   "en": ""
+   "en": "A dish that takes long to cook"
   },
   {
    "id": "qid20599/texp/0",
    "ja": "「コールスロー(coleslaw)」とは、オランダ語の「キャベツ」と「サラダ」を語源とする英語で、文字通り「キャベツのサラダ」のことです。\nキャベツのほか、ニンジン・タマネギなどの野菜を細かく切り、ドレッシングで和えたものです。",
-   "en": ""
+   "en": "\"Coleslaw\" is an English word from the Dutch words for \"cabbage\" and \"salad,\" and literally means \"cabbage salad.\"\nIt's finely cut cabbage along with vegetables like carrot and onion, tossed with dressing."
   },
   {
    "id": "qid20599/tex1/0",
    "ja": "コールスローとは、オランダ語の「キャベツ」と「サラダ」を語源とする英語です。",
-   "en": ""
+   "en": "Coleslaw is an English word from the Dutch words for \"cabbage\" and \"salad.\""
   },
   {
    "id": "qid20599/tqs1/0",
    "ja": "ファストフード店において「コールスロー」とは何？",
-   "en": ""
+   "en": "What's \"coleslaw\" at a fast food restaurant?"
   },
   {
    "id": "qid20600/data/2",
@@ -3343,7 +3343,7 @@
   {
    "id": "qid20600/tqst/0",
    "ja": "アイスクリームに果物などを添えたデザートの「サンデー」は、英語では「Sunday」と書く。",
-   "en": ""
+   "en": "The dessert of ice cream topped with fruit and such, the \"sundae,\" is spelled \"Sunday\" in English."
   },
   {
    "id": "qid20600/tans/0",
@@ -3353,17 +3353,17 @@
   {
    "id": "qid20600/texp/0",
    "ja": "デザートの「サンデー」の起源は、1890年代のアメリカにあります。\n当時、クリームソーダが大流行していましたが、キリスト教の指導者は、安息日にこのような刺激物を食べるのは不謹慎であるとして、日曜日と宗教的祝日にクリームソーダを販売することを禁止しました。\nそこで、日曜日限定で、アイスクリームにシロップやチョコレートをかけたものを販売したところ大評判となり、日曜日に食べられるアイスクリームということで「サンデー」と呼ばれるようになりました。\n「sundae」と綴る理由は、「Sunday」には「キリスト教徒の安息日」という神聖な意味があるためといわれていますが、正確な理由ははっきりしません。",
-   "en": ""
+   "en": "The dessert \"sundae\" originated in 1890s America.\nIce cream sodas were all the rage then, but Christian leaders said eating such stimulating things on the Sabbath was improper, and banned selling ice cream sodas on Sundays and religious holidays.\nSo ice cream topped with syrup or chocolate was sold on Sundays only, and it became a big hit. As ice cream to eat on Sunday, it came to be called a \"sundae.\"\nIt's said to be spelled \"sundae\" because \"Sunday\" has the sacred meaning of the Christian Sabbath, but the exact reason isn't clear."
   },
   {
    "id": "qid20600/tex1/0",
    "ja": "デザートのサンデーは「sundae」と書きます。",
-   "en": ""
+   "en": "The dessert is spelled \"sundae.\""
   },
   {
    "id": "qid20600/tqs1/0",
    "ja": "アイスクリームに果物などを添えたデザートの「サンデー」は、英語では「Sunday」と書く。",
-   "en": ""
+   "en": "The dessert \"sundae\" is spelled \"Sunday\" in English."
   },
   {
    "id": "qid20601/data/2",
@@ -3373,7 +3373,7 @@
   {
    "id": "qid20601/tqst/0",
    "ja": "ファストフード店などで見られるメニューで、アメリカでは「フレンチフライ」と呼ばれるものは、何を油で揚げたものか。",
-   "en": ""
+   "en": "On fast food menus, what's deep-fried to make what Americans call \"French fries\"?"
   },
   {
    "id": "qid20601/tans/0",
@@ -3383,7 +3383,7 @@
   {
    "id": "qid20601/tans/1",
    "ja": "白身魚",
-   "en": ""
+   "en": "White fish"
   },
   {
    "id": "qid20601/tans/2",
@@ -3393,22 +3393,22 @@
   {
    "id": "qid20601/tans/3",
    "ja": "フランスパン",
-   "en": ""
+   "en": "French bread"
   },
   {
    "id": "qid20601/texp/0",
    "ja": "フレンチフライは、ジャガイモを細切りなどにして、油で揚げた食べ物で、ベルギーが発祥の地ともいわれています。ベルギーでは「フリッツ」と呼ばれ、マヨネーズをつけて食べるのが一般的です。\n日本では「フライドポテト」、アメリカでは「フレンチフライ」、イギリスでは「チップス」と呼ばれます。\nアメリカで「フレンチフライ」と呼ばれる理由は諸説ありますが、この料理を持ち込んだベルギーからの移民がフランス語を話していたためフランス人と間違えられたからともいわれます。",
-   "en": ""
+   "en": "French fries are potatoes cut into strips and the like and deep-fried, and Belgium is said to be their birthplace. In Belgium they're called \"frites,\" and they're commonly eaten with mayonnaise.\nThey're called \"fried potato\" in Japan, \"French fries\" in America, and \"chips\" in Britain.\nThere are several theories on why they're called \"French fries\" in America; one says the Belgian immigrants who brought the dish spoke French and were mistaken for French people."
   },
   {
    "id": "qid20601/tex1/0",
    "ja": "「フレンチフライ」は、日本では「フライドポテト」と呼ばれる食べ物です。",
-   "en": ""
+   "en": "\"French fries\" are called \"fried potato\" in Japan."
   },
   {
    "id": "qid20601/tqs1/0",
    "ja": "アメリカでフレンチフライといえば、何を油で揚げたもの？",
-   "en": ""
+   "en": "In America, what's deep-fried to make French fries?"
   },
   {
    "id": "qid20603/data/2",
