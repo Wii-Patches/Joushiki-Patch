@@ -136,6 +136,11 @@ def translations(text):
             if f.endswith(".json"):
                 rel = os.path.relpath(os.path.join(d, f), text)
                 out[rel] = {s["id"]: s["en"] for s in load(os.path.join(d, f))["strings"] if s["en"]}
+                for i, en in out[rel].items():
+                    try:
+                        en.encode("cp932")  # the game's text is Shift-JIS
+                    except UnicodeEncodeError as e:
+                        raise SystemExit(f"{rel} {i}: {en[e.start]!r} has no Shift-JIS code") from None
     return out
 
 

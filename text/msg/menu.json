@@ -3,592 +3,592 @@
   {
    "id": "0",
    "ja": "個人",
-   "en": ""
+   "en": "Individual"
   },
   {
    "id": "1",
    "ja": "家族全員",
-   "en": ""
+   "en": "Whole Family"
   },
   {
    "id": "2",
    "ja": "1月",
-   "en": ""
+   "en": "Jan."
   },
   {
    "id": "3",
    "ja": "10月",
-   "en": ""
+   "en": "Oct."
   },
   {
    "id": "4",
    "ja": "11月",
-   "en": ""
+   "en": "Nov."
   },
   {
    "id": "5",
    "ja": "12月",
-   "en": ""
+   "en": "Dec."
   },
   {
    "id": "6",
    "ja": "2月",
-   "en": ""
+   "en": "Feb."
   },
   {
    "id": "7",
    "ja": "3月",
-   "en": ""
+   "en": "Mar."
   },
   {
    "id": "8",
    "ja": "4月",
-   "en": ""
+   "en": "Apr."
   },
   {
    "id": "9",
    "ja": "5月",
-   "en": ""
+   "en": "May"
   },
   {
    "id": "a",
    "ja": "6月",
-   "en": ""
+   "en": "June"
   },
   {
    "id": "b",
    "ja": "7月",
-   "en": ""
+   "en": "July"
   },
   {
    "id": "c",
    "ja": "8月",
-   "en": ""
+   "en": "Aug."
   },
   {
    "id": "d",
    "ja": "9月",
-   "en": ""
+   "en": "Sept."
   },
   {
    "id": "e",
    "ja": "年",
-   "en": ""
+   "en": " "
   },
   {
    "id": "f",
    "ja": "\\z{afe,64e313734}もっと続けたい というあなたに、<red>追加問題</red>をご用意しました。",
-   "en": ""
+   "en": "\\z{afe,64e313734}For those of you who want to keep going, I've prepared some <red>extra questions</red>."
   },
   {
    "id": "10",
    "ja": "\\z{afe,64e333039}ここで解答した問題は記録に\\n反映されませんが、挑戦しますか？",
-   "en": ""
+   "en": "\\z{afe,64e333039}Questions answered here won't be counted in your records. Will you try them?"
   },
   {
    "id": "11",
    "ja": "\\z{afe,64e313736}もっと常識力の結果は…\\n<red>全問不正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e313736}Your More Common Sense result...\\nYou got <red>none right</red>."
   },
   {
    "id": "12",
    "ja": "\\z{afe,64e313737}もっと常識力の結果は…\\n<red>１問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e313737}Your More Common Sense result...\\nYou got <red>1 right</red>."
   },
   {
    "id": "13",
    "ja": "\\z{afe,64e313738}もっと常識力の結果は…\\n<red>２問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e313738}Your More Common Sense result...\\nYou got <red>2 right</red>."
   },
   {
    "id": "14",
    "ja": "\\z{afe,64e313739}もっと常識力の結果は…\\n<red>３問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e313739}Your More Common Sense result...\\nYou got <red>3 right</red>."
   },
   {
    "id": "15",
    "ja": "\\z{afe,64e313830}もっと常識力の結果は…\\n<red>４問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e313830}Your More Common Sense result...\\nYou got <red>4 right</red>."
   },
   {
    "id": "16",
    "ja": "\\z{afe,64e313831}もっと常識力の結果は…\\n<red>全問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e313831}Your More Common Sense result...\\nYou got <red>all of them right</red>!"
   },
   {
    "id": "17",
    "ja": "\\z{afe,64e313832}おつかれさまでした。\\n明日にそなえ、ゆっくり頭を\\n休めましょう。",
-   "en": ""
+   "en": "\\z{afe,64e313832}Good work today. Get ready for tomorrow by giving your brain a good rest."
   },
   {
    "id": "18",
    "ja": "\\z{afe,64e303034}ありがとうございます。\\nでは次に、<red>家族のMii</red>を全て教えてください。",
-   "en": ""
+   "en": "\\z{afe,64e303034}Thank you. Next, please tell me all of <red>your family's Miis</red>."
   },
   {
    "id": "19",
    "ja": "\\z{afe,64e303031}はじめまして。<red>みんなの常識力テレビ</red>へようこそ。",
-   "en": ""
+   "en": "\\z{afe,64e303031}Nice to meet you. Welcome to <red>Everyone's Common Sense TV</red>."
   },
   {
    "id": "1a",
    "ja": "\\z{afe,64e323030}最初に、皆さんの家族を登録\\nします。",
-   "en": ""
+   "en": "\\z{afe,64e323030}First, let's register your family."
   },
   {
    "id": "1b",
    "ja": "\\z{afe,64e303032}まずは、<red>家族の名字</red>を教えて\\nください。",
-   "en": ""
+   "en": "\\z{afe,64e303032}To start, please tell me your <red>family name</red>."
   },
   {
    "id": "1c",
    "ja": "\\z{afe,64e303033}名字が複数ある家族の場合は、主に参加される方の名字を入力してください。",
-   "en": ""
+   "en": "\\z{afe,64e303033}If your family has more than one surname, enter the surname of the person who will play the most."
   },
   {
    "id": "1d",
    "ja": "<right>家族のMiiを全て教えてください",
-   "en": ""
+   "en": "<right>Please choose all of your family's Miis"
   },
   {
    "id": "1e",
    "ja": "<right>家族のMiiを選びなおしてください",
-   "en": ""
+   "en": "<right>Please choose your family's Miis again"
   },
   {
    "id": "1f",
    "ja": "\\z{afe,64e303037}これで、よろしいですか？",
-   "en": ""
+   "en": "\\z{afe,64e303037}Is this all right?"
   },
   {
    "id": "20",
    "ja": "\\z{afe,64e323031}家族の登録が完了しました。\\nそれではいよいよ、<red>みんなの\\n常識力テレビ</red>を始めましょう！",
-   "en": ""
+   "en": "\\z{afe,64e323031}Your family is registered. Now, at last, let's start <red>Everyone's Common Sense TV</red>!"
   },
   {
    "id": "21",
    "ja": "\\z{afe,64e353331}解説では、より深い知識を得ることができます。",
-   "en": ""
+   "en": "\\z{afe,64e353331}The explanations will deepen your knowledge."
   },
   {
    "id": "22",
    "ja": "\\z{afe,64e353331}解説では、より深い知識を得ることができます。",
-   "en": ""
+   "en": "\\z{afe,64e353331}The explanations will deepen your knowledge."
   },
   {
    "id": "23",
    "ja": "\\z{afe,64e353331}解説では、より深い知識を得ることができます。",
-   "en": ""
+   "en": "\\z{afe,64e353331}The explanations will deepen your knowledge."
   },
   {
    "id": "24",
    "ja": "\\z{afe,64e353534}解説から問題を見ることも\\nできます。あなたの復習に役立つと思いますよ。",
-   "en": ""
+   "en": "\\z{afe,64e353534}You can also see the questions from the explanations. I think it will help with your review."
   },
   {
    "id": "25",
    "ja": "\\z{afe,64e353333}解説には問題に関連するほかの事柄についても記載しています。\\nここから常識力の幅を広げて\\nくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e353333}The explanations also cover other topics related to each question. Use them to broaden your common sense."
   },
   {
    "id": "26",
    "ja": "\\z{afe,64e353331}解説では、より深い知識を得ることができます。",
-   "en": ""
+   "en": "\\z{afe,64e353331}The explanations will deepen your knowledge."
   },
   {
    "id": "27",
    "ja": "\\z{afe,64e353331}解説では、より深い知識を得ることができます。",
-   "en": ""
+   "en": "\\z{afe,64e353331}The explanations will deepen your knowledge."
   },
   {
    "id": "28",
    "ja": "\\z{afe,64e353331}解説では、より深い知識を得ることができます。",
-   "en": ""
+   "en": "\\z{afe,64e353331}The explanations will deepen your knowledge."
   },
   {
    "id": "29",
    "ja": "\\z{afe,64e353332}解説から問題を見ることもできます。復習に役立ててください。",
-   "en": ""
+   "en": "\\z{afe,64e353332}You can also see the questions from the explanations. Use them for review."
   },
   {
    "id": "2a",
    "ja": "\\z{afe,64e353333}解説には問題に関連するほかの事柄についても記載しています。\\nここから常識力の幅を広げて\\nくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e353333}The explanations also cover other topics related to each question. Use them to broaden your common sense."
   },
   {
    "id": "2b",
    "ja": "\\z{afe,64e323736}おつかれさまでした。\\n今回は<red>全問不正解</red>です。\\n次回、がんばりましょう。",
-   "en": ""
+   "en": "\\z{afe,64e323736}Good work. This time you got <red>none right</red>. Let's try harder next time."
   },
   {
    "id": "2c",
    "ja": "\\z{afe,64e323737}おつかれさまでした。\\n結果は<red>１問正解</red>でした。\\n苦手な問題が多かったのでしょうか？",
-   "en": ""
+   "en": "\\z{afe,64e323737}Good work. You got <red>1 right</red>. Were there a lot of questions you're weak at?"
   },
   {
    "id": "2d",
    "ja": "\\z{afe,64e323738}おつかれさまでした。\\n結果は<red>２問正解</red>でした。\\n今回は少し調子が出ませんでしたね？",
-   "en": ""
+   "en": "\\z{afe,64e323738}Good work. You got <red>2 right</red>. You weren't quite at your best today, were you?"
   },
   {
    "id": "2e",
    "ja": "\\z{afe,64e323739}おつかれさまでした。\\n結果は<red>３問正解</red>でした。\\n半分以上の正解率です。\\nもう一息。",
-   "en": ""
+   "en": "\\z{afe,64e323739}Good work. You got <red>3 right</red>. That's more than half. Almost there."
   },
   {
    "id": "2f",
    "ja": "\\z{afe,64e323830}おつかれさまでした。\\n結果は<red>４問正解</red>でした。\\n苦手な問題を克服すれば、もう完璧です。",
-   "en": ""
+   "en": "\\z{afe,64e323830}Good work. You got <red>4 right</red>. Overcome your weak spots and you'll be perfect."
   },
   {
    "id": "30",
    "ja": "\\z{afe,64e323831}おつかれさまでした。\\n結果は<red>全問正解</red>でした。\\nお見事！　さすがですね。",
-   "en": ""
+   "en": "\\z{afe,64e323831}Good work. You got <red>all of them right</red>! Splendid! As expected of you."
   },
   {
    "id": "31",
    "ja": "\\z{afe,64e323639}おつかれさまでした。\\n今回は<red>全問不正解</red>です。\\n次回、がんばってくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e323639}Good work. This time you got <red>none right</red>. Do your best next time."
   },
   {
    "id": "32",
    "ja": "\\z{afe,64e323730}おつかれさまでした。\\n結果は<red>１問正解</red>でした。\\n苦手な問題が多く出てしまい\\nましたか？",
-   "en": ""
+   "en": "\\z{afe,64e323730}Good work. You got <red>1 right</red>. Did a lot of tough questions come up?"
   },
   {
    "id": "33",
    "ja": "\\z{afe,64e323731}おつかれさまでした。\\n結果は<red>２問正解</red>でした。\\n今回は少し調子が出ません\\nでしたか？",
-   "en": ""
+   "en": "\\z{afe,64e323731}Good work. You got <red>2 right</red>. Not quite at your best today?"
   },
   {
    "id": "34",
    "ja": "\\z{afe,64e323732}おつかれさまでした。\\n結果は<red>３問正解</red>でした。\\n半分以上の正解率。\\nもう一息ですね。",
-   "en": ""
+   "en": "\\z{afe,64e323732}Good work. You got <red>3 right</red>. More than half right. Almost there."
   },
   {
    "id": "35",
    "ja": "\\z{afe,64e323733}おつかれさまでした。\\n結果は<red>４問正解</red>でした。\\n苦手ジャンルの克服を、がんばってください。",
-   "en": ""
+   "en": "\\z{afe,64e323733}Good work. You got <red>4 right</red>. Keep working on your weak genres."
   },
   {
    "id": "36",
    "ja": "\\z{afe,64e323734}おつかれさまでした。\\n結果は<red>全問正解</red>でした。\\n驚きました。\\nすばらしい成績です。",
-   "en": ""
+   "en": "\\z{afe,64e323734}Good work. You got <red>all of them right</red>! I'm amazed. What a great result."
   },
   {
    "id": "37",
    "ja": "\\z{afe,64e353532}漢字の問題は 以上で終了です。おつかれさまでした。",
-   "en": ""
+   "en": "\\z{afe,64e353532}That's the end of the kanji questions. Good work."
   },
   {
    "id": "38",
    "ja": "\\z{afe,64e353537}おつかれさまでした。\\n結果は<red>全問不正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e353537}Good work. You got <red>none right</red>."
   },
   {
    "id": "39",
    "ja": "\\z{afe,64e353538}おつかれさまでした。\\n結果は<red>１問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e353538}Good work. You got <red>1 right</red>."
   },
   {
    "id": "3a",
    "ja": "\\z{afe,64e353539}おつかれさまでした。\\n結果は<red>２問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e353539}Good work. You got <red>2 right</red>."
   },
   {
    "id": "3b",
    "ja": "\\z{afe,64e353630}おつかれさまでした。\\n結果は<red>３問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e353630}Good work. You got <red>3 right</red>."
   },
   {
    "id": "3c",
    "ja": "\\z{afe,64e353631}おつかれさまでした。\\n結果は<red>４問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e353631}Good work. You got <red>4 right</red>."
   },
   {
    "id": "3d",
    "ja": "\\z{afe,64e353632}おつかれさまでした。\\n結果は<red>全問正解</red>でした。",
-   "en": ""
+   "en": "\\z{afe,64e353632}Good work. You got <red>all of them right</red>!"
   },
   {
    "id": "3e",
    "ja": "\\z{afe,64e353331}解説では、より深い知識を得ることができます。",
-   "en": ""
+   "en": "\\z{afe,64e353331}The explanations will deepen your knowledge."
   },
   {
    "id": "3f",
    "ja": "\\z{afe,64e323638}ここから解説の確認ができます。",
-   "en": ""
+   "en": "\\z{afe,64e323638}You can check the explanations here."
   },
   {
    "id": "40",
    "ja": "\\z{afe,64e353438}ここから再度チャレンジして、\\n覚えた常識を増やすことも\\nできます。",
-   "en": ""
+   "en": "\\z{afe,64e353438}You can also try again from here and add to the common sense you've learned."
   },
   {
    "id": "41",
    "ja": "\\z{afe,64e353438}ここから再度チャレンジして、\\n覚えた常識を増やすことも\\nできます。",
-   "en": ""
+   "en": "\\z{afe,64e353438}You can also try again from here and add to the common sense you've learned."
   },
   {
    "id": "42",
    "ja": "フリガナなし",
-   "en": ""
+   "en": "No Readings"
   },
   {
    "id": "43",
    "ja": "フリガナあり",
-   "en": ""
+   "en": "Show Readings"
   },
   {
    "id": "44",
    "ja": "音声なし",
-   "en": ""
+   "en": "Voice Off"
   },
   {
    "id": "45",
    "ja": "音声あり",
-   "en": ""
+   "en": "Voice On"
   },
   {
    "id": "46",
    "ja": "あそび型",
-   "en": ""
+   "en": "Playful"
   },
   {
    "id": "47",
    "ja": "まじめ型",
-   "en": ""
+   "en": "Serious"
   },
   {
    "id": "48",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center><red>登録されていたMiiが、\\nWii本体に存在しないようです。</red>\\n再登録しますか？",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center><red>A registered Mii doesn't seem\\nto be on this Wii console.</red>\\nRegister again?"
   },
   {
    "id": "49",
    "ja": "\\z{afe,64e353634}わかりました。\\n回答していただき、ありがとう\\nございます。",
-   "en": ""
+   "en": "\\z{afe,64e353634}I see. Thank you for answering."
   },
   {
    "id": "4a",
    "ja": "\\z{afe,64e353635}なるほど。\\nありがとうございました。",
-   "en": ""
+   "en": "\\z{afe,64e353635}I see. Thank you very much."
   },
   {
    "id": "4b",
    "ja": "\\z{afe,64e353633}突然ですが、ここで私から\\n１つ質問をさせてください。",
-   "en": ""
+   "en": "\\z{afe,64e353633}This is sudden, but let me ask you one question."
   },
   {
    "id": "4c",
    "ja": "\\z{afe,64e353436}これは<red>漢字の読み方</red>を答える\\n問題を集めたものです。",
-   "en": ""
+   "en": "\\z{afe,64e353436}This is a set of questions about <red>how to read kanji</red>."
   },
   {
    "id": "4d",
    "ja": "\\z{afe,64e353437}あせらず、じっくりと取り組んでみましょう。",
-   "en": ""
+   "en": "\\z{afe,64e353437}Don't rush. Take your time with them."
   },
   {
    "id": "4e",
    "ja": "\\z{afe,64e353637}<red>常識力診断</red>を始めます。\\nトレーニングの成果を存分に発揮してください。",
-   "en": ""
+   "en": "\\z{afe,64e353637}Let's begin the <red>Common Sense Check</red>. Show off the results of your training."
   },
   {
    "id": "4f",
    "ja": "\\z{afe,64e353638}<red>常識力診断</red>で出題された問題の解説です。確認してみましょう。",
-   "en": ""
+   "en": "\\z{afe,64e353638}Here are the explanations for the questions from the <red>Common Sense Check</red>. Let's go over them."
   },
   {
    "id": "50",
    "ja": "\\z{afe,64e353434}これまでに<red>あなたが間違えた問題</red>の中から再度出題します。",
-   "en": ""
+   "en": "\\z{afe,64e353434}These are questions picked again from <red>the ones you got wrong</red> before."
   },
   {
    "id": "51",
    "ja": "\\z{afe,64e353435}復習の成果を発揮し、全問正解を目指して、チャレンジしてください。",
-   "en": ""
+   "en": "\\z{afe,64e353435}Put your review to use and aim to get them all right."
   },
   {
    "id": "52",
    "ja": "\\z{afe,64e313833}今日のトレーニングを、\\nカレンダーに記録しましょう。",
-   "en": ""
+   "en": "\\z{afe,64e313833}Let's record today's training on the calendar."
   },
   {
    "id": "53",
    "ja": "\\z{afe,64e353432}Wi-Fiコネクションで集めた\\n回答率から分かった\\n<red>全国の皆さんが得意な問題、\\n不得意な問題</red>です。",
-   "en": ""
+   "en": "\\z{afe,64e353432}These are the questions <red>people across Japan are good and bad at</red>, based on answer rates collected over Wi-Fi."
   },
   {
    "id": "54",
    "ja": "\\z{afe,64e353433}今のあなたと、比べてみましょう。",
-   "en": ""
+   "en": "\\z{afe,64e353433}Let's compare them with how you do now."
   },
   {
    "id": "55",
    "ja": "\\z{afe,64e353430}これはWi-Fiコネクションで\\n<red>新たに配信された問題</red>です。",
-   "en": ""
+   "en": "\\z{afe,64e353430}These are <red>new questions delivered</red> over Wi-Fi."
   },
   {
    "id": "56",
    "ja": "\\z{afe,64e353431}今、話題の常識を身につける\\nことができますよ。",
-   "en": ""
+   "en": "\\z{afe,64e353431}You can pick up the common sense everyone's talking about right now."
   },
   {
    "id": "57",
    "ja": "　在住",
-   "en": ""
+   "en": "　resident"
   },
   {
    "id": "58",
    "ja": "<right>\\n<white>［<%s>］</white>",
-   "en": ""
+   "en": "<right>\\n<white>[<%s>]</white>"
   },
   {
    "id": "59",
    "ja": "<white>地域を選んでください</white>",
-   "en": ""
+   "en": "<white>Choose a region</white>"
   },
   {
    "id": "5a",
    "ja": "<white>都道府県を選んでください</white>",
-   "en": ""
+   "en": "<white>Choose a prefecture</white>"
   },
   {
    "id": "5b",
    "ja": "\\n\\n\\nこのMiiの性別・誕生日をコピーします。",
-   "en": ""
+   "en": "\\n\\n\\nCopy this Mii's gender and birthday."
   },
   {
    "id": "5c",
    "ja": "日生まれ",
-   "en": ""
+   "en": "Day"
   },
   {
    "id": "5d",
    "ja": "月",
-   "en": ""
+   "en": "Month"
   },
   {
    "id": "5e",
    "ja": "クリア",
-   "en": ""
+   "en": "Clear"
   },
   {
    "id": "5f",
    "ja": "西暦",
-   "en": ""
+   "en": "A.D."
   },
   {
    "id": "60",
    "ja": "平成",
-   "en": ""
+   "en": "Heisei"
   },
   {
    "id": "61",
    "ja": "昭和",
-   "en": ""
+   "en": "Showa"
   },
   {
    "id": "62",
    "ja": "大正",
-   "en": ""
+   "en": "Taisho"
   },
   {
    "id": "63",
    "ja": "明治",
-   "en": ""
+   "en": "Meiji"
   },
   {
    "id": "64",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>無効な値です。\\n入力し直してください。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>That value isn't valid.\\nPlease enter it again."
   },
   {
    "id": "65",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>未来を指定することはできません。\\n入力し直してください。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>You can't choose a date in the future.\\nPlease enter it again."
   },
   {
    "id": "66",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>Miiの誕生日が\\nうるう日になっています。\\nうるう年を指定してください。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>The Mii's birthday is a leap day.\\nPlease choose a leap year."
   },
   {
    "id": "67",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>1900年以降を入力してください。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>Please enter 1900 or later."
   },
   {
    "id": "68",
    "ja": "<ex 0>",
-   "en": ""
+   "en": "<ex 0>"
   },
   {
    "id": "69",
    "ja": "年",
-   "en": ""
+   "en": "Year"
   },
   {
    "id": "6a",
    "ja": "元年",
-   "en": ""
+   "en": "Year 1"
   },
   {
    "id": "6b",
    "ja": "女性",
-   "en": ""
+   "en": "Female"
   },
   {
    "id": "6c",
    "ja": "男性",
-   "en": ""
+   "en": "Male"
   },
   {
    "id": "6d",
    "ja": "登録する人の情報を\\n入力してください",
-   "en": ""
+   "en": "Please enter the details\\nof the person to register"
   },
   {
    "id": "6e",
    "ja": "登録するMiiを選んでください",
-   "en": ""
+   "en": "Choose the Mii to register"
   },
   {
    "id": "6f",
    "ja": "<center>\\n\\n\\nMiiに誕生日（月日）が設定されている\\nので、<red>生まれた年だけ</red>修正できます。",
-   "en": ""
+   "en": "<center>\\n\\n\\nThis Mii has a birthday (month and day) set,\\nso you can only change <red>the year of birth</red>."
   },
   {
    "id": "70",
    "ja": "<center>修正する項目を選んでください</center>",
-   "en": ""
+   "en": "<center>Choose an item to change</center>"
   },
   {
    "id": "71",
    "ja": "新規登録",
-   "en": ""
+   "en": "New"
   },
   {
    "id": "72",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center><red>時計が過去にさかのぼっています。</red>\\n今までのデータに信憑性がなくなる\\n可能性がありますが、よろしいですか？",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center><red>The clock has gone back in time.</red>\\nYour data so far may no longer\\nbe reliable. Is that OK?"
   },
   {
    "id": "73",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center><red>時計が過去にさかのぼっています。</red>\\nグラフやシールに信憑性がなくなる\\n可能性がありますが、よろしいですか？",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center><red>The clock has gone back in time.</red>\\nYour graphs and stickers may no longer\\nbe reliable. Is that OK?"
   },
   {
    "id": "74",
    "ja": "%s家の\\nみんなで鍛える",
-   "en": ""
+   "en": "The %s Family\\nTrains Together"
   },
   {
    "id": "75",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>ネットワーク機能の利用が制限されています。\\nWiiオプションのペアレンタルコントロールの設定を確認してください。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>Use of network features is restricted.\\nPlease check Parental Controls in Wii Settings."
   }
  ]
 }

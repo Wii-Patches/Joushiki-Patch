@@ -3,32 +3,32 @@
   {
    "id": "0",
    "ja": "冠婚葬祭",
-   "en": ""
+   "en": "Ceremonies"
   },
   {
    "id": "1",
    "ja": "お食事",
-   "en": ""
+   "en": "Dining"
   },
   {
    "id": "2",
    "ja": "身だしなみ",
-   "en": ""
+   "en": "Grooming"
   },
   {
    "id": "3",
    "ja": "贈答",
-   "en": ""
+   "en": "Gifts"
   },
   {
    "id": "4",
    "ja": "おつきあい",
-   "en": ""
+   "en": "Social Life"
   },
   {
    "id": "5",
    "ja": "図解",
-   "en": ""
+   "en": "Illustrated"
   }
  ]
 }

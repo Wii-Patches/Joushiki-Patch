@@ -68,7 +68,7 @@
   {
    "id": "d",
    "ja": "\\z{11fe,64e353338,414e4f5448455200}話題が豊富な人なのでは\\nありませんか？",
-   "en": ""
+   "en": "\\z{11fe,64e353338,414e4f5448455200}You must have lots to talk about, don't you?"
   },
   {
    "id": "e",
@@ -83,12 +83,12 @@
   {
    "id": "10",
    "ja": "\\z{afe,64e353937}<red>まじめ度</red>と<red>あそび度</red>のバランスが、うまく保たれているようです。",
-   "en": ""
+   "en": "\\z{afe,64e353937}Your <red>Serious</red> and <red>Playful</red> sides seem nicely balanced."
   },
   {
    "id": "11",
    "ja": "\\z{afe,64e353937}<red>まじめ度</red>と<red>あそび度</red>のバランスが、うまく保たれているようです。",
-   "en": ""
+   "en": "\\z{afe,64e353937}Your <red>Serious</red> and <red>Playful</red> sides seem nicely balanced."
   },
   {
    "id": "12",
@@ -258,7 +258,7 @@
   {
    "id": "34",
    "ja": "\\z{afe,64e303237}この指数は、常識力を総合的に\\n判断する目安になるものです。",
-   "en": ""
+   "en": "\\z{afe,64e303237}This score is an overall\\nmeasure of your common sense."
   },
   {
    "id": "35",
@@ -403,7 +403,7 @@
   {
    "id": "51",
    "ja": "はじめる",
-   "en": ""
+   "en": "Start"
   }
  ]
 }

@@ -3,62 +3,62 @@
   {
    "id": "0",
    "ja": "<center><red>消去中です。\\n電源を切らないでください。</red>",
-   "en": ""
+   "en": "<center><red>Deleting.\\nDo not turn off the power.</red>"
   },
   {
    "id": "1",
    "ja": "<center>現在トレーニング中の、\\n<red><%s>さん</red>の\\nデータを消去します。\\nよろしいですか？　",
-   "en": ""
+   "en": "<center>This will delete the data of\\n<red><%s></red>,\\nwho is currently training.\\nIs that OK?"
   },
   {
    "id": "2",
    "ja": "<center><red>！注意！</red>\\n消去してしまった個人データは\\n<red>完全に失われてしまいます</red>。\\n本当によろしいですか？",
-   "en": ""
+   "en": "<center><red>Warning!</red>\\nDeleted personal data will be\\n<red>lost forever</red>.\\nAre you sure?"
   },
   {
    "id": "3",
    "ja": "<center><%s>さんの\\n個人データが消去されました。\\nまたプレイされるときは、新たに\\n個人データを作りなおしてください。",
-   "en": ""
+   "en": "<center><%s>'s\\npersonal data has been deleted.\\nTo play again, please create\\nnew personal data."
   },
   {
    "id": "4",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center><red>個人データを消去します。</red>\\nWii本体にあるMiiは消去されません。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center><red>This will delete personal data.</red>\\nMiis on the Wii console will not be deleted."
   },
   {
    "id": "5",
    "ja": "<center>\\n現在トレーニング中の\\n<red><%s>家</red>\\nのデータを消去します。\\nよろしいですか？",
-   "en": ""
+   "en": "<center>\\nThis will delete the data of the\\n<red><%s> family</red>,\\nwho is currently training.\\nIs that OK?"
   },
   {
    "id": "6",
    "ja": "<center><red>！注意！</red>\\n消去してしまった家族データは\\n<red>完全に失われてしまいます</red>。\\n本当によろしいですか？",
-   "en": ""
+   "en": "<center><red>Warning!</red>\\nDeleted family data will be\\n<red>lost forever</red>.\\nAre you sure?"
   },
   {
    "id": "7",
    "ja": "<center>あたらしい家族データを作ります。\\n名字を入力してください。",
-   "en": ""
+   "en": "<center>Let's make new family data.\\nPlease enter a family name."
   },
   {
    "id": "8",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>\\n家族データを<red>消去</red>します。\\n新しい名字で家族データを\\n作り直すことになります。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>\\nThis will <red>delete</red> the family data.\\nYou'll make new family data\\nwith a new family name."
   },
   {
    "id": "9",
    "ja": "<center>家族の名字を教えてください",
-   "en": ""
+   "en": "<center>Please tell me your family name"
   },
   {
    "id": "a",
    "ja": "<center>家族の名字を教えてください",
-   "en": ""
+   "en": "<center>Please tell me your family name"
   },
   {
    "id": "b",
    "ja": "家族のMiiを変更",
-   "en": ""
+   "en": "Change Family Miis"
   }
  ]
 }

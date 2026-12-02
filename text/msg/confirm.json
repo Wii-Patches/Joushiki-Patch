@@ -18,17 +18,17 @@
   {
    "id": "3",
    "ja": "正しい",
-   "en": "Correct"
+   "en": "Yes"
   },
   {
    "id": "4",
    "ja": "日",
-   "en": "Day"
+   "en": " "
   },
   {
    "id": "5",
    "ja": "時",
-   "en": "Hour"
+   "en": ":"
   },
   {
    "id": "6",
@@ -38,7 +38,7 @@
   {
    "id": "7",
    "ja": "\\z{afe,64e353031}まずは時計の確認です。\\nこれで正しいですか？",
-   "en": "\\z{afe,64e353031}First, let's check the clock.\\nIs this correct?"
+   "en": "\\z{afe,64e353031}First, let's check the clock. Is this correct?"
   },
   {
    "id": "8",
@@ -53,17 +53,17 @@
   {
    "id": "a",
    "ja": "分",
-   "en": "Min."
+   "en": " "
   },
   {
    "id": "b",
    "ja": "月",
-   "en": "Month"
+   "en": "/"
   },
   {
    "id": "c",
    "ja": "年",
-   "en": "Year"
+   "en": "/"
   },
   {
    "id": "d",

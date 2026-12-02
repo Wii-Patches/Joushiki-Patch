@@ -3,127 +3,127 @@
   {
    "id": "0",
    "ja": "ヒント１",
-   "en": ""
+   "en": "Hint 1"
   },
   {
    "id": "1",
    "ja": "ヒント２",
-   "en": ""
+   "en": "Hint 2"
   },
   {
    "id": "2",
    "ja": "ヒント３",
-   "en": ""
+   "en": "Hint 3"
   },
   {
    "id": "3",
    "ja": "　@",
-   "en": ""
+   "en": " @"
   },
   {
    "id": "4",
    "ja": "　A",
-   "en": ""
+   "en": " A"
   },
   {
    "id": "5",
    "ja": "　B",
-   "en": ""
+   "en": " B"
   },
   {
    "id": "6",
    "ja": "難問ボーナス ＝ ＋%d\\n",
-   "en": ""
+   "en": "Hard Question Bonus = +%d\\n"
   },
   {
    "id": "7",
    "ja": "不正解",
-   "en": ""
+   "en": "Wrong"
   },
   {
    "id": "8",
    "ja": "ヒント×%d ＝ −%d",
-   "en": ""
+   "en": "Hints ×%d = −%d"
   },
   {
    "id": "9",
    "ja": "完走です！おめでとう！",
-   "en": ""
+   "en": "You finished! Congratulations!"
   },
   {
    "id": "a",
    "ja": "　　短距離級　　",
-   "en": ""
+   "en": "Sprint"
   },
   {
    "id": "b",
    "ja": "　　中距離級　　",
-   "en": ""
+   "en": "Middle Distance"
   },
   {
    "id": "c",
    "ja": "　　長距離級　　",
-   "en": ""
+   "en": "Long Distance"
   },
   {
    "id": "d",
    "ja": "ハーフマラソン級",
-   "en": ""
+   "en": "Half Marathon"
   },
   {
    "id": "e",
    "ja": "　全漢字　完走！",
-   "en": ""
+   "en": "All Kanji Finished!"
   },
   {
    "id": "f",
    "ja": "解いた数",
-   "en": ""
+   "en": "Solved"
   },
   {
    "id": "10",
    "ja": "難読漢字　初心者",
-   "en": ""
+   "en": "Kanji Beginner"
   },
   {
    "id": "11",
    "ja": "難読漢字　学生級",
-   "en": ""
+   "en": "Kanji Student"
   },
   {
    "id": "12",
    "ja": "難読漢字　博士級",
-   "en": ""
+   "en": "Kanji Scholar"
   },
   {
    "id": "13",
    "ja": "難読漢字　超人級",
-   "en": ""
+   "en": "Kanji Superhuman"
   },
   {
    "id": "14",
    "ja": "スコア",
-   "en": ""
+   "en": "Score"
   },
   {
    "id": "15",
    "ja": "%s。正解です",
-   "en": ""
+   "en": "%s. Correct!"
   },
   {
    "id": "16",
    "ja": "次の漢字の読みを平仮名で答えよ",
-   "en": ""
+   "en": "Give the reading of this kanji in hiragana"
   },
   {
    "id": "17",
    "ja": "正解は、%sです",
-   "en": ""
+   "en": "The answer is %s"
   },
   {
    "id": "18",
    "ja": "第%d問",
-   "en": ""
+   "en": "Question %d"
   }
  ]
 }

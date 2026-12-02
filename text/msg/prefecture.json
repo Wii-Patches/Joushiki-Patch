@@ -3,242 +3,242 @@
   {
    "id": "1",
    "ja": "北海道",
-   "en": ""
+   "en": "Hokkaido"
   },
   {
    "id": "2",
    "ja": "青森県",
-   "en": ""
+   "en": "Aomori"
   },
   {
    "id": "3",
    "ja": "岩手県",
-   "en": ""
+   "en": "Iwate"
   },
   {
    "id": "4",
    "ja": "宮城県",
-   "en": ""
+   "en": "Miyagi"
   },
   {
    "id": "5",
    "ja": "秋田県",
-   "en": ""
+   "en": "Akita"
   },
   {
    "id": "6",
    "ja": "山形県",
-   "en": ""
+   "en": "Yamagata"
   },
   {
    "id": "7",
    "ja": "福島県",
-   "en": ""
+   "en": "Fukushima"
   },
   {
    "id": "8",
    "ja": "東京都",
-   "en": ""
+   "en": "Tokyo"
   },
   {
    "id": "9",
    "ja": "神奈川県",
-   "en": ""
+   "en": "Kanagawa"
   },
   {
    "id": "a",
    "ja": "埼玉県",
-   "en": ""
+   "en": "Saitama"
   },
   {
    "id": "b",
    "ja": "千葉県",
-   "en": ""
+   "en": "Chiba"
   },
   {
    "id": "c",
    "ja": "茨城県",
-   "en": ""
+   "en": "Ibaraki"
   },
   {
    "id": "d",
    "ja": "栃木県",
-   "en": ""
+   "en": "Tochigi"
   },
   {
    "id": "e",
    "ja": "群馬県",
-   "en": ""
+   "en": "Gunma"
   },
   {
    "id": "f",
    "ja": "山梨県",
-   "en": ""
+   "en": "Yamanashi"
   },
   {
    "id": "10",
    "ja": "新潟県",
-   "en": ""
+   "en": "Niigata"
   },
   {
    "id": "11",
    "ja": "長野県",
-   "en": ""
+   "en": "Nagano"
   },
   {
    "id": "12",
    "ja": "富山県",
-   "en": ""
+   "en": "Toyama"
   },
   {
    "id": "13",
    "ja": "石川県",
-   "en": ""
+   "en": "Ishikawa"
   },
   {
    "id": "14",
    "ja": "福井県",
-   "en": ""
+   "en": "Fukui"
   },
   {
    "id": "15",
    "ja": "愛知県",
-   "en": ""
+   "en": "Aichi"
   },
   {
    "id": "16",
    "ja": "岐阜県",
-   "en": ""
+   "en": "Gifu"
   },
   {
    "id": "17",
    "ja": "静岡県",
-   "en": ""
+   "en": "Shizuoka"
   },
   {
    "id": "18",
    "ja": "三重県",
-   "en": ""
+   "en": "Mie"
   },
   {
    "id": "19",
    "ja": "大阪府",
-   "en": ""
+   "en": "Osaka"
   },
   {
    "id": "1a",
    "ja": "兵庫県",
-   "en": ""
+   "en": "Hyogo"
   },
   {
    "id": "1b",
    "ja": "京都府",
-   "en": ""
+   "en": "Kyoto"
   },
   {
    "id": "1c",
    "ja": "滋賀県",
-   "en": ""
+   "en": "Shiga"
   },
   {
    "id": "1d",
    "ja": "奈良県",
-   "en": ""
+   "en": "Nara"
   },
   {
    "id": "1e",
    "ja": "和歌山県",
-   "en": ""
+   "en": "Wakayama"
   },
   {
    "id": "1f",
    "ja": "鳥取県",
-   "en": ""
+   "en": "Tottori"
   },
   {
    "id": "20",
    "ja": "島根県",
-   "en": ""
+   "en": "Shimane"
   },
   {
    "id": "21",
    "ja": "岡山県",
-   "en": ""
+   "en": "Okayama"
   },
   {
    "id": "22",
    "ja": "広島県",
-   "en": ""
+   "en": "Hiroshima"
   },
   {
    "id": "23",
    "ja": "山口県",
-   "en": ""
+   "en": "Yamaguchi"
   },
   {
    "id": "24",
    "ja": "徳島県",
-   "en": ""
+   "en": "Tokushima"
   },
   {
    "id": "25",
    "ja": "香川県",
-   "en": ""
+   "en": "Kagawa"
   },
   {
    "id": "26",
    "ja": "愛媛県",
-   "en": ""
+   "en": "Ehime"
   },
   {
    "id": "27",
    "ja": "高知県",
-   "en": ""
+   "en": "Kochi"
   },
   {
    "id": "28",
    "ja": "福岡県",
-   "en": ""
+   "en": "Fukuoka"
   },
   {
    "id": "29",
    "ja": "佐賀県",
-   "en": ""
+   "en": "Saga"
   },
   {
    "id": "2a",
    "ja": "長崎県",
-   "en": ""
+   "en": "Nagasaki"
   },
   {
    "id": "2b",
    "ja": "熊本県",
-   "en": ""
+   "en": "Kumamoto"
   },
   {
    "id": "2c",
    "ja": "大分県",
-   "en": ""
+   "en": "Oita"
   },
   {
    "id": "2d",
    "ja": "宮崎県",
-   "en": ""
+   "en": "Miyazaki"
   },
   {
    "id": "2e",
    "ja": "鹿児島県",
-   "en": ""
+   "en": "Kagoshima"
   },
   {
    "id": "2f",
    "ja": "沖縄県",
-   "en": ""
+   "en": "Okinawa"
   },
   {
    "id": "30",
    "ja": "その他の地域",
-   "en": ""
+   "en": "Other Regions"
   }
  ]
 }

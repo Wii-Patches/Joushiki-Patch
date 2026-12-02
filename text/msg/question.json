@@ -3,277 +3,277 @@
   {
    "id": "0",
    "ja": "<center>申し訳ありませんが、\\n%lsさん以外は\\n目を閉じて頂くよう、お願いします。",
-   "en": ""
+   "en": "<center>Sorry, but would everyone\\nexcept %ls please\\nclose their eyes?"
   },
   {
    "id": "6",
    "ja": "並んだ写真またはイラストの中で、正しいと\\n思うものを選んでください。",
-   "en": ""
+   "en": "From the photos or illustrations, choose\\nthe one you think is correct."
   },
   {
    "id": "7",
    "ja": "正しいと思う選択肢をWiiリモコンで選んでください。",
-   "en": ""
+   "en": "Choose the answer you think is correct with the Wii Remote."
   },
   {
    "id": "8",
    "ja": "\\z{15ff,2,382b982f182bd82,ad82bf82e382a400}選択中にBボタンを押すと、背景だけ見る\\nことができます。",
-   "en": ""
+   "en": "Press the B Button while choosing to see\\nonly the background."
   },
   {
    "id": "9",
    "ja": "モノや部品を<red>正しい位置に配置する</red>問題です。",
-   "en": ""
+   "en": "A question about <red>putting things in the right place</red>."
   },
   {
    "id": "a",
    "ja": "ポイントしてAボタンでモノをつかみます。\\nAボタンを離すと、モノを離します。",
-   "en": ""
+   "en": "Point and hold the A Button to grab something.\\nRelease the A Button to let go."
   },
   {
    "id": "b",
    "ja": "\\z{bff,20182b782d700}全てを、正しいと思う位置に配置したら決定を押してください。",
-   "en": ""
+   "en": "When everything is where you think it belongs, press Confirm."
   },
   {
    "id": "c",
    "ja": "正しいと思う\\z{11ff,20382b982,f182bd82ad82b500}選択肢を<red>\\z{bff,20182b782d700}全て</red>\\z{bff,20182a682e700}選んでください。\\n\\z{bff,20182b182bd00}答えが５つなら、５つ\\z{bff,20182b782d700}全て\\z{bff,20182a682e700}選びます。",
-   "en": ""
+   "en": "Choose <red>all</red> the answers you think are correct.\\nIf there are five answers, choose all five."
   },
   {
    "id": "d",
    "ja": "　\\n\\z{11ff,20382b982,f182bd82ad82b500}選択肢を選ぶと<red>Ｖ</red>のチェックがつきます。\\nチェックがついた場所をもう\\z{dff,2,282a282bf82c700}一度選ぶと、チェックが外れます。",
-   "en": ""
+   "en": " \\nChoosing an answer checks it <red>Ｖ</red>.\\nChoose a checked answer again to remove the check."
   },
   {
    "id": "e",
    "ja": "　\\n\\z{bff,20182a682e700}選ぶべき\\z{bff,20182a982b800}数は、\\z{dff,2,182d082be82e800}左のように\\z{fff,20282,d082e582a482b600}表示されています。\\n<red>Ｖ</red>のチェックをつけていくと「のこり」の数が減っていきます。",
-   "en": ""
+   "en": " \\nThe number to choose is shown on the left.\\nEach <red>Ｖ</red> check you add lowers the \"left\" count."
   },
   {
    "id": "f",
    "ja": "答えの数ぶん選択すると「決定」ボタンが\\n登場します。良いと思ったら決定します。",
-   "en": ""
+   "en": "When you've chosen as many as there are answers,\\nthe Confirm button appears. Press it when you're sure."
   },
   {
    "id": "10",
    "ja": "\\z{dff,2,282cd82a282bf00}配置されたボタンの\\z{bff,20182c882a900}中から、正しいと思う\\n場所を選んでください。",
-   "en": ""
+   "en": "Of the buttons shown, choose the place\\nyou think is correct."
   },
   {
    "id": "11",
    "ja": "\\z{15ff,2,382b982f182bd82,ad82bf82e382a400}選択中にBボタンを押すと、地形だけ見ることができます。",
-   "en": ""
+   "en": "Press the B Button while choosing to see only the terrain."
   },
   {
    "id": "12",
    "ja": "文字を選択して、上のマスに正しいと思う\\n言葉を作り上げてください。",
-   "en": ""
+   "en": "Choose letters to spell the word you think\\nis correct in the boxes above."
   },
   {
    "id": "13",
    "ja": "「一文字消す」ボタンで、一つ前の文字を消すことができます。",
-   "en": ""
+   "en": "The \"Erase\" button erases the last letter."
   },
   {
    "id": "14",
    "ja": "\\z{bff,20282e082b600}文字を\\z{bff,20182b782d700}全て\\z{13ff,20282c982e382,a482e882e582ad00}入力し\\z{9ff,20182a800}終わったら「\\z{fff,20282,af82c182c482a200}決定」ボタンを\\z{9ff,20182a800}押してください。",
-   "en": ""
+   "en": "When you've entered all the letters, press \"Confirm.\""
   },
   {
    "id": "15",
    "ja": "２つの映像のうち、正しいと思う\\nほうを選んでください。",
-   "en": ""
+   "en": "Of the two videos, choose the one\\nyou think is correct."
   },
   {
    "id": "16",
    "ja": "漢字の読みを答える問題です。\\nキーボードで読み方を入力してください。",
-   "en": ""
+   "en": "A question about reading kanji.\\nType the reading on the keyboard."
   },
   {
    "id": "17",
    "ja": "濁音や半濁音は、\\n文字を選んだ後\\n「゛」「゜」ボタン。\\n\\n小文字は文字を\\n選んだ後「小字」\\nボタンを押します。",
-   "en": ""
+   "en": "For voiced sounds,\\nchoose a letter, then\\nthe \"゛\" or \"゜\" button.\\n\\nFor small kana,\\nchoose a letter, then\\nthe \"Small\" button."
   },
   {
    "id": "18",
    "ja": "「ヒント」ボタンを押すことで、この漢字の\\n読み方のヒントが、３つまで表示されます。",
-   "en": ""
+   "en": "Press \"Hint\" to see up to three hints\\nfor how to read this kanji."
   },
   {
    "id": "19",
    "ja": "「一文字戻る」ボタンで、一つ前の文字を消すことができます。",
-   "en": ""
+   "en": "The \"Back\" button erases the last letter."
   },
   {
    "id": "1a",
    "ja": "文字を全て入力し終わったら決定を押してください。",
-   "en": ""
+   "en": "When you've entered all the letters, press Confirm."
   },
   {
    "id": "1b",
    "ja": "説明を読んで、○か×かをWiiリモコンで選んでください。",
-   "en": ""
+   "en": "Read the statement and choose ○ or × with the Wii Remote."
   },
   {
    "id": "1c",
    "ja": "\\z{15ff,2,382b982f182bd82,ad82bf82e382a400}選択中にBボタンを押すと、背景だけ見る\\nことができます。",
-   "en": ""
+   "en": "Press the B Button while choosing to see\\nonly the background."
   },
   {
    "id": "1d",
    "ja": "<red>点滅している人物に適した席</red>を、イラストの中から\\z{11ff,20282b682,e382f182ce82f100}順番に選んでください。",
-   "en": ""
+   "en": "Choose the <red>right seat for the flashing person</red>, in order, from the illustration."
   },
   {
    "id": "1e",
    "ja": "全員の席を選択すると「決定」ボタンが\\z{11ff,20282c682,a482b682e582a400}登場します。これで\\z{9ff,20182e600}良いと\\z{bff,20182a882e000}思ったら\\z{fff,20282,af82c182c482a200}決定します。",
-   "en": ""
+   "en": "When everyone has a seat, the Confirm button appears. Press it when you're sure."
   },
   {
    "id": "1f",
    "ja": "正しいと思う\\z{11ff,20382b982,f182bd82ad82b500}選択肢を<red>\\z{bff,20182b782d700}全て</red>\\z{bff,20182a682e700}選んでください。\\n\\z{bff,20182b182bd00}答えが５つなら、５つ\\z{bff,20182b782d700}全て\\z{bff,20182a682e700}選びます。",
-   "en": ""
+   "en": "Choose <red>all</red> the answers you think are correct.\\nIf there are five answers, choose all five."
   },
   {
    "id": "20",
    "ja": "　\\n\\z{11ff,20382b982,f182bd82ad82b500}選択肢を選ぶと<red>Ｖ</red>のチェックがつきます。\\nチェックがついた場所をもう\\z{dff,2,282a282bf82c700}一度選ぶと、チェックが外れます。",
-   "en": ""
+   "en": " \\nChoosing an answer checks it <red>Ｖ</red>.\\nChoose a checked answer again to remove the check."
   },
   {
    "id": "21",
    "ja": "　\\n\\z{bff,20182a682e700}選ぶべき\\z{bff,20182a982b800}数は、\\z{dff,2,182d082be82e800}左のように\\z{fff,20282,d082e582a482b600}表示されています。\\n<red>Ｖ</red>のチェックをつけていくと「のこり」の数が減っていきます。",
-   "en": ""
+   "en": " \\nThe number to choose is shown on the left.\\nEach <red>Ｖ</red> check you add lowers the \"left\" count."
   },
   {
    "id": "22",
    "ja": "答えの数ぶん選択すると「決定」ボタンが\\n登場します。良いと思ったら決定します。",
-   "en": ""
+   "en": "When you've chosen as many as there are answers,\\nthe Confirm button appears. Press it when you're sure."
   },
   {
    "id": "23",
    "ja": "正しいと思う選択肢を<red>\\z{bff,20182b782d700}全て</red>\\z{bff,20182a682e700}選んでください。\\n\\z{bff,20182b182bd00}答えが３つなら、３つ\\z{bff,20182b782d700}全て\\z{bff,20182a682e700}選びます。",
-   "en": ""
+   "en": "Choose <red>all</red> the answers you think are correct.\\nIf there are three answers, choose all three."
   },
   {
    "id": "24",
    "ja": "　\\n選択肢をポイントすると、背景に写真が大きく表示されます。",
-   "en": ""
+   "en": " \\nPoint at an answer to see a large photo in the background."
   },
   {
    "id": "25",
    "ja": "　\\n\\z{11ff,20382b982,f182bd82ad82b500}選択肢を選ぶと<red>Ｖ</red>のチェックがつきます。\\nチェックがついた場所をもう\\z{dff,2,282a282bf82c700}一度選ぶと、チェックが外れます。",
-   "en": ""
+   "en": " \\nChoosing an answer checks it <red>Ｖ</red>.\\nChoose a checked answer again to remove the check."
   },
   {
    "id": "26",
    "ja": "　\\n\\z{bff,20182a682e700}選ぶべき\\z{bff,20182a982b800}数は、\\z{dff,2,182d082be82e800}左のように\\z{fff,20282,d082e582a482b600}表示されています。\\n<red>Ｖ</red>のチェックをつけていくと「のこり」の数が減っていきます。",
-   "en": ""
+   "en": " \\nThe number to choose is shown on the left.\\nEach <red>Ｖ</red> check you add lowers the \"left\" count."
   },
   {
    "id": "27",
    "ja": "答えの数ぶん選択すると「決定」ボタンが\\n登場します。良いと思ったら決定します。",
-   "en": ""
+   "en": "When you've chosen as many as there are answers,\\nthe Confirm button appears. Press it when you're sure."
   },
   {
    "id": "28",
    "ja": "正しいと思う部分を、表示された写真または\\nイラストの中から選んでください。",
-   "en": ""
+   "en": "Choose the part you think is correct in the\\nphoto or illustration shown."
   },
   {
    "id": "29",
    "ja": "選べる場所をポイントすると、<red>\\z{bff,20182a082a900}赤く</red>表示され\\nます。正解の場所を探し出してください。",
-   "en": ""
+   "en": "Places you can choose turn <red>red</red> when you point\\nat them. Find the right place."
   },
   {
    "id": "2a",
    "ja": "さん、お答えください。",
-   "en": ""
+   "en": ", please answer."
   },
   {
    "id": "30",
    "ja": "%ls%lsの<ruby>席</>せき</ruby>をポイントしてください。",
-   "en": ""
+   "en": "Point to the seat for %ls%ls."
   },
   {
    "id": "32",
    "ja": "(<ruby>お客様</>おきゃくさま</>お客様</ruby>)",
-   "en": ""
+   "en": "(Guest)"
   },
   {
    "id": "33",
    "ja": "(<ruby>招待者</>しょうたいしゃ</ruby>)",
-   "en": ""
+   "en": "(Host)"
   },
   {
    "id": "34",
    "ja": "<ruby>部長</>ぶちょう</ruby>",
-   "en": ""
+   "en": "Department Head"
   },
   {
    "id": "35",
    "ja": "<ruby>新卒社員</>しんそつしゃいん</ruby>",
-   "en": ""
+   "en": "New Employee"
   },
   {
    "id": "36",
    "ja": "<ruby>課長</>かちょう</ruby>",
-   "en": ""
+   "en": "Section Chief"
   },
   {
    "id": "37",
    "ja": "<ruby>会長</>かいちょう</ruby>",
-   "en": ""
+   "en": "Chairman"
   },
   {
    "id": "38",
    "ja": "<ruby>係長</>かかりちょう</ruby>",
-   "en": ""
+   "en": "Team Leader"
   },
   {
    "id": "39",
    "ja": "<ruby>幹事</>かんじ</ruby>",
-   "en": ""
+   "en": "Organizer"
   },
   {
    "id": "3a",
    "ja": "<ruby>お客様</>おきゃくさま</ruby>",
-   "en": ""
+   "en": "Guest"
   },
   {
    "id": "3b",
    "ja": "<ruby>社長</>しゃちょう</ruby>",
-   "en": ""
+   "en": "President"
   },
   {
    "id": "3c",
    "ja": "<ruby>社員</>しゃいん</ruby>",
-   "en": ""
+   "en": "Employee"
   },
   {
    "id": "3d",
    "ja": "<ruby>招待者</>しょうたいしゃ</ruby>",
-   "en": ""
+   "en": "Host"
   },
   {
    "id": "3e",
    "ja": "<ruby>主人</>しゅじん</ruby>",
-   "en": ""
+   "en": "Husband"
   },
   {
    "id": "3f",
    "ja": "<center>\\nWiiリモコンを持って手をたたいてください。\\n手をたたくと、次に進みます。",
-   "en": ""
+   "en": "<center>\\nHold the Wii Remote and clap your hands.\\nClap to continue."
   },
   {
    "id": "40",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>回答データ収集に、ご協力いただくと、\\nここで<red>全国回答率</red>を見ることができます。\\nWi-Fi設定で変更が可能です。\\nぜひ、ご協力ください。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>If you help collect answer data,\\nyou can see the <red>national answer rate</red> here.\\nYou can change this in Wi-Fi Settings.\\nWe'd appreciate your help."
   },
   {
    "id": "41",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>Wi-Fiコネクションに接続すると\\nここで<red>全国回答率</red>を知ることができます。\\n接続に関して詳しくは、Wii本体の\\n取扱説明書を、ご覧ください。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>Connect to the Wi-Fi Connection to see\\nthe <red>national answer rate</red> here.\\nFor details on connecting, see the\\nWii Operations Manual."
   }
  ]
 }

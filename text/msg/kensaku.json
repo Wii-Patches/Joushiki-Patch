@@ -3,32 +3,32 @@
   {
    "id": "0",
    "ja": "に関する常識が%d件\\n見つかりました。",
-   "en": ""
+   "en": ": %d facts found."
   },
   {
    "id": "1",
    "ja": "ここに文字を書きこんでください。\\n書き込んだ文字を含んだ解説などを\\n探し出すことができます。",
-   "en": ""
+   "en": "Write characters here.\\nYou can find explanations and more\\nthat contain what you write."
   },
   {
    "id": "2",
    "ja": "に関する常識は\\n見つかりませんでした。",
-   "en": ""
+   "en": ": no facts found."
   },
   {
    "id": "3",
    "ja": "で検索できる常識が多すぎます。\\n違う文字で検索してみて下さい。",
-   "en": ""
+   "en": ": too many facts to search.\\nPlease try different characters."
   },
   {
    "id": "4",
    "ja": "に関する常識を\\n検索中です。",
-   "en": ""
+   "en": ": searching facts..."
   },
   {
    "id": "5",
    "ja": "文字入力はココに合わせて",
-   "en": ""
+   "en": "Point here to enter text"
   }
  ]
 }

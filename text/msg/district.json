@@ -3,47 +3,47 @@
   {
    "id": "0",
    "ja": "北海道",
-   "en": ""
+   "en": "Hokkaido"
   },
   {
    "id": "1",
    "ja": "東北",
-   "en": ""
+   "en": "Tohoku"
   },
   {
    "id": "2",
    "ja": "関東",
-   "en": ""
+   "en": "Kanto"
   },
   {
    "id": "3",
    "ja": "中部",
-   "en": ""
+   "en": "Chubu"
   },
   {
    "id": "4",
    "ja": "近畿",
-   "en": ""
+   "en": "Kinki"
   },
   {
    "id": "5",
    "ja": "中国",
-   "en": ""
+   "en": "Chugoku"
   },
   {
    "id": "6",
    "ja": "四国",
-   "en": ""
+   "en": "Shikoku"
   },
   {
    "id": "7",
    "ja": "九州",
-   "en": ""
+   "en": "Kyushu"
   },
   {
    "id": "8",
    "ja": "沖縄",
-   "en": ""
+   "en": "Okinawa"
   }
  ]
 }

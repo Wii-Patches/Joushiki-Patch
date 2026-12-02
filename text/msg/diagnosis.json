@@ -3,342 +3,342 @@
   {
    "id": "0",
    "ja": "Wi-Fi受信中です。\\nしばらくお待ちください。",
-   "en": ""
+   "en": "Receiving over Wi-Fi.\\nPlease wait a moment."
   },
   {
    "id": "1",
    "ja": "−−",
-   "en": ""
+   "en": "--"
   },
   {
    "id": "2",
    "ja": "<%s>年<%s>月<%s>日実施",
-   "en": ""
+   "en": "Taken <%s>/<%s>/<%s>"
   },
   {
    "id": "3",
    "ja": "あなたの答案を\\n送信しています。\\nしばらくお待ちください。",
-   "en": ""
+   "en": "Sending your answers.\\nPlease wait a moment."
   },
   {
    "id": "4",
    "ja": "\\z{afe,64e333235}おつかれさまでした。\\n結果が楽しみですね。",
-   "en": ""
+   "en": "\\z{afe,64e333235}Good work. I can't wait to see the results."
   },
   {
    "id": "5",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>診断を中止して\\n送信しますか？",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>Stop the check and\\nsend your answers?"
   },
   {
    "id": "7",
    "ja": "全国診断を開始",
-   "en": ""
+   "en": "Start National Check"
   },
   {
    "id": "8",
    "ja": "答案を確認する",
-   "en": ""
+   "en": "Review Answers"
   },
   {
    "id": "9",
    "ja": "答案を提出する",
-   "en": ""
+   "en": "Submit Answers"
   },
   {
    "id": "a",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>今回の診断は終了しました。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>This check has ended."
   },
   {
    "id": "b",
    "ja": "１",
-   "en": ""
+   "en": "1"
   },
   {
    "id": "c",
    "ja": "２",
-   "en": ""
+   "en": "2"
   },
   {
    "id": "d",
    "ja": "３",
-   "en": ""
+   "en": "3"
   },
   {
    "id": "e",
    "ja": "４",
-   "en": ""
+   "en": "4"
   },
   {
    "id": "f",
    "ja": "続ける",
-   "en": ""
+   "en": "Continue"
   },
   {
    "id": "10",
    "ja": "フリガナ・音声を変更",
-   "en": ""
+   "en": "Change Readings/Voice"
   },
   {
    "id": "11",
    "ja": "答案を提出する",
-   "en": ""
+   "en": "Submit Answers"
   },
   {
    "id": "12",
    "ja": "\\z{afe,64e333236}あなたの点数はこのような結果になりました。",
-   "en": ""
+   "en": "\\z{afe,64e333236}Here is your score."
   },
   {
    "id": "13",
    "ja": "確認終了",
-   "en": ""
+   "en": "Done"
   },
   {
    "id": "15",
    "ja": "\\z{10fe,64647,4d5f4449414c4f47}<center>制限時間です。\\n送信します。",
-   "en": ""
+   "en": "\\z{10fe,64647,4d5f4449414c4f47}<center>Time's up.\\nSending your answers."
   },
   {
    "id": "16",
    "ja": "地域別ランキング",
-   "en": ""
+   "en": "Rankings by Region"
   },
   {
    "id": "17",
    "ja": "\\z{afe,64e333337}地域別のランキング発表です。\\nあなたの都道府県は何位\\nでしょうか？",
-   "en": ""
+   "en": "\\z{afe,64e333337}Here are the regional rankings. Where did your prefecture place?"
   },
   {
    "id": "18",
    "ja": "第<%s>回 地域別統計",
-   "en": ""
+   "en": "Check No. <%s> Regional Stats"
   },
   {
    "id": "19",
    "ja": "\\z{afe,64e353834}全国常識力診断の地域別結果です。",
-   "en": ""
+   "en": "\\z{afe,64e353834}Here are the regional results of the National Common Sense Check."
   },
   {
    "id": "1a",
    "ja": "都道府県ランキング",
-   "en": ""
+   "en": "Prefecture Rankings"
   },
   {
    "id": "1b",
    "ja": "地域で見る",
-   "en": ""
+   "en": "View by Region"
   },
   {
    "id": "1c",
    "ja": "あなたの地域",
-   "en": ""
+   "en": "Your Region"
   },
   {
    "id": "1f",
    "ja": "第<%s>回 結果発表",
-   "en": ""
+   "en": "Check No. <%s> Results"
   },
   {
    "id": "20",
    "ja": "\\z{afe,64e333237}全国常識力診断結果です。",
-   "en": ""
+   "en": "\\z{afe,64e333237}Here are the National Common Sense Check results."
   },
   {
    "id": "21",
    "ja": "\\z{afe,64e333334}次回のランキングが楽しみですね。その日のためにも、また\\nがんばってください。",
-   "en": ""
+   "en": "\\z{afe,64e333334}I'm looking forward to the next rankings. Keep at it until then."
   },
   {
    "id": "22",
    "ja": "\\z{afe,64e333333}おつかれさまでした。\\n次回の診断も参加を\\nお待ちしています。",
-   "en": ""
+   "en": "\\z{afe,64e333333}Good work. I hope you'll take part in the next check too."
   },
   {
    "id": "23",
    "ja": "あなたの成績",
-   "en": ""
+   "en": "Your Results"
   },
   {
    "id": "24",
    "ja": "あなたの答案",
-   "en": ""
+   "en": "Your Answers"
   },
   {
    "id": "25",
    "ja": "地域別統計",
-   "en": ""
+   "en": "Regional Stats"
   },
   {
    "id": "26",
    "ja": "\\z{11fe,64e313130,414e4f5448455200}診断結果を正面から受け止めることは、あなた自身の常識力の\\n向上につながります。",
-   "en": ""
+   "en": "\\z{11fe,64e313130,414e4f5448455200}Facing your results head-on will help you improve your own common sense."
   },
   {
    "id": "27",
    "ja": "\\z{11fe,64e313130,414e4f5448455200}診断結果を正面から受け止めることは、あなた自身の常識力の\\n向上につながります。",
-   "en": ""
+   "en": "\\z{11fe,64e313130,414e4f5448455200}Facing your results head-on will help you improve your own common sense."
   },
   {
    "id": "28",
    "ja": "\\z{11fe,64e313130,414e4f5448455200}診断結果を正面から受け止めることは、あなた自身の常識力の\\n向上につながります。",
-   "en": ""
+   "en": "\\z{11fe,64e313130,414e4f5448455200}Facing your results head-on will help you improve your own common sense."
   },
   {
    "id": "29",
    "ja": "\\z{11fe,64e313130,414e4f5448455200}診断結果を正面から受け止めることは、あなた自身の常識力の\\n向上につながります。",
-   "en": ""
+   "en": "\\z{11fe,64e313130,414e4f5448455200}Facing your results head-on will help you improve your own common sense."
   },
   {
    "id": "2a",
    "ja": "\\z{11fe,64e313130,414e4f5448455200}診断結果を正面から受け止めることは、あなた自身の常識力の\\n向上につながります。",
-   "en": ""
+   "en": "\\z{11fe,64e313130,414e4f5448455200}Facing your results head-on will help you improve your own common sense."
   },
   {
    "id": "2b",
    "ja": "今回の、得点分布です。",
-   "en": ""
+   "en": "Here is this check's score distribution."
   },
   {
    "id": "2c",
    "ja": "平均点は、<%s>点でした。",
-   "en": ""
+   "en": "The average score was <%s>."
   },
   {
    "id": "2d",
    "ja": "平均点は、未集計でした。",
-   "en": ""
+   "en": "The average score hasn't been tallied yet."
   },
   {
    "id": "2e",
    "ja": "さて、<%s>さんの、得点は？",
-   "en": ""
+   "en": "Now, what did <%s> score?"
   },
   {
    "id": "2f",
    "ja": "<%s>さんの、得点は、<%s>点、偏差値は、<%s>でした！",
-   "en": ""
+   "en": "<%s> scored <%s>, with a standard score of <%s>!"
   },
   {
    "id": "30",
    "ja": "<%s>さんの、得点は、<%s>点でした！",
-   "en": ""
+   "en": "<%s> scored <%s>!"
   },
   {
    "id": "33",
    "ja": "\\z{afe,64e333135}全国常識力診断は、\\n現在準備中です。\\n次回の開催を、お楽しみに。",
-   "en": ""
+   "en": "\\z{afe,64e333135}The National Common Sense Check is being prepared. Look forward to the next one."
   },
   {
    "id": "35",
    "ja": "\\z{afe,64e333130}ここでは あなたの常識力を\\n全国の皆さんと比較して\\n診断することができます。",
-   "en": ""
+   "en": "\\z{afe,64e333130}Here you can check your common sense against everyone across the country."
   },
   {
    "id": "36",
    "ja": "\\z{afe,64e333131}まずは15問の問題を解き、\\n答案をWi-Fiコネクションで\\nセンターに送ります。\\nなお診断は１度始めたら\\nやり直すことはできません。",
-   "en": ""
+   "en": "\\z{afe,64e333131}First, answer 15 questions and send your answers to the center over the Wi-Fi Connection. Once you start a check, you can't start over."
   },
   {
    "id": "37",
    "ja": "\\z{afe,64e333132}診断を受けた数日後に、\\nあなたの成績と全国の\\n集計結果が届きます。",
-   "en": ""
+   "en": "\\z{afe,64e333132}A few days after the check, your results and the national totals will arrive."
   },
   {
    "id": "38",
    "ja": "\\z{afe,64e353734}通信エラーが発生しました。",
-   "en": ""
+   "en": "\\z{afe,64e353734}A communication error occurred."
   },
   {
    "id": "39",
    "ja": "\\z{afe,64e333134}詳しくはWii本体の\\n取扱説明書をご覧ください。",
-   "en": ""
+   "en": "\\z{afe,64e333134}For details, please see the Wii Operations Manual."
   },
   {
    "id": "3a",
    "ja": "全国常識力診断",
-   "en": ""
+   "en": "National Common Sense Check"
   },
   {
    "id": "3b",
    "ja": "\\z{afe,64e333230}残念ですが今回の診断は終了\\nしました。",
-   "en": ""
+   "en": "\\z{afe,64e333230}Sorry, this check has ended."
   },
   {
    "id": "3c",
    "ja": "全国診断を受ける",
-   "en": ""
+   "en": "Take National Check"
   },
   {
    "id": "3d",
    "ja": "答案を送信する",
-   "en": ""
+   "en": "Send Answers"
   },
   {
    "id": "3e",
    "ja": "最新の診断結果",
-   "en": ""
+   "en": "Latest Results"
   },
   {
    "id": "3f",
    "ja": "過去の診断結果",
-   "en": ""
+   "en": "Past Results"
   },
   {
    "id": "40",
    "ja": "\\z{afe,64e333136}新しい診断を受けることが\\nできます。",
-   "en": ""
+   "en": "\\z{afe,64e333136}A new check is available."
   },
   {
    "id": "41",
    "ja": "\\z{afe,64e333138}新しい診断はありません。\\n次回の診断を楽しみにしていて\\nください。",
-   "en": ""
+   "en": "\\z{afe,64e333138}There are no new checks. Look forward to the next one."
   },
   {
    "id": "42",
    "ja": "\\z{afe,64e333139}残念ですが今回の診断期間を\\n過ぎています。",
-   "en": ""
+   "en": "\\z{afe,64e333139}Sorry, the period for this check has passed."
   },
   {
    "id": "43",
    "ja": "\\z{afe,64e333137}それでは診断結果を\\n見てみましょう。",
-   "en": ""
+   "en": "\\z{afe,64e333137}Now let's look at your results."
   },
   {
    "id": "44",
    "ja": "\\z{afe,64e353736}送信していない答案があります。",
-   "en": ""
+   "en": "\\z{afe,64e353736}You have answers that haven't been sent."
   },
   {
    "id": "45",
    "ja": "\\z{afe,64e353737}送信に失敗しました。\\n期間内であれば再送信できます。",
-   "en": ""
+   "en": "\\z{afe,64e353737}Sending failed. You can resend while the check is still open."
   },
   {
    "id": "46",
    "ja": "\\z{afe,64e333133}診断を受けるためには\\nWi-Fiコネクションに\\n接続する必要があります。",
-   "en": ""
+   "en": "\\z{afe,64e333133}To take a check, you need to connect to the Wi-Fi Connection."
   },
   {
    "id": "47",
    "ja": "\\z{afe,64e333134}詳しくはWii本体の取扱説明書\\nをご覧ください。",
-   "en": ""
+   "en": "\\z{afe,64e333134}For details, please see the Wii Operations Manual."
   },
   {
    "id": "48",
    "ja": "\\z{afe,64e333231}それでは過去の診断結果を\\n見てみましょう。",
-   "en": ""
+   "en": "\\z{afe,64e333231}Now let's look at your past results."
   },
   {
    "id": "49",
    "ja": "第<%s>回",
-   "en": ""
+   "en": "No. <%s>"
   },
   {
    "id": "4a",
    "ja": "過去の診断結果",
-   "en": ""
+   "en": "Past Results"
   }
  ]
 }

@@ -3,232 +3,232 @@
   {
    "id": "0",
    "ja": "\\z{afe,64e353934}<red>常識力ドラマ</red>では、あなたが実際に、その場にいたかのような感覚で問題に答えてもらい、ストーリーを進めます。",
-   "en": ""
+   "en": "\\z{afe,64e353934}In <red>Common Sense Drama</red>, you answer questions as if you were really there, and the story moves on."
   },
   {
    "id": "1",
    "ja": "\\z{afe,64e353935}なお、これはあくまで常識力テレビの中で起こる状況ですから、\\nもし現実で同じことが起こった場合は、臨機応変に対応して\\nくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e353935}Of course, this only happens on Common Sense TV, so if the same thing happens in real life, please act as the situation demands."
   },
   {
    "id": "2",
    "ja": "\\z{afe,64e353936}それでは常識力ドラマを、始め\\nましょう。",
-   "en": ""
+   "en": "\\z{afe,64e353936}Now, let's begin Common Sense Drama."
   },
   {
    "id": "3",
    "ja": "名曲めくり",
-   "en": ""
+   "en": "Classical Concentration"
   },
   {
    "id": "4",
    "ja": "もっと名曲めくり",
-   "en": ""
+   "en": "More Classical Concentration"
   },
   {
    "id": "5",
    "ja": "写真記憶",
-   "en": ""
+   "en": "Photo Memory"
   },
   {
    "id": "6",
    "ja": "もっと写真記憶",
-   "en": ""
+   "en": "More Photo Memory"
   },
   {
    "id": "7",
    "ja": "\\z{afe,64e333530}<red>ギャラリー</red>では入手した写真や、\\n名曲を鑑賞することができます。",
-   "en": ""
+   "en": "\\z{afe,64e333530}In the <red>Gallery</red>, you can enjoy the photos and classical pieces you've collected."
   },
   {
    "id": "8",
    "ja": "\\z{afe,64e333531}写真を選択すると、その写真が大きく表示されます。",
-   "en": ""
+   "en": "\\z{afe,64e333531}Choose a photo to see it full size."
   },
   {
    "id": "9",
    "ja": "\\z{afe,64e333533}詳しくから、解説を見ることが\\nできます。",
-   "en": ""
+   "en": "\\z{afe,64e333533}Choose Details to see its explanation."
   },
   {
    "id": "a",
    "ja": "\\z{afe,64e333534}がんばって、あなたのギャラリーを作り上げましょう。",
-   "en": ""
+   "en": "\\z{afe,64e333534}Keep at it and build up your gallery."
   },
   {
    "id": "c",
    "ja": "\\z{afe,64e333338}<red>名曲めくり</red>は、名曲のペアを作るゲームです。",
-   "en": ""
+   "en": "\\z{afe,64e333338}<red>Classical Concentration</red> is a game of matching pairs of famous pieces."
   },
   {
    "id": "d",
    "ja": "\\z{afe,64e333430}カードを選択すると曲が流れ\\nます。同じ曲が流れるカードを\\n見つけていきましょう。",
-   "en": ""
+   "en": "\\z{afe,64e333430}Choose a card and a piece plays. Find the cards that play the same piece."
   },
   {
    "id": "e",
    "ja": "\\z{afe,64e333431}カードがそろうと、その曲が\\n手に入ります。\\nそろわないとミスになります。",
-   "en": ""
+   "en": "\\z{afe,64e333431}Match a pair and you get that piece. If they don't match, it's a miss."
   },
   {
    "id": "f",
    "ja": "\\z{afe,64e353838}ミス３回でゲーム終了です。\\nパーフェクトを目指して、\\nがんばりましょう！",
-   "en": ""
+   "en": "\\z{afe,64e353838}Three misses and the game is over. Aim for a perfect game!"
   },
   {
    "id": "10",
    "ja": "\\z{afe,64e333632}<red>難読漢字マラソン</red>では漢字の\\n読み方を、連続して間違えずに\\n解いていきます。",
-   "en": ""
+   "en": "\\z{afe,64e333632}In <red>Kanji Marathon</red>, you read kanji one after another without a mistake."
   },
   {
    "id": "11",
    "ja": "\\z{afe,64e333633}表示された漢字の読みを入力\\nして、決定を押すことで答えて\\nいきます。",
-   "en": ""
+   "en": "\\z{afe,64e333633}Enter the reading of the kanji shown, then press Confirm to answer."
   },
   {
    "id": "12",
    "ja": "\\z{afe,64e333634}間違えてしまうと、その時点でゲームは終了になってしまいます。",
-   "en": ""
+   "en": "\\z{afe,64e333634}One mistake and the game ends right there."
   },
   {
    "id": "13",
    "ja": "\\z{afe,64e333536}<red>早解き難読漢字</red>では知識と、\\nすばやさが重要です。",
-   "en": ""
+   "en": "\\z{afe,64e333536}In <red>Speed Kanji</red>, knowledge and speed are what count."
   },
   {
    "id": "14",
    "ja": "\\z{afe,64e333537}表示された漢字の読みを入力し、決定を押すことで答えて\\nいきます。",
-   "en": ""
+   "en": "\\z{afe,64e333537}Enter the reading of the kanji shown, then press Confirm to answer."
   },
   {
    "id": "15",
    "ja": "\\z{afe,64e333538}正解すると点数がもらえます。\\nすばやく答えるほど得点は高く\\nなります。",
-   "en": ""
+   "en": "\\z{afe,64e333538}Right answers earn points. The faster you answer, the more points you get."
   },
   {
    "id": "16",
    "ja": "\\z{afe,64e333539}制限時間は１問60秒です。\\n制限時間を過ぎると不正解と\\nみなされます。",
-   "en": ""
+   "en": "\\z{afe,64e333539}You have 60 seconds per question. If time runs out, it counts as wrong."
   },
   {
    "id": "17",
    "ja": "\\z{afe,64e333434}<red>写真記憶</red>は、写真の内容と配置を覚えて当てるゲームです。",
-   "en": ""
+   "en": "\\z{afe,64e333434}<red>Photo Memory</red> is a game of remembering what's in each photo and where it is."
   },
   {
    "id": "18",
    "ja": "\\z{afe,64e333436}スタートすると写真が一定時間表示されます。どこに何の写真があるのか記憶しましょう。",
-   "en": ""
+   "en": "\\z{afe,64e333436}When you start, the photos are shown for a while. Remember which photo is where."
   },
   {
    "id": "19",
    "ja": "\\z{afe,64e333437}しばらくすると写真が裏返しに\\nなるので、名前をきかれた写真\\nの位置を選択します。",
-   "en": ""
+   "en": "\\z{afe,64e333437}After a while the photos turn over, and you choose where the named photo was."
   },
   {
    "id": "1a",
    "ja": "\\z{afe,64e333438}正解すると、その写真が手に\\n入ります。\\nあなたの記憶力を総動員して\\n挑戦しましょう！",
-   "en": ""
+   "en": "\\z{afe,64e333438}Get it right and you get that photo. Give it everything your memory's got!"
   },
   {
    "id": "1b",
    "ja": "\\z{afe,64e333433}おつかれさまでした！\\n手に入れた曲は<red>ギャラリー</red>に登録されています。\\nいっぱい集めていきましょう！",
-   "en": ""
+   "en": "\\z{afe,64e333433}Good work! The pieces you got have been added to the <red>Gallery</red>. Collect lots of them!"
   },
   {
    "id": "1c",
    "ja": "\\z{afe,64e353839}おつかれさまでした！\\nまた名曲めくりで遊んでくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e353839}Good work! Come play Classical Concentration again."
   },
   {
    "id": "1d",
    "ja": "\\z{afe,64e333635}おつかれさまでした！\\nまたチャレンジしてくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e333635}Good work! Come and try again."
   },
   {
    "id": "1e",
    "ja": "\\z{afe,64e333630}おつかれさまでした！\\nまたチャレンジしてくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e333630}Good work! Come and try again."
   },
   {
    "id": "1f",
    "ja": "\\z{afe,64e333439}おつかれさまでした！\\n手に入れた写真は<red>ギャラリー</red>に登録されています。\\nぜひ確認してみてください！",
-   "en": ""
+   "en": "\\z{afe,64e333439}Good work! The photos you got have been added to the <red>Gallery</red>. Be sure to take a look!"
   },
   {
    "id": "20",
    "ja": "\\z{afe,64e353933}おつかれさまでした！\\nまた写真記憶で遊んでくださいね。",
-   "en": ""
+   "en": "\\z{afe,64e353933}Good work! Come play Photo Memory again."
   },
   {
    "id": "21",
    "ja": "\\z{afe,64e353835}<red>名曲めくり</red>です。\\n肩の力を抜いて、気軽に遊んでください。",
-   "en": ""
+   "en": "\\z{afe,64e353835}This is <red>Classical Concentration</red>. Relax and enjoy it."
   },
   {
    "id": "22",
    "ja": "\\z{afe,64e353836}<red>もっと名曲めくり</red>を選ぶ\\nこともできます。\\nより難しくなっていますよ。",
-   "en": ""
+   "en": "\\z{afe,64e353836}You can also choose <red>More Classical Concentration</red>. It's harder."
   },
   {
    "id": "23",
    "ja": "\\z{afe,64e333631}<red>難読漢字マラソン</red>です。\\nこれは持続力が重要なカギに\\nなります。",
-   "en": ""
+   "en": "\\z{afe,64e333631}This is <red>Kanji Marathon</red>. Stamina is the key."
   },
   {
    "id": "24",
    "ja": "\\z{afe,64e333535}<red>早解き難読漢字</red>です。\\n全10問の漢字の読みを、\\nすばやく答えていきましょう。",
-   "en": ""
+   "en": "\\z{afe,64e333535}This is <red>Speed Kanji</red>. Read all 10 kanji as fast as you can."
   },
   {
    "id": "25",
    "ja": "\\z{afe,64e353930}<red>写真記憶</red>です。\\n記憶力と集中力が、カギです。",
-   "en": ""
+   "en": "\\z{afe,64e353930}This is <red>Photo Memory</red>. Memory and focus are the keys."
   },
   {
    "id": "26",
    "ja": "\\z{afe,64e353931}<red>もっと写真記憶</red>を選ぶ\\nこともできます。\\nより難しくなっていますよ。",
-   "en": ""
+   "en": "\\z{afe,64e353931}You can also choose <red>More Photo Memory</red>. It's harder."
   },
   {
    "id": "27",
    "ja": "常識力ドラマ",
-   "en": ""
+   "en": "Common Sense Drama"
   },
   {
    "id": "28",
    "ja": "ギャラリー",
-   "en": ""
+   "en": "Gallery"
   },
   {
    "id": "29",
    "ja": "名曲めくり",
-   "en": ""
+   "en": "Classical Concentration"
   },
   {
    "id": "2a",
    "ja": "もっと名曲めくり",
-   "en": ""
+   "en": "More Classical Concentration"
   },
   {
    "id": "2b",
    "ja": "難読漢字マラソン",
-   "en": ""
+   "en": "Kanji Marathon"
   },
   {
    "id": "2c",
    "ja": "早解き難読漢字",
-   "en": ""
+   "en": "Speed Kanji"
   },
   {
    "id": "2d",
    "ja": "写真記憶",
-   "en": ""
+   "en": "Photo Memory"
   },
   {
    "id": "2e",
    "ja": "もっと写真記憶",
-   "en": ""
+   "en": "More Photo Memory"
   }
  ]
 }

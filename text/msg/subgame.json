@@ -3,72 +3,72 @@
   {
    "id": "0",
    "ja": "正解です",
-   "en": ""
+   "en": "Correct!"
   },
   {
    "id": "1",
    "ja": "ざんねん！",
-   "en": ""
+   "en": "Too bad!"
   },
   {
    "id": "2",
    "ja": "今回ギャラリーに\\n新たに追加された曲名",
-   "en": ""
+   "en": "Songs newly added\\nto the Gallery"
   },
   {
    "id": "3",
    "ja": "正解した曲",
-   "en": ""
+   "en": "Songs You Got"
   },
   {
    "id": "4",
    "ja": "カードを選んでください",
-   "en": ""
+   "en": "Choose a card"
   },
   {
    "id": "5",
    "ja": "「",
-   "en": ""
+   "en": "\""
   },
   {
    "id": "6",
    "ja": "」",
-   "en": ""
+   "en": "\""
   },
   {
    "id": "7",
    "ja": "はこちら",
-   "en": ""
+   "en": " is here"
   },
   {
    "id": "8",
    "ja": "それは",
-   "en": ""
+   "en": "That's"
   },
   {
    "id": "9",
    "ja": "最終問題です",
-   "en": ""
+   "en": "Final Question"
   },
   {
    "id": "a",
    "ja": "写真を見て覚えてください",
-   "en": ""
+   "en": "Look at the photos and remember them"
   },
   {
    "id": "b",
    "ja": "今回ギャラリーに\\n新たに追加された写真",
-   "en": ""
+   "en": "Photos newly added\\nto the Gallery"
   },
   {
    "id": "c",
    "ja": "正解した写真",
-   "en": ""
+   "en": "Photos You Got"
   },
   {
    "id": "d",
    "ja": "の写真はどれだった？",
-   "en": ""
+   "en": "Which photo was it?"
   }
  ]
 }

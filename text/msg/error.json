@@ -3,187 +3,187 @@
   {
    "id": "0",
    "ja": "<center><red>Wiiリモコンの電池が\\n減ってきました。\\nHOMEボタンメニュー画面で\\n確認してください。</red></center>",
-   "en": ""
+   "en": "<center><red>The Wii Remote batteries\\nare running low.\\nCheck them on the\\nHOME Menu.</red></center>"
   },
   {
    "id": "2",
    "ja": "Wii本体保存メモリの空き容量が不足しています。\\nセーブデータ画面でデータをSDカードに\\n移動するか、データを消去して",
-   "en": ""
+   "en": "There is not enough free space in the Wii System Memory.\\nOn the Data Management screen, move data to an SD Card\\nor erase data to free up"
   },
   {
    "id": "3",
    "ja": "ブロックの\\n空きブロックを用意してください。\\n\\nみんなの常識力テレビを終了して\\nWii本体の設定画面に移動します。",
-   "en": ""
+   "en": "blocks.\\n\\nEveryone's Common Sense TV will now close\\nand go to the Wii Settings screen."
   },
   {
    "id": "4",
    "ja": "Wii本体保存メモリの空きファイル数が\\n不足しています。\\nセーブデータ画面でデータをSDカードに\\n移動するか、データを消去してください。\\n\\nみんなの常識力テレビを終了して\\nWii本体の設定画面に移動します。",
-   "en": ""
+   "en": "There are not enough free files in the Wii System Memory.\\nOn the Data Management screen, move data to an SD Card\\nor erase data.\\n\\nEveryone's Common Sense TV will now close\\nand go to the Wii Settings screen."
   },
   {
    "id": "6",
    "ja": "Wii本体保存メモリの空き容量が異常です。\\nくわしくはWii本体の取扱説明書をお読みください。",
-   "en": ""
+   "en": "The free space in the Wii System Memory is abnormal.\\nPlease refer to the Wii Operations Manual for details."
   },
   {
    "id": "7",
    "ja": "Wii本体保存メモリの空きファイル数が異常です。\\nくわしくはWii本体の取扱説明書をお読みください。",
-   "en": ""
+   "en": "The number of free files in the Wii System Memory is abnormal.\\nPlease refer to the Wii Operations Manual for details."
   },
   {
    "id": "8",
    "ja": "データが壊れているため、\\nこのファイルは使用できません。\\nファイルを削除してもよいですか。",
-   "en": ""
+   "en": "This file is corrupted and cannot be used.\\nDelete the file?"
   },
   {
    "id": "9",
    "ja": "壊れたファイルを削除しました。",
-   "en": ""
+   "en": "The corrupted file has been deleted."
   },
   {
    "id": "a",
    "ja": "みんなの常識力テレビの\\nデータを保存するファイルを\\n作成してもよいですか？",
-   "en": ""
+   "en": "Create a file to save\\nEveryone's Common Sense TV data?"
   },
   {
    "id": "b",
    "ja": "このまま続けた場合、\\nデータは保存されませんが、\\nよろしいですか？",
-   "en": ""
+   "en": "If you continue, your data\\nwill not be saved. Is that OK?"
   },
   {
    "id": "c",
    "ja": "みんなの常識力テレビを終了して、\\nWiiメニューに戻ります。",
-   "en": ""
+   "en": "Everyone's Common Sense TV will close\\nand return to the Wii Menu."
   },
   {
    "id": "d",
    "ja": "Wii本体保存メモリが壊れました。\\nくわしくはWii本体の取扱説明書をお読みください。",
-   "en": ""
+   "en": "The Wii System Memory has been damaged.\\nPlease refer to the Wii Operations Manual for details."
   },
   {
    "id": "f",
    "ja": "Wii本体保存メモリがいっぱいです。\\nWii本体保存メモリの内容を整理するには、\\nWii本体のセーブデータ画面で\\n行なってください。",
-   "en": ""
+   "en": "The Wii System Memory is full.\\nTo organize the Wii System Memory, use\\nData Management in Wii Settings."
   },
   {
    "id": "10",
    "ja": "Wii本体保存メモリの\\n書き込み/読み出しができませんでした。\\nくわしくはWii本体の取扱説明書をお読みください。",
-   "en": ""
+   "en": "Could not write to or read from\\nthe Wii System Memory.\\nPlease refer to the Wii Operations Manual for details."
   },
   {
    "id": "11",
    "ja": "Wii本体保存メモリの書き込み／読み出し中に\\nエラーが発生しました。\\nくわしくはWii本体の取り扱い説明書を\\nお読みください。",
-   "en": ""
+   "en": "An error occurred while writing to or reading\\nfrom the Wii System Memory.\\nPlease refer to the Wii Operations Manual\\nfor details."
   },
   {
    "id": "12",
    "ja": "Wii本体保存メモリに問題があるため、\\nWiiConnect24を使用できません。",
-   "en": ""
+   "en": "WiiConnect24 can't be used because of\\na problem with the Wii System Memory."
   },
   {
    "id": "13",
    "ja": "WiiConnect24の機能を使用するためには、\\n本体の更新が必要です。\\nくわしくは、本体の取扱説明書をお読みください。",
-   "en": ""
+   "en": "To use WiiConnect24, the Wii System\\nMenu needs to be updated.\\nPlease refer to the Wii Operations Manual for details."
   },
   {
    "id": "14",
    "ja": "エラーが発生したため、\\nWiiConnect24の機能を使用できません。\\nリセットしてやり直してください。",
-   "en": ""
+   "en": "An error occurred, so WiiConnect24\\ncan't be used.\\nPlease reset and try again."
   },
   {
    "id": "15",
    "ja": "WiiConnect24のサービスが\\n一時的にご利用できません。\\nしばらく経ってからもう一度お試しください。",
-   "en": ""
+   "en": "The WiiConnect24 service is\\ntemporarily unavailable.\\nPlease try again later."
   },
   {
    "id": "16",
    "ja": "WiiConnect24の設定がONになっていません。\\nWiiオプションで設定を確認してください。\\nくわしくは、本体の取扱説明書をお読みください。",
-   "en": ""
+   "en": "WiiConnect24 is not turned on.\\nPlease check the setting in Wii Settings.\\nFor details, refer to the Wii Operations Manual."
   },
   {
    "id": "17",
    "ja": "インターネットに接続できないため、\\nWiiConnect24が使用できません。\\nインターネットの設定から接続先をご確認ください。\\nくわしくは、本体の取扱説明書をお読みください。",
-   "en": ""
+   "en": "WiiConnect24 can't be used because the console\\ncan't connect to the Internet.\\nPlease check your connection in Internet Settings.\\nFor details, refer to the Wii Operations Manual."
   },
   {
    "id": "18",
    "ja": "WiiConnect24のサービスが\\n一時的にご利用できません。\\nしばらく経ってからもう一度お試しください。",
-   "en": ""
+   "en": "The WiiConnect24 service is\\ntemporarily unavailable.\\nPlease try again later."
   },
   {
    "id": "19",
    "ja": "WiiConnect24のサービスが\\n一時的にご利用できません。\\nしばらく経ってからもう一度お試しください。",
-   "en": ""
+   "en": "The WiiConnect24 service is\\ntemporarily unavailable.\\nPlease try again later."
   },
   {
    "id": "1a",
    "ja": "Wii本体保存メモリに問題があるため、\\nWiiConnect24を使用できません。",
-   "en": ""
+   "en": "WiiConnect24 can't be used because of\\na problem with the Wii System Memory."
   },
   {
    "id": "1b",
    "ja": "エラーが発生したため、\\nWiiConnect24の機能を使用できません。\\nリセットしてやり直してください。",
-   "en": ""
+   "en": "An error occurred, so WiiConnect24\\ncan't be used.\\nPlease reset and try again."
   },
   {
    "id": "1c",
    "ja": "Wi-Fiコネクションに接続できません。\\n詳しくは取扱説明書をご覧ください。",
-   "en": ""
+   "en": "Unable to connect to the Wi-Fi Connection.\\nPlease see the instruction manual for details."
   },
   {
    "id": "1d",
    "ja": "Wi-Fiコネクションが混み合っているか\\nサービスが停止しているために接続できません。\\nしばらく待ってやり直してください。",
-   "en": ""
+   "en": "Unable to connect because the Wi-Fi Connection\\nis busy or the service is down.\\nPlease wait a while and try again."
   },
   {
    "id": "1e",
    "ja": "このソフトのWi-Fiコネクションサービスは\\n終了しました。\\nご利用ありがとうございました。",
-   "en": ""
+   "en": "The Wi-Fi Connection service for this\\nsoftware has ended.\\nThank you for playing."
   },
   {
    "id": "1f",
    "ja": "Wii本体保存メモリの空き容量が\\n不足しています。",
-   "en": ""
+   "en": "There is not enough free space\\nin the Wii System Memory."
   },
   {
    "id": "20",
    "ja": "Wii本体保存メモリが壊れました。\\n詳しくはWii本体の取扱説明書をお読みください。",
-   "en": ""
+   "en": "The Wii System Memory has been damaged.\\nPlease refer to the Wii Operations Manual for details."
   },
   {
    "id": "21",
    "ja": "インターネットに接続できません。\\nWii本体設定のインターネット設定を\\nご確認ください。",
-   "en": ""
+   "en": "Unable to connect to the Internet.\\nPlease check Internet Settings\\nin Wii Settings."
   },
   {
    "id": "22",
    "ja": "相手からの応答がありません。\\n既に相手がWi-Fiコネクションに\\n接続していないか、相手の<友達リスト>から\\n登録がなくなった可能性があります。",
-   "en": ""
+   "en": "No response from the other player.\\nThey may no longer be connected to the\\nWi-Fi Connection, or may have removed you\\nfrom their Friend Roster."
   },
   {
    "id": "23",
    "ja": "通信エラーによってインターネットから\\n切断されました。",
-   "en": ""
+   "en": "You were disconnected from the Internet\\nbecause of a communication error."
   },
   {
    "id": "24",
    "ja": "通信エラーが発生しました。",
-   "en": ""
+   "en": "A communication error occurred."
   },
   {
    "id": "25",
    "ja": "ダウンロードに失敗しました。",
-   "en": ""
+   "en": "The download failed."
   },
   {
    "id": "26",
    "ja": "）",
-   "en": ""
+   "en": ")"
   },
   {
    "id": "27",
    "ja": "（エラーコード：",
-   "en": ""
+   "en": "(Error Code:"
   }
  ]
 }
