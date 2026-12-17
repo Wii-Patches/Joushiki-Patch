@@ -1,4 +1,5 @@
 """Nintendo LZ10/LZ11, as used by And-Kensaku's .rz files (the disc uses LZ11, and so do we)."""
+
 import struct
 
 
@@ -38,7 +39,9 @@ def decompress(src):
 def compress(data):
     """Greedy LZ11 (the format of the disc's .rz files) with 3-byte hash chains."""
     n = len(data)
-    out = bytearray([0x11]) + struct.pack("<I", n)[:3] if n < 1 << 24 else bytearray(b"\x11\0\0\0") + struct.pack("<I", n)
+    out = (
+        bytearray([0x11]) + struct.pack("<I", n)[:3] if n < 1 << 24 else bytearray(b"\x11\0\0\0") + struct.pack("<I", n)
+    )
     heads, i = {}, 0
     while i < n:
         flag_at, flags = len(out), 0
@@ -47,7 +50,7 @@ def compress(data):
             if i >= n:
                 break
             best_len = best_dist = 0
-            for j in reversed(heads.get(data[i:i + 3], [])[-32:]):
+            for j in reversed(heads.get(data[i : i + 3], [])[-32:]):
                 if i - j > 0x1000:
                     break
                 k = 3
@@ -73,7 +76,7 @@ def compress(data):
                 out.append(data[i])
                 step = 1
             for p in range(i, i + min(step, 64)):  # long runs only need their first positions hashed
-                heads.setdefault(data[p:p + 3], []).append(p)
+                heads.setdefault(data[p : p + 3], []).append(p)
             i += step
         out[flag_at] = flags
     return bytes(out)

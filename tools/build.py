@@ -7,6 +7,7 @@ Writes every changed game file to <out dir>/files/<path> (the Riivolution file t
 of the disc as <out dir>/disc/ so Dolphin can boot <out dir>/disc/sys/main.dol and wit can pack it.
 Needs wbmgt (Wiimms SZS Tools) on PATH and devkitPPC.
 """
+
 import os
 import shutil
 import subprocess

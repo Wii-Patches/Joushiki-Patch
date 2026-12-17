@@ -11,6 +11,7 @@ text/q/<nn>.json       the question database (question/Qdb.dat), 100 records per
                        text get its translation too.
 Translations survive a re-extract: existing ones are kept by (file, id, ja).
 """
+
 import json
 import os
 import re
@@ -36,6 +37,7 @@ MSG_LINE = re.compile(r"^\s*([0-9a-f]+)\s*(\[[^\]]*\])?\s*(?:=\s?(.*)|/)$")
 
 
 # --- BMG, through wbmgt's text format ---
+
 
 def bmg_decode(blob):
     """(lines before the messages, [[id, attrs, text]], lines after them) of wbmgt's text form; the lines
@@ -69,13 +71,14 @@ def bmg_encode(head, msgs, tail):
 
 # --- question database ---
 
+
 def records(files):
     return pack.read(open(os.path.join(files, QDB), "rb").read())
 
 
 def keyed_strings(h):
     """{key: [(cell, text)]} in cell order; a key's value runs up to the next key's cell."""
-    keys = sorted((c, h.names[n:h.names.index(b"\0", n)].decode()) for c, n in h.keys)
+    keys = sorted((c, h.names[n : h.names.index(b"\0", n)].decode()) for c, n in h.keys)
     out = {}
     for cell, s in sorted(h.strings().items()):
         k = max((kc, kn) for kc, kn in keys if kc <= cell)[1]
@@ -92,6 +95,7 @@ def question_texts(rec):
 
 
 # --- json ---
+
 
 def load(path):
     return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {"strings": []}
@@ -128,7 +132,7 @@ def extract(root, out):
     recs = records(files)
     for n in range(0, len(recs), PER_FILE):
         strings = []
-        for rname, rec in recs[n:n + PER_FILE]:
+        for rname, rec in recs[n : n + PER_FILE]:
             _, _, _, ks = question_texts(rec)
             qid = rname[:-4]
             for k, vals in ks.items():

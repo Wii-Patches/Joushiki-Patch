@@ -1,4 +1,5 @@
 """U8 archives (.arc): read the files and rebuild with new file contents, keeping the node table."""
+
 import struct
 
 MAGIC = 0x55AA382D
@@ -11,7 +12,7 @@ class U8:
         self.head = bytes(blob[:root])
         count = struct.unpack_from(">I", blob, root + 8)[0]
         self.nodes = [list(struct.unpack_from(">III", blob, root + 12 * i)) for i in range(count)]
-        self.names = bytes(blob[root + 12 * count:root + hsize])
+        self.names = bytes(blob[root + 12 * count : root + hsize])
         self.root, self.dstart = root, dstart
         self.files = {}  # path -> bytes
         self._paths = {}
@@ -19,12 +20,12 @@ class U8:
         for i, (tn, off, size) in enumerate(self.nodes):
             while stack and i >= stack[-1][1]:
                 stack.pop()
-            name = self.names[tn & 0xFFFFFF:self.names.index(b"\0", tn & 0xFFFFFF)].decode()
+            name = self.names[tn & 0xFFFFFF : self.names.index(b"\0", tn & 0xFFFFFF)].decode()
             path = "/".join([p for p, _ in stack[2:]] + [name])
             if tn >> 24:
                 stack.append((name, size))
             else:
-                self.files[path] = bytes(blob[off:off + size])
+                self.files[path] = bytes(blob[off : off + size])
                 self._paths[i] = path
 
     def build(self):

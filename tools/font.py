@@ -5,12 +5,13 @@ Its glyph images are already cropped to each letter (CWDH glyph width), so each 
 an advance of its glyph width plus a margin on each side, and the space a fraction of the cell height.
 Fonts whose ASCII is already proportional are returned unchanged.
 """
+
 import struct
 
 import lz
 
-MARGIN = 0.03   # of the cell height, each side of a glyph
-SPACE = 0.25    # advance of a space, of the cell height
+MARGIN = 0.03  # of the cell height, each side of a glyph
+SPACE = 0.25  # advance of a space, of the cell height
 
 
 def blocks(f):
@@ -19,7 +20,7 @@ def blocks(f):
         size = struct.unpack_from(">I", f, o + 4)[0]
         if not size:
             break
-        yield bytes(f[o:o + 4]), o
+        yield bytes(f[o : o + 4]), o
         o += size
 
 
@@ -67,8 +68,7 @@ def proportional(blob):
     _, tglp, cwdh, cmap = info(f)
     cell = f[tglp + 1]
     widths = width_entries(f, cwdh)
-    ascii_ = {c: widths[i] for c in range(0x20, 0x7F)
-              if (i := code_to_index(f, cmap, c)) is not None and i in widths}
+    ascii_ = {c: widths[i] for c in range(0x20, 0x7F) if (i := code_to_index(f, cmap, c)) is not None and i in widths}
     if len({f[w + 2] for c, w in ascii_.items() if c != 0x20}) > 1:
         return None
     m = max(1, round(cell * MARGIN))
