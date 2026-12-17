@@ -8,6 +8,7 @@ Layout, big endian. D = start of HDPK + 0x20; every pointer is an offset from D.
     pointer table: u32 offset of each cell that holds a pointer
     key table: (u32 cell offset, u32 name offset) per key, then the NUL-terminated key names
 """
+
 import struct
 
 MAGIC = b"HDPK001B"
@@ -17,18 +18,18 @@ class Hdpk:
     def __init__(self, blob):
         assert blob[:8] == MAGIC, blob[:8]
         size, ptab, nptr, nkey, nnames, _ = struct.unpack_from(">6I", blob, 8)
-        self.data = bytearray(blob[0x20:0x20 + ptab])
+        self.data = bytearray(blob[0x20 : 0x20 + ptab])
         self.ptrs = list(struct.unpack_from(f">{nptr}I", blob, 0x20 + ptab))
         o = 0x20 + ptab + 4 * nptr
         self.keys = [struct.unpack_from(">2I", blob, o + 8 * k) for k in range(nkey)]
-        self.names = bytes(blob[o + 8 * nkey:o + 8 * nkey + nnames])
-        self.tail = bytes(blob[o + 8 * nkey + nnames:size])  # padding
+        self.names = bytes(blob[o + 8 * nkey : o + 8 * nkey + nnames])
+        self.tail = bytes(blob[o + 8 * nkey + nnames : size])  # padding
 
     def key(self, cell):
         """Name of the key whose value starts at this cell, if any."""
         for c, n in self.keys:
             if c == cell:
-                return self.names[n:self.names.index(b"\0", n)].decode()
+                return self.names[n : self.names.index(b"\0", n)].decode()
 
     def strings(self):
         """{cell: text} for every pointer that points at a string (a target no cell lies in)."""
@@ -37,7 +38,7 @@ class Hdpk:
         for c in self.ptrs:
             t = struct.unpack_from(">I", self.data, c)[0]
             if t < len(self.data) and t not in cells and self._is_text(t):
-                out[c] = self.data[t:self.data.index(b"\0", t)].decode("cp932")
+                out[c] = self.data[t : self.data.index(b"\0", t)].decode("cp932")
         return out
 
     def _is_text(self, t):

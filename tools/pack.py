@@ -1,5 +1,6 @@
 """The archive format of question/Qdb.dat and of each record in it: a table of (u32 size, u32 offset,
 char name[24]) entries, big endian, ended by an all-zero entry, then the files, each 0x20-aligned."""
+
 import struct
 
 
@@ -8,7 +9,7 @@ def read(blob):
     files, o = [], 0
     while blob[o + 8]:
         size, off = struct.unpack_from(">II", blob, o)
-        files.append((blob[o + 8:o + 32].split(b"\0")[0].decode(), bytes(blob[off:off + size])))
+        files.append((blob[o + 8 : o + 32].split(b"\0")[0].decode(), bytes(blob[off : off + size])))
         o += 32
     return files
 

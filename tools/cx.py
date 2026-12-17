@@ -1,4 +1,5 @@
 """Nintendo CX compression as used by question/Qdb.dat records: LZ10 (type 0x10) and Huffman (0x24/0x28)."""
+
 import struct
 import sys
 import os
